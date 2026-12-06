@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "os": "macOS 26.5.2",
+  "products": {
+    "word": "Microsoft Word for Mac 16.115.2",
+    "wps": "WPS Office for Mac 12.1.29182（wpscli word2pdf）",
+    "libreoffice": "LibreOffice 26.8.3.1（headless，fonts.conf 指向系统与用户字体）",
+    "onlyoffice": "ONLYOFFICE Desktop Editors 10.0.0（x2t 转换器）",
+    "quirekit-classic": "QuireKit main 0402ffd43f（显示与往返；d9bc2744b7 为首轮），Classic 演示页开发版，Playwright 1.61.1 headless Chromium"
+  },
+  "fonts": "本机字体；黑体（SimHei）只随 Word 安装，LibreOffice 回退为 MiSans",
+  "exports": "export.docx 为打开后不编辑直接导出；export-edited.docx 为在首个非空段末尾输入“【已编辑】”后导出（当前只有 Classic 自动完成）"
+}

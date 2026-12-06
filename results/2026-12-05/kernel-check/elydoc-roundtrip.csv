@@ -1,0 +1,6 @@
+﻿探针,产品,往返,内核产品,内核判定,一致,说明
+C01-03,elydoc,部分,libreoffice,部分,是,仅字下划线在 Word 中变成连续下划线，与 LibreOffice 相同
+C01-09,elydoc,保留,libreoffice,保留,是,两种着重号在 Word 中都保留
+C07-05,elydoc,丢失,libreoffice,丢失,是,两条斜线表头在 Word 中都丢失
+C13-01,elydoc,部分,libreoffice,部分,是,斜分式变成上下分式，与 LibreOffice 相同；另外运算符两侧空隙被压缩
+C13-03,elydoc,部分,libreoffice,部分,否,负号仍在分式外（LibreOffice 移入分子），但所有运算符两侧空隙被压缩

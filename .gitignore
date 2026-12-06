@@ -1,0 +1,25 @@
+.profiles/
+.work/
+__pycache__/
+.DS_Store
+
+# Private or bulky inputs: hold-out set, real-world corpus, composite documents.
+/documents/holdout/
+/documents/corpus/
+/documents/composite/
+
+# Round results: only the judgments, checks and written records are published; raw screenshots and exports stay local.
+/results/*/*
+!/results/*/verdicts/
+!/results/*/edit/
+!/results/*/edit-check/
+!/results/*/kernel-check/
+!/results/*/report-figures/
+!/results/*/report.zh-CN.md
+!/results/*/blind-pilot.zh-CN.md
+!/results/*/classic-backlog.zh-CN.md
+!/results/*/environment.json
+!/results/*/scores.txt
+!/results/*/blind/
+/results/*/blind/*
+!/results/*/blind/*.csv

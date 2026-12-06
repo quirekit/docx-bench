@@ -1,0 +1,10 @@
+﻿探针,产品,编辑,内核产品,内核判定,一致,说明
+C01-03,euro-office,不可用,onlyoffice-web,不可用,是,与 ONLYOFFICE 一致：各种下划线都显示成黑色单线；U 按钮只有开关，段落高级设置 → 字体也没有下划线线型与颜色
+C02-01,euro-office,不可用,onlyoffice-web,不可用,是,与 ONLYOFFICE 一致：开始选项卡与段落高级设置 → 对齐只有左、中心、右、两端对齐，没有分散对齐；原分散对齐短句未撑满
+C03-01,euro-office,可编辑,onlyoffice-web,可编辑,是,与 ONLYOFFICE 一致：选中层级 2 段落改字体为 Andale Mono，右键 → 格式化为样式 → 更新样式，派生的层级 3 随之变化；没有修改样式对话框
+C07-01,euro-office,可编辑,onlyoffice-web,可编辑,是,与 ONLYOFFICE 一致：右键 → 拆分单元格把“横向合并 2 列”拆回两格；选中 B3、C3 后右键 → 合并单元格
+C07-05,euro-office,不可用,onlyoffice-web,不可用,是,与 ONLYOFFICE 一致：斜线表头的斜线未显示；右键菜单与表格高级设置 → 边框与背景都没有斜线边框
+C14-01,euro-office,不可用,onlyoffice-web,不可用,是,与 ONLYOFFICE 一致：拼音指南连同底字都不显示；开始、插入选项卡都没有拼音指南入口
+C10-01,euro-office,可编辑,onlyoffice-web,可编辑,是,与 ONLYOFFICE 一致：本页末尾回车输入 NEW 并套用“标题 2”，引用 → 更新表格，目录出现“1.3 NEW”并带页码
+C12-06,euro-office,部分,onlyoffice-web,部分,是,与 ONLYOFFICE 一致：协作 → 同意只有“同意当前更改/同意所有更改”，显示模式也没有按审阅者筛选，只能逐条接受某位作者的修订
+C11-01,euro-office,部分,onlyoffice-web,部分,是,"与 ONLYOFFICE 一致：引用 → 脚注插入新脚注后编号顺延；笔记设置改为 i, ii, iii 并应用于整个文件后生效；但原带圈数字显示为 1、2、3，设置框格式栏显示为“15”"

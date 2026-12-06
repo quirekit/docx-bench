@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quirekit.github.io/docx-bench/sitemap.xml

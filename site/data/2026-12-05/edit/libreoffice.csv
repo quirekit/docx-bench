@@ -1,0 +1,74 @@
+﻿探针,产品,编辑,说明
+C01-01,libreoffice,可编辑,Format → Character：选中整行，西文字体改 Arial、亚洲文字字体改黑体，界面即时生效
+C01-02,libreoffice,可编辑,工具栏字号框：英文界面不认“小四”（输入后变 2 磅），改输 12 磅（小四）后再改 20 磅均生效；字号下拉只有磅值
+C01-03,libreoffice,可编辑,Format → Character → Font Effects：下划线改为 Wave（波浪线），下划线颜色改为砖红，界面即时生效
+C01-05,libreoffice,可编辑,Format → Character → Position：上标改下标；提升位置按字号百分比输入 29%%，导出为 position 6 半磅即 3 磅
+C01-06,libreoffice,可编辑,Format → Character → Position：字符间距由 3 磅改为 -1 磅、缩放宽度由 200% 改为 150%，界面即时生效
+C01-07,libreoffice,可编辑,工具栏突出显示颜色把黄色改为绿色；Format → Character → Background 给“突出”二字加字符底纹；注意 Background 页与突出显示是两个属性，不熟悉时易混
+C01-09,libreoffice,可编辑,Format → Character → Font Effects → Emphasis mark 选 Dot，可选在文字上方或下方；导出为 w:em dot
+C02-01,libreoffice,可编辑,Format → Paragraph → Alignment：居中段改为 Justified 并把末行设为 Justified，即分散对齐
+C02-02,libreoffice,可编辑,Format → Paragraph → Indents & Spacing：以字符为单位把首行 2 字符改为左缩进 2 字符、首行 -2 字符（悬挂 2 字符）
+C02-03,libreoffice,可编辑,Format → Paragraph → Line Spacing：1.5 倍段改为 Fixed 20 磅，最小值段改为 Double，界面即时重排
+C02-04,libreoffice,可编辑,Format → Paragraph → Spacing：输入 12 pt、6 pt 后对话框按“行”单位折算显示（0.77/0.38 行），导出为 before=240、after=119，值正确
+C02-05,libreoffice,可编辑,Format → Paragraph → Tabs：删除 1.48 cm 制表位，新增 12 cm 小数点对齐制表位并设点状前导符
+C02-06,libreoffice,可编辑,Format → Paragraph → Border 把红色边框改为蓝色虚线，Area 页把底纹改为浅黄
+C02-07,libreoffice,可编辑,Format → Paragraph → Text Flow：勾选 Keep with next paragraph、取消 Allow to split（段中不分页）、Insert 段前分页，界面即时分页
+C02-09,libreoffice,部分,Format → Paragraph → Asian Typography 可调标点间距；文档级“只压缩标点”在 Tools → Options → Asian Layout，属文档设置但入口在选项里；导出 settings.xml 不含 characterSpacingControl，文档级标点压缩丢失
+C02-10,libreoffice,可编辑,Format → Paragraph → Outline & List 把“实施步骤”段从 Level 2 改为 Level 1，导航窗格层级随之变化
+C03-01,libreoffice,可编辑,Styles → Edit Style 把“标题 1”中文字体改为苹方，基于它的派生标题随之变化
+C03-02,libreoffice,可编辑,Styles → Edit Style 修改正文样式（Default Paragraph Style）字号为 12 pt、段后 10 pt，正文段落随之变化
+C03-05,libreoffice,可编辑,Format → Clear Direct Formatting：红色小三号直接格式清除，段落保持“标题 1”样式并恢复为样式格式
+C04-01,libreoffice,可编辑,在 1.1 后回车插入新项，Tab 降级为 1.1.1，原 1.1.1/1.1.2 顺延为 1.1.2/1.1.3
+C04-02,libreoffice,可编辑,Format → Bullets and Numbering → Customize：一级编号加前缀“第”成“第一、”式，起始值改为 3，显示“第三、”
+C04-03,libreoffice,可编辑,Styles → Heading 2 把正文段改为标题 2，自动获得编号 1.3
+C04-04,libreoffice,可编辑,右键 → List → Restart Numbering，继续编号的 4、5 改为从 1 重新开始
+C04-05,libreoffice,可编辑,Format → Bullets and Numbering → Customize 第 2 级取消 All sublevels Arabic，引用显示由 1.1 变为 一.1
+C04-06,libreoffice,可编辑,Format → Bullets and Numbering → Unordered 把一级圆点改为方框符号，其他级别不变（Image 页可选图片符号）
+C05-01,libreoffice,可编辑,Format → Page Style → Page：横向节改为 Portrait，B5（JIS）节改为 A4，各节页面随之变化
+C05-02,libreoffice,可编辑,Format → Page Style → Page：左边距改 3 cm、装订线改 1.5 cm 并把位置从 Left 改为 Top，版心随之移动
+C05-03,libreoffice,部分,没有“分节符类型”入口：取消段落 Text Flow 的分页只能并入上一节（本节页面设置随之丢失），奇数页分节靠 Insert → More Breaks → Manual Break 选 Right Page 页面样式实现
+C05-04,libreoffice,可编辑,Format → Columns 把两栏改为三栏并把分隔线设为实线；cmd+shift+Enter 插入分栏符，后文转入下一栏
+C05-05,libreoffice,可编辑,Format → Page Style → Text Grid 把每页行数改为 24、每行字数改为 30，版面随之重排
+C05-09,libreoffice,部分,Format → Watermark 不识别 Word 水印（文字为空，只能另加新水印）；要经导航窗格 Drawing objects 选中页眉里的水印形状，双击改字为“严禁外传”，图片水印同样选中后删除
+C06-01,libreoffice,可编辑,点击首页页眉追加文字；Format → Page Style → Header 勾选 Same content on first page 关闭首页不同，首页改显示普通页眉
+C06-02,libreoffice,可编辑,直接点击奇数页（Right Page Footer）与偶数页（Left Page Footer）页脚分别插入文字，互不影响
+C06-03,libreoffice,部分,导入后每节是独立页面样式，第二节页眉可直接修改且不影响第一节；没有“链接到前一节”开关，无法恢复链接
+C06-04,libreoffice,可编辑,"Format → Page Style → Page 把页码格式由 I, II, III 改为 1, 2, 3；Format → Paragraph → Text Flow 把节首段起始页码改为 3，页脚显示 3"
+C06-05,libreoffice,可编辑,在页脚新起一行，用 Insert → Field → Page Number / Page Count 插入“第 X 页 共 Y 页”，显示第 3 页 共 14 页
+C06-06,libreoffice,可编辑,点选页眉浮动图片后用方向键左移（本次鼠标拖动未生效），双击页眉表格单元格把“公开”改为“内部”
+C06-07,libreoffice,可编辑,Format → Page Style → Page 上边距（页眉距边界）由 1 cm 改为 1.5 cm；在页眉段落用 Format → Paragraph → Border 把双线下边框改为红色
+C07-01,libreoffice,可编辑,Table → Split Cells 把 2×2 合并单元格纵向拆为两列；选中 A5、B5 后 Table → Merge Cells 合并
+C07-02,libreoffice,可编辑,Table → Insert → Rows Below 在标题行下插入一行；Table → Header Rows Repeat 关闭后第 2 页不再重复，再经 Table Properties → Text Flow 勾选重复前 2 行恢复
+C07-05,libreoffice,不可用,斜线表头的斜线不显示，Table Properties → Borders 也没有斜线选项；表头文字可改（部门→单位），斜线删不了
+C07-06,libreoffice,可编辑,Table → Properties：Borders 页把单元格内边距改为 0.5 cm，Text Flow 页设垂直居中、文字方向改为竖排（从上到下）
+C07-07,libreoffice,部分,表格 → 属性 → 列改第 1 列宽度可行，拖动列边框未生效；表格 → 大小 → 最佳列宽按内容一次性调宽，没有持续的“根据内容调整”开关，导出仍为 tblLayout fixed
+C07-09,libreoffice,可编辑,表格 → 选择 → 单元格后，表格 → 属性 → 边框设红色 1.5 磅外框、背景设浅黄；不先选单元格时边框作用于整表
+C07-10,libreoffice,可编辑,表格 → 属性 → 表格：居中表改为右对齐，左缩进表的左间距由 1.49 cm 改为 3 cm
+C07-11,libreoffice,部分,表格 → 插入 → 在之后插入列可行，但各行新单元格位置不齐；表格菜单与右键“删除”只有行、列、表格，没有删除单元格
+C08-01,libreoffice,可编辑,拖动行内小图角点放大到 1.60×1.20 cm；右键 → 替换…换成绿色图片，保持 12×9 cm
+C08-02,libreoffice,可编辑,右键 → 环绕 → 无（上下型）后正文移到图片下方；先单击选中再拖动可移动图片，正文随之重排
+C08-05,libreoffice,可编辑,点形状文字后按 Esc 选中形状，右键 → 区域改绿色填充、线条改长点线 0.1 cm；双击三角形在其文本框末尾输入“（已改）”（文本框固定大小，文字溢出显示红色箭头）
+C08-08,libreoffice,可编辑,在浮动文本框末尾输入“（已改）”；Esc 选中后右键 → 线条改红色 0.1 cm 边框
+C08-12,libreoffice,可编辑,"VML 三角形可选中，右键 → 区域改紫色填充，导出 fillcolor=""purple"""
+C09-01,libreoffice,可编辑,双击图表进入编辑，视图 → 数据表把华东第一季度改为 60，柱形随之更新；双击标题追加“（已改）”
+C09-02,libreoffice,可编辑,图表编辑模式下用元素下拉选中“访问量”系列 → 设置所选格式：线条改红色，标记改为方块 0.35 cm
+C09-03,libreoffice,可编辑,视图 → 数据表把产品丁由 14 改为 30，扇区随之变化；选中数据标签 → 设置所选格式勾选“以数字显示值”（标签自动换行后数字被拆开显示）
+C10-01,libreoffice,可编辑,新增标题 2“新增小节”后右键目录 → 更新目录，新条目出现且后续编号顺延
+C10-02,libreoffice,部分,插入 → 题注（类别“表”，按 1 级章节编号）插入“表 2-2: 新增表格”，后续题注顺延为 2-3、2-4；但原题注的 STYLEREF 章节号显示 Error: Reference source not found，设章节编号后原题注又多出一段“2-”，新题注左对齐、用冒号分隔，与原题注格式不一致
+C10-03,libreoffice,可编辑,插入 → 交叉引用 → 标题，插入 1.2 的编号与文字；标题改为“目的（改）”后工具 → 更新 → 全部更新，引用随之变为“1.2目的（改）”（原有图表题注引用仍显示 Error: Reference source not found）
+C10-04,libreoffice,可编辑,右键 → 编辑超链接把地址改为 https://example.net/；插入 → 书签在标题处新增 bench_new，超链接 → 文档 → 目标 bench_new 新建内部链接
+C11-01,libreoffice,部分,"插入 → 脚注和尾注 → 脚注，新脚注编为 2，后续顺延为 3、4；工具 → 脚注和尾注设置改编号格式，界面显示 1, 2, 3，但导出为 decimalFullWidth（全角数字）；每页重新编号在打开时已变成按节（未编辑导出同样如此）"
+C11-02,libreoffice,可编辑,直接点进页底长脚注，在开头输入“（已改）”，脚注重排后仍续排到下一页
+C11-03,libreoffice,可编辑,插入尾注“新增尾注”编为 iii，排在本节末尾；格式 → 分区 → 选项 → 脚注/尾注中有“在区段末尾收集”开关，本节已勾选
+C12-01,libreoffice,可编辑,右键 → 接受修订接受整段插入；右键 → 拒绝修订把删除的“两天”恢复为正文
+C12-02,libreoffice,可编辑,右键 → 接受修订接受“改为加粗”的格式修订，文字保留加粗、修订标记消失
+C12-05,libreoffice,部分,"批注右键 → 回复批注、已解决会话可用，导出回复挂在第一条批注下、整串 done=1；但回复正文被自动加上“Reply to 审阅者丁 (2026/03/06, 16:30): …”引用，作者与内容都不是被回复的批注"
+C12-06,libreoffice,可编辑,编辑 → 修订 → 管理，筛选页按作者“审阅者乙”过滤后全部接受，只有乙的删除“初步”被接受，其他作者的修订保留
+C13-01,libreoffice,可编辑,双击公式进入公式编辑器，命令窗口把 m 改成 M；用 Esc 退出（点公式外部会让 LibreOffice 崩溃）
+C13-02,libreoffice,可编辑,双击显示公式在命令窗口把 c 改成 d；公式编号是普通文字，直接改为 (3)
+C13-03,libreoffice,可编辑,公式编辑器命令窗口把分子改成 x+2、第一个根式改为四次根
+C13-04,libreoffice,可编辑,公式编辑器里把矩阵中间元素改为 5，分段函数 stack 加第三行；导入时对齐符 & 显示为字面字符（显示问题）
+C13-05,libreoffice,可编辑,公式编辑器把积分上下限改为 1 到 2，结果改为 7/3
+C13-06,libreoffice,部分,旧式公式对象可选中，剪切粘贴可移到行尾（拖动只改垂直偏移）；对象只带预览图，不能修改公式内容
+C14-01,libreoffice,部分,格式 → 注音对话框把“长”的注音改为 cháng；对话框无字号，只能改注音字符样式，全部注音一起变为 8 磅；原注音由多段文字组成，导入后只剩最后一段，导出同样丢失（编辑前已有）
+C15-01,libreoffice,可编辑,在纯文本控件中输入，下拉列表选“选项三”，日期选择器选 3 月 20 日，点击勾选复选框；导出均保留
