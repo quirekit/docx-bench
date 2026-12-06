@@ -562,6 +562,15 @@ def pair_path(a: str, b: str) -> str:
     return f"compare/{x}-vs-{y}/"
 
 
+def progress_link() -> str:
+    """Pointer from Classic's page to its progress checklist.
+
+    @returns HTML.
+    """
+    return L(f'<p class="note">这些扣分项的修复进度逐项公开在 <a href="{url("classic-progress/")}">Classic 短板补齐进度</a>，修好一项打一个钩，下一轮测评复测。</p>',
+             f'<p class="note">Progress on fixing these deductions is public item by item on <a href="{url("classic-progress/")}">Classic progress</a>: each fix gets a tick and is re-tested in the next round.</p>')
+
+
 def product_page(rnd: Round, product: Product) -> str:
     """One product with all its deductions.
 
@@ -607,6 +616,7 @@ def product_page(rnd: Round, product: Product) -> str:
     body = f"""{top}
 {score_table(rnd, [product])}
 {f'<p>{e(note)}</p>' if note else ''}
+{progress_link() if product.id == "classic" else ""}
 <p class="note">{caveat}</p>
 {toc}
 {deductions(rnd, product)}

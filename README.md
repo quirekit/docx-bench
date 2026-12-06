@@ -57,7 +57,7 @@ QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是�
 - **不是套壳**：2026 年 3 月写下 DOCX 转换的第一行代码，自研文档语法树（LitAST）与编辑器⇄DOCX 双向转换，整条链路都是自己的代码。
 - **底层开源**：分页排版引擎、Canvas 渲染、输入法组合输入以 MIT 开源在 [quirekit/quirekit](https://github.com/quirekit/quirekit)，Classic 构建在这套框架上。
 - **目标**：AI 原生；打开、编辑、显示、转换、下载全部在浏览器里完成，文件不离开浏览器。
-- **回归语料**：3,923 份真实 DOCX，2026-11-19 基线中 3,841 份完成导入、导出与重新打开全流程。本测评发现的问题记入待改进清单，修复后下一轮复测。
+- **回归语料**：3,923 份真实 DOCX，2026-11-19 基线中 3,841 份完成导入、导出与重新打开全流程。本测评发现的短板正在逐项补齐，进度见 [Classic 短板补齐进度](https://quirekit.github.io/docx-bench/classic-progress/)，修好一项打一个钩，下一轮复测。
 
 详见[为什么做这套测评](https://quirekit.github.io/docx-bench/why/)。
 

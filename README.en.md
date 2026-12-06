@@ -57,7 +57,7 @@ New editors are hard to trust: nobody can predict whether a client's Word file w
 - **Not a wrapper**: the first line of its DOCX conversion was written in March 2026; it has its own document syntax tree (LitAST) and two-way editor ⇄ DOCX conversion, so the whole pipeline is our own code.
 - **Open-source foundation**: the pagination and layout engine, canvas rendering and IME composition are open source under MIT at [quirekit/quirekit](https://github.com/quirekit/quirekit), and Classic is built on that framework.
 - **Goals**: AI-native; opening, editing, displaying, converting and downloading all happen in the browser, and files never need to leave it.
-- **Regression corpus**: 3,923 real DOCX files; in the 2026-11-19 baseline, 3,841 completed the full import, export and reopen cycle. Problems found here go into a backlog and are re-tested in the next round.
+- **Regression corpus**: 3,923 real DOCX files; in the 2026-11-19 baseline, 3,841 completed the full import, export and reopen cycle. The shortcomings found here are being fixed, ticked one by one on the [Classic progress checklist](https://quirekit.github.io/docx-bench/en/classic-progress/), and re-tested in the next round.
 
 Because the tester also builds a tested product:
 

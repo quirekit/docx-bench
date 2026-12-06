@@ -71,7 +71,7 @@ QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是�
 - **不是套壳**：2026 年 3 月写下 DOCX 转换的第一行代码，自研文档语法树（LitAST）与编辑器⇄DOCX 双向转换，整条链路都是自己的代码。
 - **底层开源**：分页排版引擎、Canvas 渲染、输入法组合输入以 MIT 开源在 [quirekit/quirekit](https://github.com/quirekit/quirekit)，Classic 构建在这套框架上。
 - **目标**：AI 原生；打开、编辑、显示、转换、下载全部在浏览器里完成，文件不离开浏览器。
-- **回归语料**：3,923 份真实 DOCX，2026-11-19 基线中 3,841 份完成导入、导出与重新打开全流程。本测评发现的问题记入待改进清单，修复后下一轮复测。
+- **回归语料**：3,923 份真实 DOCX，2026-11-19 基线中 3,841 份完成导入、导出与重新打开全流程。本测评发现的短板正在逐项补齐，进度见 [Classic 短板补齐进度]({SITE_URL}classic-progress/)，修好一项打一个钩，下一轮复测。
 
 详见[为什么做这套测评]({SITE_URL}why/)。
 
@@ -174,7 +174,7 @@ New editors are hard to trust: nobody can predict whether a client's Word file w
 - **Not a wrapper**: the first line of its DOCX conversion was written in March 2026; it has its own document syntax tree (LitAST) and two-way editor ⇄ DOCX conversion, so the whole pipeline is our own code.
 - **Open-source foundation**: the pagination and layout engine, canvas rendering and IME composition are open source under MIT at [quirekit/quirekit](https://github.com/quirekit/quirekit), and Classic is built on that framework.
 - **Goals**: AI-native; opening, editing, displaying, converting and downloading all happen in the browser, and files never need to leave it.
-- **Regression corpus**: 3,923 real DOCX files; in the 2026-11-19 baseline, 3,841 completed the full import, export and reopen cycle. Problems found here go into a backlog and are re-tested in the next round.
+- **Regression corpus**: 3,923 real DOCX files; in the 2026-11-19 baseline, 3,841 completed the full import, export and reopen cycle. The shortcomings found here are being fixed, ticked one by one on the [Classic progress checklist]({site}classic-progress/), and re-tested in the next round.
 
 Because the tester also builds a tested product:
 

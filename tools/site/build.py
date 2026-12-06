@@ -19,6 +19,7 @@ from .html import SITE_URL, page, prefix, url
 from .i18n import L, load_translations, set_lang
 from .images import PAGE_WIDTH, SHOT_WIDTH, find, webp
 from .og import og_image
+from .progress import progress_page
 from .readme import readme, readme_en
 from .views import compare_index, compare_pair, data_page, home, method, probe_index, probe_page, product_index, \
     product_page, report_page
@@ -144,6 +145,7 @@ def site_pages(rnd: Round, out: Path, shots: dict, pages: list[str]) -> None:
     for a, b in itertools.combinations(PRODUCTS, 2):
         write(root, f"compare/{a.id}-vs-{b.id}/", compare_pair(rnd, a, b), pages)
     write(root, "data/", data_page(rnd), pages)
+    write(root, "classic-progress/", progress_page(rnd), pages)
     if not prefix():
         write(out, "404.html", page("404.html", "页面不存在 · Page not found", "没有找到这个页面。Page not found.",
                                     f'<h1>页面不存在 · Page not found</h1><p><a href="{url()}">回到总览</a> · <a href="{url()}en/">English overview</a></p>'), [])

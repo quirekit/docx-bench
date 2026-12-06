@@ -1,0 +1,86 @@
+# QuireKit Classic: shortcomings found in the 2026-12-05 round and their progress.
+# status: todo (not fixed yet), fixed (fixed on QuireKit main, waiting for the next round to re-test),
+#         verified (re-tested and passed in a later round).
+# Mark an item fixed only when the fix has landed on QuireKit main; set date to the day it landed.
+round: 2026-12-05
+tested: main 0402ffd43f
+updated: 2026-12-07
+items:
+  # Display: common and ordinary features
+  - {probe: C01-09, dim: display, status: fixed, date: 2026-12-06,
+     zh: 逗号式着重号未显示, en: Comma-style emphasis marks are not shown}
+  - {probe: C04-02, dim: display, status: fixed, date: 2026-12-06,
+     zh: 二、四级编号后文字起点比 Word 靠左, en: Text after level-2 and level-4 numbers starts left of where Word puts it}
+  - {probe: C09-01, dim: display, status: fixed, date: 2026-12-06,
+     zh: 图表第三系列颜色、坐标轴刻度间隔与 Word 不同, en: Chart third-series colour and axis tick interval differ from Word}
+  - {probe: C07-09, dim: display, status: todo,
+     zh: 冲突边框没有按 Word 规则取胜，横条纹底纹显示为纯色, en: Conflicting borders do not resolve as in Word; banded shading shows as a solid colour}
+  - {probe: C03-04, dim: display, status: todo,
+     zh: 表格样式的首列与汇总行中文未加粗，标题行底色有细缝, en: Table style first column and total row Chinese text not bold; thin gaps in header row shading}
+  - {probe: C05-04, dim: display, status: todo,
+     zh: 不等宽分栏的第二栏折行宽度不对, en: In unequal-width columns the second column wraps at the wrong width}
+  - {probe: C08-03, dim: display, status: todo,
+     zh: 锚定在右栏的文本框所在段落首行留在左栏, en: The first line of a paragraph anchoring a right-column text box stays in the left column}
+  - {probe: C08-04, dim: display, status: todo,
+     zh: 旋转图片越出单元格, en: A rotated picture moves out of its table cell}
+  - {probe: C08-05, dim: display, status: todo,
+     zh: 形状的渐变与图案填充、箭头阴影、双线边框, en: Gradient and pattern fills, arrow shadows and double borders on shapes}
+  - {probe: C09-03, dim: display, status: todo,
+     zh: 饼图数据标签位置与 Word 不同, en: Pie chart data label positions differ from Word}
+  - {probe: C12-02, dim: display, status: todo,
+     zh: 段落格式修订没有修订竖线, en: Paragraph formatting changes have no change bar}
+  - {probe: C12-06, dim: display, status: todo,
+     zh: 修订颜色按类型而非按作者区分, en: Tracked changes are coloured by type instead of by author}
+  - {probe: C13-01, dim: display, status: todo,
+     zh: 行内公式斜分式字号偏小, en: Skewed fractions in inline equations are too small}
+  - {probe: C13-03, dim: display, status: todo,
+     zh: 嵌套分式字号与公式间距偏紧, en: Nested fractions shrink too far and equation spacing is tight}
+  - {probe: C15-01, dim: display, status: todo,
+     zh: 内容控件里的合成加粗看起来不像加粗, en: Synthetic bold inside content controls looks too thin}
+  # Display: rare features
+  - {probe: C01-12, dim: display, status: todo, zh: 空心、阴文、阳文文字效果, en: Outline, engrave and emboss text effects}
+  - {probe: C02-08, dim: display, status: todo, zh: 首字下沉避让行数, en: Lines indented around a drop cap}
+  - {probe: C07-08, dim: display, status: todo, zh: 浮动表格的定位与环绕, en: Positioning and wrapping of floating tables}
+  - {probe: C08-10, dim: display, status: todo, zh: 艺术字的填充、轮廓、阴影与变形, en: WordArt fills, outlines, shadows and transforms}
+  - {probe: C08-12, dim: display, status: todo, zh: VML 旧式形状, en: Legacy VML shapes}
+  - {probe: C10-08, dim: display, status: todo, zh: 索引首条被拆开, en: The first index entry is split}
+  - {probe: C12-03, dim: display, status: todo, zh: 移动修订的显示与导出, en: Display and export of move revisions}
+  - {probe: C14-02, dim: display, status: todo, zh: 带圈字符, en: Enclosed characters}
+  - {probe: C14-03, dim: display, status: todo, zh: 纵横混排, en: Horizontal in vertical}
+  - {probe: C14-04, dim: display, status: todo, zh: 双行合一, en: Two lines in one}
+  - {probe: C14-05, dim: display, status: todo, zh: 合并字符, en: Combine characters}
+  - {probe: C14-06, dim: display, status: todo, zh: 竖排文字, en: Vertical text}
+  - {probe: C16-01, dim: display, status: todo, zh: 从右到左文字与混排顺序, en: Right-to-left text and mixed-direction order}
+  # Editing: common features not yet editable
+  - {probe: C06-04, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 页码格式与起始页码设置不生效, en: Page number format and start value have no effect}
+  - {probe: C06-05, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 在页脚里用功能区会退出页脚，插不了页码, en: Using the ribbon in the footer leaves the footer, so page numbers cannot be inserted}
+  - {probe: C06-06, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 点不进页眉里的表格, en: Cannot click into a table in the header}
+  - {probe: C06-07, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 改页眉边框会退出页眉, en: Changing the header border leaves the header}
+  - {probe: C03-02, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 样式设置里没有段前段后, en: No spacing before and after in style settings}
+  - {probe: C03-05, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 清除格式会把段落样式重置为正文, en: Clear formatting also resets the paragraph style to Normal}
+  - {probe: C08-02, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 四周型、上下型图片拖动后弹回, en: Square and top-and-bottom pictures snap back after dragging}
+  - {probe: C08-03, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 文本框改“随文字移动”后导出出错, en: Export fails after setting a text box to move with text}
+  - {probe: C05-02, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 没有装订线设置, en: No gutter setting}
+  - {probe: C05-03, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 已有分节符改不了类型, en: The type of an existing section break cannot be changed}
+  - {probe: C07-07, dim: edit, status: fixed, date: 2026-12-06,
+     zh: 表格没有“根据内容调整”, en: No AutoFit to contents for tables}
+  - {probe: C01-01, dim: edit, status: todo,
+     zh: 字体列表缺黑体与 Arial, en: The font list lacks SimHei and Arial}
+  - {probe: C02-09, dim: edit, status: todo,
+     zh: 文档级标点挤压没有设置入口, en: No setting for document-level punctuation compression}
+  # Export check: edited in the UI but not fully in the exported DOCX
+  - {probe: C01-05, dim: export, status: todo, zh: 字符位置提升没有带进导出, en: Raised character position is not in the export}
+  - {probe: C01-06, dim: export, status: todo, zh: 字符间距紧缩没有带进导出, en: Condensed character spacing is not in the export}
+  - {probe: C02-02, dim: export, status: todo, zh: 悬挂缩进写到了相邻段落, en: The hanging indent is written to the adjacent paragraph}
+  - {probe: C07-10, dim: export, status: todo, zh: 行级居中残留，可能盖过表格右对齐, en: Row-level centring remains and may override the table's right alignment}
+  - {probe: C11-01, dim: export, status: todo, zh: 脚注与尾注文档编辑后的导出 Word 打不开, en: Word cannot open the export after editing the footnote and endnote document}

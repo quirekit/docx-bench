@@ -279,7 +279,7 @@ Rather than tell you Classic is compatible, we measured it with a public yardsti
 <h2>How we keep it stable</h2>
 <ul class="why-points">
 <li><b>Thousands of real documents.</b> Our internal regression corpus holds 3,923 distinct real-world DOCX files. In the 2026-11-19 baseline, 3,841 of them completed the full import, export and reopen cycle.</li>
-<li><b>Problems found here get fixed.</b> Every issue this benchmark found in Classic is in a public <a href="{REPO}/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">backlog</a> (Chinese); fixes will be re-tested and published in the next round.</li>
+<li><b>Problems found here get fixed.</b> We are closing the shortcomings this benchmark found in Classic, common and ordinary features first, and tick each one on the public <a href="{url("classic-progress/")}">progress checklist</a> as its fix lands; fixes are re-tested in the next round.</li>
 </ul>
 <h2>This page and the results</h2>
 <p>This page is about our motives. The benchmark itself applies the same rules to every product and does not exempt Classic; see the <a href="{url("fairness/")}">fairness note</a> for how verdicts were made and blind-reviewed, and Classic's <a href="{url("products/classic/")}">product page</a> for every one of its deductions.</p>"""
@@ -303,7 +303,7 @@ Rather than tell you Classic is compatible, we measured it with a public yardsti
 <h2>稳定性怎么保证</h2>
 <ul class="why-points">
 <li><b>几千份真实文档回归。</b>内部回归语料有 3,923 份不同的真实 DOCX。2026-11-19 的基线中，其中 3,841 份完成了导入、导出与重新打开的全流程。</li>
-<li><b>发现的问题会修。</b>本次测评发现的 Classic 问题都记在公开的<a href="{REPO}/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">待改进清单</a>里，修复后会在下一轮复测并公布结果。</li>
+<li><b>发现的问题近期补齐。</b>本次测评在 Classic 上发现的短板，我们正按常用、一般功能优先的顺序逐项补齐，进度公开在<a href="{url("classic-progress/")}">短板补齐进度</a>里，修好一项打一个钩，下一轮测评复测。</li>
 </ul>
 <h2>这一页和测评结果的关系</h2>
 <p>这一页讲的是我们的动机。测评本身对所有产品用同一套规则，Classic 不豁免：判定方法与盲评复核见<a href="{url("fairness/")}">公正性说明</a>，Classic 的每一项扣分见它的<a href="{url("products/classic/")}">产品页</a>。</p>"""
@@ -331,7 +331,7 @@ def llms(rnd: Round) -> str:
     lines += ["", "Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌面版编辑按约定记满分。", "",
               "## 页面", "",
               f"- [总览]({SITE_URL})", f"- [完整报告]({SITE_URL}report/)", f"- [方法与计分，常用/一般/冷门探针清单]({SITE_URL}method/)",
-              f"- [为什么做这套测评]({SITE_URL}why/)", f"- [公正性说明]({SITE_URL}fairness/)", f"- [全部探针判定矩阵]({SITE_URL}probes/)", f"- [两两对比]({SITE_URL}compare/)",
+              f"- [为什么做这套测评]({SITE_URL}why/)", f"- [公正性说明]({SITE_URL}fairness/)", f"- [Classic 短板补齐进度]({SITE_URL}classic-progress/)", f"- [全部探针判定矩阵]({SITE_URL}probes/)", f"- [两两对比]({SITE_URL}compare/)",
               f"- [数据下载 CSV/JSON]({SITE_URL}data/)", f"- [源码与测试文件]({REPO})", "", "## 产品页", ""]
     lines += [f"- [{p.name}]({SITE_URL}products/{p.id}/)" for p in PRODUCTS]
     lines += ["", "## English", "",
@@ -346,7 +346,7 @@ def llms(rnd: Round) -> str:
     en_site = SITE_URL + "en/"
     lines += ["", "### Pages", "", f"- [Overview]({en_site})", f"- [Full report]({en_site}report/)",
               f"- [Method, scoring and probe tiers]({en_site}method/)", f"- [Why we built this]({en_site}why/)",
-              f"- [Fairness]({en_site}fairness/)", f"- [Verdict matrix]({en_site}probes/)", f"- [Head-to-head]({en_site}compare/)",
+              f"- [Fairness]({en_site}fairness/)", f"- [Classic progress]({en_site}classic-progress/)", f"- [Verdict matrix]({en_site}probes/)", f"- [Head-to-head]({en_site}compare/)",
               f"- [Data CSV/JSON]({en_site}data/)", ""]
     lines += [f"- [{EN_NAMES.get(p.id, p.name)}]({en_site}products/{p.id}/)" for p in PRODUCTS]
     lines.append("")
