@@ -1,0 +1,55 @@
+# DOCX 兼容性测评 2026-12（QuireKit docx-bench）
+
+> 同一批 121 个 Word 特性探针，交给 WPS、LibreOffice、ONLYOFFICE、QuireKit Classic 等 13 款文档编辑器，以 Microsoft Word 为参照，逐项判定打开后的显示、界面里的编辑、保存后在 Word 里是否完好，每一项都附截图与原因。 测试时间 2026-12-05 至 2026-12-06，结果只代表当时的版本。
+
+测评方 QuireKit 同时开发参评产品 QuireKit Classic；盲评复核未发现偏袒，详见公正性说明。
+
+## 总分（满分 100；显示:编辑:往返 = 5:3:2）
+
+1. WPS 桌面版 12.1.29182：总分 95.4，显示 91.4，编辑 100.0，往返 98.5
+2. QuireKit Classic main 0402ffd43f：总分 84.9，显示 84.3，编辑 76.0，往返 99.7
+3. WPS 网页版 2026-12：总分 82.2，显示 85.0，编辑 67.1，往返 97.7
+4. LibreOffice 26.8.3：总分 80.1，显示 76.9，编辑 86.3，往返 78.7
+5. MROffice 0.1.10：总分 79.1，显示 70.9，编辑 78.8，往返 100.0
+6. WordCraft 0.20.1：总分 78.4，显示 72.9，编辑 77.4，往返 93.8
+7. GenOffice 0.14.96：总分 77.2，显示 69.1，编辑 75.3，往返 100.0
+8. Euro-Office 9.3.8：总分 75.1，显示 66.7，编辑 80.1，往返 88.6
+9. ONLYOFFICE Docs 社区版 / Desktop 10.0.0：总分 74.6，显示 67.8，编辑 80.1，往返 83.1
+10. docx-editor 2.43.0：总分 72.8，显示 77.2，编辑 47.3，往返 100.0
+11. OfficeCLI 1.0.163：总分 68.7，显示 47.3，编辑 83.6，往返 100.0
+12. Univer 1.6.3：总分 54.0，显示 55.7，编辑 38.4，往返 73.1
+13. JitWord 4.4：总分 38.5，显示 36.3，编辑 34.2，往返 50.5
+
+Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌面版编辑按约定记满分。
+
+## 页面
+
+- [总览](https://quirekit.github.io/docx-bench/)
+- [完整报告](https://quirekit.github.io/docx-bench/report/)
+- [方法与计分，常用/一般/冷门探针清单](https://quirekit.github.io/docx-bench/method/)
+- [公正性说明](https://quirekit.github.io/docx-bench/fairness/)
+- [全部探针判定矩阵](https://quirekit.github.io/docx-bench/probes/)
+- [两两对比](https://quirekit.github.io/docx-bench/compare/)
+- [数据下载 CSV/JSON](https://quirekit.github.io/docx-bench/data/)
+- [源码与测试文件](https://github.com/quirekit/docx-bench)
+
+## 产品页
+
+- [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/)
+- [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/)
+- [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/)
+- [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/)
+- [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/)
+- [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/)
+- [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/)
+- [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/)
+- [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/)
+- [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/)
+- [OfficeCLI](https://quirekit.github.io/docx-bench/products/officecli/)
+- [Univer](https://quirekit.github.io/docx-bench/products/univer/)
+- [JitWord](https://quirekit.github.io/docx-bench/products/jitword/)
+
+## English summary
+
+An open DOCX compatibility benchmark (December 2026): 121 Word feature probes opened in 13 document editors (WPS, LibreOffice, ONLYOFFICE, QuireKit Classic, WordCraft, MROffice, GenOffice, docx-editor, OfficeCLI, Univer, JitWord, Euro-Office), judged against Microsoft Word for display, editing and round trip, with screenshots and reasons for every verdict. Results reflect the versions tested on 2026-12-05/06 only.
+

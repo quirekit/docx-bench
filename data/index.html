@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据下载：DOCX 兼容性测评逐项判定与测试文件 | DOCX 兼容性测评</title>
+<meta name="description" content="下载 DOCX 兼容性测评的全部逐项判定（CSV/JSON）、分数、探针清单与测试文件，自行复算或复测。">
+<link rel="canonical" href="https://quirekit.github.io/docx-bench/data/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DOCX 兼容性测评">
+<meta property="og:title" content="数据下载：DOCX 兼容性测评逐项判定与测试文件 | DOCX 兼容性测评">
+<meta property="og:description" content="下载 DOCX 兼容性测评的全部逐项判定（CSV/JSON）、分数、探针清单与测试文件，自行复算或复测。">
+<meta property="og:url" content="https://quirekit.github.io/docx-bench/data/">
+<meta property="og:image" content="https://quirekit.github.io/docx-bench/og.png">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/docx-bench/assets/site.css?v=32127a51">
+<link rel="icon" href="/docx-bench/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/docx-bench/llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "总览", "item": "https://quirekit.github.io/docx-bench/"}, {"@type": "ListItem", "position": 2, "name": "数据下载", "item": "https://quirekit.github.io/docx-bench/data/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/docx-bench/">DOCX 兼容性测评<span>2026-12</span></a>
+<nav class="nav"><a href="/docx-bench/">总览</a><a href="/docx-bench/report/">报告</a><a href="/docx-bench/probes/">全部探针</a><a href="/docx-bench/products/">产品</a><a href="/docx-bench/compare/">对比</a><a href="/docx-bench/method/">方法与计分</a><a href="/docx-bench/fairness/">公正性说明</a><a href="/docx-bench/data/" aria-current=page>数据下载</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="位置"><a href="/docx-bench/">总览</a> / <span>数据下载</span></nav>
+<h1>数据下载与复现</h1>
+<p>所有判定、分数与测试文件都公开，可以按自己的口径重算，或用同一批文件复测。</p>
+<ul>
+<li><a href="/docx-bench/data/2026-12-05/all.csv">all.csv</a> / <a href="/docx-bench/data/2026-12-05/all.json">all.json</a>：每个探针 × 每个产品一行，含显示、编辑、往返、导出核对的等级与说明。</li>
+<li><a href="/docx-bench/data/2026-12-05/scores.json">scores.json</a>：总分与分维度、分层级得分。</li>
+<li><a href="/docx-bench/data/2026-12-05/catalog.yaml">catalog.yaml</a>：探针清单，含权重、显示要点与编辑操作。</li>
+<li>原始判定表：<code>verdicts/</code>（显示与往返）、<code>edit/</code>（编辑）、<code>edit-check/</code>（导出核对）、<code>kernel-check/</code>（内核抽样），见<a href="https://github.com/quirekit/docx-bench/tree/main/results/2026-12-05">仓库</a>。</li>
+<li>测试文件：<a href="https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx">documents/probes/docx</a>，17 份分类文档，每个探针独占一页，均由 Word 保存。</li>
+<li>脚本：<a href="https://github.com/quirekit/docx-bench/tree/main/tools">tools/</a>，包括出图、编辑操作、导出核对断言、计分与本站生成。</li>
+</ul>
+<p>许可：文字与数据 CC BY 4.0，引用请注明“QuireKit DOCX 兼容性测评 2026-12”并附链接；代码 MIT。</p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本表现，各产品之后的更新不在本次结果内。</p>
+<p>由 <a href="https://quirekit.com/">QuireKit</a> 发起并开源，测评方同时开发参评产品 QuireKit Classic，利益关系与公正做法见<a href="/docx-bench/fairness/">公正性说明</a>。
+发现判定有误请到 <a href="https://github.com/quirekit/docx-bench/issues">GitHub Issues</a> 反馈，附截图即可。</p>
+<p>测试文件、脚本与逐项数据：<a href="https://github.com/quirekit/docx-bench">https://github.com/quirekit/docx-bench</a> · 文字与数据按 CC BY 4.0 许可，代码按 MIT 许可。</p>
+</div></footer>
+<script src="/docx-bench/assets/site.js?v=32127a51" defer></script>
+</body>
+</html>

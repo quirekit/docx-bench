@@ -1,0 +1,11 @@
+﻿探针,产品,显示,内核产品,内核判定,一致,说明
+C01-03,elydoc,正确,libreoffice,正确,是,各种下划线线型与红色下划线都正确，与 LibreOffice 一致
+C01-09,elydoc,错误,libreoffice,偏差,否,点式着重号画在字上方（同 LibreOffice），逗号式着重号未显示（LibreOffice 能显示）
+C04-02,elydoc,偏差,libreoffice,偏差,是,编号格式正确，但“一、”后多出一大段制表间隔，“总则”“职责”明显右移，与 LibreOffice 一致
+C07-05,elydoc,缺失,libreoffice,缺失,是,两条斜线都未显示，与 LibreOffice 一致
+C14-01,elydoc,错误,libreoffice,错误,是,拼音只显示零散字母，与 LibreOffice 相同
+C11-01,elydoc,错误,libreoffice,错误,是,第二页未重新编号仍为④⑤，与 LibreOffice 相同
+C13-03,elydoc,偏差,libreoffice,偏差,否,负号在分式外与 Word 相同（LibreOffice 移入分子），但变量为直体、公式带灰框
+C05-04,elydoc,偏差,libreoffice,偏差,是,行号压在各栏文字上，与 LibreOffice 相同
+C08-02,elydoc,正确,libreoffice,正确,是,六种环绕方式位置与文字绕排都正确，与 LibreOffice 相同
+C09-01,elydoc,正确,libreoffice,正确,是,簇状柱形图与堆积条形图的颜色、坐标轴和图例都正确，与 LibreOffice 相同

@@ -1,0 +1,75 @@
+﻿探针,产品,编辑,说明
+C01-01,officecli,可编辑,set 段内 run 的 font.ea=黑体、font.latin=Arial，中西文字体分别改好
+C01-02,officecli,可编辑,set 段落 size=12pt（小四）再 size=20pt；size 不接受“小四”等中文字号名，只能写磅值
+C01-03,officecli,可编辑,set run 的 underline=wave 与 underline.color=#0070C0，单下划线改为蓝色波浪线
+C01-04,officecli,可编辑,set run dstrike=true 给标签文字加双删除线，再 set strike=false 取消“删除线”一行的删除线
+C01-05,officecli,可编辑,set run vertAlign=subscript 把 m² 的上标改为下标，再 set position=3pt 把“水分子”提升 3 磅
+C01-06,officecli,可编辑,set run charSpacing=-1pt 把加宽 3 磅改为紧缩 1 磅，set run w=150 把缩放 200% 改为 150%；w 未列在 help 中，按 rPr 元素名直接写入 w:w（自家 HTML 预览不显示缩放，已在导出 XML 核对 w:w=150）
+C01-07,officecli,可编辑,set run highlight=green 把黄色突出显示改为绿色，set shading=clear;D9D9D9;auto 给标签文字加灰色字符底纹
+C01-09,officecli,可编辑,set run em=dot 给“着重号（逗号）：”标签文字加点式着重号
+C02-01,officecli,可编辑,set 段落 align=distribute，居中段落改为分散对齐
+C02-02,officecli,可编辑,set 段落 firstLineChars=0、hangingChars=200 把首行缩进 2 字符改为悬挂 2 字符，leftChars=400 改左缩进；需自己同时清掉首行缩进两个属性
+C02-03,officecli,可编辑,set 段落 lineSpacing=20pt lineRule=exact（1.5 倍→固定值 20 磅），lineSpacing=2x lineRule=auto（最小值→2 倍）
+C02-04,officecli,部分,set 段落 spaceBefore=12pt、spaceAfter=10pt 被原有以行为单位的值覆盖不生效；没有清除 beforeLines/afterLines 的命令，只能 set spaceBeforeLines/spaceAfterLines=0，自家预览随之按段前段后 0 排
+C02-05,officecli,可编辑,remove /body/p/tab[1] 删除原小数点对齐制表位，add --type tab pos=6800 val=decimal leader=dot 新增带点状前导符的小数点对齐制表位
+C02-06,officecli,可编辑,set 段落 pbdr.top/bottom/left/right=double;6;0070C0 把红色单线边框改为蓝色双线，fill=DEEAF6 改底纹；未写 SPACE 段时边框与文字间距归零，需自己带上
+C02-07,officecli,可编辑,set 段落 keepNext=false 关闭“与下段同页”、keepLines=false 关闭“段中不分页”（=true 可再打开），pageBreakBefore=true 给“填充行 05”加段前分页
+C02-09,officecli,可编辑,set / charSpacingControl=doNotCompress 关闭标点挤压，set 段落 autoSpaceDE/autoSpaceDN=false 关闭中西文与数字自动加空
+C02-10,officecli,可编辑,set 段落 outlineLvl=0 把“适用范围”从大纲 2 级改为 1 级（自家预览没有导航窗格，已在导出 XML 核对 w:outlineLvl=0）
+C03-01,officecli,可编辑,set /styles/21（继承层级 2）font.ea=黑体，基于它的继承层级 3 随之变为黑体
+C03-02,officecli,可编辑,set /styles/a（正文）size=12pt、spaceAfter=6pt，无样式段与显式正文段一起变化
+C03-05,officecli,部分,没有“清除格式”命令，color/size 也不能置空（color=auto 只是另写一个覆盖值）；只能改源码：raw-set 删除该段各 run 的 w:rPr 后恢复为标题 1 样式
+C04-01,officecli,可编辑,add paragraph --after 1.1 并带 numId=1 numLevel=1 插入一项（成为 1.2），再 set numLevel=2 降级为 1.1.1，后续编号顺延
+C04-02,officecli,可编辑,set /numbering/abstractNum[@id=1]/level[0] lvlText=第%1、 start=3，一级编号改为“第三、”起
+C04-03,officecli,可编辑,set 段落 style=2（标题 2），段落自动获得链接到标题样式的编号 1.3
+C04-04,officecli,可编辑,add /numbering --type num（abstractNumId=3、startOverride.0=1）新建列表实例，再 set 两项 numId 指向它，由继续编号改为从 1 重新开始
+C04-05,officecli,可编辑,set /numbering/abstractNum[@id=4]/level[1] isLgl=false 关闭第二级正规形式编号，引用的第一级随之显示为“一.1”
+C04-06,officecli,可编辑,set /numbering/abstractNum[@id=5]/level[0] lvlText=■ font=宋体，项目符号改为方块；没有图片项目符号的属性
+C05-01,officecli,可编辑,set /section[2] orientation=portrait 并互换宽高把横向节改为纵向，set /section[3] pageWidth/pageHeight 把 B5 改为 A4；方向与纸张要自己同时给宽高
+C05-02,officecli,可编辑,set /section[4] marginTop/marginLeft/marginGutter 改页边距与装订线宽度，set / gutterAtTop=true 把装订线位置改到上方
+C05-03,officecli,可编辑,set /section[5] type=continuous 把第 1 节的下一页分节符改为连续，add --type section --prop type=oddPage 在第 3 节后新插入奇数页分节符
+C05-04,officecli,可编辑,set /section[11] columns=3 把两栏改为三栏，set sep=false 关闭分隔线（sep 未列在 help 中，columns.separator 只读），add --type pagebreak type=column 在两栏段末插入分栏符
+C05-05,officecli,不可用,自家 HTML 预览不显示文档网格（显示维度为缺失），打开确认后未做修改；节上也没有每行字数、每页行数属性，只有文档级 docGrid.linePitch/charSpace
+C05-09,officecli,部分,set /watermark text=保密资料 改好文字水印；remove /watermark 会把文字水印与图片水印一起删除，图片水印没有单独路径，只能改源码：raw-set /header[1] 删除含 w:pict 的 run
+C06-01,officecli,可编辑,set /header[17] 的 run text 修改首页页眉，再 set /section[1] titlePage=false 关闭首页不同，首页改显示非首页页眉
+C06-02,officecli,可编辑,set /footer[5]（奇数页）与 /footer[12]（偶数页）中文字 run 的 text，页码域保留
+C06-03,officecli,可编辑,add /section[4] --type header type=default 断开第二节页眉链接并写入新文字（中间截图 unlinked），再 remove 该页眉恢复“链接到前一节”
+C06-04,officecli,可编辑,set /section[5] pageNumFmt=decimal 把罗马数字页码改为阿拉伯数字，set /section[6] pageStart=5 修改起始页码
+C06-05,officecli,可编辑,add 页脚段落，再 add --type field fieldType=page / numpages 与文字 run，拼出“第 X 页 共 Y 页”
+C06-06,officecli,可编辑,set 页眉浮动图片 hPosition=15cm、vPosition=1.2cm 移动图片，set /header[6]/tbl[1]/tr[2]/tc[2] text=内部 修改页眉表格单元格文字
+C06-07,officecli,可编辑,set 页眉段落 pbdr.bottom=single;12;C00000 把深蓝双线下边框改为红色单线，set /section[9] marginHeader=1.5cm 修改页眉距边界
+C07-01,officecli,部分,set 单元格 colspan=1 拆分“横向合并 2 列”（补出空单元格），set colspan=2 合并 B5 与 C5；合并时直接丢弃被并单元格的文字“C5”，Word 会保留
+C07-02,officecli,可编辑,add --type row --after 标题行插入一行，set tr header=false 关闭两行的“重复标题行”（header=true 可再打开）
+C07-05,officecli,可编辑,set 斜线表头单元格内 run text 把“季度”改为“月份”，set 单元格 border.tl2br=none 删除左上斜线
+C07-06,officecli,可编辑,set 单元格 padding.top=200、padding.left=400 改边距，valign=bottom 改垂直对齐，textDirection=tbrl 改文字方向
+C07-07,officecli,部分,set 各单元格 width 改列宽（tblGrid 随之同步），set 表格 layout=autofit 切换为根据内容调整；表格宽度不接受 auto，只能写 width=0，列宽仍按原值
+C07-09,officecli,可编辑,set 单元格 border.all=double;12;C00000 与 fill=C6E0B4，改单元格边框与底纹
+C07-10,officecli,部分,set 表格 align=right 只改 tblPr，各行自带的 w:jc=center 仍然生效，需逐行 set tr rowAlign=right（help 中未列为可设）才真正右对齐；set 表格 indent=1200 修改左缩进
+C07-11,officecli,部分,remove tc 删除第 2 行一个单元格可用；add --type column 只能在末尾追加列（中间插入因跨列单元格被拒），带 gridAfter 的第 2、5 行新单元格放在后空格之前，列位置错乱且宽度不一
+C08-01,officecli,受损,set picture width/height 缩放成功；set src 替换图片时删除了被另外 5 张图片共用的关系 rId4，行内小图与四周型、上下型等浮动图片全部丢图，validate 报 rId4 不存在
+C08-02,officecli,受损,set picture wrap=topandbottom 改为上下型可用；set hPosition=6cm 移动图片时未去掉原有 hAlign，positionH 里同时写出 align 与 posOffset，违反架构（validate 报错），hAlign 又不能 set
+C08-05,officecli,部分,有文本的矩形经 /body/textbox[6] set fill/line.style/line.color 改填充与虚线、add run 输入文字；五角星（/body/shape[1]）可改填充与线型，但无文本的形状 add 文字会写出违反架构的 w:p（validate 报错），无法在其中输入文字
+C08-08,officecli,可编辑,add run 在浮动文本框（/body/textbox[14]）中输入文字，set line.color/line.style/line.width 改为红色 1.5 磅虚线边框
+C08-12,officecli,不可用,自家 HTML 预览不渲染 VML 形状（显示维度为缺失），打开确认后未做修改；VML 形状只能经通用路径读取，没有填充色等属性
+C09-01,officecli,可编辑,set /chart[1]/series[1] values= 修改数据，缓存与内嵌工作簿一起更新、柱形随之变化；set /chart[1] title= 改标题，但会把标题改成加粗，需同时 title.bold=false 才保持原样
+C09-02,officecli,可编辑,set /chart[3]/series[1] color=C00000、marker=diamond、markerColor、markerSize=8 修改折线颜色与数据标记
+C09-03,officecli,部分,"set series values= 修改扇区值（工作簿同步）；set /chart[5] labelPos=inEnd、labelfont=12:C00000 能改标签位置与字体，但 set dataLabels=category,value 只写到图表组级，被系列自带的“类别：百分比”覆盖，标签内容改不了，系列级 dataLabels 不支持"
+C10-01,officecli,部分,add paragraph style=2 新增二级标题，refresh（macOS 无 Word，走 HTML 后备）重建目录后出现新条目；但重建的目录丢失标题编号、点状前导符与页码
+C10-02,officecli,部分,add paragraph style=a3 后用 add --type field styleref/seq 拼出新题注“图 X-Y”；refresh（无 Word 走 HTML 后备）不计算 SEQ/STYLEREF，新题注显示“«1»-1”，原“图 1-1”未顺延为 1-2
+C10-03,officecli,部分,add --type field fieldType=ref name=_Ref190000101 hyperlink=true 插入交叉引用，但结果只是占位“«_Ref190000101»”；改被引标题为“适用范围”后 refresh 不更新任何 REF 结果，原引用仍为“范围”
+C10-04,officecli,可编辑,set hyperlink url 修改外链地址，add --type bookmark 新增书签，add --type hyperlink anchor=新增书签 链到它
+C11-01,officecli,可编辑,add --type footnote 新增脚注（引用标记加在段末），set /section[1] footnotePr.numFmt=lowerRoman 修改脚注编号格式（自家 HTML 预览不按编号格式显示，已在导出 XML 核对 w:numFmt=lowerRoman）
+C11-02,officecli,可编辑,set /footnote[@footnoteId=7]/p[1]/r[3] text= 修改长脚注首段文字，续排的后两段保留；直接 set 脚注 text 会清空后两段，需改 run
+C11-03,officecli,部分,add --type endnote 在段末新增尾注；尾注位置只能 set /section[3] endnotePr.pos=sectEnd 写到节属性，Word 读取的文档级尾注位置（settings）没有对应属性，只能 raw-set
+C12-01,officecli,可编辑,set /revision[@id=1] revision.action=accept 接受插入“周四”，set /revision[@id=3] revision.action=reject 拒绝删除“两天”
+C12-02,officecli,可编辑,set /revision[@id=8] revision.action=accept 接受“这几个字改为加粗”的格式修订
+C12-05,officecli,可编辑,add --type comment parentId=32 回复第一条批注，set comment done=true 标为已解决
+C12-06,officecli,可编辑,set '/revision[@author=审阅者丙]' revision.action=accept 只接受审阅者丙的修订，其他作者的修订保留；移动修订接受后残留一个无结束标记的 moveToRangeStart
+C13-01,officecli,可编辑,set 行内公式 formula=E=mv^2，整式用 LaTeX 重写，把 c 改为 v
+C13-02,officecli,可编辑,set /body/oMathPara[1] formula=a^2+b^2=d^2 修改显示公式，set 编号 run text=(3) 修改公式编号（制表符保留）
+C13-03,officecli,可编辑,set formula 重写：分式分子 x+1 改为 x+2，\sqrt[4]{x+y} 给根式加次数 4
+C13-04,officecli,可编辑,"set formula 重写矩阵把 0 改为 5，分段函数加一行“0, x=0”；分段函数由方程组（eqArr）改写成矩阵结构，显示一致"
+C13-05,officecli,可编辑,set formula=\int_1^2 x^2dx=\frac{7}{3} 修改积分上下限
+C13-06,officecli,部分,旧式公式对象只作为普通 run 暴露（query ole 无结果），move 能把它移到“x²+y²=r²”之后；没有编辑对象内容的入口
+C14-01,officecli,部分,经通用路径 set .../ruby[1]/rt[1]/r[2] text=ǐ 改拼音文字、各 rt run size=7pt 改拼音字号；拼音指南属性 rubyPr/hps 设置报成功但未写入，ruby 在 help 中不是元素
+C15-01,officecli,可编辑,set sdt text 在纯文本控件中输入，text=选项三 选下拉项，date.fullDate 与 text 一起设日期（只设 fullDate 显示文字不变），checked=true 勾选复选框（☐→☒）

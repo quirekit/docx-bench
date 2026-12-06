@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公正性说明与利益披露 | DOCX 兼容性测评</title>
+<meta name="description" content="测评方 QuireKit 同时开发参评产品 Classic。本页说明利益关系、测试时间点、我们为保证客观做了什么，以及盲评复核的结果。">
+<link rel="canonical" href="https://quirekit.github.io/docx-bench/fairness/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DOCX 兼容性测评">
+<meta property="og:title" content="公正性说明与利益披露 | DOCX 兼容性测评">
+<meta property="og:description" content="测评方 QuireKit 同时开发参评产品 Classic。本页说明利益关系、测试时间点、我们为保证客观做了什么，以及盲评复核的结果。">
+<meta property="og:url" content="https://quirekit.github.io/docx-bench/fairness/">
+<meta property="og:image" content="https://quirekit.github.io/docx-bench/og.png">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/docx-bench/assets/site.css?v=32127a51">
+<link rel="icon" href="/docx-bench/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/docx-bench/llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "总览", "item": "https://quirekit.github.io/docx-bench/"}, {"@type": "ListItem", "position": 2, "name": "公正性说明", "item": "https://quirekit.github.io/docx-bench/fairness/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/docx-bench/">DOCX 兼容性测评<span>2026-12</span></a>
+<nav class="nav"><a href="/docx-bench/">总览</a><a href="/docx-bench/report/">报告</a><a href="/docx-bench/probes/">全部探针</a><a href="/docx-bench/products/">产品</a><a href="/docx-bench/compare/">对比</a><a href="/docx-bench/method/">方法与计分</a><a href="/docx-bench/fairness/" aria-current=page>公正性说明</a><a href="/docx-bench/data/">数据下载</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="位置"><a href="/docx-bench/">总览</a> / <span>公正性说明</span></nav>
+<h1>公正性说明与利益披露</h1>
+<h2>测试时间点</h2>
+<p>全部测试在 <b>2026 年 12 月 5 日至 6 日</b>完成，每个产品的版本写在<a href="/docx-bench/products/">产品页</a>和各探针页上。
+各产品都在持续更新，本测评只说明这一时间点的表现，不代表它们之后的版本。我们会按轮次重测，每一轮单独发布，旧轮次保留可查。</p>
+<h2>利益披露</h2>
+<p>本测评由 QuireKit 发起。QuireKit 同时开发参评产品之一 QuireKit Classic，也就是说我们既是测评方也是参评方。
+我们把这一点写在每个页面的页脚，并用下面的做法让结论不依赖“相信我们”。</p>
+<h2>我们怎样保证客观</h2>
+<ol>
+<li><b>参照是 Word，不是我们。</b>“正确”指与 Microsoft Word 打开后的样子一致。即便某个产品更贴合 OOXML 规范，只要与 Word 不同也记为差异，Classic 同样适用。</li>
+<li><b>同一批文件、同一套操作。</b>所有产品打开同样的 17 份探针文档，编辑按同一份<a href="https://github.com/quirekit/docx-bench/blob/main/tools/edit/PROTOCOL.zh-CN.md">操作规程</a>执行，导出后都用同一版 Word 打开核对。</li>
+<li><b>每一格判定都有证据。</b>每个探针页都放了 Word 参考截图、各产品的截图、编辑前后截图和文字原因。逐项数据、测试文件和全部脚本都在 <a href="https://github.com/quirekit/docx-bench">GitHub</a> 上，任何人都能复测。</li>
+<li><b>盲评复核。</b>显示判定做过一轮盲评：截图打乱、产品名换成字母，由两名独立判卷人重判，分歧再交第三方裁定。结果是没有发现偏袒 Classic，Classic 原判比盲评还低 0.3 分；原判对多数竞品偏严而不是偏宽，按盲评重算后排名不变。完整过程见<a href="https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/blind-pilot.zh-CN.md">盲评试判记录</a>。</li>
+<li><b>编辑导出由程序核对。</b>界面里改成了还不够，我们用 73 条 XML 断言检查导出的 DOCX 里改动是否真的存在。这一步对所有产品一视同仁，Classic 因此被扣的分（编辑 79.5 → 76.0）是各产品里最多的之一。</li>
+<li><b>Classic 不豁免。</b>Classic 的每个扣分项与其他产品一样公开在<a href="/docx-bench/products/classic/">产品页</a>，问题另记入<a href="https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">待改进清单</a>。Classic 总分 84.9，排在 WPS 桌面版（95.4）之后，显示分低于 WPS 网页版。</li>
+<li><b>不因格式差异扣分。</b>页数不同、分页前后移动、字体缺失造成的字形替换只记录不扣分，避免因测试机字体环境吃亏。</li>
+<li><b>复用内核的产品单独处理。</b>Euro-Office、ElyDoc 这类复用成熟内核的产品，只抽样核对是否与原内核一致，结论写成“与某内核一致 / 不一致”，不重复计分。</li>
+<li><b>口径可替换。</b>权重和 5:3:2 是我们自定的口径，所以同时公开不加权的原始计数和逐项数据，读者可以用自己的口径重算。</li>
+</ol>
+<h2>判定是怎么做的</h2>
+<p>显示与往返的逐项判定由 AI 判卷人（Claude）对照 Word 参考截图完成；编辑操作在各产品界面里逐项执行并截图，往返用 Word 打开导出文件核对。
+盲评就是为了检验这种方式会不会偏向测评方。判定标准见<a href="/docx-bench/method/">方法与计分</a>。</p>
+<h2>纠错</h2>
+<p>如果你是某个产品的开发者或用户，认为某项判定有误，请到 <a href="https://github.com/quirekit/docx-bench/issues">GitHub Issues</a> 提出，附上截图或版本信息。
+核实后我们会更正数据并重新生成本站，修改记录保留在仓库历史里。产品更新后希望复测，也可以在 Issues 里告诉我们。</p>
+<h2>未覆盖的产品</h2>
+<p>永中 Office 没有 macOS 桌面版，本轮未测。有的产品许可禁止用于基准测试，本测评不包含这类产品。</p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本表现，各产品之后的更新不在本次结果内。</p>
+<p>由 <a href="https://quirekit.com/">QuireKit</a> 发起并开源，测评方同时开发参评产品 QuireKit Classic，利益关系与公正做法见<a href="/docx-bench/fairness/">公正性说明</a>。
+发现判定有误请到 <a href="https://github.com/quirekit/docx-bench/issues">GitHub Issues</a> 反馈，附截图即可。</p>
+<p>测试文件、脚本与逐项数据：<a href="https://github.com/quirekit/docx-bench">https://github.com/quirekit/docx-bench</a> · 文字与数据按 CC BY 4.0 许可，代码按 MIT 许可。</p>
+</div></footer>
+<script src="/docx-bench/assets/site.js?v=32127a51" defer></script>
+</body>
+</html>
