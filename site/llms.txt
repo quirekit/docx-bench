@@ -2,7 +2,7 @@
 
 > 同一批 121 个 Word 特性探针，交给 WPS、LibreOffice、ONLYOFFICE、QuireKit Classic 等 13 款文档编辑器，以 Microsoft Word 为参照，逐项判定打开后的显示、界面里的编辑、保存后在 Word 里是否完好，每一项都附截图与原因。 测试时间 2026-12-05 至 2026-12-06，结果只代表当时的版本。
 
-测评方 QuireKit 同时开发参评产品 QuireKit Classic；盲评复核未发现偏袒，详见公正性说明。
+QuireKit 自己做文档编辑器（参评的 QuireKit Classic），这套测评是衡量自己和同行的公开尺子；盲评复核未发现偏袒，详见公正性说明。
 
 ## 总分（满分 100；显示:编辑:往返 = 5:3:2）
 

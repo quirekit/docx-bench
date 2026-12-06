@@ -33,7 +33,7 @@ FORMULA_HTML = """<ol>
 <li>总分 = 显示 × 0.5 + 编辑 × 0.3 + 往返 × 0.2。显示最重，因为打开就错的文件后面都无从谈起。</li>
 </ol>
 <p>权重与 5:3:2 是本测评自定的口径。我们同时公开不加权的原始计数和逐项数据，读者可以按自己的口径重算。</p>"""
-FAIRNESS_DESC = "测评方 QuireKit 同时开发参评产品 Classic。本页说明利益关系、测试时间点、我们为保证客观做了什么，以及盲评复核的结果。"
+FAIRNESS_DESC = "QuireKit 自己做文档编辑器，需要一把客观的尺子衡量自己和同行。本页说明测试时间点、利益关系、保证客观的做法与盲评复核结果。"
 
 
 def section(rnd: Round, heading: str) -> str:
@@ -85,13 +85,14 @@ def fairness(rnd: Round) -> str:
     @returns HTML.
     """
     s = rnd.scores["products"]
-    return f"""<h1>公正性说明与利益披露</h1>
+    return f"""<h1>公正性说明</h1>
 <h2>测试时间点</h2>
 <p>全部测试在 <b>2026 年 12 月 5 日至 6 日</b>完成，每个产品的版本写在<a href="{url("products/")}">产品页</a>和各探针页上。
 各产品都在持续更新，本测评只说明这一时间点的表现，不代表它们之后的版本。我们会按轮次重测，每一轮单独发布，旧轮次保留可查。</p>
-<h2>利益披露</h2>
-<p>本测评由 QuireKit 发起。QuireKit 同时开发参评产品之一 QuireKit Classic，也就是说我们既是测评方也是参评方。
-我们把这一点写在每个页面的页脚，并用下面的做法让结论不依赖“相信我们”。</p>
+<h2>为什么做这套测评</h2>
+<p>QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是我们开发的），所以需要一把客观的尺子，衡量自己和同行离 Word 还有多远。
+我们把这把尺子整套公开：测试文件、判定标准、每一格的截图和原因、全部脚本，任何人都可以复测，也可以用它衡量自己的产品。</p>
+<p>测评方开发参评产品，判定难免受质疑，所以下面这些做法让结果经得起核对。</p>
 <h2>我们怎样保证客观</h2>
 <ol>
 <li><b>参照是 Word，不是我们。</b>“正确”指与 Microsoft Word 打开后的样子一致。即便某个产品更贴合 OOXML 规范，只要与 Word 不同也记为差异，Classic 同样适用。</li>
@@ -124,7 +125,7 @@ def llms(rnd: Round) -> str:
     ranked = sorted((p for p in PRODUCTS if s.get(p.id, {}).get("总分") is not None), key=lambda p: -s[p.id]["总分"])
     lines = [f"# DOCX 兼容性测评 2026-12（QuireKit docx-bench）", "",
              f"> {SUMMARY} 测试时间 2026-12-05 至 2026-12-06，结果只代表当时的版本。", "",
-             "测评方 QuireKit 同时开发参评产品 QuireKit Classic；盲评复核未发现偏袒，详见公正性说明。", "",
+             "QuireKit 自己做文档编辑器（参评的 QuireKit Classic），这套测评是衡量自己和同行的公开尺子；盲评复核未发现偏袒，详见公正性说明。", "",
              "## 总分（满分 100；显示:编辑:往返 = 5:3:2）", ""]
     for i, p in enumerate(ranked, 1):
         v = s[p.id]

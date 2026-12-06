@@ -131,7 +131,7 @@ def main() -> None:
     write(out, "", home(rnd), pages)
     write(out, "report/", report_page(rnd), pages)
     write(out, "method/", method(rnd), pages)
-    write(out, "fairness/", page("fairness/", "公正性说明与利益披露", content.FAIRNESS_DESC,
+    write(out, "fairness/", page("fairness/", "公正性说明：为什么做这套测评，怎样保证客观", content.FAIRNESS_DESC,
                                  content.fairness(rnd), [("fairness/", "公正性说明")]), pages)
     write(out, "probes/", probe_index(rnd), pages)
     for probe in rnd.probes:

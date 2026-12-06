@@ -115,7 +115,7 @@ OfficeCLI 没有编辑界面，编辑用的是命令行。</p>
 <a class="card" href="{url("probes/")}"><b>全部探针</b><span>{len(rnd.probes)} 个探针 × 13 款产品的判定矩阵，点任意格子看截图与原因。</span></a>
 <a class="card" href="{url("compare/")}"><b>两两对比</b><span>任选两款产品，逐项看谁对谁错、差在哪里。</span></a>
 <a class="card" href="{url("method/")}"><b>方法与计分</b><span>常用、一般、冷门分别包含哪些探针，判定标准与计分公式。</span></a>
-<a class="card" href="{url("fairness/")}"><b>公正性说明</b><span>测评方也开发参评产品，我们怎样保证结果客观，以及盲评复核结果。</span></a>
+<a class="card" href="{url("fairness/")}"><b>公正性说明</b><span>我们为什么做这套测评，怎样保证结果客观，以及盲评复核结果。</span></a>
 <a class="card" href="{url("report/")}"><b>完整报告</b><span>结论、典型差异对比图、各产品要点与内核溯源。</span></a>
 <a class="card" href="{url("data/")}"><b>数据下载</b><span>逐项判定 CSV / JSON、测试文件与全部脚本，可自行复算。</span></a>
 </div>

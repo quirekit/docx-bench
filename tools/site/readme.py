@@ -60,9 +60,11 @@ def readme(rnd: Round) -> str:
   - 往返：保存后用 Word 打开是否完好，分“原样保存”和“编辑后保存”两次。
 - 页数不同、分页位置移动、字体缺失造成的字形替换只记录、不扣分。
 
-## 公正性与利益披露
+## 为什么做这套测评
 
-本测评由 [QuireKit](https://quirekit.com/) 发起，QuireKit 同时开发参评产品 QuireKit Classic。为了让结论不依赖“相信我们”：
+QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是我们开发的），所以需要一把客观的尺子，衡量自己和同行离 Word 还有多远。我们把这把尺子整套公开：测试文件、判定标准、每一格的截图和原因、全部脚本，任何人都可以复测，也可以用它衡量自己的产品。
+
+测评方开发参评产品，判定难免受质疑，所以下面这些做法让结果经得起核对：
 
 - 以 Microsoft Word 为参照，所有产品用同一批文件、同一份编辑操作规程。
 - 每一格判定都附截图和原因；逐项数据、测试文件和脚本全部开源，可以复测。
@@ -100,8 +102,9 @@ python3 -m tools.site.build results/{rnd.date}              # 重新生成网站
 **docx-bench** is an open DOCX compatibility benchmark for document editors, December 2026. {len(rnd.probes)} Word feature
 probes ({counts[3]} common, {counts[2]} ordinary, {counts[1]} rare) were opened in 13 editors and judged against Microsoft Word
 for **display**, **editing** and **round trip** (save, then reopen in Word), weighted 5 : 3 : 2. Every verdict comes with
-screenshots and a written reason. Tested 2026-12-05/06; results reflect those versions only. The benchmark is run by
-QuireKit, which also develops one of the tested editors (QuireKit Classic); a blind re-judging found no bias in its favour.
+screenshots and a written reason. Tested 2026-12-05/06; results reflect those versions only. QuireKit builds document
+editors (QuireKit Classic is one of the tested products), so it built this open yardstick to measure itself and its peers;
+a blind re-judging found no bias in Classic's favour.
 
 | # | Editor | Version | Total | Display | Editing | Round trip |
 | --- | --- | --- | --- | --- | --- | --- |
