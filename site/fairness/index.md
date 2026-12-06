@@ -1,0 +1,41 @@
+# 公正性说明
+
+> HTML: https://quirekit.github.io/docx-bench/fairness/ · zh-CN: https://quirekit.github.io/docx-bench/fairness/index.md · en: https://quirekit.github.io/docx-bench/en/fairness/index.md
+
+## 测试时间点
+
+全部测试在 **2026 年 12 月 5 日至 6 日**完成，每个产品的版本写在[产品页](https://quirekit.github.io/docx-bench/products/index.md)和各探针页上。 各产品都在持续更新，本测评只说明这一时间点的表现，不代表它们之后的版本。我们会按轮次重测，每一轮单独发布，旧轮次保留可查。
+
+## 为什么做这套测评
+
+QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是我们开发的），所以需要一把客观的尺子，衡量自己和同行离 Word 还有多远。 我们把这把尺子整套公开：测试文件、判定标准、每一格的截图和原因、全部脚本，任何人都可以复测，也可以用它衡量自己的产品。完整缘由见[为什么做这套测评](https://quirekit.github.io/docx-bench/why/index.md)。
+
+测评方开发参评产品，判定难免受质疑，所以下面这些做法让结果经得起核对。
+
+## 我们怎样保证客观
+
+1. **参照是 Word，不是我们。**“正确”指与 Microsoft Word 打开后的样子一致。即便某个产品更贴合 OOXML 规范，只要与 Word 不同也记为差异，Classic 同样适用。
+2. **同一批文件、同一套操作。**所有产品打开同样的 17 份探针文档，编辑按同一份[操作规程](https://github.com/quirekit/docx-bench/blob/main/tools/edit/PROTOCOL.zh-CN.md)执行，导出后都用同一版 Word 打开核对。
+3. **每一格判定都有证据。**每个探针页都放了 Word 参考截图、各产品的截图、编辑前后截图和文字原因。逐项数据、测试文件和全部脚本都在 [GitHub](https://github.com/quirekit/docx-bench) 上，任何人都能复测。
+4. **盲评复核。**显示判定做过一轮盲评：截图打乱、产品名换成字母，由两名独立判卷人重判，分歧再交第三方裁定。结果是没有发现偏袒 Classic，Classic 原判比盲评还低 0.3 分；原判对多数竞品偏严而不是偏宽，按盲评重算后排名不变。完整过程见[盲评试判记录](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/blind-pilot.zh-CN.md)。
+5. **编辑导出由程序核对。**界面里改成了还不够，我们用 73 条 XML 断言检查导出的 DOCX 里改动是否真的存在。这一步对所有产品一视同仁，Classic 因此被扣的分（编辑 79.5 → 76.0）是各产品里最多的之一。
+6. **Classic 不豁免。**Classic 的每个扣分项与其他产品一样公开在[产品页](https://quirekit.github.io/docx-bench/products/classic/index.md)，问题另记入[待改进清单](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md)。Classic 总分 84.9，排在 WPS 桌面版（95.4）之后，显示分低于 WPS 网页版。
+7. **不因格式差异扣分。**页数不同、分页前后移动、字体缺失造成的字形替换只记录不扣分，避免因测试机字体环境吃亏。
+8. **复用内核的产品单独处理。**Euro-Office、ElyDoc 这类复用成熟内核的产品，只抽样核对是否与原内核一致，结论写成“与某内核一致 / 不一致”，不重复计分。
+9. **口径可替换。**权重和 5:3:2 是我们自定的口径，所以同时公开不加权的原始计数和逐项数据，读者可以用自己的口径重算。
+
+## 判定是怎么做的
+
+显示与往返的逐项判定由 AI 判卷人（Claude）对照 Word 参考截图完成；编辑操作在各产品界面里逐项执行并截图，往返用 Word 打开导出文件核对。 盲评就是为了检验这种方式会不会偏向测评方。判定标准见[方法与计分](https://quirekit.github.io/docx-bench/method/index.md)。
+
+## 纠错
+
+如果你是某个产品的开发者或用户，认为某项判定有误，请到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 提出，附上截图或版本信息。 核实后我们会更正数据并重新生成本站，修改记录保留在仓库历史里。产品更新后希望复测，也可以在 Issues 里告诉我们。
+
+## 未覆盖的产品
+
+永中 Office 没有 macOS 桌面版，本轮未测。有的产品许可禁止用于基准测试，本测评不包含这类产品。
+
+---
+
+本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本。来源：QuireKit DOCX 兼容性测评（https://quirekit.github.io/docx-bench/），文字与数据按 CC BY 4.0 许可。

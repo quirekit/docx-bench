@@ -10,7 +10,7 @@ import markdown
 
 from .data import PRODUCTS, Round
 from .html import REPO, SITE_URL, num, url
-from .i18n import L, en
+from .i18n import L, en, tr as translate
 
 SITE = SITE_URL
 EN_NAMES = {"wps": "WPS Office (desktop)", "kdocs": "WPS Office (web)"}
@@ -313,41 +313,69 @@ FAIRNESS_DESC_EN = ("QuireKit builds document editors and needs an objective yar
                     "the point in time, our interest, how we keep the results objective, and the blind-review results.")
 
 
-def llms(rnd: Round) -> str:
-    """llms.txt: a plain summary for language models with links to every key page.
+def llms(rnd: Round, lang: str) -> str:
+    """llms.txt of one language: a summary and an index of every page's Markdown version.
 
     @param rnd Round.
+    @param lang zh or en.
     @returns Text.
     """
+    zh = lang == "zh"
+    site = SITE_URL + ("" if zh else "en/")
     s = rnd.scores["products"]
     ranked = sorted((p for p in PRODUCTS if s.get(p.id, {}).get("总分") is not None), key=lambda p: -s[p.id]["总分"])
-    lines = [f"# DOCX 兼容性测评 2026-12（QuireKit docx-bench）", "",
-             f"> {SUMMARY} 测试时间 2026-12-05 至 2026-12-06，结果只代表当时的版本。", "",
-             "QuireKit 自己做文档编辑器（参评的 QuireKit Classic），这套测评是衡量自己和同行的公开尺子；盲评复核未发现偏袒，详见公正性说明。", "",
-             "## 总分（满分 100；显示:编辑:往返 = 5:3:2）", ""]
-    for i, p in enumerate(ranked, 1):
-        v = s[p.id]
-        lines.append(f"{i}. {p.name} {p.version}：总分 {num(v['总分'])}，显示 {num(v['显示'])}，编辑 {num(v['编辑'])}，往返 {num(v['往返'])}")
-    lines += ["", "Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌面版编辑按约定记满分。", "",
-              "## 页面", "",
-              f"- [总览]({SITE_URL})", f"- [完整报告]({SITE_URL}report/)", f"- [方法与计分，常用/一般/冷门探针清单]({SITE_URL}method/)",
-              f"- [为什么做这套测评]({SITE_URL}why/)", f"- [公正性说明]({SITE_URL}fairness/)", f"- [Classic 短板补齐进度]({SITE_URL}classic-progress/)", f"- [全部探针判定矩阵]({SITE_URL}probes/)", f"- [两两对比]({SITE_URL}compare/)",
-              f"- [数据下载 CSV/JSON]({SITE_URL}data/)", f"- [源码与测试文件]({REPO})", "", "## 产品页", ""]
-    lines += [f"- [{p.name}]({SITE_URL}products/{p.id}/)" for p in PRODUCTS]
-    lines += ["", "## English", "",
-              f"> {SUMMARY_EN} Tested 2026-12-05 to 2026-12-06; results reflect those versions only.", "",
-              "QuireKit builds document editors (QuireKit Classic is one of the tested products); this benchmark is its public "
-              "yardstick for itself and its peers. A blind re-judging found no bias in Classic's favour.", "",
-              "### Total scores (out of 100; display : editing : round trip = 5 : 3 : 2)", ""]
-    for i, p in enumerate(ranked, 1):
-        v = s[p.id]
-        lines.append(f"{i}. {EN_NAMES.get(p.id, p.name)} {p.version}: total {num(v['总分'])}, display {num(v['显示'])}, "
-                     f"editing {num(v['编辑'])}, round trip {num(v['往返'])}")
-    en_site = SITE_URL + "en/"
-    lines += ["", "### Pages", "", f"- [Overview]({en_site})", f"- [Full report]({en_site}report/)",
-              f"- [Method, scoring and probe tiers]({en_site}method/)", f"- [Why we built this]({en_site}why/)",
-              f"- [Fairness]({en_site}fairness/)", f"- [Classic progress]({en_site}classic-progress/)", f"- [Verdict matrix]({en_site}probes/)", f"- [Head-to-head]({en_site}compare/)",
-              f"- [Data CSV/JSON]({en_site}data/)", ""]
-    lines += [f"- [{EN_NAMES.get(p.id, p.name)}]({en_site}products/{p.id}/)" for p in PRODUCTS]
-    lines.append("")
+    name = (lambda p: p.name) if zh else (lambda p: EN_NAMES.get(p.id, p.name))
+    md = lambda path: f"{site}{path}index.md"
+    if zh:
+        lines = ["# DOCX 兼容性测评 2026-12（QuireKit docx-bench）", "",
+                 f"> {SUMMARY} 测试时间 2026-12-05 至 2026-12-06，结果只代表当时的版本。", "",
+                 "QuireKit 自己做文档编辑器（参评的 QuireKit Classic），这套测评是衡量自己和同行的公开尺子；盲评复核未发现偏袒，详见公正性说明。"
+                 "每个页面都有 Markdown 版（页面地址后加 index.md），下面的链接都指向 Markdown 版。全部核心内容合在一个文件里："
+                 f"{SITE_URL}llms-full.txt 。English: {SITE_URL}en/llms.txt", "",
+                 "## 总分（满分 100；显示:编辑:往返 = 5:3:2）", ""]
+        lines += [f"{i}. {name(p)} {p.version}：总分 {num(s[p.id]['总分'])}，显示 {num(s[p.id]['显示'])}，"
+                  f"编辑 {num(s[p.id]['编辑'])}，往返 {num(s[p.id]['往返'])}" for i, p in enumerate(ranked, 1)]
+        lines += ["", "Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌面版编辑按约定记满分。", "", "## 页面", ""]
+        pages = [("", "总览"), ("report/", "完整报告"), ("method/", "方法与计分，常用/一般/冷门探针清单"),
+                 ("why/", "为什么做这套测评"), ("fairness/", "公正性说明"), ("classic-progress/", "Classic 短板补齐进度"),
+                 ("probes/", "全部探针判定矩阵"), ("products/", "参评产品与版本"), ("compare/", "两两对比（任选两款产品）"),
+                 ("data/", "数据下载 CSV/JSON")]
+        heads = ("## 产品（每项扣分与原因）", "## 探针（每个产品的截图与判定原因）", "## 可选", "源码与测试文件")
+    else:
+        lines = ["# DOCX Compatibility Benchmark 2026-12 (QuireKit docx-bench)", "",
+                 f"> {SUMMARY_EN} Tested 2026-12-05 to 2026-12-06; results reflect those versions only.", "",
+                 "QuireKit builds document editors (QuireKit Classic is one of the tested products); this benchmark is its public "
+                 "yardstick for itself and its peers. A blind re-judging found no bias in Classic's favour. Every page has a Markdown "
+                 "version (append index.md to its URL), and the links below point to it. All core content in one file: "
+                 f"{SITE_URL}en/llms-full.txt. 中文：{SITE_URL}llms.txt", "",
+                 "## Total scores (out of 100; display : editing : round trip = 5 : 3 : 2)", ""]
+        lines += [f"{i}. {name(p)} {p.version}: total {num(s[p.id]['总分'])}, display {num(s[p.id]['显示'])}, "
+                  f"editing {num(s[p.id]['编辑'])}, round trip {num(s[p.id]['往返'])}" for i, p in enumerate(ranked, 1)]
+        lines += ["", "Euro-Office (an ONLYOFFICE fork) inherits ONLYOFFICE's sampled editing score; WPS Office (desktop) is credited full editing by convention.",
+                  "", "## Pages", ""]
+        pages = [("", "Overview"), ("report/", "Full report"), ("method/", "Method, scoring and the common/ordinary/rare probe lists"),
+                 ("why/", "Why we built this"), ("fairness/", "Fairness"), ("classic-progress/", "QuireKit Classic progress on the shortcomings found"),
+                 ("probes/", "Verdict matrix of all probes"), ("products/", "Tested editors and versions"),
+                 ("compare/", "Head-to-head (pick any two editors)"), ("data/", "Data CSV/JSON")]
+        heads = ("## Editors (every deduction and its reason)", "## Probes (screenshots and verdict reasons for every editor)",
+                 "## Optional", "Source code and test files")
+    lines += [f"- [{t}]({md(p)})" for p, t in pages]
+    lines += ["", heads[0], ""] + [f"- [{name(p)}]({md(f'products/{p.id}/')})" for p in ranked]
+    tr = translate
+    lines += ["", heads[1], ""] + [f"- [{p.id} {tr(p.name)}]({md(f'probes/{p.id}/')}): {tr(p.category_name)}, {tr(p.tier)}"
+                                   for p in rnd.probes]
+    lines += ["", heads[2], "", f"- [{heads[3]}]({REPO})", ""]
     return "\n".join(lines) + "\n"
+
+
+def llms_full(rnd: Round, root) -> str:
+    """llms-full.txt of one language: the core pages' Markdown in one file.
+
+    @param rnd Round.
+    @param root Language root of the built site.
+    @returns Text.
+    """
+    order = ["", "why/", "fairness/", "method/", "report/", "classic-progress/", "products/"]
+    order += [f"products/{p.id}/" for p in PRODUCTS]
+    parts = [(root / path / "index.md").read_text(encoding="utf-8") for path in order if (root / path / "index.md").exists()]
+    return "\n\n".join(parts)

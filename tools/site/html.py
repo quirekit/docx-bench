@@ -143,11 +143,13 @@ def page(path: str, title: str, description: str, body: str, crumbs: list[tuple[
         foot = f"""<p>Results reflect only the versions tested on 5–6 December 2026. Later updates to any product are not covered.</p>
 <p>Run and open-sourced by <a href="https://quirekit.com/">QuireKit</a>. QuireKit also develops QuireKit Classic, one of the tested products; see <a href="{url('why/')}">why we built this</a> and the <a href="{url('fairness/')}">fairness note</a> for how verdicts were made and blind-reviewed.
 If you think a verdict is wrong, open a <a href="{REPO}/issues">GitHub issue</a> with a screenshot.</p>
+<p>For language models: <a href="{canonical}index.md">this page in Markdown</a> · <a href="{asset('en/llms.txt')}">llms.txt</a> · <a href="{asset('en/llms-full.txt')}">llms-full.txt</a></p>
 <p>Test files, scripts and every verdict: <a href="{REPO}">{REPO}</a> · Text and data under CC BY 4.0, code under MIT.</p>"""
     else:
         foot = f"""<p>本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本表现，各产品之后的更新不在本次结果内。</p>
 <p>由 <a href="https://quirekit.com/">QuireKit</a> 发起并开源。QuireKit 也开发参评产品 Classic，测评缘由见<a href="{url('why/')}">为什么做这套测评</a>，判定方法与盲评复核见<a href="{url('fairness/')}">公正性说明</a>。
 发现判定有误请到 <a href="{REPO}/issues">GitHub Issues</a> 反馈，附截图即可。</p>
+<p>供大模型读取：<a href="{canonical}index.md">本页 Markdown 版</a> · <a href="{asset('llms.txt')}">llms.txt</a> · <a href="{asset('llms-full.txt')}">llms-full.txt</a></p>
 <p>测试文件、脚本与逐项数据：<a href="{REPO}">{REPO}</a> · 文字与数据按 CC BY 4.0 许可，代码按 MIT 许可。</p>"""
     return f"""<!doctype html>
 <html lang="{"en" if en() else "zh-CN"}">
@@ -160,6 +162,7 @@ If you think a verdict is wrong, open a <a href="{REPO}/issues">GitHub issue</a>
 <link rel="alternate" hreflang="zh-CN" href="{e(alt["zh"])}">
 <link rel="alternate" hreflang="en" href="{e(alt["en"])}">
 <link rel="alternate" hreflang="x-default" href="{e(alt["en"])}">
+<link rel="alternate" type="text/markdown" title="Markdown" href="{e(canonical)}index.md">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{site_name}">
 <meta property="og:title" content="{e(full_title)}">
@@ -171,7 +174,7 @@ If you think a verdict is wrong, open a <a href="{REPO}/issues">GitHub issue</a>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{asset('assets/site.css')}?v={VERSION}">
 <link rel="icon" href="{asset('assets/favicon.svg')}" type="image/svg+xml">
-<link rel="alternate" type="text/plain" title="llms.txt" href="{asset('llms.txt')}">
+<link rel="alternate" type="text/plain" title="llms.txt" href="{asset(prefix() + 'llms.txt')}">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>

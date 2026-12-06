@@ -13,11 +13,14 @@ import shutil
 import sys
 from pathlib import Path
 
+from bs4 import BeautifulSoup
+
 from . import content
 from .data import PRODUCTS, ROOT, Round, load
 from .html import SITE_URL, page, prefix, url
 from .i18n import L, load_translations, set_lang
 from .images import PAGE_WIDTH, SHOT_WIDTH, find, webp
+from .mdview import to_markdown
 from .og import og_image
 from .progress import progress_page
 from .readme import readme, readme_en
@@ -40,7 +43,25 @@ def write(out: Path, path: str, html: str, pages: list[str]) -> None:
     target = out / path / "index.html" if path.endswith("/") or not path else out / path
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(html, encoding="utf-8")
+    if target.name == "index.html":
+        (target.parent / "index.md").write_text(page_markdown(html), encoding="utf-8")
     pages.append(path)
+
+
+def page_markdown(html: str) -> str:
+    """The Markdown version of a built page.
+
+    @param html Full page HTML.
+    @returns Markdown.
+    """
+    head = BeautifulSoup(html.split("<body>", 1)[0], "html.parser")
+    title = head.title.get_text() if head.title else ""
+    canonical = head.find("link", rel="canonical")["href"]
+    alternates = {link["hreflang"]: link["href"] + "index.md" for link in head.find_all("link", hreflang=True)
+                  if link["hreflang"] != "x-default"}
+    note = L(f"本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本。来源：QuireKit DOCX 兼容性测评（{SITE_URL}），文字与数据按 CC BY 4.0 许可。",
+             f"Results reflect only the versions tested on 5–6 December 2026. Source: QuireKit DOCX Compatibility Benchmark ({SITE_URL}en/), text and data under CC BY 4.0.")
+    return to_markdown(html, title, canonical, alternates, note)
 
 
 def images(rnd: Round, out: Path) -> dict:
@@ -180,7 +201,12 @@ def main() -> None:
                   for code in ("zh", "en") for p in pages)
         + "</urlset>\n")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n")
-    (out / "llms.txt").write_text(content.llms(rnd), encoding="utf-8")
+    for code in ("zh", "en"):
+        set_lang(code)
+        root = out / prefix()
+        (root / "llms.txt").write_text(content.llms(rnd, code), encoding="utf-8")
+        (root / "llms-full.txt").write_text(content.llms_full(rnd, root), encoding="utf-8")
+    set_lang("zh")
     (out / ".nojekyll").write_text("")
     (ROOT / "README.md").write_text(readme(rnd), encoding="utf-8")
     (ROOT / "README.en.md").write_text(readme_en(rnd), encoding="utf-8")

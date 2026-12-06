@@ -5,6 +5,8 @@ what was tested, when, and the results, then links every product to its page wit
 """
 from __future__ import annotations
 
+import re
+
 from .content import SUMMARY, SUMMARY_EN, section
 from .data import PRODUCTS, TIERS, Round
 from .html import REPO, SITE_URL, num
@@ -32,7 +34,7 @@ def readme(rnd: Round) -> str:
 
 **在线报告：[{SITE_URL}]({SITE_URL})**　|　[全部探针]({SITE_URL}probes/) · [两两对比]({SITE_URL}compare/) · [方法与计分]({SITE_URL}method/) · [为什么做]({SITE_URL}why/) · [公正性说明]({SITE_URL}fairness/) · [数据下载]({SITE_URL}data/)
 
-**English: [README.en.md](README.en.md) · [{SITE_URL}en/]({SITE_URL}en/)**
+**English: [below](#english) · [README.en.md](README.en.md) · [{SITE_URL}en/]({SITE_URL}en/)**
 
 {SUMMARY}
 
@@ -108,10 +110,20 @@ python3 -m tools.site.build results/{rnd.date}              # 重新生成网站
 引用请注明“QuireKit DOCX 兼容性测评 2026-12”并附链接 {SITE_URL}。
 脚本采用 MIT；测试文档、判定数据与报告文字采用 CC BY 4.0。
 
-## English
+{english(rnd)}"""
 
-English README: [README.en.md](README.en.md). English report site: {SITE_URL}en/
-"""
+
+def english(rnd: Round) -> str:
+    """The English README as a section of the Chinese one, so the repository page carries both languages.
+
+    @param rnd Round.
+    @returns Markdown.
+    """
+    text = readme_en(rnd)
+    text = re.sub(r"\A# .*\n", "", text)
+    text = re.sub(r"^\*\*中文：.*\n\n", "", text, flags=re.M)
+    text = re.sub(r"^## ", "### ", text, flags=re.M)
+    return "## English\n\n" + text.lstrip()
 
 
 def readme_en(rnd: Round) -> str:

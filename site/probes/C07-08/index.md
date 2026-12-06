@@ -1,0 +1,199 @@
+# C07-08 浮动表格与文字环绕
+
+> HTML: https://quirekit.github.io/docx-bench/probes/C07-08/ · zh-CN: https://quirekit.github.io/docx-bench/probes/C07-08/index.md · en: https://quirekit.github.io/docx-bench/en/probes/C07-08/index.md
+
+C07 表格 · 一般
+
+- **显示看什么**: 与 Word 打开后的样子一致
+- **编辑操作**: 拖动浮动表格到另一位置，正文环绕随之变化
+- **测试文件**: [documents/probes/docx/C07-表格.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
+
+*Microsoft Word 16.115.2 参考渲染*
+
+- ![Word 参考 p11](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+
+## 各产品判定
+
+| 产品 | 显示 | 编辑 | 往返·原样 | 往返·编辑后 |
+| --- | --- | --- | --- | --- |
+| [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
+| [QuireKit Classic](#classic) | 错误 | 不可用 | 保留 | 保留 |
+| [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
+| [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
+| [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
+| [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
+| [ONLYOFFICE](#onlyoffice) | 正确 | — | 保留 | 保留 |
+| [docx-editor](#docx-editor) | 正确 | 仅保留 | 保留 | 保留 |
+| [OfficeCLI](#officecli) | 正确 | — | 保留 | 保留 |
+| [Univer](#univer) | 正确 | — | 保留 | 保留 |
+| [JitWord](#jitword) | 错误 | — | 保留 | 保留 |
+
+编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
+
+### [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) 12.1.29182
+
+显示: 正确 · 编辑: 可编辑（约定） · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：浮动与环绕正确；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
+
+WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
+
+*WPS 桌面版 显示 (p12)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
+
+### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
+
+显示: 错误 · 编辑: 不可用 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：两个浮动表格都按普通表格独占一行显示，第一个未靠右、正文不环绕
+
+**编辑操作**（界面判定 不可用）：浮动表格显示为左侧行内表格且正文不环绕，“表格设置 → 布局”改水平对齐后画面不变，也无法拖动定位。
+
+*QuireKit Classic 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
+
+*QuireKit Classic 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/classic/C07/edit/C07-08-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/classic/C07/edit/C07-08-after.webp)
+
+### [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) 2026-12
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：界面截图判定；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
+
+*WPS 网页版 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![WPS 网页版 p11](https://quirekit.github.io/docx-bench/img/kdocs/C07/p11.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
+
+**显示与往返**：显示正确；往返后第二个表格右移、环绕换行位置变化
+
+*LibreOffice 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![LibreOffice p11](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p11.webp)
+
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：两个浮动表格位置与正文环绕与 Word 一致
+
+*MROffice 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C07/p11.webp)
+
+### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：两个浮动表格位置与环绕正确；往返后仅换行位置变化
+
+*WordCraft 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![WordCraft p11](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p11.webp)
+
+### [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) 0.14.96
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：两个浮动表格位置与环绕与 Word 一致；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
+
+*GenOffice 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![GenOffice p11](https://quirekit.github.io/docx-bench/img/genoffice/C07/p11.webp)
+
+### [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) 9.3.8
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：两个浮动表格位置与文字环绕与 Word 一致（折行因字宽不同）
+
+*Euro-Office 显示 (p10)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![Euro-Office p10](https://quirekit.github.io/docx-bench/img/euro-office/C07/p10.webp)
+
+### [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/index.md) Docs 社区版 / Desktop 10.0.0
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：两个浮动表格位置与环绕与 Word 一致；按网页编辑器“下载为 DOCX”判定：导出丢失 sectPr 中的 docGrid（lines/312），整篇行距变紧；另丢失标点压缩设置（compressPunctuation）和主题字体中的 Hans 中文字体
+
+*ONLYOFFICE 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![ONLYOFFICE p11](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p11.webp)
+
+### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
+
+显示: 正确 · 编辑: 仅保留 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：两个浮动表格位置与正文环绕与 Word 一致
+
+**编辑操作**（界面判定 仅保留）：拖动表格左上角手柄（“Select entire table”）尝试移动浮动表格，相对页面位移 0,0；手柄只能选中整表，没有其他移动或定位入口（无表格属性）
+
+*docx-editor 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![docx-editor p11](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p11.webp)
+
+*docx-editor 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-08-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-08-after.webp)
+
+### [OfficeCLI](https://quirekit.github.io/docx-bench/products/officecli/index.md) 1.0.163
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：两个浮动表格位置与正文环绕与 Word 一致（行距偏紧）
+
+*OfficeCLI 显示 (p13)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![OfficeCLI p13](https://quirekit.github.io/docx-bench/img/officecli/C07/p13.webp)
+
+### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：第一个表格靠右、第二个靠左，正文环绕与 Word 一致
+
+*Univer 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C07/p11.webp)
+
+### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
+
+显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：两个浮动表格变成独占一行的普通表格，第一个从右侧移到左侧，正文不环绕；导出浮动定位与环绕保留
+
+*JitWord 显示 (p04-p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C07/p05.webp)
+
+[← C07-07 固定列宽与根据内容调整](https://quirekit.github.io/docx-bench/probes/C07-07/index.md) · [C07-09 边框冲突与单元格底纹 →](https://quirekit.github.io/docx-bench/probes/C07-09/index.md)
+
+---
+
+本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本。来源：QuireKit DOCX 兼容性测评（https://quirekit.github.io/docx-bench/），文字与数据按 CC BY 4.0 许可。
