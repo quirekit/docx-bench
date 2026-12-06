@@ -1,0 +1,184 @@
+# C17-02 兼容模式
+
+> HTML: https://quirekit.github.io/docx-bench/probes/C17-02/ · zh-CN: https://quirekit.github.io/docx-bench/probes/C17-02/index.md · en: https://quirekit.github.io/docx-bench/en/probes/C17-02/index.md
+
+C17 文档级设置 · 一般
+
+- **显示看什么**: Word 2003 兼容设置下的排版
+- **编辑操作**: 在兼容模式文档中编辑表格，排版规则不变
+- **测试文件**: [documents/probes/docx/C17-文档级设置.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
+
+*Microsoft Word 16.115.2 参考渲染*
+
+- ![Word 参考 p02](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+
+## 各产品判定
+
+| 产品 | 显示 | 编辑 | 往返·原样 | 往返·编辑后 |
+| --- | --- | --- | --- | --- |
+| [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 待复核 | 待复核 |
+| [QuireKit Classic](#classic) | 正确 | — | 保留 | 保留 |
+| [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
+| [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
+| [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
+| [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
+| [ONLYOFFICE](#onlyoffice) | 偏差 | — | 部分 | 待复核 |
+| [docx-editor](#docx-editor) | 正确 | — | 保留 | 保留 |
+| [OfficeCLI](#officecli) | 正确 | — | 保留 | 保留 |
+| [Univer](#univer) | 偏差 | — | 保留 | 保留 |
+| [JitWord](#jitword) | 正确 | — | 保留 | 保留 |
+
+编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
+
+### [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) 12.1.29182
+
+显示: 正确 · 编辑: 可编辑（约定） · 往返·原样: 待复核 · 往返·编辑后: 待复核
+
+**显示与往返**：界面中表格行高与段距与 Word 一致（行高与段距翻倍只出现在 PDF）
+
+WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
+
+*WPS 桌面版 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C17/p02.webp)
+
+### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：行尾空格下划线、手动换行不拉伸与表格行高均与 Word 一致
+
+*QuireKit Classic 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C17/p02.webp)
+
+### [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) 2026-12
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
+
+**显示与往返**：行尾空格下划线与手动换行不拉伸正确，但表格行高比 Word 略高；往返：文档受保护，没有编辑后导出
+
+*WPS 网页版 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C17/p02.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
+
+**显示与往返**：显示与 Word 一致；导出丢失 spaceForUL、doNotLeaveBackslashAlone、useFELayout 兼容选项，Word 中外观未见变化
+
+*LibreOffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p02.webp)
+
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：行尾空格下划线、手动换行不拉伸与表格行高与 Word 一致；导出保留 compatibilityMode 11 与兼容选项
+
+*MROffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C17/p02.webp)
+
+### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：表格行高与 Word 一致，行尾空格下划线略短；往返：兼容模式 11 与各兼容选项均保留
+
+*WordCraft 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C17/p02.webp)
+
+### [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) 0.14.96
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：行尾空格下划线、手动换行不拉伸与表格行高均与 Word 一致；“ulTrailSpace”下的拼写检查波浪线为界面标记；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
+
+*GenOffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C17/p02.webp)
+
+### [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) 9.3.8
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：表格行高未按兼容规则（adjustLineHeightInTable）调整，每行比 Word 矮约 15%
+
+*Euro-Office 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![Euro-Office p02](https://quirekit.github.io/docx-bench/img/euro-office/C17/p02.webp)
+
+### [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/index.md) Docs 社区版 / Desktop 10.0.0
+
+显示: 偏差 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: 待复核
+
+**显示与往返**：表格行高未按兼容规则对齐网格，比 Word 矮；往返：兼容模式从 11 变成 15，表格行高兼容选项丢失
+
+*ONLYOFFICE 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C17/p02.webp)
+
+### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：行尾空格下划线、手动换行不拉伸与表格行高与 Word 一致；导出兼容设置完整保留
+
+*docx-editor 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C17/p02.webp)
+
+### [OfficeCLI](https://quirekit.github.io/docx-bench/products/officecli/index.md) 1.0.163
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：与 Word 一致（表格行高略紧）；导出兼容设置完整保留
+
+*OfficeCLI 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C17/p02.webp)
+
+### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：手动换行前的一行被两端拉伸（doNotExpandShiftReturn 未生效）；行尾空格下划线与表格行高正确；导出兼容设置完整保留
+
+*Univer 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C17/p02.webp)
+
+### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：行尾空格下划线与手动换行不拉伸正确，表格行高略大（属整体行距差异）；导出兼容模式与兼容选项完整保留
+
+*JitWord 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C17/p01.webp)
+
+[← C17-01 限制编辑与只读推荐](https://quirekit.github.io/docx-bench/probes/C17-01/index.md) · [C17-03 文档属性与自定义属性 →](https://quirekit.github.io/docx-bench/probes/C17-03/index.md)
+
+---
+
+本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本。来源：QuireKit DOCX 兼容性测评（https://quirekit.github.io/docx-bench/），文字与数据按 CC BY 4.0 许可。

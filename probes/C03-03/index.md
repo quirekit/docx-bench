@@ -1,0 +1,199 @@
+# C03-03 字符样式与链接样式
+
+> HTML: https://quirekit.github.io/docx-bench/probes/C03-03/ · zh-CN: https://quirekit.github.io/docx-bench/probes/C03-03/index.md · en: https://quirekit.github.io/docx-bench/en/probes/C03-03/index.md
+
+C03 样式 · 一般
+
+- **显示看什么**: 与 Word 打开后的样子一致
+- **编辑操作**: 给一段文字应用字符样式，修改该字符样式的颜色
+- **测试文件**: [documents/probes/docx/C03-样式.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
+
+*Microsoft Word 16.115.2 参考渲染*
+
+- ![Word 参考 p03](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+
+## 各产品判定
+
+| 产品 | 显示 | 编辑 | 往返·原样 | 往返·编辑后 |
+| --- | --- | --- | --- | --- |
+| [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
+| [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
+| [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
+| [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
+| [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
+| [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
+| [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
+| [ONLYOFFICE](#onlyoffice) | 正确 | — | 保留 | 保留 |
+| [docx-editor](#docx-editor) | 正确 | 仅保留 | 保留 | 保留 |
+| [OfficeCLI](#officecli) | 偏差 | — | 保留 | 保留 |
+| [Univer](#univer) | 偏差 | — | 保留 | 保留 |
+| [JitWord](#jitword) | 正确 | — | 保留 | 保留 |
+
+编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
+
+### [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) 12.1.29182
+
+显示: 正确 · 编辑: 可编辑（约定） · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
+
+WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
+
+*WPS 桌面版 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C03/p03.webp)
+
+### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：字符样式的红色、加粗、下划线与链接样式的字号、加粗均正确
+
+**编辑操作**（界面判定 可编辑）：样式管理 → 强调字符 → “应用到选区”给一段文字套用字符样式，再把该样式文字颜色改为绿色并保存，套用处随之变化
+
+*QuireKit Classic 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C03/p03.webp)
+
+*QuireKit Classic 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/classic/C03/edit/C03-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/classic/C03/edit/C03-03-after.webp)
+
+### [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) 2026-12
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：界面截图判定；“强调字符样式（加粗红色）”中文未加粗，下划线与颜色正确；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
+
+*WPS 网页版 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C03/p04.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+本探针未测。
+
+*LibreOffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
+
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：字符样式红色、下划线与字号正确，但“强调字符样式”“基于强调字符再加下划线”与“大号加粗”中文未显示加粗
+
+*MROffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C03/p03.webp)
+
+### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：标题间距较 Word 大（文档网格）
+
+*WordCraft 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p04.webp)
+
+### [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) 0.14.96
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：字符样式的红色、下划线与链接样式的字号均正确，但强调字符与“标题 2”链接样式的中文未加粗；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
+
+*GenOffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C03/p03.webp)
+
+### [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) 9.3.8
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：字体替换：标题 2 与链接字符样式的中文回退为另一种黑体类字形
+
+*Euro-Office 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C03/p03.webp)
+
+### [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/index.md) Docs 社区版 / Desktop 10.0.0
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：按网页编辑器“下载为 DOCX”判定：导出丢失 sectPr 中的 docGrid（lines/312），整篇行距变紧；另丢失标点压缩设置（compressPunctuation）和主题字体中的 Hans 中文字体
+
+*ONLYOFFICE 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C03/p03.webp)
+
+### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
+
+显示: 正确 · 编辑: 仅保留 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：字符样式与链接样式均正确，加粗显示正确
+
+**编辑操作**（界面判定 仅保留）：样式列表只有段落样式（Normal、Heading 1、Heading 2、Probe Title、Probe Check、派生标题、继承层级 1、继承层级 2、继承层级 3、无基准样式），没有字符样式，无法给文字套用字符样式或修改字符样式颜色
+
+*docx-editor 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C03/p03.webp)
+
+*docx-editor 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-03-after.webp)
+
+### [OfficeCLI](https://quirekit.github.io/docx-bench/products/officecli/index.md) 1.0.163
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：字符样式红色、下划线与字号正确，但“强调字符样式”“基于强调字符再加下划线”与“大号加粗”中文未显示加粗；链接样式“标题 2”加粗正确
+
+*OfficeCLI 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C03/p03.webp)
+
+### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：字符样式红色、下划线与字号正确，但“强调字符样式”“基于强调字符再加下划线”与“大号加粗”中文未显示加粗
+
+*Univer 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C03/p03.webp)
+
+### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+本探针未测。
+
+*JitWord 显示 (p01-p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C03/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C03/p02.webp)
+
+[← C03-02 文档默认格式与正文样式](https://quirekit.github.io/docx-bench/probes/C03-02/index.md) · [C03-04 表格样式与条件格式 →](https://quirekit.github.io/docx-bench/probes/C03-04/index.md)
+
+---
+
+本测评只代表 2026 年 12 月 5–6 日测试时各产品的版本。来源：QuireKit DOCX 兼容性测评（https://quirekit.github.io/docx-bench/），文字与数据按 CC BY 4.0 许可。
