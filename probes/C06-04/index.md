@@ -8,12 +8,9 @@ C06 页眉页脚与页码 · 常用
 - **编辑操作**: 把页码格式从罗马数字改为阿拉伯数字，修改起始页码
 - **测试文件**: [documents/probes/docx/C06-页眉页脚与页码.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p07](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
-- ![Word 参考 p08](https://quirekit.github.io/docx-bench/img/word/C06/p08.webp)
-- ![Word 参考 p09](https://quirekit.github.io/docx-bench/img/word/C06/p09.webp)
-- ![Word 参考 p10](https://quirekit.github.io/docx-bench/img/word/C06/p10.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C06-04.webp)
 
 ## 各产品判定
 

@@ -8,9 +8,9 @@ C10 Fields and references · Common
 - **Edit operation**: Change the hyperlink address, and add a bookmark and link to it
 - **Test file**: [documents/probes/docx/C10-域与引用.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p04](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C10-04.webp)
 
 ## Verdicts by editor
 

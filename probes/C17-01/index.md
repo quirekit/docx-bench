@@ -8,9 +8,9 @@ C17 文档级设置 · 一般
 - **编辑操作**: 按限制编辑设置：受限区域不可编辑；有权限时可解除限制
 - **测试文件**: [documents/probes/docx/C17-文档级设置.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p01](https://quirekit.github.io/docx-bench/img/word/C17/p01.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C17-01.webp)
 
 ## 各产品判定
 

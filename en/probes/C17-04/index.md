@@ -8,9 +8,9 @@ C17 Document-level settings · Ordinary
 - **Edit operation**: Switch the document theme or theme colors, and the body changes accordingly
 - **Test file**: [documents/probes/docx/C17-文档级设置.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p04](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C17-04.webp)
 
 ## Verdicts by editor
 

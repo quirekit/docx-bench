@@ -8,9 +8,9 @@ C01 Character formatting · Ordinary
 - **Edit operation**: Add a character border to a piece of text, then remove the border from another
 - **Test file**: [documents/probes/docx/C01-字符格式.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p08](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C01-08.webp)
 
 ## Verdicts by editor
 

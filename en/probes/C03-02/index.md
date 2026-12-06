@@ -8,9 +8,9 @@ C03 Styles · Common
 - **Edit operation**: Change the font size and spacing after of the body style
 - **Test file**: [documents/probes/docx/C03-样式.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p02](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C03-02.webp)
 
 ## Verdicts by editor
 

@@ -8,11 +8,9 @@ C05 页面与分节 · 常用
 - **编辑操作**: 把横向节改为纵向，把 B5 节改为 A4
 - **测试文件**: [documents/probes/docx/C05-页面与分节.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p01](https://quirekit.github.io/docx-bench/img/word/C05/p01.webp)
-- ![Word 参考 p02](https://quirekit.github.io/docx-bench/img/word/C05/p02.webp)
-- ![Word 参考 p03](https://quirekit.github.io/docx-bench/img/word/C05/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C05-01.webp)
 
 ## 各产品判定
 

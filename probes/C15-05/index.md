@@ -8,9 +8,9 @@ C15 控件与对象 · 冷门
 - **编辑操作**: 用嵌入字体的文字中输入新字
 - **测试文件**: [documents/probes/docx/C15-控件与对象.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p05](https://quirekit.github.io/docx-bench/img/word/C15/p05.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C15-05.webp)
 
 ## 各产品判定
 

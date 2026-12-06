@@ -64,27 +64,29 @@ In each figure Word is at the top left and the other products follow in total-sc
 
 **Diagonal header (C07-05, common)**: WPS, Classic, MROffice, GenOffice, docx-editor and OfficeCLI draw both diagonal lines; LibreOffice, the ONLYOFFICE family, WordCraft, Univer and JitWord draw none.
 
-![C07-05 diagonal header](https://quirekit.github.io/docx-bench/img/figures/C07-05.webp)
+![C07-05 diagonal header](https://quirekit.github.io/docx-bench/img/overview/en/C07-05.webp)
 
 **Phonetic guide (C14-01, common)**: ONLYOFFICE, Euro-Office and docx-editor drop the base text together with the guide, so readers see a sentence with missing characters; LibreOffice leaves only scattered letters; Univer and JitWord put the pinyin and the characters on one line.
 
-![C14-01 phonetic guide](https://quirekit.github.io/docx-bench/img/figures/C14-01.webp)
+![C14-01 phonetic guide](https://quirekit.github.io/docx-bench/img/overview/en/C14-01.webp)
 
 **Underline styles (C01-03, common)**: ONLYOFFICE and Euro-Office draw all six styles as a single line; Univer, docx-editor, OfficeCLI and JitWord draw "words only" as a continuous line; WPS Office (web) draws no "words only" underline on the whole line.
 
-![C01-03 underline styles](https://quirekit.github.io/docx-bench/img/figures/C01-03.webp)
+![C01-03 underline styles](https://quirekit.github.io/docx-bench/img/overview/en/C01-03.webp)
 
 **Linked text boxes (C08-08)**: both WPS versions, Classic, LibreOffice and WordCraft flow the text from the first box into the second; in the other products the second box is empty and the first overflows or is cut off.
 
-![C08-08 text boxes and linked text boxes](https://quirekit.github.io/docx-bench/img/figures/C08-08.webp)
+![C08-08 text boxes and linked text boxes](https://quirekit.github.io/docx-bench/img/overview/en/C08-08.webp)
 
 **Combo chart (C09-02)**: GenOffice and WordCraft drop the line series and the secondary axis, leaving only the columns; JitWord does not show the chart at all, and its export has no chart either.
 
-![C09-02 line and combo charts](https://quirekit.github.io/docx-bench/img/figures/C09-02.webp)
+![C09-02 line and combo charts](https://quirekit.github.io/docx-bench/img/overview/en/C09-02.webp)
 
 **Piecewise function (C13-04)**: Univer, GenOffice, LibreOffice, docx-editor and JitWord show the alignment character `&` as text, so the piecewise function degrades into a line of text.
 
-![C13-04 matrices and piecewise functions](https://quirekit.github.io/docx-bench/img/figures/C13-04.webp)
+![C13-04 matrices and piecewise functions](https://quirekit.github.io/docx-bench/img/overview/en/C13-04.webp)
+
+These are only a few representative examples. Every one of the 121 probes has the same overview figure, plus each editor's full-size page and verdict reason, on the site's [probe pages](https://quirekit.github.io/docx-bench/en/probes/); the figures are drawn by `tools/report/figures.py`.
 
 ## 4. Notes on each product
 

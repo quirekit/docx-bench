@@ -8,10 +8,9 @@ C05 页面与分节 · 一般
 - **编辑操作**: 把页面垂直对齐从居中改为顶端
 - **测试文件**: [documents/probes/docx/C05-页面与分节.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p13](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![Word 参考 p14](https://quirekit.github.io/docx-bench/img/word/C05/p14.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C05-08.webp)
 
 ## 各产品判定
 

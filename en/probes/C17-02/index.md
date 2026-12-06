@@ -8,9 +8,9 @@ C17 Document-level settings · Ordinary
 - **Edit operation**: Edit a table in a compatibility-mode document; the layout rules do not change.
 - **Test file**: [documents/probes/docx/C17-文档级设置.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p02](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C17-02.webp)
 
 ## Verdicts by editor
 

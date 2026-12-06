@@ -8,9 +8,9 @@ C09 Charts · Common
 - **Edit operation**: Change the value and data label of one sector of a pie chart
 - **Test file**: [documents/probes/docx/C09-图表.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p03](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C09-03.webp)
 
 ## Verdicts by editor
 

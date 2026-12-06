@@ -8,9 +8,9 @@ C16 Internationalization · Rare
 - **Edit operation**: Type text in the Hindi and Thai paragraphs and delete one character.
 - **Test file**: [documents/probes/docx/C16-国际化.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p03](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C16-03.webp)
 
 ## Verdicts by editor
 

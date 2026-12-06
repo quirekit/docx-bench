@@ -8,11 +8,9 @@ C05 Pages and sections · Common
 - **Edit operation**: Change a landscape section to portrait and change a B5 section to A4
 - **Test file**: [documents/probes/docx/C05-页面与分节.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p01](https://quirekit.github.io/docx-bench/img/word/C05/p01.webp)
-- ![Word reference p02](https://quirekit.github.io/docx-bench/img/word/C05/p02.webp)
-- ![Word reference p03](https://quirekit.github.io/docx-bench/img/word/C05/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C05-01.webp)
 
 ## Verdicts by editor
 

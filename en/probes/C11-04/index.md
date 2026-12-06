@@ -8,11 +8,9 @@ C11 Footnotes and endnotes · Ordinary
 - **Edit operation**: Change the footnote text and confirm the separator is unchanged
 - **Test file**: [documents/probes/docx/C11-脚注与尾注.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p07](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
-- ![Word reference p08](https://quirekit.github.io/docx-bench/img/word/C11/p08.webp)
-- ![Word reference p09](https://quirekit.github.io/docx-bench/img/word/C11/p09.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C11-04.webp)
 
 ## Verdicts by editor
 

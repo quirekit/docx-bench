@@ -8,9 +8,9 @@ C10 域与引用 · 常用
 - **编辑操作**: 插入一个交叉引用，修改被引标题后更新引用
 - **测试文件**: [documents/probes/docx/C10-域与引用.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p03](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C10-03.webp)
 
 ## 各产品判定
 

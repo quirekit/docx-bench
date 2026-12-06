@@ -8,9 +8,9 @@ C15 Controls and objects · Common
 - **Edit operation**: Type in a plain text control, choose a drop-down item, choose a date, and check a check box.
 - **Test file**: [documents/probes/docx/C15-控件与对象.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p01](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C15-01.webp)
 
 ## Verdicts by editor
 

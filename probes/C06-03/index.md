@@ -8,10 +8,9 @@ C06 页眉页脚与页码 · 常用
 - **编辑操作**: 断开第二节页眉与前一节的链接后修改，再恢复链接
 - **测试文件**: [documents/probes/docx/C06-页眉页脚与页码.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p05](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
-- ![Word 参考 p06](https://quirekit.github.io/docx-bench/img/word/C06/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C06-03.webp)
 
 ## 各产品判定
 

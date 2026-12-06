@@ -8,9 +8,9 @@ C10 Fields and references · Common
 - **Edit operation**: Add a heading, then update the table of contents
 - **Test file**: [documents/probes/docx/C10-域与引用.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p01](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C10-01.webp)
 
 ## Verdicts by editor
 

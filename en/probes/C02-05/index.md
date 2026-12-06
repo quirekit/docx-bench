@@ -8,9 +8,9 @@ C02 Paragraph · Common
 - **Edit operation**: Add a decimal-aligned tab stop with a leader, and delete a tab stop
 - **Test file**: [documents/probes/docx/C02-段落.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p05](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C02-05.webp)
 
 ## Verdicts by editor
 

@@ -8,9 +8,9 @@ C06 Headers, footers and page numbers · Common
 - **Edit operation**: Move the picture in the header and change the cell text of the header table.
 - **Test file**: [documents/probes/docx/C06-页眉页脚与页码.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p13](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C06-06.webp)
 
 ## Verdicts by editor
 

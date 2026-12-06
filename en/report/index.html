@@ -19,7 +19,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/docx-bench/assets/site.css?v=a8176ac4">
+<link rel="stylesheet" href="/docx-bench/assets/site.css?v=06d1b2c7">
 <link rel="icon" href="/docx-bench/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="text/plain" title="llms.txt" href="/docx-bench/en/llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://quirekit.github.io/docx-bench/en/"}, {"@type": "ListItem", "position": 2, "name": "Report", "item": "https://quirekit.github.io/docx-bench/en/report/"}]}, {"@type": "Report", "name": "DOCX Compatibility Benchmark Report (2026-12-05, round 1)", "datePublished": "2026-12-07"}]}</script>
@@ -292,17 +292,18 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <h2 id="3-typical-differences">3. Typical differences</h2>
 <p>In each figure Word is at the top left and the other products follow in total-score order, with each product's display verdict beside its title.</p>
 <p><strong>Diagonal header (C07-05, common)</strong>: WPS, Classic, MROffice, GenOffice, docx-editor and OfficeCLI draw both diagonal lines; LibreOffice, the ONLYOFFICE family, WordCraft, Univer and JitWord draw none.</p>
-<p><img alt="C07-05 diagonal header" src="/docx-bench/img/figures/C07-05.webp" /></p>
+<p><img alt="C07-05 diagonal header" src="/docx-bench/img/overview/en/C07-05.webp" /></p>
 <p><strong>Phonetic guide (C14-01, common)</strong>: ONLYOFFICE, Euro-Office and docx-editor drop the base text together with the guide, so readers see a sentence with missing characters; LibreOffice leaves only scattered letters; Univer and JitWord put the pinyin and the characters on one line.</p>
-<p><img alt="C14-01 phonetic guide" src="/docx-bench/img/figures/C14-01.webp" /></p>
+<p><img alt="C14-01 phonetic guide" src="/docx-bench/img/overview/en/C14-01.webp" /></p>
 <p><strong>Underline styles (C01-03, common)</strong>: ONLYOFFICE and Euro-Office draw all six styles as a single line; Univer, docx-editor, OfficeCLI and JitWord draw "words only" as a continuous line; WPS Office (web) draws no "words only" underline on the whole line.</p>
-<p><img alt="C01-03 underline styles" src="/docx-bench/img/figures/C01-03.webp" /></p>
+<p><img alt="C01-03 underline styles" src="/docx-bench/img/overview/en/C01-03.webp" /></p>
 <p><strong>Linked text boxes (C08-08)</strong>: both WPS versions, Classic, LibreOffice and WordCraft flow the text from the first box into the second; in the other products the second box is empty and the first overflows or is cut off.</p>
-<p><img alt="C08-08 text boxes and linked text boxes" src="/docx-bench/img/figures/C08-08.webp" /></p>
+<p><img alt="C08-08 text boxes and linked text boxes" src="/docx-bench/img/overview/en/C08-08.webp" /></p>
 <p><strong>Combo chart (C09-02)</strong>: GenOffice and WordCraft drop the line series and the secondary axis, leaving only the columns; JitWord does not show the chart at all, and its export has no chart either.</p>
-<p><img alt="C09-02 line and combo charts" src="/docx-bench/img/figures/C09-02.webp" /></p>
+<p><img alt="C09-02 line and combo charts" src="/docx-bench/img/overview/en/C09-02.webp" /></p>
 <p><strong>Piecewise function (C13-04)</strong>: Univer, GenOffice, LibreOffice, docx-editor and JitWord show the alignment character <code>&amp;</code> as text, so the piecewise function degrades into a line of text.</p>
-<p><img alt="C13-04 matrices and piecewise functions" src="/docx-bench/img/figures/C13-04.webp" /></p>
+<p><img alt="C13-04 matrices and piecewise functions" src="/docx-bench/img/overview/en/C13-04.webp" /></p>
+<p>These are only a few representative examples. Every one of the 121 probes has the same overview figure, plus each editor's full-size page and verdict reason, on the site's <a href="https://quirekit.github.io/docx-bench/en/probes/">probe pages</a>; the figures are drawn by <code>tools/report/figures.py</code>.</p>
 <h2 id="4-notes-on-each-product">4. Notes on each product</h2>
 <p>Only facts measured in this round, in total-score order. Per-probe notes are in <code>verdicts/C*.csv</code> and <code>edit/&lt;product&gt;.csv</code>.</p>
 <ul>
@@ -497,6 +498,6 @@ If you think a verdict is wrong, open a <a href="https://github.com/quirekit/doc
 <p>For language models: <a href="https://quirekit.github.io/docx-bench/en/report/index.md">this page in Markdown</a> · <a href="/docx-bench/en/llms.txt">llms.txt</a> · <a href="/docx-bench/en/llms-full.txt">llms-full.txt</a></p>
 <p>Test files, scripts and every verdict: <a href="https://github.com/quirekit/docx-bench">https://github.com/quirekit/docx-bench</a> · Text and data under CC BY 4.0, code under MIT.</p>
 </div></footer>
-<script src="/docx-bench/assets/site.js?v=a8176ac4" defer></script>
+<script src="/docx-bench/assets/site.js?v=06d1b2c7" defer></script>
 </body>
 </html>

@@ -8,9 +8,9 @@ C03 Styles · Ordinary
 - **Edit operation**: Apply a character style to a piece of text, then change the color of that character style
 - **Test file**: [documents/probes/docx/C03-样式.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p03](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C03-03.webp)
 
 ## Verdicts by editor
 

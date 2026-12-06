@@ -8,9 +8,9 @@ C12 Review · Ordinary
 - **Edit operation**: Reject one table row insertion
 - **Test file**: [documents/probes/docx/C12-审阅.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p04](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C12-04.webp)
 
 ## Verdicts by editor
 

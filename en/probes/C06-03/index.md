@@ -8,10 +8,9 @@ C06 Headers, footers and page numbers · Common
 - **Edit operation**: Break the link of the second section's header to the previous section, edit it, then restore the link
 - **Test file**: [documents/probes/docx/C06-页眉页脚与页码.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p05](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
-- ![Word reference p06](https://quirekit.github.io/docx-bench/img/word/C06/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C06-03.webp)
 
 ## Verdicts by editor
 

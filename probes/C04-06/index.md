@@ -8,9 +8,9 @@ C04 编号与列表 · 常用
 - **编辑操作**: 把项目符号改为另一个符号或图片
 - **测试文件**: [documents/probes/docx/C04-编号与列表.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p06](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C04-06.webp)
 
 ## 各产品判定
 

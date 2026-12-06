@@ -8,9 +8,9 @@ C02 段落 · 常用
 - **编辑操作**: 把 1.5 倍行距改为固定值 20 磅，把最小值行距改为 2 倍
 - **测试文件**: [documents/probes/docx/C02-段落.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p03](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C02-03.webp)
 
 ## 各产品判定
 

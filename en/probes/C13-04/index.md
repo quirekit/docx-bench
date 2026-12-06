@@ -8,9 +8,9 @@ C13 Equation · Common
 - **Edit operation**: Change one element in a matrix and add a row to a piecewise function
 - **Test file**: [documents/probes/docx/C13-公式.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p04](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C13-04.webp)
 
 ## Verdicts by editor
 

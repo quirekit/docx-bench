@@ -8,9 +8,9 @@ C08 Pictures and drawing · Ordinary
 - **Edit operation**: Change the text of one SmartArt node and add a node
 - **Test file**: [documents/probes/docx/C08-图片与绘图.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p09](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C08-09.webp)
 
 ## Verdicts by editor
 

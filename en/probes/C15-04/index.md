@@ -8,9 +8,9 @@ C15 Controls and objects · Ordinary
 - **Edit operation**: Double-click the embedded Excel object to change the data, or at least be able to select and move it
 - **Test file**: [documents/probes/docx/C15-控件与对象.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p04](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C15-04.webp)
 
 ## Verdicts by editor
 

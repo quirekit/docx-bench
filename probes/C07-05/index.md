@@ -8,9 +8,9 @@ C07 表格 · 常用
 - **编辑操作**: 修改斜线表头的文字，删除斜线
 - **测试文件**: [documents/probes/docx/C07-表格.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p08](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)
 
 ## 各产品判定
 

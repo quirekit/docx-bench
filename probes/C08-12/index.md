@@ -8,9 +8,9 @@ C08 图片与绘图 · 常用
 - **编辑操作**: 移动或修改 VML 形状的填充色
 - **测试文件**: [documents/probes/docx/C08-图片与绘图.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p12](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C08-12.webp)
 
 ## 各产品判定
 

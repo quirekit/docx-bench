@@ -8,10 +8,9 @@ C11 Footnotes and endnotes · Common
 - **Edit operation**: Add a footnote; later numbers update; change the footnote number format
 - **Test file**: [documents/probes/docx/C11-脚注与尾注.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p01](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
-- ![Word reference p02](https://quirekit.github.io/docx-bench/img/word/C11/p02.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C11-01.webp)
 
 ## Verdicts by editor
 
