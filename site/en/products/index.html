@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 13 DOCX editors tested and their versions | DOCX Compatibility Benchmark</title>
+<meta name="description" content="The 13 editors in the DOCX compatibility benchmark: WPS, LibreOffice, ONLYOFFICE, QuireKit Classic, WordCraft, MROffice, GenOffice, docx-editor, OfficeCLI, Univer, JitWord and Euro-Office, with versions and how each was tested.">
+<link rel="canonical" href="https://quirekit.github.io/docx-bench/en/products/">
+<link rel="alternate" hreflang="zh-CN" href="https://quirekit.github.io/docx-bench/products/">
+<link rel="alternate" hreflang="en" href="https://quirekit.github.io/docx-bench/en/products/">
+<link rel="alternate" hreflang="x-default" href="https://quirekit.github.io/docx-bench/en/products/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DOCX Compatibility Benchmark">
+<meta property="og:title" content="The 13 DOCX editors tested and their versions | DOCX Compatibility Benchmark">
+<meta property="og:description" content="The 13 editors in the DOCX compatibility benchmark: WPS, LibreOffice, ONLYOFFICE, QuireKit Classic, WordCraft, MROffice, GenOffice, docx-editor, OfficeCLI, Univer, JitWord and Euro-Office, with versions and how each was tested.">
+<meta property="og:url" content="https://quirekit.github.io/docx-bench/en/products/">
+<meta property="og:image" content="https://quirekit.github.io/docx-bench/og-en.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/docx-bench/assets/site.css?v=bde92120">
+<link rel="icon" href="/docx-bench/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/docx-bench/llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://quirekit.github.io/docx-bench/en/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://quirekit.github.io/docx-bench/en/products/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/docx-bench/en/">DOCX Compatibility Benchmark<span>2026-12</span></a>
+<nav class="nav"><a href="/docx-bench/en/">Overview</a><a href="/docx-bench/en/report/">Report</a><a href="/docx-bench/en/probes/">Probes</a><a href="/docx-bench/en/products/" aria-current=page>Products</a><a href="/docx-bench/en/compare/">Compare</a><a href="/docx-bench/en/method/">Method</a><a href="/docx-bench/en/why/">Why</a><a href="/docx-bench/en/fairness/">Fairness</a><a href="/docx-bench/en/data/">Data</a></nav>
+<a class="lang" href="/docx-bench/products/" hreflang="zh-CN" lang="zh-CN">中文</a>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/docx-bench/en/">Overview</a> / <span>Products</span></nav>
+<h1>Tested editors</h1>
+<p>Ordered by total score. Benchmark: mature office suites, used as reference lines. Peer: open-source and AI editors that appeared in this round. Lineage: products reusing a mature engine, only sampled to confirm they match that engine.
+Versions are those tested on 2026-12-05 to 2026-12-06.</p>
+<div class="scroll"><table><tr><th>Editor</th><th>Group</th><th>Version tested</th><th>Who reads and writes DOCX</th><th>Tested via</th></tr><tr><td><a href="/docx-bench/en/products/wps/">WPS Office (desktop)</a></td><td>Benchmark</td><td>12.1.29182</td><td>Native</td><td>macOS desktop app</td></tr><tr><td><a href="/docx-bench/en/products/classic/">QuireKit Classic</a></td><td>Peer</td><td>main 0402ffd43f</td><td>In-house LitAST codec</td><td>Classic demo page</td></tr><tr><td><a href="/docx-bench/en/products/kdocs/">WPS Office (web)</a></td><td>Benchmark</td><td>2026-12</td><td>Native</td><td>Kdocs web app</td></tr><tr><td><a href="/docx-bench/en/products/libreoffice/">LibreOffice</a></td><td>Benchmark</td><td>26.8.3</td><td>Import/export filters</td><td>macOS local app</td></tr><tr><td><a href="/docx-bench/en/products/mroffice/">MROffice</a></td><td>Peer</td><td>0.1.10</td><td>Tiptap/ProseMirror editor + closed-source DOCX component</td><td>mroffice.ai</td></tr><tr><td><a href="/docx-bench/en/products/wordcraft/">WordCraft</a></td><td>Peer</td><td>0.20.1</td><td>In-house Rust implementation</td><td>Desktop app from GitHub Releases</td></tr><tr><td><a href="/docx-bench/en/products/genoffice/">GenOffice</a></td><td>Peer</td><td>0.14.96</td><td>Native OOXML, rewrites only changed parts</td><td>macOS local app</td></tr><tr><td><a href="/docx-bench/en/products/euro-office/">Euro-Office</a></td><td>Lineage</td><td>9.3.8</td><td>ONLYOFFICE fork</td><td>Desktop Editors</td></tr><tr><td><a href="/docx-bench/en/products/onlyoffice/">ONLYOFFICE</a></td><td>Benchmark</td><td>Docs Community / Desktop 10.0.0</td><td>Native OOXML</td><td>Docs Community Edition (docker)</td></tr><tr><td><a href="/docx-bench/en/products/docx-editor/">docx-editor</a></td><td>Peer</td><td>2.43.0</td><td>In-browser read/write (Apache-2.0 core)</td><td>docx-editor.dev online editor</td></tr><tr><td><a href="/docx-bench/en/products/officecli/">OfficeCLI</a></td><td>Peer</td><td>1.0.163</td><td>Command-line read/write, no editing UI</td><td>brew / npm command line</td></tr><tr><td><a href="/docx-bench/en/products/univer/">Univer</a></td><td>Peer</td><td>1.6.3</td><td>Pro packages + conversion backend</td><td>office.univer.ai</td></tr><tr><td><a href="/docx-bench/en/products/jitword/">JitWord</a></td><td>Peer</td><td>4.4</td><td>docx4js / mammoth conversion, export regenerated</td><td>next.jitword.com online demo</td></tr></table></div>
+<p class="muted small">Reference: Microsoft Word for Mac 16.115.2 on macOS 26.5.2. Yozo Office has no macOS desktop version and was not tested this round.</p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Results reflect only the versions tested on 5–6 December 2026. Later updates to any product are not covered.</p>
+<p>Run and open-sourced by <a href="https://quirekit.com/">QuireKit</a>. QuireKit also develops QuireKit Classic, one of the tested products; see <a href="/docx-bench/en/why/">why we built this</a> and the <a href="/docx-bench/en/fairness/">fairness note</a> for how verdicts were made and blind-reviewed.
+If you think a verdict is wrong, open a <a href="https://github.com/quirekit/docx-bench/issues">GitHub issue</a> with a screenshot.</p>
+<p>Test files, scripts and every verdict: <a href="https://github.com/quirekit/docx-bench">https://github.com/quirekit/docx-bench</a> · Text and data under CC BY 4.0, code under MIT.</p>
+</div></footer>
+<script src="/docx-bench/assets/site.js?v=bde92120" defer></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data: every verdict and test file of the DOCX compatibility benchmark | DOCX Compatibility Benchmark</title>
+<meta name="description" content="Download every verdict (CSV/JSON), the scores, the probe list and the test files of the DOCX compatibility benchmark to recompute or re-test.">
+<link rel="canonical" href="https://quirekit.github.io/docx-bench/en/data/">
+<link rel="alternate" hreflang="zh-CN" href="https://quirekit.github.io/docx-bench/data/">
+<link rel="alternate" hreflang="en" href="https://quirekit.github.io/docx-bench/en/data/">
+<link rel="alternate" hreflang="x-default" href="https://quirekit.github.io/docx-bench/en/data/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DOCX Compatibility Benchmark">
+<meta property="og:title" content="Data: every verdict and test file of the DOCX compatibility benchmark | DOCX Compatibility Benchmark">
+<meta property="og:description" content="Download every verdict (CSV/JSON), the scores, the probe list and the test files of the DOCX compatibility benchmark to recompute or re-test.">
+<meta property="og:url" content="https://quirekit.github.io/docx-bench/en/data/">
+<meta property="og:image" content="https://quirekit.github.io/docx-bench/og-en.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/docx-bench/assets/site.css?v=bde92120">
+<link rel="icon" href="/docx-bench/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/docx-bench/llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://quirekit.github.io/docx-bench/en/"}, {"@type": "ListItem", "position": 2, "name": "Data", "item": "https://quirekit.github.io/docx-bench/en/data/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/docx-bench/en/">DOCX Compatibility Benchmark<span>2026-12</span></a>
+<nav class="nav"><a href="/docx-bench/en/">Overview</a><a href="/docx-bench/en/report/">Report</a><a href="/docx-bench/en/probes/">Probes</a><a href="/docx-bench/en/products/">Products</a><a href="/docx-bench/en/compare/">Compare</a><a href="/docx-bench/en/method/">Method</a><a href="/docx-bench/en/why/">Why</a><a href="/docx-bench/en/fairness/">Fairness</a><a href="/docx-bench/en/data/" aria-current=page>Data</a></nav>
+<a class="lang" href="/docx-bench/data/" hreflang="zh-CN" lang="zh-CN">中文</a>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/docx-bench/en/">Overview</a> / <span>Data</span></nav>
+<h1>Data and reproduction</h1>
+<p>Every verdict, score and test file is public, so you can recompute with your own weights or re-test with the same files.</p>
+<ul>
+<li><a href="/docx-bench/data/2026-12-05/all.csv">all.csv</a> / <a href="/docx-bench/data/2026-12-05/all.json">all.json</a>: one row per probe × editor with the display, editing, round-trip and export-check grades and notes (notes in Chinese).</li>
+<li><a href="/docx-bench/data/2026-12-05/scores.json">scores.json</a>: totals and scores by dimension and tier.</li>
+<li><a href="/docx-bench/data/2026-12-05/catalog.yaml">catalog.yaml</a>: the probe list with weights, display checks and edit operations.</li>
+<li>Raw sheets: <code>verdicts/</code> (display and round trip), <code>edit/</code> (editing), <code>edit-check/</code> (export check), <code>kernel-check/</code> (engine sampling), in the <a href="https://github.com/quirekit/docx-bench/tree/main/results/2026-12-05">repository</a>.</li>
+<li>Test files: <a href="https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx">documents/probes/docx</a>, 17 category documents, one probe per page, all saved by Word.</li>
+<li>Scripts: <a href="https://github.com/quirekit/docx-bench/tree/main/tools">tools/</a>, covering rendering, edit operations, export-check assertions, scoring and this site.</li>
+<li>English translations of the notes: <a href="https://github.com/quirekit/docx-bench/tree/main/i18n/en">i18n/en</a>.</li>
+</ul>
+<p>License: text and data under CC BY 4.0; please cite “QuireKit DOCX Compatibility Benchmark 2026-12” with a link. Code under MIT.</p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Results reflect only the versions tested on 5–6 December 2026. Later updates to any product are not covered.</p>
+<p>Run and open-sourced by <a href="https://quirekit.com/">QuireKit</a>. QuireKit also develops QuireKit Classic, one of the tested products; see <a href="/docx-bench/en/why/">why we built this</a> and the <a href="/docx-bench/en/fairness/">fairness note</a> for how verdicts were made and blind-reviewed.
+If you think a verdict is wrong, open a <a href="https://github.com/quirekit/docx-bench/issues">GitHub issue</a> with a screenshot.</p>
+<p>Test files, scripts and every verdict: <a href="https://github.com/quirekit/docx-bench">https://github.com/quirekit/docx-bench</a> · Text and data under CC BY 4.0, code under MIT.</p>
+</div></footer>
+<script src="/docx-bench/assets/site.js?v=bde92120" defer></script>
+</body>
+</html>

@@ -10,8 +10,13 @@ import markdown
 
 from .data import PRODUCTS, Round
 from .html import REPO, SITE_URL, num, url
+from .i18n import L, en
 
 SITE = SITE_URL
+EN_NAMES = {"wps": "WPS Office (desktop)", "kdocs": "WPS Office (web)"}
+SUMMARY_EN = ("The same 121 Word feature probes, opened in 13 document editors including WPS, LibreOffice, ONLYOFFICE and "
+              "QuireKit Classic, and judged against Microsoft Word for display after opening, editing in the UI, and whether "
+              "the saved file is intact in Word. Every verdict comes with screenshots and a reason.")
 SUMMARY = ("同一批 121 个 Word 特性探针，交给 WPS、LibreOffice、ONLYOFFICE、QuireKit Classic 等 13 款文档编辑器，"
            "以 Microsoft Word 为参照，逐项判定打开后的显示、界面里的编辑、保存后在 Word 里是否完好，每一项都附截图与原因。")
 TIER_MEANING = {
@@ -33,19 +38,85 @@ FORMULA_HTML = """<ol>
 <li>总分 = 显示 × 0.5 + 编辑 × 0.3 + 往返 × 0.2。显示最重，因为打开就错的文件后面都无从谈起。</li>
 </ol>
 <p>权重与 5:3:2 是本测评自定的口径。我们同时公开不加权的原始计数和逐项数据，读者可以按自己的口径重算。</p>"""
+TIER_MEANING_EN = {
+    3: "Formatting found in almost every official document, contract, thesis or report: East Asian and Latin fonts, line spacing, indents, numbering, merged cells, headers and page numbers, footnotes, tracked changes.",
+    2: "Formatting some documents use: drop caps, text effects, linked text boxes, SmartArt, legacy fields.",
+    1: "Features rarely met but that must not break when they appear: drawing canvases, right-to-left text, complex scripts, embedded fonts.",
+}
+GRADES_HTML_EN = """<div class="scroll"><table>
+<tr><th>Dimension</th><th>Full credit</th><th>Half credit</th><th>No credit</th><th>Not scored</th></tr>
+<tr><td>Display: does it look the same as in Word after opening</td><td><span class="chip good">Correct</span></td><td><span class="chip mid">Deviation</span> visibly different but still readable as intended</td><td><span class="chip bad">Wrong</span> <span class="chip bad">Missing</span></td><td>Pending review (the probe itself was faulty)</td></tr>
+<tr><td>Editing: can the probe's edit be done in the UI</td><td><span class="chip good">Editable</span></td><td><span class="chip mid">Partial</span> only part done, or the export lost the change</td><td><span class="chip weak">Preserved only</span> shown but not editable <span class="chip bad">Damaged</span> <span class="chip bad">Unavailable</span></td><td>—</td></tr>
+<tr><td>Round trip: is the saved file intact in Word</td><td><span class="chip good">Preserved</span></td><td><span class="chip mid">Partial</span></td><td><span class="chip bad">Lost</span> <span class="chip bad">Corrupted</span> <span class="chip bad">Cannot export</span></td><td>—</td></tr>
+</table></div>
+<p>A different page count or page breaks moving are recorded but not penalised; glyph substitution caused by missing fonts is noted separately and not counted as a layout error. Round trip is checked twice, “as opened” (saved right after opening) and “after editing” (saved after the edit), each worth half of the probe's round-trip weight.</p>"""
+FORMULA_HTML_EN = """<ol>
+<li>Probe weight: common 3, ordinary 2, rare 1.</li>
+<li>Dimension score = Σ(weight × grade credit) ÷ Σ(weight) × 100, with full credit 1, half 0.5 and none 0; probes not scored count in neither numerator nor denominator.</li>
+<li>Editing compares only the {shared} common probes every product was tested on, so every product has the same denominator. An edit judged Editable in the UI but only partly or not at all present in the exported DOCX counts as Partial.</li>
+<li>Total = display × 0.5 + editing × 0.3 + round trip × 0.2. Display weighs most because nothing else matters for a file that is wrong as soon as it opens.</li>
+</ol>
+<p>The weights and the 5:3:2 split are this benchmark's own choice. The unweighted raw counts and every verdict are public, so readers can recompute with their own weights.</p>"""
 FAIRNESS_DESC = "QuireKit 自己做文档编辑器，需要一把客观的尺子衡量自己和同行。本页说明测试时间点、利益关系、保证客观的做法与盲评复核结果。"
 
 
-def section(rnd: Round, heading: str) -> str:
-    """Markdown of one ## section of the round report.
+def summary() -> str:
+    """One-paragraph summary in the current language.
+
+    @returns Text.
+    """
+    return L(SUMMARY, SUMMARY_EN)
+
+
+def tier_meaning(weight: int) -> str:
+    """What a tier covers.
+
+    @param weight 3, 2 or 1.
+    @returns Text.
+    """
+    return L(TIER_MEANING[weight], TIER_MEANING_EN[weight])
+
+
+def grades_html() -> str:
+    """The grade table.
+
+    @returns HTML.
+    """
+    return L(GRADES_HTML, GRADES_HTML_EN)
+
+
+def formula_html(shared: int) -> str:
+    """The scoring formula.
+
+    @param shared Number of common probes every product was tested on.
+    @returns HTML.
+    """
+    return L(FORMULA_HTML, FORMULA_HTML_EN).format(shared=shared)
+
+
+def report_text(rnd: Round, lang: str = "") -> str:
+    """The round report in a language, falling back to Chinese.
 
     @param rnd Round.
-    @param heading Heading prefix such as 一、.
+    @param lang zh or en; the current language by default.
+    @returns Markdown.
+    """
+    translated = rnd.results.parents[1] / "i18n/en" / f"round-{rnd.date}.md"
+    if (lang == "en" or (not lang and en())) and translated.exists():
+        return translated.read_text(encoding="utf-8")
+    return (rnd.results / "report.zh-CN.md").read_text(encoding="utf-8")
+
+
+def section(rnd: Round, number: int, lang: str = "") -> str:
+    """Markdown of the numbered ## section of the round report.
+
+    @param rnd Round.
+    @param number 1-based section number; the translation keeps the Chinese section order.
+    @param lang zh or en; the current language by default.
     @returns Section body.
     """
-    text = (rnd.results / "report.zh-CN.md").read_text(encoding="utf-8")
-    m = re.search(rf"^## {re.escape(heading)}.*?\n(.*?)(?=^## |\Z)", text, re.S | re.M)
-    return m.group(1).strip() if m else ""
+    parts = re.split(r"^## .*\n", report_text(rnd, lang), flags=re.M)
+    return parts[number].strip() if len(parts) > number else ""
 
 
 def findings_html(rnd: Round) -> str:
@@ -54,31 +125,45 @@ def findings_html(rnd: Round) -> str:
     @param rnd Round.
     @returns HTML.
     """
-    return markdown.markdown(section(rnd, "一、"))
+    return markdown.markdown(section(rnd, 1))
 
 
-def product_notes(rnd: Round) -> dict[str, str]:
+def product_notes(rnd: Round, lang: str) -> dict[str, str]:
     """One summary line per product from the report's product section.
 
     @param rnd Round.
+    @param lang zh or en.
     @returns Plain text by product id.
     """
     out = {}
-    for line in section(rnd, "四、").splitlines():
-        m = re.match(r"- \*\*(.+?)\*\*：(.*)", line)
+    for line in section(rnd, 4, lang).splitlines():
+        m = re.match(r"- \*\*(.+?)\*\*\s*[：:]\s*(.*)", line)
         if not m:
             continue
+        names = m.group(1)
         for p in PRODUCTS:
-            if p.name in m.group(1).split(" / ") or (p.id == "onlyoffice" and "ONLYOFFICE" in m.group(1)) \
-                    or (p.id == "euro-office" and "Euro-Office" in m.group(1)):
+            hit = p.name in names.split(" / ") or (p.id == "onlyoffice" and "ONLYOFFICE" in names) \
+                or (p.id == "euro-office" and "Euro-Office" in names) \
+                or (p.id == "wps" and "desktop" in names and "WPS" in names) or (p.id == "kdocs" and "web" in names and "WPS" in names) \
+                or (lang == "en" and p.name.lower() == names.strip().lower())
+            if hit:
                 out[p.id] = re.sub(r"`([^`]*)`", r"\1", m.group(2))
     return out
 
 
-PRODUCT_NOTES: dict[str, str] = {}
+PRODUCT_NOTES: dict[str, dict[str, str]] = {"zh": {}, "en": {}}
 
 
-def fairness(rnd: Round) -> str:
+def product_note(pid: str) -> str:
+    """The report's summary line of a product in the current language.
+
+    @param pid Product id.
+    @returns Text, empty when the report has none.
+    """
+    return PRODUCT_NOTES["en" if en() else "zh"].get(pid, "")
+
+
+def fairness_zh(rnd: Round) -> str:
     """The fairness and disclosure page body.
 
     @param rnd Round.
@@ -91,7 +176,7 @@ def fairness(rnd: Round) -> str:
 各产品都在持续更新，本测评只说明这一时间点的表现，不代表它们之后的版本。我们会按轮次重测，每一轮单独发布，旧轮次保留可查。</p>
 <h2>为什么做这套测评</h2>
 <p>QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是我们开发的），所以需要一把客观的尺子，衡量自己和同行离 Word 还有多远。
-我们把这把尺子整套公开：测试文件、判定标准、每一格的截图和原因、全部脚本，任何人都可以复测，也可以用它衡量自己的产品。</p>
+我们把这把尺子整套公开：测试文件、判定标准、每一格的截图和原因、全部脚本，任何人都可以复测，也可以用它衡量自己的产品。完整缘由见<a href="{url("why/")}">为什么做这套测评</a>。</p>
 <p>测评方开发参评产品，判定难免受质疑，所以下面这些做法让结果经得起核对。</p>
 <h2>我们怎样保证客观</h2>
 <ol>
@@ -115,6 +200,119 @@ def fairness(rnd: Round) -> str:
 <p>永中 Office 没有 macOS 桌面版，本轮未测。有的产品许可禁止用于基准测试，本测评不包含这类产品。</p>"""
 
 
+def fairness_en(rnd: Round) -> str:
+    """The fairness and disclosure page body in English.
+
+    @param rnd Round.
+    @returns HTML.
+    """
+    s = rnd.scores["products"]
+    return f"""<h1>Fairness</h1>
+<h2>Point in time</h2>
+<p>All testing was done on <b>5–6 December 2026</b>. Each product's version is on the <a href="{url("products/")}">products page</a> and on every probe page.
+Every product keeps changing; this benchmark describes that point in time only, not later versions. We re-test in rounds, publish each round separately and keep earlier rounds available.</p>
+<h2>Why we built this</h2>
+<p>QuireKit builds document editors (QuireKit Classic, one of the tested products, is ours), so we need an objective yardstick for how far we and our peers are from Word.
+We publish the whole yardstick: test files, grading rules, the screenshots and reason behind every cell, and every script. Anyone can re-test, or use it to measure their own product. The full story is on <a href="{url("why/")}">why we built this</a>.</p>
+<p>When the tester also builds a tested product, its verdicts invite doubt, so the practices below make the results checkable.</p>
+<h2>How we keep it objective</h2>
+<ol>
+<li><b>Word is the reference, not us.</b> “Correct” means it looks the same as Microsoft Word after opening. Even if a product follows the OOXML specification more closely, a difference from Word is recorded as a difference. This applies to Classic too.</li>
+<li><b>Same files, same operations.</b> Every product opens the same 17 probe documents, edits follow the same <a href="{REPO}/blob/main/tools/edit/PROTOCOL.zh-CN.md">protocol</a> (Chinese), and every export is checked in the same version of Word.</li>
+<li><b>Evidence for every verdict.</b> Each probe page has Word's reference screenshot, each product's screenshot, before/after edit screenshots and a written reason. All verdicts, test files and scripts are on <a href="{REPO}">GitHub</a>, so anyone can re-test.</li>
+<li><b>Blind review.</b> Display verdicts went through a blind round: screenshots shuffled, product names replaced by letters, re-judged by two independent judges, with disagreements settled by a third. No bias in Classic's favour was found; Classic's original score was 0.3 points lower than the blind one. The original verdicts were stricter, not looser, on most competitors, and the ranking did not change after re-scoring. See the <a href="{REPO}/blob/main/results/{rnd.date}/blind-pilot.zh-CN.md">blind pilot record</a> (Chinese).</li>
+<li><b>Exported edits are checked by program.</b> Making a change in the UI is not enough: 73 XML assertions check whether the change actually exists in the exported DOCX. This applies to every product alike, and Classic lost among the most points from it (editing 79.5 → 76.0).</li>
+<li><b>No exemption for Classic.</b> Every Classic deduction is public on its <a href="{url("products/classic/")}">product page</a> like any other, and its issues are tracked in a <a href="{REPO}/blob/main/results/{rnd.date}/classic-backlog.zh-CN.md">backlog</a> (Chinese). Classic scores {num(s.get("classic", {}).get("总分"))}, behind WPS Office (desktop) at {num(s.get("wps", {}).get("总分"))}, and its display score is below WPS Office (web).</li>
+<li><b>No penalty for incidental differences.</b> Page count, page breaks moving and glyph substitution from missing fonts are recorded but not penalised, so no product loses points to the test machine's fonts.</li>
+<li><b>Products reusing an engine are handled separately.</b> Products such as Euro-Office and ElyDoc that reuse a mature engine are only sampled to confirm whether they match that engine, and are not scored twice.</li>
+<li><b>Replaceable weights.</b> The weights and the 5:3:2 split are our choice, so the unweighted raw counts and every verdict are published for anyone to recompute.</li>
+</ol>
+<h2>How verdicts were made</h2>
+<p>Display and round-trip verdicts were made by an AI judge (Claude) against Word's reference screenshots; edits were performed in each product's UI and screenshotted, and round trips were checked by opening the exported files in Word.
+The blind review exists to test whether this approach favours the tester. The grading rules are on the <a href="{url("method/")}">method page</a>.</p>
+<h2>Corrections</h2>
+<p>If you build or use one of these products and think a verdict is wrong, please open a <a href="{REPO}/issues">GitHub issue</a> with a screenshot or version details.
+Once verified we correct the data and rebuild the site; the change history stays in the repository. If a product has been updated and you would like a re-test, tell us in Issues too.</p>
+<h2>Products not covered</h2>
+<p>Yozo Office has no macOS desktop version and was not tested this round. Products whose licence forbids benchmarking are not included.</p>"""
+
+
+def fairness(rnd: Round) -> str:
+    """The fairness page body in the current language.
+
+    @param rnd Round.
+    @returns HTML.
+    """
+    return fairness_en(rnd) if en() else fairness_zh(rnd)
+
+
+WHY_DESC_ZH = ("为什么 QuireKit 要做这套公开测评：让大家看清 QuireKit Classic 真实做到了什么程度。Classic 不是套壳，"
+               "自研 DOCX 转换与分页排版引擎，底层开源；目标是 AI 原生、全部在浏览器里完成。")
+WHY_DESC_EN = ("Why QuireKit runs this public benchmark: to show exactly how far QuireKit Classic has come. Classic is not a "
+               "wrapper; it has its own DOCX conversion and pagination engine, with an open-source foundation, and aims to be "
+               "AI-native and run entirely in the browser.")
+
+
+def why() -> str:
+    """The page on why the benchmark exists and how Classic is built.
+
+    @returns HTML.
+    """
+    if en():
+        return f"""<h1>Why we built this benchmark</h1>
+<p class="lead">QuireKit builds document editors, and QuireKit Classic is one of the 13 editors tested here. This page explains why we chose to measure it in public, alongside mature office suites and this year's open-source and AI editors.</p>
+<h2>New editors are hard to trust</h2>
+<p>People hesitate to adopt a new editor less because it lacks features than because they cannot predict how stable it is: will a Word file from a client open correctly, and will the client still be able to open it after it is edited and saved?
+Rather than tell you Classic is compatible, we measured it with a public yardstick. You can see where Classic stands today and where it still falls short, probe by probe, with screenshots and reasons, next to every other editor.</p>
+<h2>How Classic is built</h2>
+<ul class="why-points">
+<li><b>Not a wrapper.</b> Classic does not put a new interface on top of an existing office suite or conversion service. The first line of its DOCX conversion was written in March 2026. We built our own document syntax tree (LitAST) and the two-way conversion between the editor and DOCX, so every step from reading to editing to writing DOCX back is our own code, and when something breaks we can trace it to the root and fix it.</li>
+<li><b>An open-source foundation.</b> The pagination and layout engine, canvas rendering and input method (IME) composition are our own work, open source under the MIT licence at <a href="https://github.com/quirekit/quirekit">github.com/quirekit/quirekit</a>. Classic is built on that open framework: we use it ourselves first.</li>
+<li><b>Standard first, checked against Word.</b> Development implements the OOXML standard first; where the standard leaves room, Word's actual behaviour decides.</li>
+</ul>
+<h2>What we are aiming for</h2>
+<ul class="why-points">
+<li><b>AI-native.</b> Every product is designed from the start so AI can read and edit documents through it.</li>
+<li><b>Everything in the browser.</b> Opening, editing, displaying, converting and downloading all happen in the browser, and files do not need to leave it. In this benchmark Classic opened, edited and exported DOCX locally in the browser.</li>
+<li><b>Browser first, server optional.</b> We may later offer server-side parsing for faster integration, but the first goal is a complete editor suite that runs purely in the browser.</li>
+</ul>
+<h2>How we keep it stable</h2>
+<ul class="why-points">
+<li><b>Thousands of real documents.</b> Our internal regression corpus holds 3,923 distinct real-world DOCX files. In the 2026-11-19 baseline, 3,841 of them completed the full import, export and reopen cycle.</li>
+<li><b>Problems found here get fixed.</b> Every issue this benchmark found in Classic is in a public <a href="{REPO}/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">backlog</a> (Chinese); fixes will be re-tested and published in the next round.</li>
+</ul>
+<h2>This page and the results</h2>
+<p>This page is about our motives. The benchmark itself applies the same rules to every product and does not exempt Classic; see the <a href="{url("fairness/")}">fairness note</a> for how verdicts were made and blind-reviewed, and Classic's <a href="{url("products/classic/")}">product page</a> for every one of its deductions.</p>"""
+    return f"""<h1>为什么做这套测评</h1>
+<p class="lead">QuireKit 做文档编辑器，QuireKit Classic 是本次 13 款参评产品之一。这一页说明我们为什么把它放到公开的尺子下，和成熟办公软件、今年新出现的开源与 AI 编辑器一起衡量。</p>
+<h2>新编辑器难在让人放心</h2>
+<p>很多人不敢用新出现的编辑器，往往不是嫌功能少，而是没法预判它稳不稳：客户发来的 Word 打开会不会乱，改完存回去，对方还能不能正常打开。
+与其由我们自己说“兼容性很好”，不如用一把公开的尺子量出来：Classic 现在做到哪一步、哪里还不行，和其他产品放在一起，逐项给出截图和原因。</p>
+<h2>Classic 是怎么做出来的</h2>
+<ul class="why-points">
+<li><b>不是套壳。</b>Classic 没有在现成的办公套件或文档转换服务外面包一层界面。2026 年 3 月写下 DOCX 转换的第一行代码，之后自研了文档语法树（LitAST）和编辑器与 DOCX 之间的双向转换。从读取、编辑到写回 DOCX，每一步都是我们自己的代码，出了问题能追到根上去修。</li>
+<li><b>底层自研并开源。</b>分页与排版引擎、Canvas 渲染、输入法（IME）组合输入等底层能力都是自己写的，以 MIT 许可开源在 <a href="https://github.com/quirekit/quirekit">github.com/quirekit/quirekit</a>。Classic 就构建在这套开源框架上，我们自己先用。</li>
+<li><b>先按标准实现，再对照 Word 核对。</b>开发优先实现 OOXML 标准；标准留有余地的地方，以 Word 的实际表现为准。</li>
+</ul>
+<h2>我们的目标</h2>
+<ul class="why-points">
+<li><b>AI 原生。</b>每个产品从设计起就让 AI 能读懂、能修改文档。</li>
+<li><b>全部在浏览器里完成。</b>打开、编辑、显示、转换、下载都在浏览器端完成，文件不用离开浏览器。本次测评中，Classic 的打开、编辑和导出 DOCX 都在浏览器本地完成。</li>
+<li><b>浏览器优先，服务端可选。</b>以后可能提供服务端解析，方便更快地接入，但第一目标是纯浏览器端的完整编辑器套件。</li>
+</ul>
+<h2>稳定性怎么保证</h2>
+<ul class="why-points">
+<li><b>几千份真实文档回归。</b>内部回归语料有 3,923 份不同的真实 DOCX。2026-11-19 的基线中，其中 3,841 份完成了导入、导出与重新打开的全流程。</li>
+<li><b>发现的问题会修。</b>本次测评发现的 Classic 问题都记在公开的<a href="{REPO}/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">待改进清单</a>里，修复后会在下一轮复测并公布结果。</li>
+</ul>
+<h2>这一页和测评结果的关系</h2>
+<p>这一页讲的是我们的动机。测评本身对所有产品用同一套规则，Classic 不豁免：判定方法与盲评复核见<a href="{url("fairness/")}">公正性说明</a>，Classic 的每一项扣分见它的<a href="{url("products/classic/")}">产品页</a>。</p>"""
+
+
+FAIRNESS_DESC_EN = ("QuireKit builds document editors and needs an objective yardstick for itself and its peers. This page covers "
+                    "the point in time, our interest, how we keep the results objective, and the blind-review results.")
+
+
 def llms(rnd: Round) -> str:
     """llms.txt: a plain summary for language models with links to every key page.
 
@@ -133,12 +331,23 @@ def llms(rnd: Round) -> str:
     lines += ["", "Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌面版编辑按约定记满分。", "",
               "## 页面", "",
               f"- [总览]({SITE_URL})", f"- [完整报告]({SITE_URL}report/)", f"- [方法与计分，常用/一般/冷门探针清单]({SITE_URL}method/)",
-              f"- [公正性说明]({SITE_URL}fairness/)", f"- [全部探针判定矩阵]({SITE_URL}probes/)", f"- [两两对比]({SITE_URL}compare/)",
+              f"- [为什么做这套测评]({SITE_URL}why/)", f"- [公正性说明]({SITE_URL}fairness/)", f"- [全部探针判定矩阵]({SITE_URL}probes/)", f"- [两两对比]({SITE_URL}compare/)",
               f"- [数据下载 CSV/JSON]({SITE_URL}data/)", f"- [源码与测试文件]({REPO})", "", "## 产品页", ""]
     lines += [f"- [{p.name}]({SITE_URL}products/{p.id}/)" for p in PRODUCTS]
-    lines += ["", "## English summary", "",
-              "An open DOCX compatibility benchmark (December 2026): 121 Word feature probes opened in 13 document editors "
-              "(WPS, LibreOffice, ONLYOFFICE, QuireKit Classic, WordCraft, MROffice, GenOffice, docx-editor, OfficeCLI, Univer, "
-              "JitWord, Euro-Office), judged against Microsoft Word for display, editing and round trip, with screenshots and "
-              "reasons for every verdict. Results reflect the versions tested on 2026-12-05/06 only.", ""]
+    lines += ["", "## English", "",
+              f"> {SUMMARY_EN} Tested 2026-12-05 to 2026-12-06; results reflect those versions only.", "",
+              "QuireKit builds document editors (QuireKit Classic is one of the tested products); this benchmark is its public "
+              "yardstick for itself and its peers. A blind re-judging found no bias in Classic's favour.", "",
+              "### Total scores (out of 100; display : editing : round trip = 5 : 3 : 2)", ""]
+    for i, p in enumerate(ranked, 1):
+        v = s[p.id]
+        lines.append(f"{i}. {EN_NAMES.get(p.id, p.name)} {p.version}: total {num(v['总分'])}, display {num(v['显示'])}, "
+                     f"editing {num(v['编辑'])}, round trip {num(v['往返'])}")
+    en_site = SITE_URL + "en/"
+    lines += ["", "### Pages", "", f"- [Overview]({en_site})", f"- [Full report]({en_site}report/)",
+              f"- [Method, scoring and probe tiers]({en_site}method/)", f"- [Why we built this]({en_site}why/)",
+              f"- [Fairness]({en_site}fairness/)", f"- [Verdict matrix]({en_site}probes/)", f"- [Head-to-head]({en_site}compare/)",
+              f"- [Data CSV/JSON]({en_site}data/)", ""]
+    lines += [f"- [{EN_NAMES.get(p.id, p.name)}]({en_site}products/{p.id}/)" for p in PRODUCTS]
+    lines.append("")
     return "\n".join(lines) + "\n"

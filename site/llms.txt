@@ -27,6 +27,7 @@ Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌
 - [总览](https://quirekit.github.io/docx-bench/)
 - [完整报告](https://quirekit.github.io/docx-bench/report/)
 - [方法与计分，常用/一般/冷门探针清单](https://quirekit.github.io/docx-bench/method/)
+- [为什么做这套测评](https://quirekit.github.io/docx-bench/why/)
 - [公正性说明](https://quirekit.github.io/docx-bench/fairness/)
 - [全部探针判定矩阵](https://quirekit.github.io/docx-bench/probes/)
 - [两两对比](https://quirekit.github.io/docx-bench/compare/)
@@ -49,7 +50,50 @@ Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌
 - [Univer](https://quirekit.github.io/docx-bench/products/univer/)
 - [JitWord](https://quirekit.github.io/docx-bench/products/jitword/)
 
-## English summary
+## English
 
-An open DOCX compatibility benchmark (December 2026): 121 Word feature probes opened in 13 document editors (WPS, LibreOffice, ONLYOFFICE, QuireKit Classic, WordCraft, MROffice, GenOffice, docx-editor, OfficeCLI, Univer, JitWord, Euro-Office), judged against Microsoft Word for display, editing and round trip, with screenshots and reasons for every verdict. Results reflect the versions tested on 2026-12-05/06 only.
+> The same 121 Word feature probes, opened in 13 document editors including WPS, LibreOffice, ONLYOFFICE and QuireKit Classic, and judged against Microsoft Word for display after opening, editing in the UI, and whether the saved file is intact in Word. Every verdict comes with screenshots and a reason. Tested 2026-12-05 to 2026-12-06; results reflect those versions only.
+
+QuireKit builds document editors (QuireKit Classic is one of the tested products); this benchmark is its public yardstick for itself and its peers. A blind re-judging found no bias in Classic's favour.
+
+### Total scores (out of 100; display : editing : round trip = 5 : 3 : 2)
+
+1. WPS Office (desktop) 12.1.29182: total 95.4, display 91.4, editing 100.0, round trip 98.5
+2. QuireKit Classic main 0402ffd43f: total 84.9, display 84.3, editing 76.0, round trip 99.7
+3. WPS Office (web) 2026-12: total 82.2, display 85.0, editing 67.1, round trip 97.7
+4. LibreOffice 26.8.3: total 80.1, display 76.9, editing 86.3, round trip 78.7
+5. MROffice 0.1.10: total 79.1, display 70.9, editing 78.8, round trip 100.0
+6. WordCraft 0.20.1: total 78.4, display 72.9, editing 77.4, round trip 93.8
+7. GenOffice 0.14.96: total 77.2, display 69.1, editing 75.3, round trip 100.0
+8. Euro-Office 9.3.8: total 75.1, display 66.7, editing 80.1, round trip 88.6
+9. ONLYOFFICE Docs 社区版 / Desktop 10.0.0: total 74.6, display 67.8, editing 80.1, round trip 83.1
+10. docx-editor 2.43.0: total 72.8, display 77.2, editing 47.3, round trip 100.0
+11. OfficeCLI 1.0.163: total 68.7, display 47.3, editing 83.6, round trip 100.0
+12. Univer 1.6.3: total 54.0, display 55.7, editing 38.4, round trip 73.1
+13. JitWord 4.4: total 38.5, display 36.3, editing 34.2, round trip 50.5
+
+### Pages
+
+- [Overview](https://quirekit.github.io/docx-bench/en/)
+- [Full report](https://quirekit.github.io/docx-bench/en/report/)
+- [Method, scoring and probe tiers](https://quirekit.github.io/docx-bench/en/method/)
+- [Why we built this](https://quirekit.github.io/docx-bench/en/why/)
+- [Fairness](https://quirekit.github.io/docx-bench/en/fairness/)
+- [Verdict matrix](https://quirekit.github.io/docx-bench/en/probes/)
+- [Head-to-head](https://quirekit.github.io/docx-bench/en/compare/)
+- [Data CSV/JSON](https://quirekit.github.io/docx-bench/en/data/)
+
+- [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/)
+- [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/)
+- [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/)
+- [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/)
+- [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/)
+- [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/)
+- [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/)
+- [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/)
+- [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/)
+- [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/)
+- [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/)
+- [Univer](https://quirekit.github.io/docx-bench/en/products/univer/)
+- [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/)
 

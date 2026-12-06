@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fairness: point in time, our interest and the blind review | DOCX Compatibility Benchmark</title>
+<meta name="description" content="QuireKit builds document editors and needs an objective yardstick for itself and its peers. This page covers the point in time, our interest, how we keep the results objective, and the blind-review results.">
+<link rel="canonical" href="https://quirekit.github.io/docx-bench/en/fairness/">
+<link rel="alternate" hreflang="zh-CN" href="https://quirekit.github.io/docx-bench/fairness/">
+<link rel="alternate" hreflang="en" href="https://quirekit.github.io/docx-bench/en/fairness/">
+<link rel="alternate" hreflang="x-default" href="https://quirekit.github.io/docx-bench/en/fairness/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DOCX Compatibility Benchmark">
+<meta property="og:title" content="Fairness: point in time, our interest and the blind review | DOCX Compatibility Benchmark">
+<meta property="og:description" content="QuireKit builds document editors and needs an objective yardstick for itself and its peers. This page covers the point in time, our interest, how we keep the results objective, and the blind-review results.">
+<meta property="og:url" content="https://quirekit.github.io/docx-bench/en/fairness/">
+<meta property="og:image" content="https://quirekit.github.io/docx-bench/og-en.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/docx-bench/assets/site.css?v=bde92120">
+<link rel="icon" href="/docx-bench/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/docx-bench/llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://quirekit.github.io/docx-bench/en/"}, {"@type": "ListItem", "position": 2, "name": "Fairness", "item": "https://quirekit.github.io/docx-bench/en/fairness/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/docx-bench/en/">DOCX Compatibility Benchmark<span>2026-12</span></a>
+<nav class="nav"><a href="/docx-bench/en/">Overview</a><a href="/docx-bench/en/report/">Report</a><a href="/docx-bench/en/probes/">Probes</a><a href="/docx-bench/en/products/">Products</a><a href="/docx-bench/en/compare/">Compare</a><a href="/docx-bench/en/method/">Method</a><a href="/docx-bench/en/why/">Why</a><a href="/docx-bench/en/fairness/" aria-current=page>Fairness</a><a href="/docx-bench/en/data/">Data</a></nav>
+<a class="lang" href="/docx-bench/fairness/" hreflang="zh-CN" lang="zh-CN">中文</a>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/docx-bench/en/">Overview</a> / <span>Fairness</span></nav>
+<h1>Fairness</h1>
+<h2>Point in time</h2>
+<p>All testing was done on <b>5–6 December 2026</b>. Each product's version is on the <a href="/docx-bench/en/products/">products page</a> and on every probe page.
+Every product keeps changing; this benchmark describes that point in time only, not later versions. We re-test in rounds, publish each round separately and keep earlier rounds available.</p>
+<h2>Why we built this</h2>
+<p>QuireKit builds document editors (QuireKit Classic, one of the tested products, is ours), so we need an objective yardstick for how far we and our peers are from Word.
+We publish the whole yardstick: test files, grading rules, the screenshots and reason behind every cell, and every script. Anyone can re-test, or use it to measure their own product. The full story is on <a href="/docx-bench/en/why/">why we built this</a>.</p>
+<p>When the tester also builds a tested product, its verdicts invite doubt, so the practices below make the results checkable.</p>
+<h2>How we keep it objective</h2>
+<ol>
+<li><b>Word is the reference, not us.</b> “Correct” means it looks the same as Microsoft Word after opening. Even if a product follows the OOXML specification more closely, a difference from Word is recorded as a difference. This applies to Classic too.</li>
+<li><b>Same files, same operations.</b> Every product opens the same 17 probe documents, edits follow the same <a href="https://github.com/quirekit/docx-bench/blob/main/tools/edit/PROTOCOL.zh-CN.md">protocol</a> (Chinese), and every export is checked in the same version of Word.</li>
+<li><b>Evidence for every verdict.</b> Each probe page has Word's reference screenshot, each product's screenshot, before/after edit screenshots and a written reason. All verdicts, test files and scripts are on <a href="https://github.com/quirekit/docx-bench">GitHub</a>, so anyone can re-test.</li>
+<li><b>Blind review.</b> Display verdicts went through a blind round: screenshots shuffled, product names replaced by letters, re-judged by two independent judges, with disagreements settled by a third. No bias in Classic's favour was found; Classic's original score was 0.3 points lower than the blind one. The original verdicts were stricter, not looser, on most competitors, and the ranking did not change after re-scoring. See the <a href="https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/blind-pilot.zh-CN.md">blind pilot record</a> (Chinese).</li>
+<li><b>Exported edits are checked by program.</b> Making a change in the UI is not enough: 73 XML assertions check whether the change actually exists in the exported DOCX. This applies to every product alike, and Classic lost among the most points from it (editing 79.5 → 76.0).</li>
+<li><b>No exemption for Classic.</b> Every Classic deduction is public on its <a href="/docx-bench/en/products/classic/">product page</a> like any other, and its issues are tracked in a <a href="https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">backlog</a> (Chinese). Classic scores 84.9, behind WPS Office (desktop) at 95.4, and its display score is below WPS Office (web).</li>
+<li><b>No penalty for incidental differences.</b> Page count, page breaks moving and glyph substitution from missing fonts are recorded but not penalised, so no product loses points to the test machine's fonts.</li>
+<li><b>Products reusing an engine are handled separately.</b> Products such as Euro-Office and ElyDoc that reuse a mature engine are only sampled to confirm whether they match that engine, and are not scored twice.</li>
+<li><b>Replaceable weights.</b> The weights and the 5:3:2 split are our choice, so the unweighted raw counts and every verdict are published for anyone to recompute.</li>
+</ol>
+<h2>How verdicts were made</h2>
+<p>Display and round-trip verdicts were made by an AI judge (Claude) against Word's reference screenshots; edits were performed in each product's UI and screenshotted, and round trips were checked by opening the exported files in Word.
+The blind review exists to test whether this approach favours the tester. The grading rules are on the <a href="/docx-bench/en/method/">method page</a>.</p>
+<h2>Corrections</h2>
+<p>If you build or use one of these products and think a verdict is wrong, please open a <a href="https://github.com/quirekit/docx-bench/issues">GitHub issue</a> with a screenshot or version details.
+Once verified we correct the data and rebuild the site; the change history stays in the repository. If a product has been updated and you would like a re-test, tell us in Issues too.</p>
+<h2>Products not covered</h2>
+<p>Yozo Office has no macOS desktop version and was not tested this round. Products whose licence forbids benchmarking are not included.</p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Results reflect only the versions tested on 5–6 December 2026. Later updates to any product are not covered.</p>
+<p>Run and open-sourced by <a href="https://quirekit.com/">QuireKit</a>. QuireKit also develops QuireKit Classic, one of the tested products; see <a href="/docx-bench/en/why/">why we built this</a> and the <a href="/docx-bench/en/fairness/">fairness note</a> for how verdicts were made and blind-reviewed.
+If you think a verdict is wrong, open a <a href="https://github.com/quirekit/docx-bench/issues">GitHub issue</a> with a screenshot.</p>
+<p>Test files, scripts and every verdict: <a href="https://github.com/quirekit/docx-bench">https://github.com/quirekit/docx-bench</a> · Text and data under CC BY 4.0, code under MIT.</p>
+</div></footer>
+<script src="/docx-bench/assets/site.js?v=bde92120" defer></script>
+</body>
+</html>

@@ -1,6 +1,8 @@
 # DOCX 兼容性测评（docx-bench）：13 款文档编辑器的 Word 兼容性对比 · 2026-12
 
-**在线报告：[https://quirekit.github.io/docx-bench/](https://quirekit.github.io/docx-bench/)**　|　[全部探针](https://quirekit.github.io/docx-bench/probes/) · [两两对比](https://quirekit.github.io/docx-bench/compare/) · [方法与计分](https://quirekit.github.io/docx-bench/method/) · [公正性说明](https://quirekit.github.io/docx-bench/fairness/) · [数据下载](https://quirekit.github.io/docx-bench/data/)
+**在线报告：[https://quirekit.github.io/docx-bench/](https://quirekit.github.io/docx-bench/)**　|　[全部探针](https://quirekit.github.io/docx-bench/probes/) · [两两对比](https://quirekit.github.io/docx-bench/compare/) · [方法与计分](https://quirekit.github.io/docx-bench/method/) · [为什么做](https://quirekit.github.io/docx-bench/why/) · [公正性说明](https://quirekit.github.io/docx-bench/fairness/) · [数据下载](https://quirekit.github.io/docx-bench/data/)
+
+**English: [README.en.md](README.en.md) · [https://quirekit.github.io/docx-bench/en/](https://quirekit.github.io/docx-bench/en/)**
 
 同一批 121 个 Word 特性探针，交给 WPS、LibreOffice、ONLYOFFICE、QuireKit Classic 等 13 款文档编辑器，以 Microsoft Word 为参照，逐项判定打开后的显示、界面里的编辑、保存后在 Word 里是否完好，每一项都附截图与原因。
 
@@ -50,6 +52,15 @@
 
 QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是我们开发的），所以需要一把客观的尺子，衡量自己和同行离 Word 还有多远。我们把这把尺子整套公开：测试文件、判定标准、每一格的截图和原因、全部脚本，任何人都可以复测，也可以用它衡量自己的产品。
 
+新编辑器难在让人放心：没人能预判它打开客户的 Word 会不会乱、改完存回去还能不能用。与其自己说兼容性好，不如公开量给大家看。关于 Classic：
+
+- **不是套壳**：2026 年 3 月写下 DOCX 转换的第一行代码，自研文档语法树（LitAST）与编辑器⇄DOCX 双向转换，整条链路都是自己的代码。
+- **底层开源**：分页排版引擎、Canvas 渲染、输入法组合输入以 MIT 开源在 [quirekit/quirekit](https://github.com/quirekit/quirekit)，Classic 构建在这套框架上。
+- **目标**：AI 原生；打开、编辑、显示、转换、下载全部在浏览器里完成，文件不离开浏览器。
+- **回归语料**：3,923 份真实 DOCX，2026-11-19 基线中 3,841 份完成导入、导出与重新打开全流程。本测评发现的问题记入待改进清单，修复后下一轮复测。
+
+详见[为什么做这套测评](https://quirekit.github.io/docx-bench/why/)。
+
 测评方开发参评产品，判定难免受质疑，所以下面这些做法让结果经得起核对：
 
 - 以 Microsoft Word 为参照，所有产品用同一批文件、同一份编辑操作规程。
@@ -83,29 +94,6 @@ python3 -m tools.site.build results/2026-12-05              # 重新生成网站
 引用请注明“QuireKit DOCX 兼容性测评 2026-12”并附链接 https://quirekit.github.io/docx-bench/。
 脚本采用 MIT；测试文档、判定数据与报告文字采用 CC BY 4.0。
 
-## English summary
+## English
 
-**docx-bench** is an open DOCX compatibility benchmark for document editors, December 2026. 121 Word feature
-probes (73 common, 44 ordinary, 4 rare) were opened in 13 editors and judged against Microsoft Word
-for **display**, **editing** and **round trip** (save, then reopen in Word), weighted 5 : 3 : 2. Every verdict comes with
-screenshots and a written reason. Tested 2026-12-05/06; results reflect those versions only. QuireKit builds document
-editors (QuireKit Classic is one of the tested products), so it built this open yardstick to measure itself and its peers;
-a blind re-judging found no bias in Classic's favour.
-
-| # | Editor | Version | Total | Display | Editing | Round trip |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/) | 12.1.29182 | 95.4 | 91.4 | 100.0 | 98.5 |
-| 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/) | main 0402ffd43f | 84.9 | 84.3 | 76.0 | 99.7 |
-| 3 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/) | 2026-12 | 82.2 | 85.0 | 67.1 | 97.7 |
-| 4 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/) | 26.8.3 | 80.1 | 76.9 | 86.3 | 78.7 |
-| 5 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/) | 0.1.10 | 79.1 | 70.9 | 78.8 | 100.0 |
-| 6 | [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/) | 0.20.1 | 78.4 | 72.9 | 77.4 | 93.8 |
-| 7 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/) | 0.14.96 | 77.2 | 69.1 | 75.3 | 100.0 |
-| 8 | [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/) | 9.3.8 | 75.1 | 66.7 | 80.1 | 88.6 |
-| 9 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/) | Docs 社区版 / Desktop 10.0.0 | 74.6 | 67.8 | 80.1 | 83.1 |
-| 10 | [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/) | 2.43.0 | 72.8 | 77.2 | 47.3 | 100.0 |
-| 11 | [OfficeCLI](https://quirekit.github.io/docx-bench/products/officecli/) | 1.0.163 | 68.7 | 47.3 | 83.6 | 100.0 |
-| 12 | [Univer](https://quirekit.github.io/docx-bench/products/univer/) | 1.6.3 | 54.0 | 55.7 | 38.4 | 73.1 |
-| 13 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/) | 4.4 | 38.5 | 36.3 | 34.2 | 50.5 |
-
-Full report with per-feature screenshots: https://quirekit.github.io/docx-bench/
+English README: [README.en.md](README.en.md). English report site: https://quirekit.github.io/docx-bench/en/

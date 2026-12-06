@@ -5,7 +5,7 @@ what was tested, when, and the results, then links every product to its page wit
 """
 from __future__ import annotations
 
-from .content import SUMMARY, section
+from .content import SUMMARY, SUMMARY_EN, section
 from .data import PRODUCTS, TIERS, Round
 from .html import REPO, SITE_URL, num
 
@@ -30,7 +30,9 @@ def readme(rnd: Round) -> str:
     cats = "、".join(f"{c['name']}" for c in rnd.categories)
     return f"""# DOCX 兼容性测评（docx-bench）：13 款文档编辑器的 Word 兼容性对比 · 2026-12
 
-**在线报告：[{SITE_URL}]({SITE_URL})**　|　[全部探针]({SITE_URL}probes/) · [两两对比]({SITE_URL}compare/) · [方法与计分]({SITE_URL}method/) · [公正性说明]({SITE_URL}fairness/) · [数据下载]({SITE_URL}data/)
+**在线报告：[{SITE_URL}]({SITE_URL})**　|　[全部探针]({SITE_URL}probes/) · [两两对比]({SITE_URL}compare/) · [方法与计分]({SITE_URL}method/) · [为什么做]({SITE_URL}why/) · [公正性说明]({SITE_URL}fairness/) · [数据下载]({SITE_URL}data/)
+
+**English: [README.en.md](README.en.md) · [{SITE_URL}en/]({SITE_URL}en/)**
 
 {SUMMARY}
 
@@ -48,7 +50,7 @@ def readme(rnd: Round) -> str:
 
 ## 主要发现
 
-{section(rnd, "一、")}
+{section(rnd, 1, "zh")}
 
 ## 测了什么
 
@@ -63,6 +65,15 @@ def readme(rnd: Round) -> str:
 ## 为什么做这套测评
 
 QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是我们开发的），所以需要一把客观的尺子，衡量自己和同行离 Word 还有多远。我们把这把尺子整套公开：测试文件、判定标准、每一格的截图和原因、全部脚本，任何人都可以复测，也可以用它衡量自己的产品。
+
+新编辑器难在让人放心：没人能预判它打开客户的 Word 会不会乱、改完存回去还能不能用。与其自己说兼容性好，不如公开量给大家看。关于 Classic：
+
+- **不是套壳**：2026 年 3 月写下 DOCX 转换的第一行代码，自研文档语法树（LitAST）与编辑器⇄DOCX 双向转换，整条链路都是自己的代码。
+- **底层开源**：分页排版引擎、Canvas 渲染、输入法组合输入以 MIT 开源在 [quirekit/quirekit](https://github.com/quirekit/quirekit)，Classic 构建在这套框架上。
+- **目标**：AI 原生；打开、编辑、显示、转换、下载全部在浏览器里完成，文件不离开浏览器。
+- **回归语料**：3,923 份真实 DOCX，2026-11-19 基线中 3,841 份完成导入、导出与重新打开全流程。本测评发现的问题记入待改进清单，修复后下一轮复测。
+
+详见[为什么做这套测评]({SITE_URL}why/)。
 
 测评方开发参评产品，判定难免受质疑，所以下面这些做法让结果经得起核对：
 
@@ -97,18 +108,102 @@ python3 -m tools.site.build results/{rnd.date}              # 重新生成网站
 引用请注明“QuireKit DOCX 兼容性测评 2026-12”并附链接 {SITE_URL}。
 脚本采用 MIT；测试文档、判定数据与报告文字采用 CC BY 4.0。
 
-## English summary
+## English
 
-**docx-bench** is an open DOCX compatibility benchmark for document editors, December 2026. {len(rnd.probes)} Word feature
-probes ({counts[3]} common, {counts[2]} ordinary, {counts[1]} rare) were opened in 13 editors and judged against Microsoft Word
-for **display**, **editing** and **round trip** (save, then reopen in Word), weighted 5 : 3 : 2. Every verdict comes with
-screenshots and a written reason. Tested 2026-12-05/06; results reflect those versions only. QuireKit builds document
-editors (QuireKit Classic is one of the tested products), so it built this open yardstick to measure itself and its peers;
-a blind re-judging found no bias in Classic's favour.
+English README: [README.en.md](README.en.md). English report site: {SITE_URL}en/
+"""
 
-| # | Editor | Version | Total | Display | Editing | Round trip |
+
+def readme_en(rnd: Round) -> str:
+    """The English README text.
+
+    @param rnd Round.
+    @returns Markdown.
+    """
+    s = rnd.scores["products"]
+    ranked = sorted((p for p in PRODUCTS if s.get(p.id, {}).get("总分") is not None), key=lambda p: -s[p.id]["总分"])
+    names = {"wps": "WPS Office (desktop)", "kdocs": "WPS Office (web)"}
+    site = SITE_URL + "en/"
+    rows = []
+    for i, p in enumerate(ranked, 1):
+        v = s[p.id]
+        star = "*" if v.get("inherited") else ""
+        rows.append(f"| {i} | [{names.get(p.id, p.name)}]({site}products/{p.id}/) | {p.version} | **{num(v['总分'])}**{star} | "
+                    f"{num(v['显示'])} | {num(v['编辑'])}{star} | {num(v['往返'])} |")
+    counts = {t: sum(p.weight == t for p in rnd.probes) for t in TIERS}
+    return f"""# DOCX Compatibility Benchmark (docx-bench): Word compatibility of 13 document editors · 2026-12
+
+**Report site: [{site}]({site})**　|　[All probes]({site}probes/) · [Head-to-head]({site}compare/) · [Method]({site}method/) · [Why we built this]({site}why/) · [Fairness]({site}fairness/) · [Data]({site}data/)
+
+**中文：[README.md](README.md) · [{SITE_URL}]({SITE_URL})**
+
+{SUMMARY_EN}
+
+> **Point in time**: tested 2026-12-05 to 2026-12-06. Every product keeps changing; results reflect the versions below only, not later ones.
+
+## Total scores
+
+Out of 100. Total = display × 0.5 + editing × 0.3 + round trip × 0.2; probes weighted common 3, ordinary 2, rare 1. Click an editor to see every deduction, its reason and screenshots.
+
+| # | Editor | Version tested | Total | Display | Editing | Round trip |
 | --- | --- | --- | --- | --- | --- | --- |
-{chr(10).join(en_rows)}
+{chr(10).join(rows)}
 
-Full report with per-feature screenshots: {SITE_URL}
+\\* Euro-Office is an ONLYOFFICE fork; its editing sample of 9 probes all matched ONLYOFFICE, so it inherits ONLYOFFICE's editing score. WPS Office (desktop) is the reference line of a mature office suite and is credited full editing by convention. OfficeCLI has no editing UI; its edits were made on the command line. Reference: Microsoft Word for Mac 16.115.2.
+
+## Key findings
+
+{section(rnd, 1, "en")}
+
+## What was tested
+
+- **{len(rnd.probes)} feature probes** in {len(rnd.categories)} categories, each on its own page of a test document saved by Word.
+- **Three tiers by how common the feature is**: {counts[3]} common (weight 3), {counts[2]} ordinary (weight 2), {counts[1]} rare (weight 1). See [which probes are in each tier]({site}method/#tiers).
+- **Three dimensions**:
+  - Display: does it look the same as in Word after opening.
+  - Editing: can the probe's edit be done in the UI, and does the exported DOCX really contain the change.
+  - Round trip: is the saved file intact when reopened in Word, checked both as opened and after editing.
+- A different page count, page breaks moving and glyph substitution from missing fonts are recorded but not penalised.
+
+## Why we built this
+
+QuireKit builds document editors (QuireKit Classic, one of the tested products, is ours), so we need an objective yardstick for how far we and our peers are from Word. We publish the whole yardstick: test files, grading rules, the screenshots and reason behind every cell, and every script. Anyone can re-test, or use it to measure their own product.
+
+New editors are hard to trust: nobody can predict whether a client's Word file will open correctly or still work after it is edited and saved. Rather than claim compatibility, we measured it in public. About Classic:
+
+- **Not a wrapper**: the first line of its DOCX conversion was written in March 2026; it has its own document syntax tree (LitAST) and two-way editor ⇄ DOCX conversion, so the whole pipeline is our own code.
+- **Open-source foundation**: the pagination and layout engine, canvas rendering and IME composition are open source under MIT at [quirekit/quirekit](https://github.com/quirekit/quirekit), and Classic is built on that framework.
+- **Goals**: AI-native; opening, editing, displaying, converting and downloading all happen in the browser, and files never need to leave it.
+- **Regression corpus**: 3,923 real DOCX files; in the 2026-11-19 baseline, 3,841 completed the full import, export and reopen cycle. Problems found here go into a backlog and are re-tested in the next round.
+
+Because the tester also builds a tested product:
+
+- Microsoft Word is the reference; every product opens the same files and follows the same edit protocol.
+- Every verdict has screenshots and a reason; all data, test files and scripts are open, so anyone can re-test.
+- Display verdicts were blind-reviewed: product names replaced by letters and re-judged by two independent judges. No bias in Classic's favour was found; the original verdicts were stricter on most competitors, and the ranking did not change.
+- Classic's deductions are public like every other product's.
+
+More: [why we built this]({site}why/) and [fairness]({site}fairness/). If a verdict looks wrong, open an [issue]({REPO}/issues) with a screenshot or version details.
+
+## Repository
+
+```
+documents/probes/    17 probe documents (docx) and catalog.yaml
+documents/reference/ reference PDFs exported by Word
+results/{rnd.date}/   verdict sheets: verdicts/, edit/, edit-check/, kernel-check/, report and blind-review records (Chinese)
+i18n/en/             English translations of the notes, method and report
+tools/               rendering, edit operations, Word checks, export assertions, scoring and site generation
+site/                the generated report site (GitHub Pages)
+```
+
+```bash
+python3 tools/report/score.py results/{rnd.date}            # recompute scores
+python3 -m tools.edit.check.run results/{rnd.date}          # re-run the export check of edits
+python3 -m tools.site.build results/{rnd.date}              # rebuild the site and both READMEs
+```
+
+## Citation and licence
+
+Please cite “QuireKit DOCX Compatibility Benchmark 2026-12” with a link to {site}.
+Scripts under MIT; test documents, verdict data and report text under CC BY 4.0.
 """
