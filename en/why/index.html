@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why we built this benchmark: how far QuireKit Classic has come | DOCX Compatibility Benchmark</title>
+<meta name="description" content="Why QuireKit runs this public benchmark: to show exactly how far QuireKit Classic has come. Classic is not a wrapper; it has its own DOCX conversion and pagination engine, with an open-source foundation, and aims to be AI-native and run entirely in the browser.">
+<link rel="canonical" href="https://quirekit.github.io/docx-bench/en/why/">
+<link rel="alternate" hreflang="zh-CN" href="https://quirekit.github.io/docx-bench/why/">
+<link rel="alternate" hreflang="en" href="https://quirekit.github.io/docx-bench/en/why/">
+<link rel="alternate" hreflang="x-default" href="https://quirekit.github.io/docx-bench/en/why/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DOCX Compatibility Benchmark">
+<meta property="og:title" content="Why we built this benchmark: how far QuireKit Classic has come | DOCX Compatibility Benchmark">
+<meta property="og:description" content="Why QuireKit runs this public benchmark: to show exactly how far QuireKit Classic has come. Classic is not a wrapper; it has its own DOCX conversion and pagination engine, with an open-source foundation, and aims to be AI-native and run entirely in the browser.">
+<meta property="og:url" content="https://quirekit.github.io/docx-bench/en/why/">
+<meta property="og:image" content="https://quirekit.github.io/docx-bench/og-en.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/docx-bench/assets/site.css?v=bde92120">
+<link rel="icon" href="/docx-bench/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/docx-bench/llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://quirekit.github.io/docx-bench/en/"}, {"@type": "ListItem", "position": 2, "name": "Why we built this", "item": "https://quirekit.github.io/docx-bench/en/why/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/docx-bench/en/">DOCX Compatibility Benchmark<span>2026-12</span></a>
+<nav class="nav"><a href="/docx-bench/en/">Overview</a><a href="/docx-bench/en/report/">Report</a><a href="/docx-bench/en/probes/">Probes</a><a href="/docx-bench/en/products/">Products</a><a href="/docx-bench/en/compare/">Compare</a><a href="/docx-bench/en/method/">Method</a><a href="/docx-bench/en/why/" aria-current=page>Why</a><a href="/docx-bench/en/fairness/">Fairness</a><a href="/docx-bench/en/data/">Data</a></nav>
+<a class="lang" href="/docx-bench/why/" hreflang="zh-CN" lang="zh-CN">中文</a>
+</div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/docx-bench/en/">Overview</a> / <span>Why we built this</span></nav>
+<h1>Why we built this benchmark</h1>
+<p class="lead">QuireKit builds document editors, and QuireKit Classic is one of the 13 editors tested here. This page explains why we chose to measure it in public, alongside mature office suites and this year's open-source and AI editors.</p>
+<h2>New editors are hard to trust</h2>
+<p>People hesitate to adopt a new editor less because it lacks features than because they cannot predict how stable it is: will a Word file from a client open correctly, and will the client still be able to open it after it is edited and saved?
+Rather than tell you Classic is compatible, we measured it with a public yardstick. You can see where Classic stands today and where it still falls short, probe by probe, with screenshots and reasons, next to every other editor.</p>
+<h2>How Classic is built</h2>
+<ul class="why-points">
+<li><b>Not a wrapper.</b> Classic does not put a new interface on top of an existing office suite or conversion service. The first line of its DOCX conversion was written in March 2026. We built our own document syntax tree (LitAST) and the two-way conversion between the editor and DOCX, so every step from reading to editing to writing DOCX back is our own code, and when something breaks we can trace it to the root and fix it.</li>
+<li><b>An open-source foundation.</b> The pagination and layout engine, canvas rendering and input method (IME) composition are our own work, open source under the MIT licence at <a href="https://github.com/quirekit/quirekit">github.com/quirekit/quirekit</a>. Classic is built on that open framework: we use it ourselves first.</li>
+<li><b>Standard first, checked against Word.</b> Development implements the OOXML standard first; where the standard leaves room, Word's actual behaviour decides.</li>
+</ul>
+<h2>What we are aiming for</h2>
+<ul class="why-points">
+<li><b>AI-native.</b> Every product is designed from the start so AI can read and edit documents through it.</li>
+<li><b>Everything in the browser.</b> Opening, editing, displaying, converting and downloading all happen in the browser, and files do not need to leave it. In this benchmark Classic opened, edited and exported DOCX locally in the browser.</li>
+<li><b>Browser first, server optional.</b> We may later offer server-side parsing for faster integration, but the first goal is a complete editor suite that runs purely in the browser.</li>
+</ul>
+<h2>How we keep it stable</h2>
+<ul class="why-points">
+<li><b>Thousands of real documents.</b> Our internal regression corpus holds 3,923 distinct real-world DOCX files. In the 2026-11-19 baseline, 3,841 of them completed the full import, export and reopen cycle.</li>
+<li><b>Problems found here get fixed.</b> Every issue this benchmark found in Classic is in a public <a href="https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">backlog</a> (Chinese); fixes will be re-tested and published in the next round.</li>
+</ul>
+<h2>This page and the results</h2>
+<p>This page is about our motives. The benchmark itself applies the same rules to every product and does not exempt Classic; see the <a href="/docx-bench/en/fairness/">fairness note</a> for how verdicts were made and blind-reviewed, and Classic's <a href="/docx-bench/en/products/classic/">product page</a> for every one of its deductions.</p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Results reflect only the versions tested on 5–6 December 2026. Later updates to any product are not covered.</p>
+<p>Run and open-sourced by <a href="https://quirekit.com/">QuireKit</a>. QuireKit also develops QuireKit Classic, one of the tested products; see <a href="/docx-bench/en/why/">why we built this</a> and the <a href="/docx-bench/en/fairness/">fairness note</a> for how verdicts were made and blind-reviewed.
+If you think a verdict is wrong, open a <a href="https://github.com/quirekit/docx-bench/issues">GitHub issue</a> with a screenshot.</p>
+<p>Test files, scripts and every verdict: <a href="https://github.com/quirekit/docx-bench">https://github.com/quirekit/docx-bench</a> · Text and data under CC BY 4.0, code under MIT.</p>
+</div></footer>
+<script src="/docx-bench/assets/site.js?v=bde92120" defer></script>
+</body>
+</html>
