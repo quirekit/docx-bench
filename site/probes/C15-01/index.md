@@ -8,9 +8,9 @@ C15 控件与对象 · 常用
 - **编辑操作**: 在纯文本控件中输入、选择下拉项、选择日期、勾选复选框
 - **测试文件**: [documents/probes/docx/C15-控件与对象.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p01](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C15-01.webp)
 
 ## 各产品判定
 

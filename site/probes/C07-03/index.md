@@ -8,11 +8,9 @@ C07 表格 · 一般
 - **编辑操作**: 开关“允许跨页断行”
 - **测试文件**: [documents/probes/docx/C07-表格.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p04](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
-- ![Word 参考 p05](https://quirekit.github.io/docx-bench/img/word/C07/p05.webp)
-- ![Word 参考 p06](https://quirekit.github.io/docx-bench/img/word/C07/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C07-03.webp)
 
 ## 各产品判定
 

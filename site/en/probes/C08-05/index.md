@@ -8,9 +8,9 @@ C08 Pictures and drawing · Common
 - **Edit operation**: Change the shape fill color and line style, and type text in the shape
 - **Test file**: [documents/probes/docx/C08-图片与绘图.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p05](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C08-05.webp)
 
 ## Verdicts by editor
 

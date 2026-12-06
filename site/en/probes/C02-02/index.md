@@ -8,9 +8,9 @@ C02 Paragraph · Common
 - **Edit operation**: Change a 2-character first-line indent to a 2-character hanging indent and change the left indent
 - **Test file**: [documents/probes/docx/C02-段落.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p02](https://quirekit.github.io/docx-bench/img/word/C02/p02.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C02-02.webp)
 
 ## Verdicts by editor
 

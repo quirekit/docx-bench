@@ -8,11 +8,9 @@ C07 Table · Ordinary
 - **Edit operation**: Toggle "Allow row to break across pages".
 - **Test file**: [documents/probes/docx/C07-表格.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p04](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
-- ![Word reference p05](https://quirekit.github.io/docx-bench/img/word/C07/p05.webp)
-- ![Word reference p06](https://quirekit.github.io/docx-bench/img/word/C07/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C07-03.webp)
 
 ## Verdicts by editor
 

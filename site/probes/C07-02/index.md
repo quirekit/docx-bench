@@ -8,10 +8,9 @@ C07 表格 · 常用
 - **编辑操作**: 在标题行下方插入一行，开关“重复标题行”
 - **测试文件**: [documents/probes/docx/C07-表格.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p02](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
-- ![Word 参考 p03](https://quirekit.github.io/docx-bench/img/word/C07/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C07-02.webp)
 
 ## 各产品判定
 

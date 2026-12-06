@@ -8,9 +8,9 @@ C13 Equation · Common
 - **Edit operation**: Change the legacy equation object, or at least be able to select and move it
 - **Test file**: [documents/probes/docx/C13-公式.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p06](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C13-06.webp)
 
 ## Verdicts by editor
 

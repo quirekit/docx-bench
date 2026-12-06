@@ -8,9 +8,9 @@ C02 段落 · 常用
 - **编辑操作**: 新增一个小数点对齐制表位并设前导符，删除一个制表位
 - **测试文件**: [documents/probes/docx/C02-段落.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p05](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C02-05.webp)
 
 ## 各产品判定
 

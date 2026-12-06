@@ -8,10 +8,9 @@ C05 Pages and sections · Common
 - **Edit operation**: Change the watermark text and delete the picture watermark
 - **Test file**: [documents/probes/docx/C05-页面与分节.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p15](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![Word reference p16](https://quirekit.github.io/docx-bench/img/word/C05/p16.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C05-09.webp)
 
 ## Verdicts by editor
 

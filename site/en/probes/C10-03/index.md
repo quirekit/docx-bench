@@ -8,9 +8,9 @@ C10 Fields and references · Common
 - **Edit operation**: Insert a cross-reference, change the referenced heading, then update the reference
 - **Test file**: [documents/probes/docx/C10-域与引用.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p03](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C10-03.webp)
 
 ## Verdicts by editor
 

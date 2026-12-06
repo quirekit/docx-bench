@@ -8,9 +8,9 @@ C07 Table · Common
 - **Edit operation**: Change table alignment from centered to right-aligned and change the left indent
 - **Test file**: [documents/probes/docx/C07-表格.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p13](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C07-10.webp)
 
 ## Verdicts by editor
 

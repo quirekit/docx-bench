@@ -10,7 +10,7 @@ import markdown
 from . import content
 from .data import DISPLAY_CREDIT, EDIT_CREDIT, PRODUCTS, ROOT, RT_CREDIT, TIERS, Probe, Product, Round
 from .html import REPO, asset, chip, e, num, page, tone, url
-from .i18n import L, en, tr
+from .i18n import L, en, lang as lang_code, tr
 
 
 def nm(product: Product) -> str:
@@ -206,7 +206,7 @@ def rewrite_links(html: str, source: Path) -> str:
             return m.group(0)
         path = posixpath.normpath(posixpath.join(folder, target))
         if attr == "src" and "report-figures/" in path:
-            return f'src="{asset("img/figures/" + Path(path).stem + ".webp")}"'
+            return f'src="{asset(f"img/overview/{lang_code()}/" + Path(path).stem + ".webp")}"'
         kind = "tree" if path.endswith("/") or "." not in Path(path).name else "blob"
         return f'{attr}="{REPO}/{kind}/main/{path}"'
     return re.sub(r'(href|src)="([^"]+)"', fix, html)
@@ -404,6 +404,24 @@ def display_figure(shots: dict, probe: Probe, product: Product, caption: str) ->
     return figure(ref + own, caption + L("，左为 Word 参考（点图放大）", "; Word's reference on the left (click to zoom)"), "pair", tags)
 
 
+def overview_figure(shots: dict, probe: Probe) -> str:
+    """Overview of a probe: Word's page beside every product's page, labelled with each display verdict.
+
+    @param shots Screenshots from build.images.
+    @param probe Probe.
+    @returns HTML.
+    """
+    found = shots.get("overview", {}).get(("en" if en() else "zh", probe.id))
+    if not found:
+        return ""
+    src, w, h = found
+    caption = L("总图：左上为 Word，其余按总分排列，标题旁是显示判定（点图放大）。各产品的大图与原因见下方。",
+                "Overview: Word at the top left, the other editors in total-score order with their display verdicts (click to zoom). Each editor's full-size page and reasons follow below.")
+    return (f'<figure class="shots overview"><a href="{src}" class="zoom"><img src="{src}" width="{w}" height="{h}" '
+            f'loading="lazy" decoding="async" alt="{e(probe.id)} {e(pn(probe))} {e(caption)}"></a>'
+            f'<figcaption>{e(caption)}</figcaption></figure>')
+
+
 def probe_page(rnd: Round, probe: Probe, shots: dict) -> str:
     """One probe across every product.
 
@@ -478,7 +496,7 @@ def probe_page(rnd: Round, probe: Probe, shots: dict) -> str:
 <dl class="meta">
 {meta}<dd><a href="{REPO}/tree/main/documents/probes/docx">documents/probes/docx/{e(probe.category)}-{e(probe.category_name)}.docx</a></dd>
 </dl>
-{figure(shots["word"].get(probe.id, []), ref_cap, "ref", [ref_tag + x[3] for x in shots["word"].get(probe.id, [])])}
+{overview_figure(shots, probe) or figure(shots["word"].get(probe.id, []), ref_cap, "ref", [ref_tag + x[3] for x in shots["word"].get(probe.id, [])])}
 <h2>{heading}</h2>
 <div class="scroll"><table class="sum">{sum_head}{"".join(summary_rows)}</table></div>
 <p class="muted small">{sum_note}</p>

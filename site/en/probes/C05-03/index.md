@@ -8,12 +8,9 @@ C05 Pages and sections · Common
 - **Edit operation**: Change one section break from next page to continuous, and insert a new odd-page section break.
 - **Test file**: [documents/probes/docx/C05-页面与分节.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p05](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
-- ![Word reference p06](https://quirekit.github.io/docx-bench/img/word/C05/p06.webp)
-- ![Word reference p07](https://quirekit.github.io/docx-bench/img/word/C05/p07.webp)
-- ![Word reference p08](https://quirekit.github.io/docx-bench/img/word/C05/p08.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C05-03.webp)
 
 ## Verdicts by editor
 

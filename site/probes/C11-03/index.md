@@ -8,9 +8,9 @@ C11 脚注与尾注 · 常用
 - **编辑操作**: 新增一个尾注，修改尾注位置为节末
 - **测试文件**: [documents/probes/docx/C11-脚注与尾注.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p06](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C11-03.webp)
 
 ## 各产品判定
 

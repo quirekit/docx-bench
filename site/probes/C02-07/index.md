@@ -8,12 +8,9 @@ C02 段落 · 常用
 - **编辑操作**: 开关“与下段同页”和“段中不分页”，给一段加段前分页
 - **测试文件**: [documents/probes/docx/C02-段落.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p07](https://quirekit.github.io/docx-bench/img/word/C02/p07.webp)
-- ![Word 参考 p08](https://quirekit.github.io/docx-bench/img/word/C02/p08.webp)
-- ![Word 参考 p09](https://quirekit.github.io/docx-bench/img/word/C02/p09.webp)
-- ![Word 参考 p10](https://quirekit.github.io/docx-bench/img/word/C02/p10.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C02-07.webp)
 
 ## 各产品判定
 

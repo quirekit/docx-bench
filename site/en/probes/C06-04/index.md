@@ -8,12 +8,9 @@ C06 Headers, footers and page numbers · Common
 - **Edit operation**: Change the page number format from Roman numerals to Arabic numerals and change the start page number
 - **Test file**: [documents/probes/docx/C06-页眉页脚与页码.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p07](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
-- ![Word reference p08](https://quirekit.github.io/docx-bench/img/word/C06/p08.webp)
-- ![Word reference p09](https://quirekit.github.io/docx-bench/img/word/C06/p09.webp)
-- ![Word reference p10](https://quirekit.github.io/docx-bench/img/word/C06/p10.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C06-04.webp)
 
 ## Verdicts by editor
 

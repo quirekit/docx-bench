@@ -8,9 +8,9 @@ C07 Table · Ordinary
 - **Edit operation**: Change the text of a nested table cell and insert a row in the nested table
 - **Test file**: [documents/probes/docx/C07-表格.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p07](https://quirekit.github.io/docx-bench/img/word/C07/p07.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C07-04.webp)
 
 ## Verdicts by editor
 

@@ -8,9 +8,9 @@ C12 Review · Common
 - **Edit operation**: Accept only one author's tracked changes.
 - **Test file**: [documents/probes/docx/C12-审阅.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p06](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C12-06.webp)
 
 ## Verdicts by editor
 

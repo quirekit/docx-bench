@@ -7,9 +7,12 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageChops
 
 PAGE_WIDTH = 900
+# Categories whose probes are about the page itself (margins, sections, headers), shown as whole pages.
+WHOLE_PAGE = {"C05", "C06"}
 SHOT_WIDTH = 1280
 
 
@@ -23,6 +26,24 @@ def content_box(im: Image.Image, background: tuple[int, int, int], tolerance: in
     """
     diff = ImageChops.difference(im, Image.new("RGB", im.size, background)).convert("L")
     return diff.point(lambda v: 255 if v > tolerance else 0).getbbox()
+
+
+def span(counts: np.ndarray) -> tuple[int, int]:
+    """Extent of the content along one axis, ignoring small isolated marks such as crop marks in the page corners.
+
+    Ink is split into runs separated by blank gaps; runs holding under 2% of the ink are dropped.
+
+    @param counts Ink pixels per row or per column.
+    @returns First and one-past-last index of the kept content.
+    """
+    idx = np.flatnonzero(counts)
+    gap = max(24, len(counts) // 40)
+    breaks = np.flatnonzero(np.diff(idx) > gap)
+    starts = np.r_[idx[0], idx[breaks + 1]]
+    ends = np.r_[idx[breaks], idx[-1]]
+    total = counts.sum()
+    kept = [(a, b) for a, b in zip(starts, ends) if counts[a:b + 1].sum() >= 0.02 * total] or [(idx[0], idx[-1])]
+    return int(kept[0][0]), int(kept[-1][1]) + 1
 
 
 def trim(im: Image.Image, margin: int = 40) -> Image.Image:
@@ -40,11 +61,12 @@ def trim(im: Image.Image, margin: int = 40) -> Image.Image:
         box = content_box(im, corner, 10)
         if box:
             im = im.crop(box)
-    # Only dark ink counts as content, so light crop marks and page frames do not hold the margins open.
-    box = im.convert("L").point(lambda v: 255 if v < 185 else 0).getbbox()
-    if not box:
+    # Only dark ink counts as content, so light page frames do not hold the margins open.
+    ink = np.asarray(im.convert("L")) < 185
+    if not ink.any():
         return im
-    left, top, right, bottom = box
+    top, bottom = span(ink.sum(axis=1))
+    left, right = span(ink.sum(axis=0))
     return im.crop((max(0, left - margin), max(0, top - margin), min(im.width, right + margin), min(im.height, bottom + margin)))
 
 

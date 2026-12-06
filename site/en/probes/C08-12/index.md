@@ -8,9 +8,9 @@ C08 Pictures and drawing · Common
 - **Edit operation**: Move or modify the fill color of a VML shape
 - **Test file**: [documents/probes/docx/C08-图片与绘图.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p12](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C08-12.webp)
 
 ## Verdicts by editor
 

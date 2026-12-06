@@ -8,9 +8,9 @@ C01 Character formatting · Ordinary
 - **Edit operation**: Set a passage of text to hidden, then unhide the hidden text
 - **Test file**: [documents/probes/docx/C01-字符格式.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 reference rendering*
+*Overview: Word at the top left, the other editors in total-score order with their display verdicts. Each editor's full-size page and reasons follow below.*
 
-- ![Word reference p10](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/en/C01-10.webp)
 
 ## Verdicts by editor
 

@@ -8,9 +8,9 @@ C06 页眉页脚与页码 · 常用
 - **编辑操作**: 在页眉中移动图片、修改页眉表格的单元格文字
 - **测试文件**: [documents/probes/docx/C06-页眉页脚与页码.docx](https://github.com/quirekit/docx-bench/tree/main/documents/probes/docx)
 
-*Microsoft Word 16.115.2 参考渲染*
+*总图：左上为 Word，其余按总分排列，标题旁是显示判定。各产品的大图与原因见下方。*
 
-- ![Word 参考 p13](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![](https://quirekit.github.io/docx-bench/img/overview/zh/C06-06.webp)
 
 ## 各产品判定
 

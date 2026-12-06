@@ -14,12 +14,16 @@ import sys
 from pathlib import Path
 
 from bs4 import BeautifulSoup
+from PIL import Image
+
+from tools.report import figures
 
 from . import content
 from .data import PRODUCTS, ROOT, Round, load
 from .html import SITE_URL, page, prefix, url
 from .i18n import L, load_translations, set_lang
-from .images import PAGE_WIDTH, SHOT_WIDTH, find, webp
+from . import images as images_module
+from .images import PAGE_WIDTH, SHOT_WIDTH, WHOLE_PAGE, find, webp
 from .mdview import to_markdown
 from .og import og_image
 from .progress import progress_page
@@ -27,9 +31,6 @@ from .readme import readme, readme_en
 from .views import compare_index, compare_pair, data_page, home, method, probe_index, probe_page, product_index, \
     product_page, report_page
 
-
-# Categories whose probes are about the page itself (margins, sections, headers), shown as whole pages.
-WHOLE_PAGE = {"C05", "C06"}
 
 
 def write(out: Path, path: str, html: str, pages: list[str]) -> None:
@@ -104,9 +105,32 @@ def images(rnd: Round, out: Path) -> dict:
                                 SHOT_WIDTH, 68)
                     shots.append((url(f"img/{folder}/{probe.category}/edit/{probe.id}-{stage}.webp"), w, h, stage))
             found["edit"][(product.id, probe.id)] = shots
-    figures = rnd.results / "report-figures"
-    for src in sorted(figures.glob("*.png")) if figures.exists() else []:
-        webp(src, out / "img/figures" / f"{src.stem}.webp", 2000, 75)
+    found["overview"] = overviews(rnd, out)
+    return found
+
+
+def overviews(rnd: Round, out: Path) -> dict:
+    """Overview figure of every probe in both languages: Word beside every product, labelled with its verdict.
+
+    A figure is redrawn only when the probe's verdict sheet or the drawing code is newer than it.
+
+    @param rnd Round.
+    @param out Site directory.
+    @returns ``{(lang, probe): (src, w, h)}``.
+    """
+    code = max(Path(m.__file__).stat().st_mtime for m in (figures, images_module))
+    sheets = {f.name[:3]: f.stat().st_mtime for f in (rnd.results / "verdicts").glob("C*.csv")}
+    found = {}
+    for lang in ("zh", "en"):
+        for probe in rnd.probes:
+            dst = out / "img/overview" / lang / f"{probe.id}.webp"
+            if not dst.exists() or dst.stat().st_mtime < max(code, sheets.get(probe.category, 0)):
+                im = figures.overview(rnd, probe, lang)
+                im.thumbnail((2000, 4000), Image.LANCZOS)
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                im.save(dst, "WEBP", quality=74, method=6)
+            with Image.open(dst) as im:
+                found[(lang, probe.id)] = (url(f"img/overview/{lang}/{probe.id}.webp"), *im.size)
     return found
 
 

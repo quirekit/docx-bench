@@ -89,6 +89,8 @@ OfficeCLI 没有编辑界面，编辑分来自它的命令行 `set` 操作，与
 
 ![C13-04 矩阵与分段函数](report-figures/C13-04.png)
 
+以上只是几个代表例子。121 个探针每个都有同样的总图，并附各产品的大图与判定原因，见网站的[探针页](https://quirekit.github.io/docx-bench/probes/)；图由 `tools/report/figures.py` 生成。
+
 ## 四、各产品要点
 
 只写本轮测到的事实，按总分排列。逐项说明见 `verdicts/C*.csv` 与 `edit/<产品>.csv`。

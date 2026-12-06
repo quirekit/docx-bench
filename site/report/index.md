@@ -64,27 +64,29 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 
 **斜线表头（C07-05，常用）**：WPS、Classic、MROffice、GenOffice、docx-editor、OfficeCLI 画出两条斜线；LibreOffice、ONLYOFFICE 系、WordCraft、Univer、JitWord 都没有。
 
-![C07-05 斜线表头](https://quirekit.github.io/docx-bench/img/figures/C07-05.webp)
+![C07-05 斜线表头](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)
 
 **拼音指南（C14-01，常用）**：ONLYOFFICE、Euro-Office、docx-editor 连同基础文字一起不显示，读者看到的是缺字的句子；LibreOffice 只剩零散字母；Univer、JitWord 把拼音和汉字排成一行。
 
-![C14-01 拼音指南](https://quirekit.github.io/docx-bench/img/figures/C14-01.webp)
+![C14-01 拼音指南](https://quirekit.github.io/docx-bench/img/overview/zh/C14-01.webp)
 
 **下划线类型（C01-03，常用）**：ONLYOFFICE 与 Euro-Office 把六种线型都画成单线；Univer、docx-editor、OfficeCLI、JitWord 把“仅字下划线”画成连续线；WPS 网页版的“仅字下划线”整行不画。
 
-![C01-03 下划线类型](https://quirekit.github.io/docx-bench/img/figures/C01-03.webp)
+![C01-03 下划线类型](https://quirekit.github.io/docx-bench/img/overview/zh/C01-03.webp)
 
 **链接文本框（C08-08）**：WPS 两端、Classic、LibreOffice、WordCraft 让文字从第一个框续排到第二个框；其余产品第二个框为空，第一个框溢出或截断。
 
-![C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/img/figures/C08-08.webp)
+![C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/img/overview/zh/C08-08.webp)
 
 **组合图（C09-02）**：GenOffice、WordCraft 丢掉折线与次坐标轴，只剩柱形；JitWord 图表整体不显示，导出也不含图表。
 
-![C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/img/figures/C09-02.webp)
+![C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/img/overview/zh/C09-02.webp)
 
 **分段函数（C13-04）**：Univer、GenOffice、LibreOffice、docx-editor、JitWord 把对齐符 `&` 当文字显示，分段函数退化为一行文本。
 
-![C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/img/figures/C13-04.webp)
+![C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/img/overview/zh/C13-04.webp)
+
+以上只是几个代表例子。121 个探针每个都有同样的总图，并附各产品的大图与判定原因，见网站的[探针页](https://quirekit.github.io/docx-bench/probes/)；图由 `tools/report/figures.py` 生成。
 
 ## 四、各产品要点
 
