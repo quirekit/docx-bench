@@ -27,14 +27,17 @@ items:
      zh: 形状的渐变与图案填充、箭头阴影、双线边框, en: Gradient and pattern fills, arrow shadows and double borders on shapes}
   - {probe: C09-03, dim: display, status: todo,
      zh: 饼图数据标签位置与 Word 不同, en: Pie chart data label positions differ from Word}
-  - {probe: C12-02, dim: display, status: todo,
+  - {probe: C12-02, dim: display, status: fixed, date: 2026-12-07,
      zh: 段落格式修订没有修订竖线, en: Paragraph formatting changes have no change bar}
+  # C12-06: per-kind colours (insert green, delete red, reviewer colour on change bars and cards) are the documented design in docs/implementation/word-tracked-revisions-and-ai-change-review; switching to per-author colours needs the user's decision.
   - {probe: C12-06, dim: display, status: todo,
      zh: 修订颜色按类型而非按作者区分, en: Tracked changes are coloured by type instead of by author}
-  - {probe: C13-01, dim: display, status: todo,
+  - {probe: C13-01, dim: display, status: fixed, date: 2026-12-07,
      zh: 行内公式斜分式字号偏小, en: Skewed fractions in inline equations are too small}
+  # C13-03: fraction sizes fixed in quirekit 79612af3b8; tall display formulas still overflow their line box (canvas line height), left open.
   - {probe: C13-03, dim: display, status: todo,
      zh: 嵌套分式字号与公式间距偏紧, en: Nested fractions shrink too far and equation spacing is tight}
+  # C15-01: Classic's synthetic bold stroke already matches Word's PDF (0.12pt + size/50); the thin look comes from how the reference is rasterized. Needs a target before thickening further.
   - {probe: C15-01, dim: display, status: todo,
      zh: 内容控件里的合成加粗看起来不像加粗, en: Synthetic bold inside content controls looks too thin}
   # Display: rare features

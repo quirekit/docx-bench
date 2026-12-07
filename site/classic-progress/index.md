@@ -4,23 +4,23 @@
 
 本轮测评在 QuireKit Classic 上发现了 46 处短板。我们正在逐项补齐，常用与一般功能优先，每修好一项就在这里打钩。
 
-**18 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
+**20 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
 
 打钩表示修复已进入 QuireKit 代码，不代表测评已经确认。本站的分数仍是测试版本的分数；已修复的项在下一轮测评中复测，通过后才计入。冷门功能按需排期。
 
-## 显示：常用与一般功能 3 / 27
+## 显示：常用与一般功能 5 / 27
 
 - 逗号式着重号未显示[C01-09 着重号](https://quirekit.github.io/docx-bench/probes/C01-09/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
 - 二、四级编号后文字起点比 Word 靠左[C04-02 中文编号](https://quirekit.github.io/docx-bench/probes/C04-02/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
 - 图表第三系列颜色、坐标轴刻度间隔与 Word 不同[C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
+- 段落格式修订没有修订竖线[C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
+- 行内公式斜分式字号偏小[C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
 - 不等宽分栏的第二栏折行宽度不对[C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md#classic)常用待修
 - 冲突边框没有按 Word 规则取胜，横条纹底纹显示为纯色[C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#classic)常用待修
 - 形状的渐变与图案填充、箭头阴影、双线边框[C08-05 预设形状与填充线条](https://quirekit.github.io/docx-bench/probes/C08-05/index.md#classic)常用待修
 - VML 旧式形状[C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md#classic)常用待修
 - 饼图数据标签位置与 Word 不同[C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#classic)常用待修
-- 段落格式修订没有修订竖线[C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#classic)常用待修
 - 修订颜色按类型而非按作者区分[C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#classic)常用待修
-- 行内公式斜分式字号偏小[C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#classic)常用待修
 - 嵌套分式字号与公式间距偏紧[C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#classic)常用待修
 - 内容控件里的合成加粗看起来不像加粗[C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md#classic)常用待修
 - 空心、阴文、阳文文字效果[C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#classic)一般待修

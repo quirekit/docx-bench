@@ -4,23 +4,23 @@
 
 This round found 46 shortcomings in QuireKit Classic. We are closing them, common and ordinary features first, and tick each one here as its fix lands.
 
-**18 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
+**20 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
 
 A tick means the fix has landed in QuireKit's code, not that the benchmark has confirmed it. The scores on this site stay those of the tested version; fixed items are re-tested in the next round and only then counted. Rare features are scheduled as needed.
 
-## Display: common and ordinary features 3 / 27
+## Display: common and ordinary features 5 / 27
 
 - Comma-style emphasis marks are not shown[C01-09 Emphasis mark](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Text after level-2 and level-4 numbers starts left of where Word puts it[C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Chart third-series colour and axis tick interval differ from Word[C09-01 Column chart and bar chart](https://quirekit.github.io/docx-bench/en/probes/C09-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
+- Paragraph formatting changes have no change bar[C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
+- Skewed fractions in inline equations are too small[C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - In unequal-width columns the second column wraps at the wrong width[C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#classic)CommonTo do
 - Conflicting borders do not resolve as in Word; banded shading shows as a solid colour[C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#classic)CommonTo do
 - Gradient and pattern fills[C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#classic)CommonTo do
 - Legacy VML shapes[C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#classic)CommonTo do
 - Pie chart data label positions differ from Word[C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#classic)CommonTo do
-- Paragraph formatting changes have no change bar[C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#classic)CommonTo do
 - Tracked changes are coloured by type instead of by author[C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#classic)CommonTo do
-- Skewed fractions in inline equations are too small[C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#classic)CommonTo do
 - Nested fractions shrink too far and equation spacing is tight[C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#classic)CommonTo do
 - Synthetic bold inside content controls looks too thin[C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md#classic)CommonTo do
 - Outline[C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#classic)OrdinaryTo do
