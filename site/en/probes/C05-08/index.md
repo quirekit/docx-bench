@@ -137,6 +137,11 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Euro-Office p12](https://quirekit.github.io/docx-bench/img/euro-office/C05/p12.webp)
 - ![Euro-Office p13](https://quirekit.github.io/docx-bench/img/euro-office/C05/p13.webp)
 
+*Round trip: Euro-Office's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C05/reopen/export/p13.webp)
+
 ### [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) Docs Community / Desktop 10.0.0
 
 Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -148,6 +153,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
 - ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p12.webp)
 - ![ONLYOFFICE p13](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p13.webp)
+
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export/p13.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export-edited/p13.webp)
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
@@ -191,6 +202,12 @@ Display: Pending review · Editing: — · Round trip · as opened: Lost · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
 - ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
 - ![Univer p37](https://quirekit.github.io/docx-bench/img/univer/C05/p37.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p13.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p13.webp)
 
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 

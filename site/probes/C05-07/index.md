@@ -85,6 +85,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![LibreOffice p11](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p11.webp)
 
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C05/reopen/export/p12.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -140,6 +145,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![ONLYOFFICE p11](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p11.webp)
 
+*往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export/p12.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export-edited/p12.webp)
+
 ### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
 
 显示: 缺失 · 编辑: 不可用 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -180,6 +191,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
 
+*往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p12.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p12.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
 显示: 缺失 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: 部分
@@ -190,6 +207,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C05/reopen/export/p12.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C05/reopen/export-edited/p12.webp)
 
 [← C05-06 页面边框](https://quirekit.github.io/docx-bench/probes/C05-06/index.md) · [C05-08 页面垂直对齐 →](https://quirekit.github.io/docx-bench/probes/C05-08/index.md)
 

@@ -178,6 +178,12 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
 - ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C09/p04.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export-edited/p04.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -188,6 +194,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export-edited/p01.webp)
 
 [← C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md) · [C10-01 Table of contents →](https://quirekit.github.io/docx-bench/en/probes/C10-01/index.md)
 

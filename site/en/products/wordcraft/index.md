@@ -17,40 +17,6 @@ many deviations, few errors on display; the main errors are decimal tab stops, p
 
 Results reflect only the version tested. Later updates to WordCraft are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C02-05 Tab stops · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
-- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p05.webp)
-
-*C02-09 Asian typography · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
-- ![WordCraft p13](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p13.webp)
-
-*C04-06 Bullets · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
-- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p06.webp)
-
-*C09-02 Line chart and combo chart · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
-- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p02.webp)
-
-*C07-05 Diagonal header · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p08.webp)
-
-*C08-05 Preset shapes with fill and line · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p05.webp)
-
 ## Display deductions (49 below full marks, 68 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -105,6 +71,258 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md#wordcraft) | Rare | Deviation | The canvas background color, border, connectors and picture are correct, but the "开始" and "结束" terminator shapes display as rounded rectangles; after the round trip the shapes likewise become rounded rectangles |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#wordcraft) | Rare | Deviation | Right-to-left paragraphs and table column order are correct, but in the RTL table cell "1 第一列" is shown as "第一列 1", with the number and text order reversed |
 
+### Screenshots of display deductions
+
+*C02-05 Tab stops · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p05.webp)
+
+*C02-09 Asian typography · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![WordCraft p13](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p13.webp)
+
+*C04-06 Bullets · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p06.webp)
+
+*C05-09 Text watermark and picture watermark · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![WordCraft p15](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p15.webp)
+- ![WordCraft p16](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p16.webp)
+
+*C07-05 Diagonal header · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p08.webp)
+
+*C08-05 Preset shapes with fill and line · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p05.webp)
+
+*C09-02 Line chart and combo chart · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p02.webp)
+
+*C01-07 Highlight and character shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p07.webp)
+
+*C01-09 Emphasis mark · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![WordCraft p09](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p09.webp)
+
+*C02-01 Alignment · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p01.webp)
+
+*C02-06 Paragraph borders and shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p06.webp)
+
+*C03-05 Direct formatting overriding styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p06.webp)
+
+*C04-02 Chinese numbering · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p02.webp)
+
+*C05-04 Columns · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![WordCraft p09](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p09.webp)
+
+*C05-05 Document grid · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![WordCraft p10](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p10.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![WordCraft p13](https://quirekit.github.io/docx-bench/img/wordcraft/C06/p13.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![WordCraft p09](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p09.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p12.webp)
+
+*C07-11 Irregular table · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
+- ![WordCraft p14](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p14.webp)
+
+*C08-12 VML legacy shapes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p12.webp)
+
+*C09-01 Column chart and bar chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p01.webp)
+
+*C09-03 Pie and doughnut charts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p03.webp)
+
+*C11-01 Footnote number format and per-page restart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p01.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p02.webp)
+
+*C11-02 Long footnote continued across pages · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p03.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p04.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p05.webp)
+
+*C12-05 Comments, replies and resolved · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C12/p05.webp)
+
+*C12-06 Multiple authors · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C12/p06.webp)
+
+*C13-01 Inline equation · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C13/p01.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C13/p03.webp)
+
+*C13-05 Integral, summation and limit · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C13/p05.webp)
+
+*C02-08 Drop cap and in margin · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p12.webp)
+
+*C08-03 Positioning base · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p03.webp)
+
+*C08-06 Freeform curve and arrow · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p06.webp)
+
+*C08-10 WordArt · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![WordCraft p10](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p10.webp)
+
+*C10-05 Date and document property fields · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p05.webp)
+
+*C10-07 Mail merge field · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p07.webp)
+
+*C14-03 Horizontal in vertical · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p03.webp)
+
+*C14-04 Combine characters (two lines in one) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p04.webp)
+
+*C14-05 Combine characters (merged characters) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p05.webp)
+
+*C01-08 Character border · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p08.webp)
+
+*C01-12 Text effects · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p12.webp)
+
+*C05-06 Page border · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![WordCraft p11](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p11.webp)
+
+*C08-04 Crop, rotate and flip · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p04.webp)
+
+*C08-07 Group object · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p07.webp)
+
+*C09-04 Scatter chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p04.webp)
+
+*C11-04 Footnote separator and continuation separator · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p07.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p08.webp)
+
+*C14-02 Enclosed characters · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p02.webp)
+
+*C14-06 Vertical text · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p06.webp)
+
+*C08-11 Drawing canvas · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![WordCraft p11](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p11.webp)
+
+*C16-01 Right-to-left paragraphs and tables · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C16/p01.webp)
+
 ## Editing deductions (25 below full marks, 48 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -135,6 +353,133 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md#wordcraft) | Common | Partial | References → Insert Endnote adds an endnote (nen), and the following numbers shift to iii and iv; in the Footnote and Endnote dialog, changing the endnote position from end of section to end of document moves this section's endnotes to the end of the document.; Export check: Endnote references 2→3; position sectEnd→docEnd; the position is not end of section. |
 | [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#wordcraft) | Common | Partial | Review → Show Markup has only "All Markup / No Markup", and the Accept menu has neither filtering by reviewer nor "Accept All Changes Shown"; the only way is to place the cursor in each of Reviewer 甲's insertions and Accept; export keeps the changes of the other three authors. |
 
+### Screenshots of editing deductions
+
+*C01-09 Emphasis mark · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-09-after.webp)
+
+*C06-03 Link to previous section and unlink · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-03-after.webp)
+
+*C06-05 Page X of Y · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-05-after.webp)
+
+*C07-05 Diagonal header · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-05-after.webp)
+
+*C07-09 Border conflicts and cell shading · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-09-after.webp)
+
+*C09-01 Column chart and bar chart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-01-after.webp)
+
+*C09-02 Line chart and combo chart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-02-after.webp)
+
+*C09-03 Pie and doughnut charts · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-03-after.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-05-after.webp)
+
+*C01-06 Character spacing and scale · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-06-after.webp)
+
+*C02-10 Outline level · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C02/edit/C02-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C02/edit/C02-10-after.webp)
+
+*C03-05 Direct formatting overriding styles · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C03/edit/C03-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C03/edit/C03-05-after.webp)
+
+*C04-02 Chinese numbering · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C04/edit/C04-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C04/edit/C04-02-after.webp)
+
+*C04-05 Legal-style numbering · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C04/edit/C04-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C04/edit/C04-05-after.webp)
+
+*C05-02 Margins and gutter · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C05/edit/C05-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C05/edit/C05-02-after.webp)
+
+*C05-03 Section break types · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C05/edit/C05-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C05/edit/C05-03-after.webp)
+
+*C05-09 Text watermark and picture watermark · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C05/edit/C05-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C05/edit/C05-09-after.webp)
+
+*C06-07 Header border line and distance from the edge · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-07-after.webp)
+
+*C07-11 Irregular table · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-11-after.webp)
+
+*C08-05 Preset shapes with fill and line · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C08/edit/C08-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C08/edit/C08-05-after.webp)
+
+*C10-02 Caption · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-03-after.webp)
+
+*C10-04 Hyperlinks and bookmarks · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-04-after.webp)
+
+*C11-03 Endnote position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C11/edit/C11-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C11/edit/C11-03-after.webp)
+
+*C12-06 Multiple authors · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C12/edit/C12-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/wordcraft/C12/edit/C12-06-after.webp)
+
 ## Round trip deductions (15 below full marks, 103 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -154,6 +499,83 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#wordcraft) | Ordinary | Partial | The enclosures are drawn about 30% larger than in Word, and adjacent enclosures touch. Round trip: the enclosed structure is kept, but the font size settings of the enclosure and character are lost, so the enclosure shrinks and the characters overflow it. |
 | [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#wordcraft) | Ordinary | Partial | The content of the combined characters is not shown at all; only the punctuation before and after remains. Round trip: the eq field is kept, but the 5 pt font size inside the field is lost, and the two lines of text overlap at body font size. |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md#wordcraft) | Rare | Partial | The canvas background color, border, connectors and picture are correct, but the "开始" and "结束" terminator shapes display as rounded rectangles; after the round trip the shapes likewise become rounded rectangles |
+
+### Screenshots of round trip deductions
+
+*C07-05 Diagonal header · Round trip Lost · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C07/reopen/export/p08.webp)
+
+*C01-07 Highlight and character shading · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C01/reopen/export/p07.webp)
+
+*C04-06 Bullets · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C04/reopen/export/p06.webp)
+
+*C05-09 Text watermark and picture watermark · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C05/reopen/export/p15.webp)
+
+*C08-05 Preset shapes with fill and line · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p05.webp)
+
+*C08-12 VML legacy shapes · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p12.webp)
+
+*C02-08 Drop cap and in margin · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C02/reopen/export/p12.webp)
+
+*C05-06 Page border · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C05/reopen/export/p11.webp)
+
+*C08-06 Freeform curve and arrow · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p06.webp)
+
+*C08-10 WordArt · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p10.webp)
+
+*C10-06 Calculation fields and IF fields · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C10/reopen/export/p06.webp)
+
+*C10-07 Mail merge field · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C10/reopen/export/p07.webp)
+
+*C14-02 Enclosed characters · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C14/reopen/export/p02.webp)
+
+*C14-05 Combine characters (merged characters) · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C14/reopen/export/p05.webp)
+
+*C08-11 Drawing canvas · Round trip Partial · Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p11.webp)
 
 ## Compare with another editor
 

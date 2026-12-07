@@ -180,6 +180,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C12/p04.webp)
 
+*往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p04.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p04.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
 显示: 待复核 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: 部分
@@ -190,6 +196,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
 
 [← C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) · [C12-05 批注、回复与已解决 →](https://quirekit.github.io/docx-bench/probes/C12-05/index.md)
 

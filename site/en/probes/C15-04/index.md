@@ -191,6 +191,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C15/p01.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export-edited/p01.webp)
+
 [← C15-03 Legacy form fields](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md) · [C15-05 Embedded fonts →](https://quirekit.github.io/docx-bench/en/probes/C15-05/index.md)
 
 ---

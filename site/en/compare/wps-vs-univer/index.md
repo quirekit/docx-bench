@@ -7,7 +7,7 @@
 | 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **95.4** | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 | 12.1.29182 |
 | 2 | [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) | **54.0** | 55.7 | 38.4 | 73.1 | 58.1 | 51.4 | 16.7 | 1.6.3 |
 
-The table lists only the 97 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 423 weight points and Univer by 11. Click a probe for both sides' screenshots and reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 97 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 423 weight points and Univer by 11. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -109,6 +109,1126 @@ The table lists only the 97 probes where their verdicts differ, with each side's
 | [C17-01 Restrict editing and read-only recommended](https://quirekit.github.io/docx-bench/en/probes/C17-01/index.md) | Ordinary | Correct | Missing | same |  | same |  |
 | [C17-02 Compatibility mode](https://quirekit.github.io/docx-bench/en/probes/C17-02/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C17-03 Document properties and custom properties](https://quirekit.github.io/docx-bench/en/probes/C17-03/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
+
+## Screenshots, probe by probe
+
+*C01-01 Separate East Asian and Latin fonts: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C01/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C01/p01.webp)
+
+*C01-01 Separate East Asian and Latin fonts: after editing*
+
+- ![WPS Office (desktop) after editing](https://quirekit.github.io/docx-bench/img/wps/C01/edit/C01-01-after.webp)
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-01-after.webp)
+
+*C01-03 Underline type: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C01/p03.webp)
+
+*C01-03 Underline type: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-03-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p03.webp)
+
+*C01-04 Strikethrough and double strikethrough: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C01/p04.webp)
+
+*C01-04 Strikethrough and double strikethrough: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-04-after.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C01/p05.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-05-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p05.webp)
+
+*C01-06 Character spacing and scale: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C01/p06.webp)
+
+*C01-06 Character spacing and scale: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-06-after.webp)
+
+*C01-07 Highlight and character shading: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C01/p07.webp)
+
+*C01-07 Highlight and character shading: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-07-after.webp)
+
+*C01-08 Character border: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
+- ![Univer p08](https://quirekit.github.io/docx-bench/img/univer/C01/p08.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p08.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p08.webp)
+
+*C01-09 Emphasis mark: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C01/p09.webp)
+
+*C01-09 Emphasis mark: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-09-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p09.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p09.webp)
+
+*C01-12 Text effects: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C01/p12.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p12.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p12.webp)
+
+*C02-01 Alignment: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C02/p01.webp)
+
+*C02-01 Alignment: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-01-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p01.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p01.webp)
+
+*C02-04 Spacing before and after: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C02/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C02/p04.webp)
+
+*C02-05 Tab stops: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C02/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C02/p05.webp)
+
+*C02-05 Tab stops: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-05-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p05.webp)
+
+*C02-06 Paragraph borders and shading: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C02/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C02/p06.webp)
+
+*C02-06 Paragraph borders and shading: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-06-after.webp)
+
+*C02-07 Pagination control: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p07.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C02/p07.webp)
+- ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C02/p07.webp)
+
+*C02-07 Pagination control: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-07-after.webp)
+
+*C02-08 Drop cap and in margin: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C02/p12.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C02/p12.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p12.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p12.webp)
+
+*C02-09 Asian typography: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C02/p13.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C02/p13.webp)
+
+*C02-09 Asian typography: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-09-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p13.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p13.webp)
+
+*C02-10 Outline level: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C02/p14.webp)
+- ![Univer p14](https://quirekit.github.io/docx-bench/img/univer/C02/p14.webp)
+
+*C02-10 Outline level: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-10-after.webp)
+
+*C03-01 Style inheritance chain: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C03/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C03/p01.webp)
+
+*C03-01 Style inheritance chain: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-01-after.webp)
+
+*C03-02 Document defaults and the Normal style: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C03/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C03/p02.webp)
+
+*C03-02 Document defaults and the Normal style: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-02-after.webp)
+
+*C03-03 Character styles and linked styles: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C03/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C03/p03.webp)
+
+*C03-04 Table styles and conditional formatting: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C03/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C03/p04.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export-edited/p04.webp)
+
+*C03-05 Direct formatting overriding styles: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C03/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C03/p05.webp)
+
+*C03-05 Direct formatting overriding styles: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-05-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export-edited/p05.webp)
+
+*C04-02 Chinese numbering: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C04/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C04/p02.webp)
+
+*C04-02 Chinese numbering: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-02-after.webp)
+
+*C04-03 Heading numbering linked to heading styles: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C04/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C04/p03.webp)
+
+*C04-03 Heading numbering linked to heading styles: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-03-after.webp)
+
+*C04-04 Continue numbering and restart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C04/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C04/p04.webp)
+
+*C04-04 Continue numbering and restart: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-04-after.webp)
+
+*C04-05 Legal-style numbering: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C04/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C04/p05.webp)
+
+*C04-05 Legal-style numbering: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-05-after.webp)
+
+*C04-06 Bullets: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C04/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C04/p06.webp)
+
+*C04-06 Bullets: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-06-after.webp)
+
+*Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export/p06.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export-edited/p06.webp)
+
+*C05-02 Margins and gutter: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C05/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C05/p04.webp)
+
+*C05-02 Margins and gutter: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-02-after.webp)
+
+*C05-03 Section break types: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C05/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C05/p05.webp)
+
+*C05-03 Section break types: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-03-after.webp)
+
+*C05-04 Columns: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C05/p09.webp)
+
+*C05-04 Columns: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-04-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p09.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p09.webp)
+
+*C05-05 Document grid: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
+
+*C05-05 Document grid: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-05-after.webp)
+
+*C05-07 Line numbers: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
+- ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p12.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p12.webp)
+
+*C05-08 Page vertical alignment: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
+- ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p13.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p13.webp)
+
+*C05-09 Text watermark and picture watermark: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![WPS Office (desktop) p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
+- ![Univer p37](https://quirekit.github.io/docx-bench/img/univer/C05/p37.webp)
+
+*C05-09 Text watermark and picture watermark: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-09-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p15.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p15.webp)
+
+*C05-10 Page background color: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
+- ![WPS Office (desktop) p18](https://quirekit.github.io/docx-bench/img/wps/C05/p18.webp)
+- ![Univer p35](https://quirekit.github.io/docx-bench/img/univer/C05/p35.webp)
+
+*C06-01 Different first page: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C06/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C06/p01.webp)
+
+*C06-01 Different first page: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-01-after.webp)
+
+*C06-03 Link to previous section and unlink: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C06/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C06/p05.webp)
+
+*C06-03 Link to previous section and unlink: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-03-after.webp)
+
+*C06-04 Page number format and restart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C06/p07.webp)
+- ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C06/p07.webp)
+
+*C06-04 Page number format and restart: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-04-after.webp)
+
+*C06-05 Page X of Y: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C06/p11.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C06/p11.webp)
+
+*C06-05 Page X of Y: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-05-after.webp)
+
+*C06-06 Pictures, tables and floating objects in headers: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C06/p13.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C06/p13.webp)
+
+*C06-06 Pictures, tables and floating objects in headers: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-06-after.webp)
+
+*C06-07 Header border line and distance from the edge: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C06/p14.webp)
+- ![Univer p14](https://quirekit.github.io/docx-bench/img/univer/C06/p14.webp)
+
+*C06-07 Header border line and distance from the edge: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-07-after.webp)
+
+*C07-01 Horizontal and vertical merging: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C07/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C07/p01.webp)
+
+*C07-01 Horizontal and vertical merging: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-01-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p01.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p01.webp)
+
+*C07-02 Repeat header rows across pages: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C07/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C07/p02.webp)
+
+*C07-02 Repeat header rows across pages: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-02-after.webp)
+
+*C07-04 Nested tables: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
+- ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C07/p07.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p07.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p07.webp)
+
+*C07-05 Diagonal header: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![Univer p08](https://quirekit.github.io/docx-bench/img/univer/C07/p08.webp)
+
+*C07-05 Diagonal header: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-05-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export/p08.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p08.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C07/p09.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-06-after.webp)
+
+*C07-07 Fixed column width and autofit to contents.: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C07/p10.webp)
+
+*C07-07 Fixed column width and autofit to contents.: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-07-after.webp)
+
+*C07-09 Border conflicts and cell shading: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C07/p12.webp)
+
+*C07-09 Border conflicts and cell shading: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-09-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export/p12.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p12.webp)
+
+*C07-10 Table alignment and indent: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C07/p13.webp)
+
+*C07-10 Table alignment and indent: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-10-after.webp)
+
+*C07-11 Irregular table: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
+- ![WPS Office (desktop) p15](https://quirekit.github.io/docx-bench/img/wps/C07/p15.webp)
+- ![Univer p14](https://quirekit.github.io/docx-bench/img/univer/C07/p14.webp)
+
+*C07-11 Irregular table: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-11-after.webp)
+
+*C08-01 In-line pictures: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C08/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C08/p01.webp)
+
+*C08-01 In-line pictures: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-01-after.webp)
+
+*C08-02 Wrapping style: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C08/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C08/p02.webp)
+
+*C08-02 Wrapping style: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-02-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p02.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p02.webp)
+
+*C08-03 Positioning base: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C08/p03.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p03.webp)
+
+*C08-04 Crop, rotate and flip: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C08/p06.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C08/p05.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p04.webp)
+
+*C08-05 Preset shapes with fill and line: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C08/p06.webp)
+
+*C08-05 Preset shapes with fill and line: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-05-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p05.webp)
+
+*C08-06 Freeform curve and arrow: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
+- ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C08/p07.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p06.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p06.webp)
+
+*C08-08 Text box and linked text boxes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C08/p09.webp)
+
+*C08-08 Text box and linked text boxes: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-08-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p08.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p08.webp)
+
+*C08-10 WordArt: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C08/p11.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p10.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p10.webp)
+
+*C08-11 Drawing canvas: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C08/p13.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C08/p12.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p11.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p11.webp)
+
+*C08-12 VML legacy shapes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C08/p14.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C08/p13.webp)
+
+*C08-12 VML legacy shapes: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-12-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p12.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p12.webp)
+
+*C09-01 Column chart and bar chart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C09/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C09/p01.webp)
+
+*C09-02 Line chart and combo chart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C09/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C09/p02.webp)
+
+*C09-02 Line chart and combo chart: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C09/edit/C09-02-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export/p02.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export-edited/p02.webp)
+
+*C09-03 Pie and doughnut charts: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C09/p03.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export-edited/p03.webp)
+
+*C09-04 Scatter chart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C09/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C09/p04.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export-edited/p04.webp)
+
+*C10-01 Table of contents: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C10/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C10/p01.webp)
+
+*C10-01 Table of contents: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-01-after.webp)
+
+*C10-02 Caption: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C10/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C10/p02.webp)
+
+*C10-02 Caption: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C10/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C10/p03.webp)
+
+*C10-03 Cross-reference: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-03-after.webp)
+
+*C10-04 Hyperlinks and bookmarks: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C10/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C10/p04.webp)
+
+*C10-04 Hyperlinks and bookmarks: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-04-after.webp)
+
+*C11-01 Footnote number format and per-page restart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C11/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C11/p01.webp)
+
+*C11-01 Footnote number format and per-page restart: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C11/edit/C11-01-after.webp)
+
+*C11-02 Long footnote continued across pages: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C11/p03.webp)
+
+*C11-03 Endnote position: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C11/p05.webp)
+
+*C11-03 Endnote position: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C11/edit/C11-03-after.webp)
+
+*C11-04 Footnote separator and continuation separator: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C11/p06.webp)
+
+*C12-01 Insertion and deletion tracked changes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C12/p01.webp)
+
+*C12-01 Insertion and deletion tracked changes: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-01-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p01.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p01.webp)
+
+*C12-02 Tracked formatting changes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C12/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C12/p02.webp)
+
+*C12-02 Tracked formatting changes: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-02-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p02.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p02.webp)
+
+*C12-03 Moved tracked change: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C12/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C12/p03.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p03.webp)
+
+*C12-04 Table row insert and delete tracked changes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C12/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C12/p04.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p04.webp)
+
+*C12-05 Comments, replies and resolved: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C12/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C12/p05.webp)
+
+*C12-05 Comments, replies and resolved: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-05-after.webp)
+
+*Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p05.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p05.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p05.webp)
+
+*C12-06 Multiple authors: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C12/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C12/p06.webp)
+
+*C12-06 Multiple authors: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-06-after.webp)
+
+*Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p06.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p06.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p06.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p06.webp)
+
+*C13-01 Inline equation: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C13/p01.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export/p01.webp)
+
+*C13-04 Matrix and piecewise function: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C13/p04.webp)
+
+*C13-04 Matrix and piecewise function: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-04-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export-edited/p04.webp)
+
+*C13-05 Integral, summation and limit: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C13/p05.webp)
+
+*C13-05 Integral, summation and limit: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-05-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export-edited/p05.webp)
+
+*C13-06 Legacy equation object: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C13/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C13/p06.webp)
+
+*C13-06 Legacy equation object: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-06-after.webp)
+
+*C14-01 Phonetic guide: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C14/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C14/p01.webp)
+
+*C14-01 Phonetic guide: after editing*
+
+- ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C14/edit/C14-01-after.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p01.webp)
+
+*C14-02 Enclosed characters: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C14/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C14/p02.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p02.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p02.webp)
+
+*C14-03 Horizontal in vertical: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C14/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C14/p03.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p03.webp)
+
+*C14-04 Combine characters (two lines in one): display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C14/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C14/p04.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p04.webp)
+
+*C14-05 Combine characters (merged characters): display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C14/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C14/p05.webp)
+
+*C14-06 Vertical text: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C14/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C14/p06.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p03.webp)
+
+*C15-01 Content controls: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C15/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C15/p01.webp)
+
+*C15-02 Repeating section content control: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C15/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C15/p02.webp)
+
+*C15-03 Legacy form fields: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C15/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C15/p03.webp)
+
+*C16-01 Right-to-left paragraphs and tables: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C16/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C16/p01.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export/p01.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export-edited/p01.webp)
+
+*C16-02 Mixed CJK, Latin and Arabic text: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C16/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C16/p02.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export/p02.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export-edited/p02.webp)
+
+*C16-03 Complex scripts: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C16/p03.webp)
+
+*C17-01 Restrict editing and read-only recommended: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C17/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C17/p01.webp)
+
+*C17-02 Compatibility mode: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C17/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C17/p02.webp)
+
+*C17-03 Document properties and custom properties: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C17/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C17/p03.webp)
 
 [All deductions of WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md)[All deductions of Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md)[Pick another pair](https://quirekit.github.io/docx-bench/en/compare/index.md)
 

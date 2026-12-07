@@ -100,6 +100,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p05.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p04.webp)
+
 *LibreOffice before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-05-before.webp)
@@ -139,6 +144,11 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
 - ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p05.webp)
+
+*Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p05.webp)
 
 *WordCraft before / after editing*
 
@@ -251,6 +261,12 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
 - ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C08/p06.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p05.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-05-before.webp)
@@ -270,6 +286,12 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Lost · Round tri
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p03.webp)
 
 *JitWord before / after editing*
 

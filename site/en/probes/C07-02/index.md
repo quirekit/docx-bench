@@ -286,6 +286,12 @@ Display: Missing · Editing: Editable · Round trip · as opened: Partial · Rou
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C07/p01.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C07/p02.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p01.webp)
+
 *JitWord before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-02-before.webp)

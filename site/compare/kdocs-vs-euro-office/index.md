@@ -7,7 +7,7 @@
 | 1 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
 | 2 | [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) | **75.1*** | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 | 9.3.8 |
 
-下表只列两者判定不同的探针（56 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 138 分权重，Euro-Office 领先 33 分权重。点探针名看两者的截图与原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（56 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 138 分权重，Euro-Office 领先 33 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,6 +68,440 @@
 | [C16-02 中日韩与拉丁、阿拉伯混排](https://quirekit.github.io/docx-bench/probes/C16-02/index.md) | 一般 | 正确 | 偏差 | 同 |  | 保留 | 部分 |
 | [C16-03 复杂文字](https://quirekit.github.io/docx-bench/probes/C16-03/index.md) | 冷门 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
+
+## 逐项截图
+
+*C01-03 下划线类型：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C01/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C01/p03.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p03.webp)
+
+*C01-06 字符间距与缩放：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C01/p06.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C01/p06.webp)
+
+*C01-07 突出显示与字符底纹：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
+- ![Euro-Office p07](https://quirekit.github.io/docx-bench/img/euro-office/C01/p07.webp)
+
+*C01-08 字符边框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C01/p08.webp)
+- ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C01/p08.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p08.webp)
+
+*C01-09 着重号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C01/p09.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C01/p09.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p09.webp)
+
+*C01-10 隐藏文字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
+- ![WPS 网页版 p10](https://quirekit.github.io/docx-bench/img/kdocs/C01/p10.webp)
+- ![Euro-Office p10](https://quirekit.github.io/docx-bench/img/euro-office/C01/p10.webp)
+
+*C01-12 文字效果：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
+- ![Euro-Office p12](https://quirekit.github.io/docx-bench/img/euro-office/C01/p12.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p12.webp)
+
+*C02-01 对齐方式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C02/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C02/p01.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C02/reopen/export/p01.webp)
+
+*C02-03 行距：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C02/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C02/p03.webp)
+
+*C02-05 制表位：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C02/p05.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C02/p05.webp)
+
+*C02-06 段落边框与底纹：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C02/p06.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C02/p06.webp)
+
+*C02-08 首字下沉与悬挂：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C02/p12.webp)
+- ![Euro-Office p12](https://quirekit.github.io/docx-bench/img/euro-office/C02/p12.webp)
+
+*C02-09 中文版式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C02/p13.webp)
+- ![Euro-Office p13](https://quirekit.github.io/docx-bench/img/euro-office/C02/p13.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C02/reopen/export/p13.webp)
+
+*C02-10 大纲级别：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![WPS 网页版 p14](https://quirekit.github.io/docx-bench/img/kdocs/C02/p14.webp)
+- ![Euro-Office p14](https://quirekit.github.io/docx-bench/img/euro-office/C02/p14.webp)
+
+*C03-03 字符样式与链接样式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C03/p04.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C03/p03.webp)
+
+*C03-04 表格样式与条件格式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C03/p05.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C03/p04.webp)
+
+*C03-05 直接格式覆盖样式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C03/p06.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C03/p05.webp)
+
+*C04-06 项目符号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C04/p07.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C04/p06.webp)
+
+*C05-04 分栏：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C05/p09.webp)
+- ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C05/p08.webp)
+
+*C05-05 文档网格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![WPS 网页版 p11](https://quirekit.github.io/docx-bench/img/kdocs/C05/p11.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C05/p09.webp)
+
+*C05-06 页面边框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C05/p12.webp)
+- ![Euro-Office p10](https://quirekit.github.io/docx-bench/img/euro-office/C05/p10.webp)
+
+*C05-08 页面垂直对齐：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![WPS 网页版 p14](https://quirekit.github.io/docx-bench/img/kdocs/C05/p14.webp)
+- ![Euro-Office p12](https://quirekit.github.io/docx-bench/img/euro-office/C05/p12.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C05/reopen/export/p13.webp)
+
+*C05-09 文字水印与图片水印：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![WPS 网页版 p16](https://quirekit.github.io/docx-bench/img/kdocs/C05/p16.webp)
+- ![Euro-Office p14](https://quirekit.github.io/docx-bench/img/euro-office/C05/p14.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C05/reopen/export/p15.webp)
+
+*C06-07 页眉边框线与距边界距离：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![WPS 网页版 p14](https://quirekit.github.io/docx-bench/img/kdocs/C06/p14.webp)
+- ![Euro-Office p14](https://quirekit.github.io/docx-bench/img/euro-office/C06/p14.webp)
+
+*C07-03 行跨页断开与禁止断开：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C07/p04.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C07/p04.webp)
+
+*C07-05 斜线表头：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C07/p08.webp)
+- ![Euro-Office p07](https://quirekit.github.io/docx-bench/img/euro-office/C07/p07.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C07/reopen/export/p08.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C07/p09.webp)
+- ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C07/p08.webp)
+
+*C08-02 环绕方式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C08/p02.webp)
+- ![Euro-Office p02](https://quirekit.github.io/docx-bench/img/euro-office/C08/p02.webp)
+
+*C08-05 预设形状与填充线条：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C08/p06.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C08/p05.webp)
+
+*C08-06 自由曲线与箭头：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C08/p07.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C08/p06.webp)
+
+*C08-07 组合对象：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C08/p08.webp)
+- ![Euro-Office p07](https://quirekit.github.io/docx-bench/img/euro-office/C08/p07.webp)
+
+*C08-08 文本框与链接文本框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C08/p09.webp)
+- ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C08/p08.webp)
+
+*C08-11 绘图画布：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C08/p12.webp)
+- ![Euro-Office p11](https://quirekit.github.io/docx-bench/img/euro-office/C08/p11.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C08/reopen/export/p11.webp)
+
+*C08-12 VML 旧式形状：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C08/p13.webp)
+- ![Euro-Office p12](https://quirekit.github.io/docx-bench/img/euro-office/C08/p12.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C08/reopen/export/p12.webp)
+
+*C09-04 散点图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C09/p04.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C09/p04.webp)
+
+*C10-05 日期与文档属性域：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C10/p05.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C10/reopen/export/p05.webp)
+
+*C11-01 脚注编号格式与每页重新编号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C11/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C11/p01.webp)
+
+*C11-02 跨页续排的长脚注：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C11/p03.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C11/p04.webp)
+
+*往返：WPS 网页版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word 打开WPS 网页版原样导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p03.webp)
+- ![Word 打开WPS 网页版编辑后导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p03.webp)
+
+*C11-03 尾注位置：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C11/p05.webp)
+- ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C11/p08.webp)
+
+*C11-04 脚注分隔线与续接分隔线：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C11/p06.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C11/p09.webp)
+
+*往返：WPS 网页版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word 打开WPS 网页版原样导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p07.webp)
+- ![Word 打开WPS 网页版编辑后导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p07.webp)
+
+*C12-01 插入与删除修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C12/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C12/p01.webp)
+
+*C12-03 移动修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C12/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C12/p03.webp)
+
+*C12-04 表格行插入删除修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C12/p04.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C12/p04.webp)
+
+*C13-03 分式、根式、上下标：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C13/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C13/p03.webp)
+
+*C13-05 积分、求和与极限：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C13/p05.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C13/p05.webp)
+
+*C14-01 拼音指南：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C14/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C14/p01.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C14/reopen/export/p01.webp)
+
+*C14-02 带圈字符：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C14/p02.webp)
+- ![Euro-Office p02](https://quirekit.github.io/docx-bench/img/euro-office/C14/p02.webp)
+
+*C14-03 纵横混排：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C14/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C14/p03.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C14/reopen/export/p03.webp)
+
+*C14-04 双行合一：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C14/p04.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C14/p04.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C14/reopen/export/p04.webp)
+
+*C14-05 合并字符：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C14/p05.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C14/p05.webp)
+
+*C14-06 竖排文字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C14/p06.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C14/p06.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C14/reopen/export/p03.webp)
+
+*C15-01 内容控件：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C15/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C15/p01.webp)
+
+*C16-01 从右到左段落与表格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C16/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C16/p01.webp)
+
+*C16-02 中日韩与拉丁、阿拉伯混排：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C16/p02.webp)
+- ![Euro-Office p02](https://quirekit.github.io/docx-bench/img/euro-office/C16/p02.webp)
+
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C16/reopen/export/p02.webp)
+
+*C16-03 复杂文字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C16/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C16/p03.webp)
+
+*C17-04 主题：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C17/p04.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C17/p04.webp)
 
 [WPS 网页版 全部扣分项](https://quirekit.github.io/docx-bench/products/kdocs/index.md)[Euro-Office 全部扣分项](https://quirekit.github.io/docx-bench/products/euro-office/index.md)[换一组对比](https://quirekit.github.io/docx-bench/compare/index.md)
 

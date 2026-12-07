@@ -100,6 +100,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p08.webp)
 
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p08.webp)
+
 *LibreOffice 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-before.webp)
@@ -140,6 +145,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p08.webp)
 
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C07/reopen/export/p08.webp)
+
 *WordCraft 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-05-before.webp)
@@ -178,6 +188,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![Euro-Office p07](https://quirekit.github.io/docx-bench/img/euro-office/C07/p07.webp)
 
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C07/reopen/export/p08.webp)
+
 *Euro-Office 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/euro-office/C07/edit/C07-05-before.webp)
@@ -197,6 +212,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p08.webp)
+
+*往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export/p08.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export-edited/p08.webp)
 
 *ONLYOFFICE 编辑前 / 编辑后*
 
@@ -258,6 +279,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![Univer p08](https://quirekit.github.io/docx-bench/img/univer/C07/p08.webp)
 
+*往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export/p08.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p08.webp)
+
 *Univer 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-05-before.webp)
@@ -277,6 +304,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p05.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p05.webp)
 
 [← C07-04 嵌套表格](https://quirekit.github.io/docx-bench/probes/C07-04/index.md) · [C07-06 单元格边距、垂直对齐与文字方向 →](https://quirekit.github.io/docx-bench/probes/C07-06/index.md)
 

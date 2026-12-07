@@ -17,40 +17,6 @@
 
 结果只代表测试时的版本。GenOffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 典型显示问题截图
-
-下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
-
-*C13-04 矩阵与分段函数 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C13/p04.webp)
-
-*C09-02 折线图与组合图 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
-- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C09/p02.webp)
-
-*C08-05 预设形状与填充线条 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C08/p05.webp)
-
-*C08-08 文本框与链接文本框 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C08/p08.webp)
-
-*C01-06 字符间距与缩放 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C01/p06.webp)
-
-*C02-05 制表位 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
-- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C02/p05.webp)
-
 ## 显示扣分项（51 项未得满分，66 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -107,6 +73,276 @@
 | [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md#genoffice) | 一般 | 偏差 | 主题强调色、超链接色与 Georgia/Verdana 正确，但强调色行中文未加粗；正文中文未用楷体（字体替换：显示为无衬线字体）；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C08-11 绘图画布](https://quirekit.github.io/docx-bench/probes/C08-11/index.md#genoffice) | 冷门 | 错误 | 画布浅灰底色与边框缺失，三个形状竖排堆叠，两条连接线脱离形状落在下方，画布内图片缺失；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 
+### 显示扣分项截图
+
+*C01-06 字符间距与缩放 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C01/p06.webp)
+
+*C02-05 制表位 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C02/p05.webp)
+
+*C02-06 段落边框与底纹 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C02/p06.webp)
+
+*C05-04 分栏 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C05/p09.webp)
+
+*C08-05 预设形状与填充线条 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C08/p05.webp)
+
+*C08-08 文本框与链接文本框 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C08/p08.webp)
+
+*C08-12 VML 旧式形状 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C08/p12.webp)
+
+*C09-02 折线图与组合图 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C09/p02.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C11/p01.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C11/p02.webp)
+
+*C11-03 尾注位置 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C11/p06.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C11/p09.webp)
+
+*C13-01 行内公式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C13/p01.webp)
+
+*C13-04 矩阵与分段函数 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C13/p04.webp)
+
+*C02-01 对齐方式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C02/p01.webp)
+
+*C02-09 中文版式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![GenOffice p13](https://quirekit.github.io/docx-bench/img/genoffice/C02/p13.webp)
+
+*C04-03 标题编号与标题样式关联 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C04/p03.webp)
+
+*C04-06 项目符号 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C04/p06.webp)
+
+*C06-01 首页不同 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C06/p01.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C06/p02.webp)
+
+*C06-02 奇偶页不同 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C06/p03.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C06/p04.webp)
+
+*C06-04 页码格式与重新起始 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C06/p07.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C06/p08.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C06/p09.webp)
+- ![GenOffice p10](https://quirekit.github.io/docx-bench/img/genoffice/C06/p10.webp)
+
+*C06-05 第 X 页共 Y 页 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![GenOffice p11](https://quirekit.github.io/docx-bench/img/genoffice/C06/p11.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C06/p12.webp)
+
+*C06-07 页眉边框线与距边界距离 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![GenOffice p14](https://quirekit.github.io/docx-bench/img/genoffice/C06/p14.webp)
+
+*C07-09 边框冲突与单元格底纹 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C07/p12.webp)
+
+*C08-02 环绕方式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C08/p02.webp)
+
+*C09-01 柱形图与条形图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C09/p01.webp)
+
+*C09-03 饼图与圆环图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C09/p03.webp)
+
+*C11-02 跨页续排的长脚注 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C11/p03.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C11/p04.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C11/p05.webp)
+
+*C12-05 批注、回复与已解决 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C12/p05.webp)
+
+*C13-03 分式、根式、上下标 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C13/p03.webp)
+
+*C13-05 积分、求和与极限 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C13/p05.webp)
+
+*C03-04 表格样式与条件格式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C03/p04.webp)
+
+*C05-06 页面边框 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![GenOffice p11](https://quirekit.github.io/docx-bench/img/genoffice/C05/p11.webp)
+
+*C05-07 行号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C05/p12.webp)
+
+*C08-03 定位基准 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C08/p03.webp)
+
+*C08-06 自由曲线与箭头 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C08/p06.webp)
+
+*C08-07 组合对象 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C08/p07.webp)
+
+*C08-10 艺术字 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![GenOffice p10](https://quirekit.github.io/docx-bench/img/genoffice/C08/p10.webp)
+
+*C14-04 双行合一 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C14/p04.webp)
+
+*C14-05 合并字符 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C14/p05.webp)
+
+*C15-03 旧式窗体域 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C15/p03.webp)
+
+*C01-08 字符边框 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C01/p08.webp)
+
+*C01-12 文字效果 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C01/p12.webp)
+
+*C02-08 首字下沉与悬挂 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C02/p12.webp)
+
+*C03-03 字符样式与链接样式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C03/p03.webp)
+
+*C07-03 行跨页断开与禁止断开 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C07/p04.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C07/p05.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C07/p06.webp)
+
+*C08-04 裁剪、旋转与翻转 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C08/p04.webp)
+
+*C09-04 散点图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C09/p04.webp)
+
+*C11-04 脚注分隔线与续接分隔线 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C11/p07.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C11/p08.webp)
+
+*C14-02 带圈字符 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C14/p02.webp)
+
+*C14-03 纵横混排 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C14/p03.webp)
+
+*C17-04 主题 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C17/p04.webp)
+
+*C08-11 绘图画布 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![GenOffice p11](https://quirekit.github.io/docx-bench/img/genoffice/C08/p11.webp)
+
 ## 编辑扣分项（32 项未得满分，42 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -143,6 +379,168 @@
 | [C11-01 脚注编号格式与每页重新编号](https://quirekit.github.io/docx-bench/probes/C11-01/index.md#genoffice) | 常用 | 部分 | 引用 → 插入脚注 在原脚注前新增一条，后续编号顺延为 2、3、4；右键脚注 → 脚注和尾注选项 把编号格式改为 a, b, c 并应用；新脚注文字已保存但页底不显示 |
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md#genoffice) | 常用 | 部分 | 双击跨页长脚注弹出“编辑脚注”纯文本框，在开头加“【已改】”后确定；导出 footnotes.xml 已写入且三段结构保留，但界面上的脚注不刷新，要重新打开文件才显示新文字；脚注只能按纯文本改，不能改格式 |
 | [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md#genoffice) | 常用 | 部分 | 复选框单击可勾选，导出 w14:checked=1；纯文本控件里可以输入文字，但导出后该 w:sdt 消失，只剩普通文字；下拉列表和日期控件显示为普通文字，单击、右键都没有选项列表或日期选择器；导出核对：已体现 1/4：复选框；导出缺陷：纯文本 |
+
+### 编辑扣分项截图
+
+*C09-01 柱形图与条形图 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-01-after.webp)
+
+*C09-02 折线图与组合图 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-02-after.webp)
+
+*C09-03 饼图与圆环图 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-03-after.webp)
+
+*C13-04 矩阵与分段函数 · 编辑 受损：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C13/edit/C13-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C13/edit/C13-04-after.webp)
+
+*C01-01 中西文分设字体 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C01/edit/C01-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C01/edit/C01-01-after.webp)
+
+*C02-02 缩进 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C02/edit/C02-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C02/edit/C02-02-after.webp)
+
+*C04-02 中文编号 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-02-after.webp)
+
+*C04-03 标题编号与标题样式关联 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-03-after.webp)
+
+*C04-05 正规形式编号 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-05-after.webp)
+
+*C04-06 项目符号 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-06-after.webp)
+
+*C05-02 页边距与装订线 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-02-after.webp)
+
+*C05-03 分节符类型 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-03-after.webp)
+
+*C05-09 文字水印与图片水印 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-09-after.webp)
+
+*C06-01 首页不同 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-01-after.webp)
+
+*C06-02 奇偶页不同 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-02-after.webp)
+
+*C06-03 链接到前一节与断开 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-03-after.webp)
+
+*C06-06 页眉中的图片、表格与浮动对象 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-06-after.webp)
+
+*C06-07 页眉边框线与距边界距离 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-07-after.webp)
+
+*C07-01 横向与纵向合并 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-01-after.webp)
+
+*C07-05 斜线表头 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-05-after.webp)
+
+*C07-09 边框冲突与单元格底纹 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-09-after.webp)
+
+*C07-10 表格对齐与缩进 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-10-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-10-after.webp)
+
+*C08-02 环绕方式 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-02-after.webp)
+
+*C08-05 预设形状与填充线条 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-05-after.webp)
+
+*C08-08 文本框与链接文本框 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-08-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-08-after.webp)
+
+*C08-12 VML 旧式形状 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-12-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-12-after.webp)
+
+*C10-01 目录 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-01-after.webp)
+
+*C10-02 题注 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-02-after.webp)
+
+*C10-03 交叉引用 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-03-after.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-01-after.webp)
+
+*C11-02 跨页续排的长脚注 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-02-after.webp)
+
+*C15-01 内容控件 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/genoffice/C15/edit/C15-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C15/edit/C15-01-after.webp)
 
 ## 往返扣分项（0 项未得满分，121 项满分）
 

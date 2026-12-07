@@ -263,6 +263,12 @@ Display: Deviation · Editing: Preserved only · Round trip · as opened: Partia
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C04/p02.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export-edited/p02.webp)
+
 *JitWord before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/jitword/C04/edit/C04-05-before.webp)

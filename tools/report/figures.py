@@ -70,7 +70,11 @@ def first_page(rnd: Round, probe: Probe, product_id: str | None) -> Path | None:
     product = next(p for p in PRODUCTS if p.id == product_id)
     row = probe.display.get(product_id)
     names = pages(row["页码"]) if row else []
-    return find(rnd.results / (product.folder or product.id) / cat.name / "pages", names[0]) if names else None
+    if not names:
+        return None
+    # Some web editors were judged from screenshots of their own UI where their PDF export paginates differently.
+    folder = rnd.results / (product.folder or product.id) / cat.name
+    return find(folder / "pages", names[0]) or find(folder / "ui", names[0])
 
 
 def tile(src: Path | None, crop: bool, height: int) -> Image.Image:

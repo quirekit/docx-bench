@@ -17,40 +17,6 @@
 
 结果只代表测试时的版本。WPS 桌面版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 典型显示问题截图
-
-下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
-
-*C13-02 显示公式与公式编号 · 显示判定: 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
-
-*C09-03 饼图与圆环图 · 显示判定: 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
-- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
-
-*C12-01 插入与删除修订 · 显示判定: 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
-- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
-
-*C13-04 矩阵与分段函数 · 显示判定: 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
-
-*C01-07 突出显示与字符底纹 · 显示判定: 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
-
-*C02-01 对齐方式 · 显示判定: 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
-- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
-
 ## 显示扣分项（20 项未得满分，97 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -76,6 +42,112 @@
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md#wps) | 一般 | 偏差 | 竖排生效、界面列距正常（列距偏大只出现在 PDF），冒号等部分标点未换竖排字形；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C16-03 复杂文字](https://quirekit.github.io/docx-bench/probes/C16-03/index.md#wps) | 冷门 | 偏差 | 界面中天城文与泰文字形组合正确（逐字分散只出现在 PDF），泰文长句在“ภาษา”一词中间折行；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 
+### 显示扣分项截图
+
+*C01-07 突出显示与字符底纹 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+
+*C02-01 对齐方式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
+
+*C02-05 制表位 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C02/p05.webp)
+
+*C04-03 标题编号与标题样式关联 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C04/p03.webp)
+
+*C07-09 边框冲突与单元格底纹 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+
+*C09-03 饼图与圆环图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
+
+*C11-02 跨页续排的长脚注 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C11/p04.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C11/p05.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
+
+*C12-01 插入与删除修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+
+*C13-01 行内公式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
+
+*C13-02 显示公式与公式编号 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
+
+*C13-03 分式、根式、上下标 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C13/p03.webp)
+
+*C13-04 矩阵与分段函数 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
+
+*C13-05 积分、求和与极限 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
+
+*C08-10 艺术字 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+
+*C09-04 散点图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C09/p04.webp)
+
+*C11-04 脚注分隔线与续接分隔线 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C11/p09.webp)
+
+*C12-03 移动修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C12/p03.webp)
+
+*C12-04 表格行插入删除修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C12/p04.webp)
+
+*C14-06 竖排文字 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C14/p06.webp)
+
+*C16-03 复杂文字 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
+
 ## 编辑扣分项（0 项未得满分，0 项满分）
 
 没有扣分项。
@@ -87,6 +159,26 @@
 | [C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md#wps) | 常用 | 部分 | 界面中 Symbol 圆点、Wingdings 箭头/方块/对勾与图片项目符号均正确（缺失只出现在 PDF）；往返后图片项目符号在 Word 中明显放大 |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#wps) | 常用 | 部分 | 界面判定：批注、回复与已解决（灰显）都在批注栏显示；往返后批注丢失作者缩写（[甲1] 变为 [1]） |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#wps) | 常用 | 部分 | 界面判定：修订与批注按作者区分颜色，批注回复成串显示；往返后部分批注丢失作者缩写 |
+
+### 往返扣分项截图
+
+*C04-06 项目符号 · 往返 部分 · 往返：WPS 桌面版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word 打开WPS 桌面版原样导出](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export/p06.webp)
+- ![Word 打开WPS 桌面版编辑后导出](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export-edited/p06.webp)
+
+*C12-05 批注、回复与已解决 · 往返 部分 · 往返：WPS 桌面版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word 打开WPS 桌面版原样导出](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p05.webp)
+- ![Word 打开WPS 桌面版编辑后导出](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p05.webp)
+
+*C12-06 多作者 · 往返 部分 · 往返：WPS 桌面版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word 打开WPS 桌面版原样导出](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p06.webp)
+- ![Word 打开WPS 桌面版编辑后导出](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p06.webp)
 
 ## 与其他产品逐项对比
 

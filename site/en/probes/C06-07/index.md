@@ -191,6 +191,12 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Partial · Ro
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
 - ![ONLYOFFICE p14](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/p14.webp)
 
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/reopen/export/p14.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/reopen/export-edited/p14.webp)
+
 *ONLYOFFICE before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/edit/C06-07-before.webp)

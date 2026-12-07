@@ -4,7 +4,7 @@
 
 本轮测评在 QuireKit Classic 上发现了 46 处短板。我们正在逐项补齐，常用与一般功能优先，每修好一项就在这里打钩。
 
-**16 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
+**18 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
 
 打钩表示修复已进入 QuireKit 代码，不代表测评已经确认。本站的分数仍是测试版本的分数；已修复的项在下一轮测评中复测，通过后才计入。冷门功能按需排期。
 
@@ -42,8 +42,9 @@
 
 - 从右到左文字与混排顺序[C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#classic)冷门待修
 
-## 编辑：常用功能还不能在界面里改 11 / 13
+## 编辑：常用功能还不能在界面里改 12 / 13
 
+- 文档级标点挤压没有设置入口[C02-09 中文版式](https://quirekit.github.io/docx-bench/probes/C02-09/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
 - 样式设置里没有段前段后[C03-02 文档默认格式与正文样式](https://quirekit.github.io/docx-bench/probes/C03-02/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
 - 清除格式会把段落样式重置为正文[C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
 - 没有装订线设置[C05-02 页边距与装订线](https://quirekit.github.io/docx-bench/probes/C05-02/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
@@ -56,15 +57,14 @@
 - 四周型、上下型图片拖动后弹回[C08-02 环绕方式](https://quirekit.github.io/docx-bench/probes/C08-02/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
 - 文本框改“随文字移动”后导出出错[C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#classic)一般已修复，待下一轮复测 · 2026-12-06
 - 字体列表缺黑体与 Arial[C01-01 中西文分设字体](https://quirekit.github.io/docx-bench/probes/C01-01/index.md#classic)常用待修
-- 文档级标点挤压没有设置入口[C02-09 中文版式](https://quirekit.github.io/docx-bench/probes/C02-09/index.md#classic)常用待修
 
-## 导出：界面里改了，导出没带全 2 / 5
+## 导出：界面里改了，导出没带全 3 / 5
 
 - 字符间距紧缩没有带进导出[C01-06 字符间距与缩放](https://quirekit.github.io/docx-bench/probes/C01-06/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
 - 行级居中残留，可能盖过表格右对齐[C07-10 表格对齐与缩进](https://quirekit.github.io/docx-bench/probes/C07-10/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
+- 脚注与尾注文档编辑后的导出 Word 打不开[C11-01 脚注编号格式与每页重新编号](https://quirekit.github.io/docx-bench/probes/C11-01/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
 - 字符位置提升没有带进导出[C01-05 上标与下标、位置提升降低](https://quirekit.github.io/docx-bench/probes/C01-05/index.md#classic)常用待修
 - 悬挂缩进写到了相邻段落[C02-02 缩进](https://quirekit.github.io/docx-bench/probes/C02-02/index.md#classic)常用待修
-- 脚注与尾注文档编辑后的导出 Word 打不开[C11-01 脚注编号格式与每页重新编号](https://quirekit.github.io/docx-bench/probes/C11-01/index.md#classic)常用待修
 
 ---
 

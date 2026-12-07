@@ -17,40 +17,6 @@ only 13 deviations among common probes, with no wrong or missing items. The devi
 
 Results reflect only the version tested. Later updates to WPS Office (desktop) are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C13-02 Display equations and equation numbers · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
-
-*C09-03 Pie and doughnut charts · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
-
-*C12-01 Insertion and deletion tracked changes · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
-- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
-
-*C13-04 Matrix and piecewise function · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
-
-*C01-07 Highlight and character shading · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
-
-*C02-01 Alignment · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
-- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
-
 ## Display deductions (20 below full marks, 97 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -76,6 +42,112 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#wps) | Ordinary | Deviation | Vertical text takes effect and the column spacing in the interface is normal (the large column spacing appears only in the PDF); colons and some other punctuation are not switched to vertical glyphs; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
 | [C16-03 Complex scripts](https://quirekit.github.io/docx-bench/en/probes/C16-03/index.md#wps) | Rare | Deviation | In the interface, Devanagari and Thai glyph combinations are correct (letter-by-letter scattering appears only in the PDF), and the long Thai sentence wraps in the middle of the word "ภาษา"; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
 
+### Screenshots of display deductions
+
+*C01-07 Highlight and character shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+
+*C02-01 Alignment · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
+
+*C02-05 Tab stops · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C02/p05.webp)
+
+*C04-03 Heading numbering linked to heading styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C04/p03.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+
+*C09-03 Pie and doughnut charts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
+
+*C11-02 Long footnote continued across pages · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C11/p04.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C11/p05.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
+
+*C12-01 Insertion and deletion tracked changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+
+*C13-01 Inline equation · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
+
+*C13-02 Display equations and equation numbers · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C13/p03.webp)
+
+*C13-04 Matrix and piecewise function · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
+
+*C13-05 Integral, summation and limit · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
+
+*C08-10 WordArt · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+
+*C09-04 Scatter chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C09/p04.webp)
+
+*C11-04 Footnote separator and continuation separator · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C11/p09.webp)
+
+*C12-03 Moved tracked change · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C12/p03.webp)
+
+*C12-04 Table row insert and delete tracked changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C12/p04.webp)
+
+*C14-06 Vertical text · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C14/p06.webp)
+
+*C16-03 Complex scripts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
+
 ## Editing deductions (0 below full marks, 0 full marks)
 
 No deductions.
@@ -87,6 +159,26 @@ No deductions.
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#wps) | Common | Partial | In the interface, the Symbol dot, Wingdings arrow/square/check mark and picture bullets are all correct (the missing ones appear only in the PDF); after the round trip the picture bullet is clearly enlarged in Word |
 | [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#wps) | Common | Partial | Judged in the interface: comments, replies and resolved (grayed out) are all shown in the comments sidebar; after the round trip comments lose the author abbreviation ([甲1] becomes [1]) |
 | [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#wps) | Common | Partial | Judged in the interface: tracked changes and comments are colored by author, and comment replies are shown as a thread; after the round trip some comments lose the author abbreviation |
+
+### Screenshots of round trip deductions
+
+*C04-06 Bullets · Round trip Partial · Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export/p06.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export-edited/p06.webp)
+
+*C12-05 Comments, replies and resolved · Round trip Partial · Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p05.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p05.webp)
+
+*C12-06 Multiple authors · Round trip Partial · Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p06.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p06.webp)
 
 ## Compare with another editor
 

@@ -17,41 +17,6 @@
 
 结果只代表测试时的版本。LibreOffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 典型显示问题截图
-
-下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
-
-*C10-02 题注 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p02.webp)
-
-*C10-03 交叉引用 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p03.webp)
-
-*C11-01 脚注编号格式与每页重新编号 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p02.webp)
-
-*C02-09 中文版式 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
-- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p13.webp)
-
-*C03-05 直接格式覆盖样式 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
-
-*C07-05 斜线表头 · 显示判定: 缺失*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p08.webp)
-
 ## 显示扣分项（37 项未得满分，80 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -94,6 +59,201 @@
 | [C16-02 中日韩与拉丁、阿拉伯混排](https://quirekit.github.io/docx-bench/probes/C16-02/index.md#libreoffice) | 一般 | 偏差 | “关闭自动加空”一行仍加了空隙；往返后该行也被加空 |
 | [C17-03 文档属性与自定义属性](https://quirekit.github.io/docx-bench/probes/C17-03/index.md#libreoffice) | 一般 | 偏差 | 关键词分隔符显示为逗号；导出丢失类别属性，关键词分隔符改变，自定义“页数上限”由整数变为浮点 |
 
+### 显示扣分项截图
+
+*C02-09 中文版式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p13.webp)
+
+*C03-05 直接格式覆盖样式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
+
+*C05-03 分节符类型 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p06.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p07.webp)
+
+*C07-05 斜线表头 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p08.webp)
+
+*C10-02 题注 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p02.webp)
+
+*C10-03 交叉引用 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p03.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p01.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p02.webp)
+
+*C13-04 矩阵与分段函数 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p04.webp)
+
+*C14-01 拼音指南 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C14/p01.webp)
+
+*C01-09 着重号 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p09.webp)
+
+*C03-01 样式继承链 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p02.webp)
+
+*C04-02 中文编号 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p02.webp)
+
+*C04-06 项目符号 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p06.webp)
+
+*C05-04 分栏 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p08.webp)
+
+*C05-05 文档网格 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p09.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p09.webp)
+
+*C07-09 边框冲突与单元格底纹 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p12.webp)
+
+*C08-05 预设形状与填充线条 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p05.webp)
+
+*C08-12 VML 旧式形状 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p12.webp)
+
+*C11-02 跨页续排的长脚注 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p03.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p04.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p05.webp)
+
+*C12-02 格式修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p02.webp)
+
+*C13-01 行内公式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p01.webp)
+
+*C13-02 显示公式与公式编号 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p02.webp)
+
+*C13-03 分式、根式、上下标 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p03.webp)
+
+*C13-05 积分、求和与极限 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p05.webp)
+
+*C02-08 首字下沉与悬挂 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p12.webp)
+
+*C05-07 行号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![LibreOffice p11](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p11.webp)
+
+*C05-08 页面垂直对齐 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p12.webp)
+- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p13.webp)
+
+*C08-03 定位基准 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p03.webp)
+
+*C08-10 艺术字 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p10.webp)
+
+*C14-02 带圈字符 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C14/p02.webp)
+
+*C14-05 合并字符 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C14/p05.webp)
+
+*C01-12 文字效果 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p12.webp)
+
+*C08-04 裁剪、旋转与翻转 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p04.webp)
+
+*C11-04 脚注分隔线与续接分隔线 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p07.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p08.webp)
+
+*C16-02 中日韩与拉丁、阿拉伯混排 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C16/p02.webp)
+
+*C17-03 文档属性与自定义属性 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p03.webp)
+
 ## 编辑扣分项（19 项未得满分，54 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -117,6 +277,103 @@
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#libreoffice) | 常用 | 部分 | 批注右键 → 回复批注、已解决会话可用，导出回复挂在第一条批注下、整串 done=1；但回复正文被自动加上“Reply to 审阅者丁 (2026/03/06, 16:30): …”引用，作者与内容都不是被回复的批注 |
 | [C13-06 旧式公式对象](https://quirekit.github.io/docx-bench/probes/C13-06/index.md#libreoffice) | 常用 | 部分 | 旧式公式对象可选中，剪切粘贴可移到行尾（拖动只改垂直偏移）；对象只带预览图，不能修改公式内容 |
 | [C14-01 拼音指南](https://quirekit.github.io/docx-bench/probes/C14-01/index.md#libreoffice) | 常用 | 部分 | 格式 → 注音对话框把“长”的注音改为 cháng；对话框无字号，只能改注音字符样式，全部注音一起变为 8 磅；原注音由多段文字组成，导入后只剩最后一段，导出同样丢失（编辑前已有）；导出核对：拼音 11→11 处；新的拼音文字 ['n', 'n', 'n']；新的拼音字号（半磅）['16']；同时有多处拼音文字改变，像是导出把原拼音改坏了 |
+
+### 编辑扣分项截图
+
+*C07-05 斜线表头 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-after.webp)
+
+*C02-03 行距 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-03-after.webp)
+
+*C02-07 分页控制 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-07-after.webp)
+
+*C02-09 中文版式 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-09-after.webp)
+
+*C04-04 继续编号与重新开始 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-04-after.webp)
+
+*C05-03 分节符类型 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-after.webp)
+
+*C05-04 分栏 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-after.webp)
+
+*C05-09 文字水印与图片水印 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-after.webp)
+
+*C06-01 首页不同 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-01-after.webp)
+
+*C06-03 链接到前一节与断开 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-03-after.webp)
+
+*C07-07 固定列宽与根据内容调整 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-07-after.webp)
+
+*C07-11 不规则表格 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-11-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-11-after.webp)
+
+*C08-01 嵌入型图片 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-01-after.webp)
+
+*C10-02 题注 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-02-after.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-01-after.webp)
+
+*C12-02 格式修订 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-after.webp)
+
+*C12-05 批注、回复与已解决 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-after.webp)
+
+*C13-06 旧式公式对象 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-after.webp)
+
+*C14-01 拼音指南 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C14/edit/C14-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C14/edit/C14-01-after.webp)
 
 ## 往返扣分项（42 项未得满分，75 项满分）
 
@@ -164,6 +421,218 @@
 | [C17-02 兼容模式](https://quirekit.github.io/docx-bench/probes/C17-02/index.md#libreoffice) | 一般 | 部分 | 显示与 Word 一致；导出丢失 spaceForUL、doNotLeaveBackslashAlone、useFELayout 兼容选项，Word 中外观未见变化 |
 | [C17-03 文档属性与自定义属性](https://quirekit.github.io/docx-bench/probes/C17-03/index.md#libreoffice) | 一般 | 部分 | 关键词分隔符显示为逗号；导出丢失类别属性，关键词分隔符改变，自定义“页数上限”由整数变为浮点 |
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#libreoffice) | 冷门 | 部分 | 显示正确；往返后表格单元格“1 第一列”变为“第一列 1” |
+
+### 往返扣分项截图
+
+*C07-05 斜线表头 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p08.webp)
+
+*C08-08 文本框与链接文本框 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p07.webp)
+
+*C10-02 题注 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p02.webp)
+
+*C10-03 交叉引用 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p01.webp)
+
+*C14-01 拼音指南 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p01.webp)
+
+*C01-03 下划线类型 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C01/reopen/export/p03.webp)
+
+*C02-06 段落边框与底纹 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p06.webp)
+
+*C02-09 中文版式 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p13.webp)
+
+*C03-02 文档默认格式与正文样式 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C03/reopen/export/p02.webp)
+
+*C04-06 项目符号 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C04/reopen/export/p06.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p09.webp)
+
+*C07-10 表格对齐与缩进 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p13.webp)
+
+*C08-05 预设形状与填充线条 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p04.webp)
+
+*C08-12 VML 旧式形状 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p11.webp)
+
+*C10-01 目录 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p01.webp)
+
+*C10-04 超链接与书签 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p04.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C11/reopen/export/p01.webp)
+
+*C11-02 跨页续排的长脚注 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C11/reopen/export/p03.webp)
+
+*C11-03 尾注位置 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C11/reopen/export/p06.webp)
+
+*C13-01 行内公式 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C13/reopen/export/p01.webp)
+
+*C13-03 分式、根式、上下标 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C13/reopen/export/p03.webp)
+
+*C13-04 矩阵与分段函数 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C13/reopen/export/p04.webp)
+
+*C13-05 积分、求和与极限 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C13/reopen/export/p05.webp)
+
+*C02-08 首字下沉与悬挂 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p12.webp)
+
+*C10-06 计算域与 IF 域 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p06.webp)
+
+*C14-02 带圈字符 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p02.webp)
+
+*C14-05 合并字符 · 往返 丢失 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p05.webp)
+
+*C05-07 行号 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C05/reopen/export/p12.webp)
+
+*C07-08 浮动表格与文字环绕 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p11.webp)
+
+*C08-03 定位基准 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p03.webp)
+
+*C08-04 裁剪、旋转与翻转 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p04.webp)
+
+*C08-10 艺术字 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p09.webp)
+
+*C10-05 日期与文档属性域 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p05.webp)
+
+*C10-07 邮件合并域 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p07.webp)
+
+*C11-04 脚注分隔线与续接分隔线 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C11/reopen/export/p07.webp)
+
+*C14-04 双行合一 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p04.webp)
+
+*C14-06 竖排文字 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p03.webp)
+
+*C16-02 中日韩与拉丁、阿拉伯混排 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C16/reopen/export/p02.webp)
+
+*C17-01 限制编辑与只读推荐 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p01.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p01.webp)
+
+*C17-02 兼容模式 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p02.webp)
+
+*C17-03 文档属性与自定义属性 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p03.webp)
+
+*C16-01 从右到左段落与表格 · 往返 部分 · 往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C16/reopen/export/p01.webp)
 
 ## 与其他产品逐项对比
 

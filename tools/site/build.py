@@ -7,14 +7,17 @@ llms.txt. Screenshots are compressed from results/ into out-dir/img/.
 from __future__ import annotations
 
 import csv
+import functools
 import itertools
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
 
 from bs4 import BeautifulSoup
 from PIL import Image
+from pypdf import PdfReader
 
 from tools.report import figures
 
@@ -65,14 +68,43 @@ def page_markdown(html: str) -> str:
     return to_markdown(html, title, canonical, alternates, note)
 
 
+@functools.cache
+def pdf_pages(pdf: Path) -> list[str]:
+    """Text of every page of a PDF, compacted so headings match without their spacing.
+
+    @param pdf PDF path.
+    @returns One string per page; empty when the file is missing or unreadable.
+    """
+    if not pdf.exists():
+        return []
+    try:
+        reader = PdfReader(str(pdf))
+        return [re.sub(r"\s+", "", page.extract_text() or "") for page in reader.pages]
+    except Exception:  # noqa: BLE001 - a broken export PDF only means no screenshot
+        return []
+
+
+def reopen_page(pdf: Path, probe_id: str) -> str | None:
+    """Name of the page image holding a probe in Word's rendering of an export.
+
+    @param pdf Word's PDF of the export; the page images sit in the folder of the same name.
+    @param probe_id Probe id, as printed in its heading.
+    @returns Page name such as p05, or None when the probe is not found.
+    """
+    for i, text in enumerate(pdf_pages(pdf)):
+        if probe_id in text:
+            return f"p{i + 1:02d}"
+    return None
+
+
 def images(rnd: Round, out: Path) -> dict:
     """Compress every screenshot a page shows.
 
     @param rnd Round.
     @param out Site directory.
-    @returns ``{"word": {probe: [(src, w, h)]}, "pages": {(product, probe): [...]}, "edit": {(product, probe): [...]}}``.
+    @returns ``{"word": {probe: [(src, w, h)]}, "pages" | "edit" | "reopen": {(product, probe): [...]}, "overview": ...}``.
     """
-    found = {"word": {}, "pages": {}, "edit": {}}
+    found = {"word": {}, "pages": {}, "edit": {}, "reopen": {}}
     folders = {p.id: p.folder or p.id for p in PRODUCTS}
     cat_dirs = {d.name[:3]: d.name for d in (rnd.results / "word").iterdir() if d.is_dir()}
     for probe in rnd.probes:
@@ -92,7 +124,7 @@ def images(rnd: Round, out: Path) -> dict:
             shots = []
             from .data import pages as page_names
             for name in page_names(row["页码"])[:4] if row else []:
-                src = find(rnd.results / folder / cat / "pages", name)
+                src = find(rnd.results / folder / cat / "pages", name) or find(rnd.results / folder / cat / "ui", name)
                 if src:
                     w, h = webp(src, out / "img" / folder / probe.category / f"{name}.webp", PAGE_WIDTH, crop=probe.category not in WHOLE_PAGE)
                     shots.append((url(f"img/{folder}/{probe.category}/{name}.webp"), w, h, name))
@@ -105,6 +137,20 @@ def images(rnd: Round, out: Path) -> dict:
                                 SHOT_WIDTH, 68)
                     shots.append((url(f"img/{folder}/{probe.category}/edit/{probe.id}-{stage}.webp"), w, h, stage))
             found["edit"][(product.id, probe.id)] = shots
+            # Word reopening the product's export, only where the round trip lost something. The page is found by
+            # the probe's heading in Word's PDF of the export, since an export may paginate differently.
+            shots = []
+            for col, sub in (("往返-原样", "export"), ("往返-编辑", "export-edited")):
+                if not row or row.get(col) not in ("部分", "丢失", "损坏"):
+                    continue
+                reopen = rnd.results / folder / cat / "word-reopen"
+                name = reopen_page(reopen / f"{sub}.pdf", probe.id)
+                src = find(reopen / sub, name) if name else None
+                if src:
+                    w, h = webp(src, out / "img" / folder / probe.category / "reopen" / sub / f"{name}.webp", PAGE_WIDTH,
+                                crop=probe.category not in WHOLE_PAGE)
+                    shots.append((url(f"img/{folder}/{probe.category}/reopen/{sub}/{name}.webp"), w, h, sub))
+            found["reopen"][(product.id, probe.id)] = shots
     found["overview"] = overviews(rnd, out)
     return found
 
@@ -197,7 +243,7 @@ def site_pages(rnd: Round, out: Path, shots: dict, pages: list[str]) -> None:
         write(root, f"products/{product.id}/", product_page(rnd, product, shots), pages)
     write(root, "compare/", compare_index(rnd), pages)
     for a, b in itertools.combinations(PRODUCTS, 2):
-        write(root, f"compare/{a.id}-vs-{b.id}/", compare_pair(rnd, a, b), pages)
+        write(root, f"compare/{a.id}-vs-{b.id}/", compare_pair(rnd, a, b, shots), pages)
     write(root, "data/", data_page(rnd), pages)
     write(root, "classic-progress/", progress_page(rnd), pages)
     if not prefix():

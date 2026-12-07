@@ -7,8 +7,6 @@ from pathlib import Path
 
 import markdown
 
-from tools.report import figures
-
 from . import content
 from .data import DISPLAY_CREDIT, EDIT_CREDIT, PRODUCTS, ROOT, RT_CREDIT, TIERS, Probe, Product, Round
 from .html import REPO, asset, chip, e, num, page, tone, url
@@ -426,6 +424,47 @@ def overview_figure(shots: dict, probe: Probe) -> str:
             f'<figcaption>{e(caption)}</figcaption></figure>')
 
 
+def reopen_figure(shots: dict, probe: Probe, product: Product) -> str:
+    """Word's original page beside Word reopening the product's export, where the round trip lost something.
+
+    @param shots Screenshots from build.images.
+    @param probe Probe.
+    @param product Product.
+    @returns HTML, empty when there is no such screenshot.
+    """
+    own = shots.get("reopen", {}).get((product.id, probe.id), [])
+    if not own:
+        return ""
+    ref = shots["word"].get(probe.id, [])[:1]
+    kinds = {"export": L("原样导出", "as-opened export"), "export-edited": L("编辑后导出", "edited export")}
+    tags = [L("Word 原文件", "Word original")] * len(ref) + \
+        [L(f"Word 打开{nm(product)}{kinds[k]}", f"Word opening {nm(product)}'s {kinds[k]}") for *_, k in own]
+    caption = L(f"往返：{nm(product)} 保存的文件在 Word 里重新打开，左为原文件（点图放大）",
+                f"Round trip: {nm(product)}'s saved file reopened in Word, the original on the left (click to zoom)")
+    return figure(ref + own, caption, "pair", tags)
+
+
+def gallery(parts: list[str], first: int = 6, step: int = 6) -> str:
+    """Figures shown a few at a time: the first batch in the page, the rest behind a load-more button.
+
+    Later batches sit in <template> elements, so their images are not fetched until the reader asks for them.
+
+    @param parts Figure HTML, one per item.
+    @param first Items shown at once.
+    @param step Items each click adds.
+    @returns HTML, empty when there are no figures.
+    """
+    parts = [x for x in parts if x]
+    if not parts:
+        return ""
+    rest = parts[first:]
+    batches = "".join(f'<template class="more" data-count="{len(rest[i:i + step])}">{"".join(rest[i:i + step])}</template>'
+                      for i in range(0, len(rest), step))
+    button = (f'<button type="button" class="more-btn" data-left="{len(rest)}">'
+              f'{L(f"加载更多（还有 {len(rest)} 项）", f"Load more ({len(rest)} left)")}</button>') if rest else ""
+    return f'<div class="gallery">{"".join(parts[:first])}{batches}{button}</div>'
+
+
 def probe_page(rnd: Round, probe: Probe, shots: dict) -> str:
     """One probe across every product.
 
@@ -472,7 +511,7 @@ def probe_page(rnd: Round, probe: Probe, shots: dict) -> str:
             f'{chip(d.get("往返-原样", ""), L("往返·原样", "Round trip · as opened"))}'
             f'{chip(d.get("往返-编辑", ""), L("往返·编辑后", "Round trip · after editing"))}</div>'
             f'{"".join(notes) or L("<p class=muted>本探针未测。</p>", "<p class=muted>Not tested on this probe.</p>")}'
-            f'{display_figure(shots, probe, p, page_label)}'
+            f'{display_figure(shots, probe, p, page_label)}{reopen_figure(shots, probe, p)}'
             f'{figure(shots["edit"].get((p.id, probe.id), []), L(f"{nm(p)} 编辑前 / 编辑后（点图放大）", f"{nm(p)} before / after editing (click to zoom)"), "edit", [L("编辑前", "Before"), L("编辑后", "After")])}</section>')
     nav = '<nav class="pager">' + (f'<a href="{url(f"probes/{prev_p.id}/")}">← {e(prev_p.id)} {e(pn(prev_p))}</a>' if prev_p else "<span></span>") \
         + (f'<a href="{url(f"probes/{next_p.id}/")}">{e(next_p.id)} {e(pn(next_p))} →</a>' if next_p else "") + "</nav>"
@@ -514,11 +553,41 @@ def probe_page(rnd: Round, probe: Probe, shots: dict) -> str:
                 body, [("probes/", L("全部探针", "Probes")), (f"probes/{probe.id}/", f"{probe.id} {pn(probe)}")], schema)
 
 
-def deductions(rnd: Round, product: Product) -> str:
-    """Every probe where a product did not earn full marks, by dimension.
+def deduction_figure(shots: dict, probe: Probe, product: Product, dim: str, grade: str) -> str:
+    """The screenshots behind one deduction: the page against Word, the edit before and after, or Word reopening the export.
+
+    @param shots Screenshots from build.images.
+    @param probe Probe.
+    @param product Product.
+    @param dim 显示, 编辑 or 往返.
+    @param grade The product's grade on that dimension.
+    @returns HTML, empty when there is no screenshot.
+    """
+    caption = f"{probe.id} {pn(probe)} · {tr(dim)} {tr(grade)}"
+    if dim == "显示":
+        return display_figure(shots, probe, product, caption)
+    if dim == "编辑":
+        edit = shots["edit"].get((product.id, probe.id), [])
+        if not edit:
+            return display_figure(shots, probe, product, caption + L("（界面里没有入口，无编辑截图，附显示截图）",
+                                                                     " (no entry point in the UI, so the display is shown instead)"))
+        return figure(edit, caption + L("：编辑前 / 编辑后（点图放大）", ": before / after editing (click to zoom)"),
+                      "edit", [L("编辑前", "Before"), L("编辑后", "After")])
+    found = reopen_figure(shots, probe, product)
+    if found:
+        return found.replace("<figcaption>", f"<figcaption>{e(caption)} · ", 1)
+    if grade == "损坏":
+        return (f'<figure class="shots none"><figcaption>{e(caption)}{L("：Word 无法打开导出的文件，没有可截的页面。", ": Word cannot open the exported file, so there is no page to show.")}'
+                f'</figcaption></figure>')
+    return ""
+
+
+def deductions(rnd: Round, product: Product, shots: dict) -> str:
+    """Every probe where a product did not earn full marks, by dimension, each table followed by its screenshots.
 
     @param rnd Round.
     @param product Product.
+    @param shots Screenshots from build.images.
     @returns HTML.
     """
     out = []
@@ -539,9 +608,14 @@ def deductions(rnd: Round, product: Product) -> str:
                        for p in sorted(items, key=lambda p: (-p.weight, credit[grade(p)], p.id)))
         heading = L(f"{name}扣分项（{len(items)} 项未得满分，{full} 项满分）",
                     f"{tr(name)} deductions ({len(items)} below full marks, {full} full marks)")
+        ordered = sorted(items, key=lambda p: (-p.weight, credit[grade(p)], p.id))
+        figs = [deduction_figure(shots, p, product, name, grade(p)) for p in ordered]
+        shots_head = (f'<h3>{L(f"{name}扣分项截图", f"Screenshots of {tr(name).lower()} deductions")}</h3>'
+                      if any(figs) else "")
         out.append(f'<h2 id="{anchors[name]}">{heading}</h2>'
                    + (f'<div class="scroll"><table class="ded"><tr><th>{L("探针", "Probe")}</th><th>{L("层级", "Tier")}</th>'
                       f'<th>{L("判定", "Verdict")}</th><th>{L("原因", "Reason")}</th></tr>{rows}</table></div>'
+                      + shots_head + gallery(figs)
                       if items else L("<p>没有扣分项。</p>", "<p>No deductions.</p>")))
     return "".join(out)
 
@@ -593,27 +667,6 @@ def progress_link() -> str:
              f'<p class="note">Progress on fixing these deductions is public item by item on <a href="{url("classic-progress/")}">Classic progress</a>: each fix gets a tick and is re-tested in the next round.</p>')
 
 
-def problem_figures(rnd: Round, product: Product, shots: dict) -> str:
-    """Screenshots of a product's typical display problems, each beside Word's page.
-
-    @param rnd Round.
-    @param product Product.
-    @param shots Screenshots from build.images.
-    @returns HTML, empty when the product has none.
-    """
-    chosen = figures.problems(rnd, product.id, 6)
-    parts = [display_figure(shots, p, product,
-                            f"{p.id} {pn(p)} · {L('显示判定', 'Display verdict')}: {tr(p.display[product.id]['显示'])}")
-             for p in chosen]
-    parts = [x for x in parts if x]
-    if not parts:
-        return ""
-    head = L("典型显示问题截图", "Screenshots of typical display problems")
-    lead = L("下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。",
-             "The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.")
-    return f'<h2 id="shots">{head}</h2><p class="muted">{lead}</p>' + "".join(parts)
-
-
 def product_page(rnd: Round, product: Product, shots: dict) -> str:
     """One product with all its deductions.
 
@@ -637,7 +690,7 @@ def product_page(rnd: Round, product: Product, shots: dict) -> str:
 <dt>Project</dt><dd><a href="{e(product.url)}" rel="nofollow noopener">{e(product.url)}</a></dd>
 </dl>"""
         caveat = f'Results reflect only the version tested. Later updates to {e(name)} are not covered; if you think a verdict is wrong, please report it in <a href="{REPO}/issues">GitHub Issues</a>.'
-        toc = '<nav class="toc"><a href="#shots">Screenshots</a><a href="#display">Display deductions</a><a href="#edit">Editing deductions</a><a href="#rt">Round-trip deductions</a></nav>'
+        toc = '<nav class="toc"><a href="#display">Display deductions</a><a href="#edit">Editing deductions</a><a href="#rt">Round-trip deductions</a></nav>'
         cmp_head = "Compare with another editor"
         desc = (f"{name} {tr(product.version)} on 121 Word feature probes: total {num(s.get('总分'))}, display {num(s.get('显示'))}, "
                 f"editing {num(s.get('编辑'))}, round trip {num(s.get('往返'))}, with every deduction and its reason.")
@@ -652,7 +705,7 @@ def product_page(rnd: Round, product: Product, shots: dict) -> str:
 <dt>项目地址</dt><dd><a href="{e(product.url)}" rel="nofollow noopener">{e(product.url)}</a></dd>
 </dl>"""
         caveat = f'结果只代表测试时的版本。{e(name)} 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 <a href="{REPO}/issues">GitHub Issues</a> 反馈。'
-        toc = '<nav class="toc"><a href="#shots">问题截图</a><a href="#display">显示扣分</a><a href="#edit">编辑扣分</a><a href="#rt">往返扣分</a></nav>'
+        toc = '<nav class="toc"><a href="#display">显示扣分</a><a href="#edit">编辑扣分</a><a href="#rt">往返扣分</a></nav>'
         cmp_head = "与其他产品逐项对比"
         desc = (f"{name} {product.version} 在 121 个 Word 特性探针上的 DOCX 兼容性测评：总分 {num(s.get('总分'))}，"
                 f"显示 {num(s.get('显示'))}、编辑 {num(s.get('编辑'))}、往返 {num(s.get('往返'))}，列出每一项扣分与原因。")
@@ -663,8 +716,7 @@ def product_page(rnd: Round, product: Product, shots: dict) -> str:
 {progress_link() if product.id == "classic" else ""}
 <p class="note">{caveat}</p>
 {toc}
-{problem_figures(rnd, product, shots)}
-{deductions(rnd, product)}
+{deductions(rnd, product, shots)}
 <h2>{cmp_head}</h2>
 <p class="pills">{others}</p>"""
     return page(f"products/{product.id}/", title, desc, body,
@@ -701,16 +753,45 @@ def compare_index(rnd: Round) -> str:
                 body, [("compare/", L("对比", "Compare"))])
 
 
-def compare_pair(rnd: Round, a: Product, b: Product) -> str:
+def compare_figure(shots: dict, probe: Probe, a: Product, b: Product, dims: list[int]) -> str:
+    """Both products' screenshots on one probe where their verdicts differ.
+
+    Display differences show Word beside both pages; editing differences add both edits' after shots; round-trip
+    differences add Word reopening each export.
+
+    @param shots Screenshots from build.images.
+    @param probe Probe.
+    @param a First product.
+    @param b Second product.
+    @param dims Indexes of the differing dimensions: 0 display, 1 editing, 2 round trip.
+    @returns HTML.
+    """
+    head = f"{probe.id} {pn(probe)}"
+    ref = shots["word"].get(probe.id, [])[:1]
+    own = [(x, f"{nm(p)} {x[3]}") for p in (a, b) for x in shots["pages"].get((p.id, probe.id), [])[:1]]
+    parts = [figure(ref + [x for x, _ in own], head + L("：显示，左为 Word 参考（点图放大）", ": display, Word's reference on the left (click to zoom)"),
+                    "pair", [L("Word 参考", "Word reference")] * len(ref) + [t for _, t in own])]
+    if 1 in dims:
+        after = [(x, f"{nm(p)} {L('编辑后', 'after editing')}") for p in (a, b)
+                 for x in shots["edit"].get((p.id, probe.id), []) if x[3] == "after"]
+        parts.append(figure([x for x, _ in after], head + L("：编辑后（点图放大）", ": after editing (click to zoom)"), "edit",
+                            [t for _, t in after]))
+    if 2 in dims:
+        parts += [reopen_figure(shots, probe, p) for p in (a, b)]
+    return f'<div class="cmp-shots">{"".join(x for x in parts if x)}</div>'
+
+
+def compare_pair(rnd: Round, a: Product, b: Product, shots: dict) -> str:
     """Pairwise comparison page.
 
     @param rnd Round.
     @param a First product.
     @param b Second product.
+    @param shots Screenshots from build.images.
     @returns Document.
     """
     credit = [DISPLAY_CREDIT, EDIT_CREDIT, RT_CREDIT]
-    rows, wins = [], {a.id: 0, b.id: 0}
+    rows, figs, wins = [], [], {a.id: 0, b.id: 0}
     same = L("同", "same")
     for probe in rnd.probes:
         ga = [g(probe, a.id) for _, _, g in MATRIX_DIMS]
@@ -726,6 +807,7 @@ def compare_pair(rnd: Round, a: Product, b: Product) -> str:
             cells = "".join(f'<td>{chip(ga[i]) if i in diff else f"<span class=muted>{same}</span>"}</td>'
                             f'<td>{chip(gb[i]) if i in diff else ""}</td>' for i in range(3))
             rows.append(f'<tr><td>{plink(probe)}</td><td>{tier_chip(probe)}</td>{cells}</tr>')
+            figs.append(compare_figure(shots, probe, a, b, diff))
     s = rnd.scores["products"]
     na, nb = nm(a), nm(b)
     head = (f'<tr><th rowspan="2">{L("探针", "Probe")}</th><th rowspan="2">{L("层级", "Tier")}</th><th colspan="2">{L("显示", "Display")}</th>'
@@ -734,7 +816,7 @@ def compare_pair(rnd: Round, a: Product, b: Product) -> str:
     if en():
         title_h = f"{e(na)} vs {e(nb)}: DOCX compatibility compared"
         text = (f"The table lists only the {len(rows)} probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. "
-                f"Weighted, {e(na)} leads by {wins[a.id]} weight points and {e(nb)} by {wins[b.id]}. Click a probe for both sides' screenshots and reasons. Tested 2026-12-05 to 2026-12-06.")
+                f"Weighted, {e(na)} leads by {wins[a.id]} weight points and {e(nb)} by {wins[b.id]}. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.")
         pills = (f'<a href="{url(f"products/{a.id}/")}">All deductions of {e(na)}</a><a href="{url(f"products/{b.id}/")}">All deductions of {e(nb)}</a>'
                  f'<a href="{url("compare/")}">Pick another pair</a>')
         desc = (f"{na} and {nb} opening the same Word documents, probe by probe: total {num(s.get(a.id, {}).get('总分'))} vs "
@@ -743,7 +825,7 @@ def compare_pair(rnd: Round, a: Product, b: Product) -> str:
     else:
         title_h = f"{e(na)} 与 {e(nb)} 的 DOCX 兼容性对比"
         text = (f"下表只列两者判定不同的探针（{len(rows)} 个），按维度标出各自的等级；相同的维度标“同”。"
-                f"加权计，{e(na)} 领先 {wins[a.id]} 分权重，{e(nb)} 领先 {wins[b.id]} 分权重。点探针名看两者的截图与原因。测试时间 2026-12-05 至 2026-12-06。")
+                f"加权计，{e(na)} 领先 {wins[a.id]} 分权重，{e(nb)} 领先 {wins[b.id]} 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。")
         pills = (f'<a href="{url(f"products/{a.id}/")}">{e(na)} 全部扣分项</a><a href="{url(f"products/{b.id}/")}">{e(nb)} 全部扣分项</a>'
                  f'<a href="{url("compare/")}">换一组对比</a>')
         desc = (f"{na} 和 {nb} 打开同一批 Word 文档的逐项对比：总分 {num(s.get(a.id, {}).get('总分'))} 对 "
@@ -753,6 +835,8 @@ def compare_pair(rnd: Round, a: Product, b: Product) -> str:
 {score_table(rnd, [a, b])}
 <p>{text}</p>
 <div class="scroll"><table class="cmp">{head}{"".join(rows)}</table></div>
+<h2>{L("逐项截图", "Screenshots, probe by probe")}</h2>
+{gallery(figs, 4, 6)}
 <p class="pills">{pills}</p>"""
     return page(f"compare/{a.id}-vs-{b.id}/", title, desc, body,
                 [("compare/", L("对比", "Compare")), (f"compare/{a.id}-vs-{b.id}/", f"{na} vs {nb}")])

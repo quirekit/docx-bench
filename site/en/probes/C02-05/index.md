@@ -247,6 +247,12 @@ Display: Wrong · Editing: Preserved only · Round trip · as opened: Partial ·
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
 - ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C02/p05.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p05.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-05-before.webp)

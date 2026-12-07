@@ -241,6 +241,12 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
 - ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C01/p05.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p05.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-05-before.webp)
@@ -260,6 +266,12 @@ Display: Correct · Editing: Partial · Round trip · as opened: Partial · Roun
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p02.webp)
 
 *JitWord before / after editing*
 

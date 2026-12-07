@@ -17,44 +17,6 @@ round trip preserves everything (unchanged parts stay byte for byte). On display
 
 Results reflect only the version tested. Later updates to MROffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C04-06 Bullets · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
-- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
-
-*C08-08 Text box and linked text boxes · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C08/p08.webp)
-
-*C06-05 Page X of Y · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
-- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C06/p11.webp)
-- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C06/p12.webp)
-
-*C11-02 Long footnote continued across pages · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
-
-*C02-05 Tab stops · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C02/p05.webp)
-
-*C11-01 Footnote number format and per-page restart · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
-
 ## Display deductions (48 below full marks, 63 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -108,6 +70,258 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#mroffice) | Ordinary | Deviation | Theme accent color, hyperlink color and the Latin theme fonts (Georgia/Verdana) are correct, but the East Asian theme font does not take effect: the Chinese in headings and body does not use HeiTi/KaiTi, and the Chinese in the accent color line is not bold |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#mroffice) | Rare | Deviation | RTL paragraph direction, full stop position, the order of numbers and English in the Arabic text, and the table column order are all correct; the table cell "1 第一列" is shown as "第一列 1" (the cell paragraph is not laid out as RTL); the as-opened export is byte-for-byte identical to the original, and "【已编辑】" appears only at the end of the first heading line |
 
+### Screenshots of display deductions
+
+*C02-05 Tab stops · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C02/p05.webp)
+
+*C04-06 Bullets · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
+
+*C05-03 Section break types · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C05/p05.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C05/p06.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C05/p07.webp)
+
+*C05-09 Text watermark and picture watermark · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![MROffice p14](https://quirekit.github.io/docx-bench/img/mroffice/C05/p14.webp)
+- ![MROffice p15](https://quirekit.github.io/docx-bench/img/mroffice/C05/p15.webp)
+
+*C06-05 Page X of Y · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C06/p11.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C06/p12.webp)
+
+*C08-08 Text box and linked text boxes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C08/p08.webp)
+
+*C11-01 Footnote number format and per-page restart · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
+
+*C11-02 Long footnote continued across pages · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
+
+*C11-03 Endnote position · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C11/p06.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C11/p09.webp)
+
+*C02-09 Asian typography · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C02/p13.webp)
+
+*C02-10 Outline level · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![MROffice p14](https://quirekit.github.io/docx-bench/img/mroffice/C02/p14.webp)
+
+*C03-01 Style inheritance chain · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C03/p01.webp)
+
+*C03-05 Direct formatting overriding styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C03/p05.webp)
+
+*C04-03 Heading numbering linked to heading styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C04/p03.webp)
+
+*C05-04 Columns · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C05/p08.webp)
+
+*C05-05 Document grid · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C05/p09.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C07/p09.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C07/p12.webp)
+
+*C08-02 Wrapping style · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C08/p02.webp)
+
+*C08-12 VML legacy shapes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C08/p12.webp)
+
+*C09-03 Pie and doughnut charts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C09/p03.webp)
+
+*C13-01 Inline equation · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C13/p01.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C13/p03.webp)
+
+*C13-04 Matrix and piecewise function · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C13/p04.webp)
+
+*C15-01 Content controls · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C15/p01.webp)
+
+*C05-07 Line numbers · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C05/p11.webp)
+
+*C08-03 Positioning base · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C08/p03.webp)
+
+*C08-04 Crop, rotate and flip · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C08/p04.webp)
+
+*C08-10 WordArt · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C08/p10.webp)
+
+*C11-04 Footnote separator and continuation separator · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C11/p07.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C11/p08.webp)
+
+*C14-02 Enclosed characters · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C14/p02.webp)
+
+*C14-03 Horizontal in vertical · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C14/p03.webp)
+
+*C14-04 Combine characters (two lines in one) · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C14/p04.webp)
+
+*C14-05 Combine characters (merged characters) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C14/p05.webp)
+
+*C14-06 Vertical text · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C14/p06.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C14/p07.webp)
+
+*C01-12 Text effects · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C01/p12.webp)
+
+*C02-08 Drop cap and in margin · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C02/p12.webp)
+
+*C03-03 Character styles and linked styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C03/p03.webp)
+
+*C03-04 Table styles and conditional formatting · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C03/p04.webp)
+
+*C04-07 Tab and space after the number · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C04/p07.webp)
+
+*C05-06 Page border · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C05/p10.webp)
+
+*C08-07 Group object · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C08/p07.webp)
+
+*C10-05 Date and document property fields · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C10/p05.webp)
+
+*C10-08 Index · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C10/p08.webp)
+
+*C15-02 Repeating section content control · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C15/p02.webp)
+
+*C15-03 Legacy form fields · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C15/p03.webp)
+
+*C17-04 Theme · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C17/p04.webp)
+
+*C16-01 Right-to-left paragraphs and tables · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C16/p01.webp)
+
 ## Editing deductions (26 below full marks, 48 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -138,6 +352,138 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#mroffice) | Common | Partial | The numerator x+1 can be changed directly to x+2; a degree cannot be added to the radical in place, and the only way is to replace it with the Equation → Structure → Radical → degree radical template and re-enter 3 and x+y; the exported m:deg is 3 |
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md#mroffice) | Common | Partial | In Print Layout this file stays in “Draft preview” and cannot be edited, so it has to be switched to Web Layout; after switching, clicked the pinyin of “长” → Home → Phonetic Guide, changed the pinyin to cháng and the size from 5 to 8 pt, and the interface updates immediately; the export has w:rt cháng and hps=16, and the other pinyin is unchanged |
 | [C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md#mroffice) | Common | Partial | Typed at the end of the plain-text control, chose “选项三” in the drop-down list, chose “北区” in the combo box, changed the date control to 20 March, and clicked the unchecked check box to check it; all display correctly, and the sdt values of the first four are correct in the export; but the checked check box exports w14:checked=1 with an empty sdtContent, and ☒ is written outside the control as ordinary text; Export check: Reflected 3/4: text, drop-down item, date; export defect: check box content is empty. |
+
+### Screenshots of editing deductions
+
+*C03-05 Direct formatting overriding styles · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-05-after.webp)
+
+*C04-05 Legal-style numbering · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-05-after.webp)
+
+*C06-01 Different first page · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-01-after.webp)
+
+*C06-04 Page number format and restart · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-04-after.webp)
+
+*C06-05 Page X of Y · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-05-after.webp)
+
+*C01-02 Font size and Chinese size names · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-02-after.webp)
+
+*C03-01 Style inheritance chain · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-01-after.webp)
+
+*C03-02 Document defaults and the Normal style · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-02-after.webp)
+
+*C04-01 Multilevel list · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-01-after.webp)
+
+*C05-09 Text watermark and picture watermark · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-09-after.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-06-after.webp)
+
+*C07-05 Diagonal header · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-after.webp)
+
+*C07-11 Irregular table · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-11-after.webp)
+
+*C08-02 Wrapping style · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-02-after.webp)
+
+*C08-08 Text box and linked text boxes · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-08-after.webp)
+
+*C09-02 Line chart and combo chart · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-02-after.webp)
+
+*C09-03 Pie and doughnut charts · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-03-after.webp)
+
+*C10-02 Caption · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-after.webp)
+
+*C11-01 Footnote number format and per-page restart · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-after.webp)
+
+*C11-03 Endnote position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-after.webp)
+
+*C12-01 Insertion and deletion tracked changes · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-after.webp)
+
+*C12-06 Multiple authors · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-06-after.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-03-after.webp)
+
+*C14-01 Phonetic guide · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-after.webp)
+
+*C15-01 Content controls · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C15/edit/C15-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C15/edit/C15-01-after.webp)
 
 ## Round trip deductions (0 below full marks, 112 full marks)
 

@@ -7,7 +7,7 @@
 | 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **95.4** | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 | 12.1.29182 |
 | 2 | [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) | **72.8** | 77.2 | 47.3 | 100.0 | 81.6 | 67.5 | 33.3 | 2.43.0 |
 
-The table lists only the 95 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 295 weight points and docx-editor by 29. Click a probe for both sides' screenshots and reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 95 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 295 weight points and docx-editor by 29. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,945 @@ The table lists only the 95 probes where their verdicts differ, with each side's
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md) | Rare | Correct | Wrong | same |  | same |  |
 | [C16-02 Mixed CJK, Latin and Arabic text](https://quirekit.github.io/docx-bench/en/probes/C16-02/index.md) | Ordinary | Correct | Wrong | same |  | same |  |
 | [C16-03 Complex scripts](https://quirekit.github.io/docx-bench/en/probes/C16-03/index.md) | Rare | Deviation | Correct | same |  | same |  |
+
+## Screenshots, probe by probe
+
+*C01-02 Font size and Chinese size names: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C01/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p02.webp)
+
+*C01-02 Font size and Chinese size names: after editing*
+
+- ![WPS Office (desktop) after editing](https://quirekit.github.io/docx-bench/img/wps/C01/edit/C01-02-after.webp)
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-02-after.webp)
+
+*C01-03 Underline type: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p03.webp)
+
+*C01-03 Underline type: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-03-after.webp)
+
+*C01-04 Strikethrough and double strikethrough: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p04.webp)
+
+*C01-04 Strikethrough and double strikethrough: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-04-after.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p05.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-05-after.webp)
+
+*C01-06 Character spacing and scale: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p06.webp)
+
+*C01-06 Character spacing and scale: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-06-after.webp)
+
+*C01-07 Highlight and character shading: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p07.webp)
+
+*C01-07 Highlight and character shading: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-07-after.webp)
+
+*C01-08 Character border: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p08.webp)
+
+*C01-08 Character border: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-08-after.webp)
+
+*C01-09 Emphasis mark: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p09.webp)
+
+*C01-09 Emphasis mark: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-09-after.webp)
+
+*C01-10 Hidden text: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C01/p11.webp)
+- ![docx-editor p10](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p10.webp)
+
+*C01-10 Hidden text: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-10-after.webp)
+
+*C01-11 All caps and small caps: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p11.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C01/p12.webp)
+- ![docx-editor p11](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p11.webp)
+
+*C01-11 All caps and small caps: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-11-after.webp)
+
+*C01-12 Text effects: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p12.webp)
+
+*C01-12 Text effects: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-12-after.webp)
+
+*C01-13 Theme fonts and theme colors: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C01/p14.webp)
+- ![docx-editor p13](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p13.webp)
+
+*C01-13 Theme fonts and theme colors: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-13-after.webp)
+
+*C02-01 Alignment: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C02/p01.webp)
+
+*C02-01 Alignment: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-01-after.webp)
+
+*C02-05 Tab stops: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C02/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C02/p05.webp)
+
+*C02-06 Paragraph borders and shading: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C02/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C02/p06.webp)
+
+*C02-06 Paragraph borders and shading: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-06-after.webp)
+
+*C02-08 Drop cap and in margin: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C02/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C02/p12.webp)
+
+*C02-08 Drop cap and in margin: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-08-after.webp)
+
+*C02-09 Asian typography: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C02/p13.webp)
+- ![docx-editor p13](https://quirekit.github.io/docx-bench/img/docx-editor/C02/p13.webp)
+
+*C02-09 Asian typography: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-09-after.webp)
+
+*C02-10 Outline level: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C02/p14.webp)
+- ![docx-editor p14](https://quirekit.github.io/docx-bench/img/docx-editor/C02/p14.webp)
+
+*C02-10 Outline level: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-10-after.webp)
+
+*C03-01 Style inheritance chain: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C03/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C03/p01.webp)
+
+*C03-01 Style inheritance chain: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-01-after.webp)
+
+*C03-02 Document defaults and the Normal style: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C03/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C03/p02.webp)
+
+*C03-02 Document defaults and the Normal style: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-02-after.webp)
+
+*C03-03 Character styles and linked styles: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C03/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C03/p03.webp)
+
+*C03-03 Character styles and linked styles: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-03-after.webp)
+
+*C03-04 Table styles and conditional formatting: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C03/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C03/p04.webp)
+
+*C03-04 Table styles and conditional formatting: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-04-after.webp)
+
+*C03-05 Direct formatting overriding styles: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C03/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C03/p05.webp)
+
+*C03-05 Direct formatting overriding styles: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-05-after.webp)
+
+*C04-02 Chinese numbering: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C04/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p02.webp)
+
+*C04-02 Chinese numbering: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-02-after.webp)
+
+*C04-03 Heading numbering linked to heading styles: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C04/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p03.webp)
+
+*C04-03 Heading numbering linked to heading styles: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-03-after.webp)
+
+*C04-04 Continue numbering and restart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C04/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p04.webp)
+
+*C04-04 Continue numbering and restart: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-04-after.webp)
+
+*C04-05 Legal-style numbering: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C04/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p05.webp)
+
+*C04-05 Legal-style numbering: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-05-after.webp)
+
+*C04-06 Bullets: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C04/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p06.webp)
+
+*C04-06 Bullets: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-06-after.webp)
+
+*Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export/p06.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C04/reopen/export-edited/p06.webp)
+
+*C04-07 Tab and space after the number: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C04/p07.webp)
+- ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p07.webp)
+
+*C04-07 Tab and space after the number: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-07-after.webp)
+
+*C05-02 Margins and gutter: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C05/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p04.webp)
+
+*C05-02 Margins and gutter: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-02-after.webp)
+
+*C05-03 Section break types: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C05/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p05.webp)
+
+*C05-03 Section break types: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-03-after.webp)
+
+*C05-04 Columns: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p09.webp)
+
+*C05-04 Columns: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-04-after.webp)
+
+*C05-05 Document grid: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![docx-editor p10](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p10.webp)
+
+*C05-05 Document grid: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-05-after.webp)
+
+*C05-06 Page border: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
+- ![docx-editor p11](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p11.webp)
+
+*C05-06 Page border: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-06-after.webp)
+
+*C05-07 Line numbers: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p12.webp)
+
+*C05-07 Line numbers: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-07-after.webp)
+
+*C05-08 Page vertical alignment: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
+- ![docx-editor p13](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p13.webp)
+
+*C05-08 Page vertical alignment: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-08-after.webp)
+
+*C05-09 Text watermark and picture watermark: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![WPS Office (desktop) p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
+- ![docx-editor p15](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p15.webp)
+
+*C05-09 Text watermark and picture watermark: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-09-after.webp)
+
+*C05-10 Page background color: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
+- ![WPS Office (desktop) p18](https://quirekit.github.io/docx-bench/img/wps/C05/p18.webp)
+- ![docx-editor p17](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p17.webp)
+
+*C05-10 Page background color: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-10-after.webp)
+
+*C06-04 Page number format and restart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C06/p07.webp)
+- ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C06/p07.webp)
+
+*C06-04 Page number format and restart: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C06/edit/C06-04-after.webp)
+
+*C06-07 Header border line and distance from the edge: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C06/p14.webp)
+- ![docx-editor p14](https://quirekit.github.io/docx-bench/img/docx-editor/C06/p14.webp)
+
+*C06-07 Header border line and distance from the edge: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C06/edit/C06-07-after.webp)
+
+*C07-02 Repeat header rows across pages: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C07/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p02.webp)
+
+*C07-02 Repeat header rows across pages: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-02-after.webp)
+
+*C07-03 Rows breaking across pages and not breaking: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C07/p05.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p04.webp)
+
+*C07-03 Rows breaking across pages and not breaking: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-03-after.webp)
+
+*C07-05 Diagonal header: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p08.webp)
+
+*C07-05 Diagonal header: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-05-after.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p09.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-06-after.webp)
+
+*C07-07 Fixed column width and autofit to contents.: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
+- ![docx-editor p10](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p10.webp)
+
+*C07-07 Fixed column width and autofit to contents.: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-07-after.webp)
+
+*C07-08 Floating tables and text wrapping: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
+- ![docx-editor p11](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p11.webp)
+
+*C07-08 Floating tables and text wrapping: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-08-after.webp)
+
+*C07-10 Table alignment and indent: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
+- ![docx-editor p13](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p13.webp)
+
+*C07-10 Table alignment and indent: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-10-after.webp)
+
+*C07-11 Irregular table: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
+- ![WPS Office (desktop) p15](https://quirekit.github.io/docx-bench/img/wps/C07/p15.webp)
+- ![docx-editor p14](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p14.webp)
+
+*C07-11 Irregular table: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-11-after.webp)
+
+*C08-01 In-line pictures: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C08/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p01.webp)
+
+*C08-01 In-line pictures: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-01-after.webp)
+
+*C08-03 Positioning base: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p03.webp)
+
+*C08-03 Positioning base: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-03-after.webp)
+
+*C08-04 Crop, rotate and flip: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C08/p06.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p04.webp)
+
+*C08-04 Crop, rotate and flip: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-04-after.webp)
+
+*C08-05 Preset shapes with fill and line: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p05.webp)
+
+*C08-05 Preset shapes with fill and line: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-05-after.webp)
+
+*C08-06 Freeform curve and arrow: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p06.webp)
+
+*C08-06 Freeform curve and arrow: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-06-after.webp)
+
+*C08-07 Group object: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C08/p09.webp)
+- ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p07.webp)
+
+*C08-07 Group object: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-07-after.webp)
+
+*C08-08 Text box and linked text boxes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p08.webp)
+
+*C08-08 Text box and linked text boxes: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-08-after.webp)
+
+*C08-09 SmartArt: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C08/p11.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p09.webp)
+
+*C08-09 SmartArt: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-09-after.webp)
+
+*C08-10 WordArt: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![docx-editor p10](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p10.webp)
+
+*C08-10 WordArt: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-10-after.webp)
+
+*C08-11 Drawing canvas: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C08/p13.webp)
+- ![docx-editor p11](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p11.webp)
+
+*C08-11 Drawing canvas: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-11-after.webp)
+
+*C08-12 VML legacy shapes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C08/p14.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p12.webp)
+
+*C08-12 VML legacy shapes: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-12-after.webp)
+
+*C09-01 Column chart and bar chart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C09/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p01.webp)
+
+*C09-02 Line chart and combo chart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C09/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p02.webp)
+
+*C09-02 Line chart and combo chart: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-02-after.webp)
+
+*C09-03 Pie and doughnut charts: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p03.webp)
+
+*C09-03 Pie and doughnut charts: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-03-after.webp)
+
+*C09-04 Scatter chart: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C09/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p04.webp)
+
+*C09-04 Scatter chart: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-04-after.webp)
+
+*C10-02 Caption: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C10/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p02.webp)
+
+*C10-02 Caption: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C10/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p03.webp)
+
+*C10-03 Cross-reference: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-03-after.webp)
+
+*C10-04 Hyperlinks and bookmarks: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C10/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p04.webp)
+
+*C10-04 Hyperlinks and bookmarks: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-04-after.webp)
+
+*C10-05 Date and document property fields: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C10/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p05.webp)
+
+*C10-05 Date and document property fields: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-05-after.webp)
+
+*C10-06 Calculation fields and IF fields: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C10/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p06.webp)
+
+*C10-06 Calculation fields and IF fields: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-06-after.webp)
+
+*C10-07 Mail merge field: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C10/p07.webp)
+- ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p07.webp)
+
+*C10-07 Mail merge field: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-07-after.webp)
+
+*C10-08 Index: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C10/p08.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p08.webp)
+
+*C10-08 Index: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-08-after.webp)
+
+*C11-02 Long footnote continued across pages: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C11/p03.webp)
+
+*C11-04 Footnote separator and continuation separator: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
+- ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C11/p07.webp)
+
+*C11-04 Footnote separator and continuation separator: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C11/edit/C11-04-after.webp)
+
+*C12-01 Insertion and deletion tracked changes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C12/p01.webp)
+
+*C12-01 Insertion and deletion tracked changes: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C12/edit/C12-01-after.webp)
+
+*C12-05 Comments, replies and resolved: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C12/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C12/p05.webp)
+
+*Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p05.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p05.webp)
+
+*C12-06 Multiple authors: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C12/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C12/p06.webp)
+
+*Round trip: WPS Office (desktop)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word opening WPS Office (desktop)'s as-opened export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export/p06.webp)
+- ![Word opening WPS Office (desktop)'s edited export](https://quirekit.github.io/docx-bench/img/wps/C12/reopen/export-edited/p06.webp)
+
+*C13-01 Inline equation: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p01.webp)
+
+*C13-01 Inline equation: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-01-after.webp)
+
+*C13-02 Display equations and equation numbers: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p02.webp)
+
+*C13-02 Display equations and equation numbers: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-02-after.webp)
+
+*C13-03 Fraction, radical, superscript/subscript: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C13/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p03.webp)
+
+*C13-03 Fraction, radical, superscript/subscript: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-03-after.webp)
+
+*C13-04 Matrix and piecewise function: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p04.webp)
+
+*C13-04 Matrix and piecewise function: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-04-after.webp)
+
+*C13-05 Integral, summation and limit: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p05.webp)
+
+*C13-05 Integral, summation and limit: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-05-after.webp)
+
+*C13-06 Legacy equation object: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C13/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p06.webp)
+
+*C13-06 Legacy equation object: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-06-after.webp)
+
+*C14-01 Phonetic guide: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C14/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p01.webp)
+
+*C14-01 Phonetic guide: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-01-after.webp)
+
+*C14-02 Enclosed characters: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C14/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p02.webp)
+
+*C14-02 Enclosed characters: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-02-after.webp)
+
+*C14-03 Horizontal in vertical: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C14/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p03.webp)
+
+*C14-03 Horizontal in vertical: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-03-after.webp)
+
+*C14-04 Combine characters (two lines in one): display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C14/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p04.webp)
+
+*C14-04 Combine characters (two lines in one): after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-04-after.webp)
+
+*C14-05 Combine characters (merged characters): display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C14/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p05.webp)
+
+*C14-05 Combine characters (merged characters): after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-05-after.webp)
+
+*C14-06 Vertical text: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C14/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p06.webp)
+
+*C14-06 Vertical text: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-06-after.webp)
+
+*C15-01 Content controls: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C15/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C15/p01.webp)
+
+*C15-01 Content controls: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-01-after.webp)
+
+*C15-02 Repeating section content control: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C15/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C15/p02.webp)
+
+*C15-02 Repeating section content control: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-02-after.webp)
+
+*C15-03 Legacy form fields: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C15/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C15/p03.webp)
+
+*C15-03 Legacy form fields: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-03-after.webp)
+
+*C15-04 Embedded Excel object: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C15/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C15/p04.webp)
+
+*C15-04 Embedded Excel object: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-04-after.webp)
+
+*C15-05 Embedded fonts: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p05.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C15/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C15/p05.webp)
+
+*C15-05 Embedded fonts: after editing*
+
+- ![docx-editor after editing](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-05-after.webp)
+
+*C16-01 Right-to-left paragraphs and tables: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C16/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C16/p01.webp)
+
+*C16-02 Mixed CJK, Latin and Arabic text: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C16/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C16/p02.webp)
+
+*C16-03 Complex scripts: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C16/p03.webp)
 
 [All deductions of WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md)[All deductions of docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md)[Pick another pair](https://quirekit.github.io/docx-bench/en/compare/index.md)
 

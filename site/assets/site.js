@@ -1,4 +1,4 @@
-// Tabs on the probe matrix, the compare picker, and a click-to-zoom lightbox for screenshots.
+// Tabs on the probe matrix, the compare picker, a click-to-zoom lightbox for screenshots, and load-more galleries.
 document.querySelectorAll('.tabs').forEach((bar) => {
   bar.addEventListener('click', (event) => {
     const button = event.target.closest('button[data-tab]')
@@ -27,4 +27,17 @@ document.addEventListener('click', (event) => {
   box.addEventListener('click', () => box.remove())
   document.addEventListener('keydown', function close(e) { if (e.key === 'Escape') { box.remove(); document.removeEventListener('keydown', close) } })
   document.body.append(box)
+})
+
+document.addEventListener('click', (event) => {
+  const button = event.target.closest('button.more-btn')
+  if (!button) return
+  const next = button.parentElement.querySelector('template.more')
+  if (next) {
+    button.before(next.content.cloneNode(true))
+    button.dataset.left = String(Number(button.dataset.left) - Number(next.dataset.count))
+    next.remove()
+  }
+  if (!button.parentElement.querySelector('template.more')) button.remove()
+  else button.textContent = button.textContent.replace(/\d+/, button.dataset.left)
 })

@@ -87,6 +87,11 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p03.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p03.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -183,6 +188,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C08/p03.webp)
 - ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C08/p04.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p03.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: Partial
@@ -195,6 +206,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C08/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p02.webp)
 
 [← C08-02 Wrapping style](https://quirekit.github.io/docx-bench/en/probes/C08-02/index.md) · [C08-04 Crop, rotate and flip →](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md)
 

@@ -225,6 +225,12 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Partial · Ro
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p02.webp)
+
 *JitWord before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-04-before.webp)

@@ -180,6 +180,12 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
 - ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C03/p04.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export-edited/p04.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: Partial
@@ -190,6 +196,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C03/p02.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export-edited/p02.webp)
 
 [← C03-03 Character styles and linked styles](https://quirekit.github.io/docx-bench/en/probes/C03-03/index.md) · [C03-05 Direct formatting overriding styles →](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md)
 

@@ -180,6 +180,12 @@ Display: Pending review · Editing: — · Round trip · as opened: Lost · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C12/p04.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p04.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Pending review · Editing: — · Round trip · as opened: Partial · Round trip · after editing: Partial
@@ -190,6 +196,12 @@ Display: Pending review · Editing: — · Round trip · as opened: Partial · R
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
 
 [← C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md) · [C12-05 Comments, replies and resolved →](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md)
 

@@ -118,3 +118,9 @@ html[lang=en] :root, html[lang=en] { font-family: -apple-system, BlinkMacSystemF
 .tasks .state { font-size: 13px; color: var(--muted); min-width: 200px; text-align: right; }
 .tasks .task.fixed .state, .tasks .task.verified .state { color: var(--good); }
 .shots.overview a { flex: 1 1 100%; }
+
+.gallery { margin: 12px 0 8px; }
+.cmp-shots { border-top: 1px solid var(--line); padding-top: 8px; }
+.more-btn { display: block; margin: 16px auto 8px; padding: 8px 20px; border: 1px solid var(--line); border-radius: 8px;
+  background: #fff; color: var(--brand); font: inherit; font-size: 14px; cursor: pointer; }
+.more-btn:hover { background: var(--brand-soft); }

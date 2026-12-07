@@ -80,6 +80,11 @@ Display: Correct · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
 - ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p06.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p06.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -101,6 +106,11 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
 - ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p06.webp)
+
+*Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C10/reopen/export/p06.webp)
 
 ### [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md) 0.14.96
 
@@ -183,6 +193,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip ·
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C10/p03.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p03.webp)
 
 [← C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md) · [C10-07 Mail merge field →](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md)
 

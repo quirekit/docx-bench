@@ -251,6 +251,12 @@ Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
 - ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C12/p01.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p01.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p01.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-01-before.webp)

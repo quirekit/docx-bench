@@ -100,6 +100,11 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p08.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p08.webp)
+
 *LibreOffice before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-before.webp)
@@ -140,6 +145,11 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p08.webp)
 
+*Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C07/reopen/export/p08.webp)
+
 *WordCraft before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-05-before.webp)
@@ -178,6 +188,11 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![Euro-Office p07](https://quirekit.github.io/docx-bench/img/euro-office/C07/p07.webp)
 
+*Round trip: Euro-Office's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C07/reopen/export/p08.webp)
+
 *Euro-Office before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/euro-office/C07/edit/C07-05-before.webp)
@@ -197,6 +212,12 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p08.webp)
+
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export/p08.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export-edited/p08.webp)
 
 *ONLYOFFICE before / after editing*
 
@@ -258,6 +279,12 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![Univer p08](https://quirekit.github.io/docx-bench/img/univer/C07/p08.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export/p08.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p08.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-05-before.webp)
@@ -277,6 +304,12 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p05.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p05.webp)
 
 [← C07-04 Nested tables](https://quirekit.github.io/docx-bench/en/probes/C07-04/index.md) · [C07-06 Cell margins, vertical alignment and text direction →](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md)
 

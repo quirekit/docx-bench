@@ -100,6 +100,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p05.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C13/reopen/export/p05.webp)
+
 *LibreOffice before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-05-before.webp)
@@ -250,6 +255,12 @@ Display: Wrong · Editing: Unavailable · Round trip · as opened: Lost · Round
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
 - ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C13/p05.webp)
+
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export-edited/p05.webp)
 
 *Univer before / after editing*
 

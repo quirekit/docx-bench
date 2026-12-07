@@ -85,6 +85,11 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p10.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p09.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -106,6 +111,11 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![WordCraft p10](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p10.webp)
+
+*Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p10.webp)
 
 ### [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md) 0.14.96
 
@@ -180,6 +190,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip ·
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C08/p11.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p10.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p10.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -190,6 +206,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip ·
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C08/p05.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p06.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p06.webp)
 
 [← C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md) · [C08-11 Drawing canvas →](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md)
 

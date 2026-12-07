@@ -74,9 +74,10 @@ items:
      zh: 已有分节符改不了类型, en: The type of an existing section break cannot be changed}
   - {probe: C07-07, dim: edit, status: fixed, date: 2026-12-06,
      zh: 表格没有“根据内容调整”, en: No AutoFit to contents for tables}
+  # C01-01: needs a product decision. The font list only offers fonts the editor can render (imported web fonts, mounted Noto fonts); listing Office names such as SimHei and Arial would show fonts many machines render through substitutes.
   - {probe: C01-01, dim: edit, status: todo,
      zh: 字体列表缺黑体与 Arial, en: The font list lacks SimHei and Arial}
-  - {probe: C02-09, dim: edit, status: todo,
+  - {probe: C02-09, dim: edit, status: fixed, date: 2026-12-07,
      zh: 文档级标点挤压没有设置入口, en: No setting for document-level punctuation compression}
   # Export check: edited in the UI but not fully in the exported DOCX
   # C01-05: Classic exports w:position correctly; the edit script picked the wrong "降低" (selText('降低', 1) hits the 判定 line; the target is the third match).
@@ -85,4 +86,4 @@ items:
   # C02-02: Classic exports the hanging indent on the paragraph that holds the caret; the edit script put the caret in the first example (find('首行缩进 2 字符') hits the 判定 line first).
   - {probe: C02-02, dim: export, status: todo, zh: 悬挂缩进写到了相邻段落, en: The hanging indent is written to the adjacent paragraph}
   - {probe: C07-10, dim: export, status: fixed, date: 2026-12-07, zh: 行级居中残留，可能盖过表格右对齐, en: Row-level centring remains and may override the table's right alignment}
-  - {probe: C11-01, dim: export, status: todo, zh: 脚注与尾注文档编辑后的导出 Word 打不开, en: Word cannot open the export after editing the footnote and endnote document}
+  - {probe: C11-01, dim: export, status: fixed, date: 2026-12-07, zh: 脚注与尾注文档编辑后的导出 Word 打不开, en: Word cannot open the export after editing the footnote and endnote document}

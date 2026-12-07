@@ -133,6 +133,11 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
 - ![ONLYOFFICE p04](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C17/p04.webp)
 
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C17/reopen/export/p04.webp)
+
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -177,6 +182,12 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C17/p01.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C17/p02.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export-edited/p01.webp)
 
 [← C17-03 Document properties and custom properties](https://quirekit.github.io/docx-bench/en/probes/C17-03/index.md)
 

@@ -87,6 +87,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p03.webp)
 
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p03.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -183,6 +188,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C08/p03.webp)
 - ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C08/p04.webp)
 
+*往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p03.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
 显示: 错误 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: 部分
@@ -195,6 +206,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C08/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p02.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p02.webp)
 
 [← C08-02 环绕方式](https://quirekit.github.io/docx-bench/probes/C08-02/index.md) · [C08-04 裁剪、旋转与翻转 →](https://quirekit.github.io/docx-bench/probes/C08-04/index.md)
 

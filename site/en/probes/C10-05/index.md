@@ -80,6 +80,11 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p05.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p05.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +129,11 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
 - ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C10/p05.webp)
 
+*Round trip: Euro-Office's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C10/reopen/export/p05.webp)
+
 ### [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) Docs Community / Desktop 10.0.0
 
 Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: Partial
@@ -134,6 +144,12 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
 - ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C10/p05.webp)
+
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C10/reopen/export/p05.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C10/reopen/export-edited/p05.webp)
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
@@ -186,6 +202,12 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C10/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C10/p03.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p03.webp)
 
 [← C10-04 Hyperlinks and bookmarks](https://quirekit.github.io/docx-bench/en/probes/C10-04/index.md) · [C10-06 Calculation fields and IF fields →](https://quirekit.github.io/docx-bench/en/probes/C10-06/index.md)
 

@@ -17,41 +17,6 @@ display is close to the desktop version, but a "continuous" section break is tre
 
 Results reflect only the version tested. Later updates to WPS Office (web) are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C01-03 Underline type · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C01/p03.webp)
-
-*C01-12 Text effects · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![WPS Office (web) p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
-
-*C08-03 Positioning base · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C08/p03.webp)
-- ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C08/p04.webp)
-
-*C08-08 Text box and linked text boxes · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![WPS Office (web) p09](https://quirekit.github.io/docx-bench/img/kdocs/C08/p09.webp)
-
-*C15-03 Legacy form fields · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
-- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
-
-*C01-07 Highlight and character shading · Display verdict: Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS Office (web) p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
-
 ## Display deductions (31 below full marks, 86 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -87,6 +52,171 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C17-02 Compatibility mode](https://quirekit.github.io/docx-bench/en/probes/C17-02/index.md#kdocs) | Ordinary | Deviation | Underlined trailing spaces and unstretched manual line breaks are correct, but table row heights are slightly taller than in Word; round trip: the document is protected, so there is no export after editing |
 | [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#kdocs) | Ordinary | Deviation | Theme accent color, hyperlink color, Georgia/Verdana and the HeiTi/KaiTi theme fonts are correct, but the Chinese in the accent color line is not bold; round trip: the document is protected, so there is no export after editing |
 | [C16-03 Complex scripts](https://quirekit.github.io/docx-bench/en/probes/C16-03/index.md#kdocs) | Rare | Deviation | Thai tone mark stacking and line breaking are correct; Devanagari consonant conjuncts are not combined (स्ते, न्दी, प्र display as separate glyphs with half-form marks); the export lowers compatibility mode to 14 (Word 2010); after reopening in Word, the last line of justified text, spacing and line breaks between Asian and Latin text, and table left margins change slightly, and the C08-03 text box is misplaced after reflowing with the columns; these changes are not counted in any single probe |
+
+### Screenshots of display deductions
+
+*C01-03 Underline type · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C01/p03.webp)
+
+*C05-03 Section break types · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![WPS Office (web) p05](https://quirekit.github.io/docx-bench/img/kdocs/C05/p05.webp)
+- ![WPS Office (web) p06](https://quirekit.github.io/docx-bench/img/kdocs/C05/p06.webp)
+- ![WPS Office (web) p07](https://quirekit.github.io/docx-bench/img/kdocs/C05/p07.webp)
+- ![WPS Office (web) p08](https://quirekit.github.io/docx-bench/img/kdocs/C05/p08.webp)
+
+*C01-07 Highlight and character shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS Office (web) p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
+
+*C02-01 Alignment · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS Office (web) p01](https://quirekit.github.io/docx-bench/img/kdocs/C02/p01.webp)
+
+*C02-10 Outline level · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![WPS Office (web) p14](https://quirekit.github.io/docx-bench/img/kdocs/C02/p14.webp)
+
+*C03-05 Direct formatting overriding styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WPS Office (web) p06](https://quirekit.github.io/docx-bench/img/kdocs/C03/p06.webp)
+
+*C04-06 Bullets · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![WPS Office (web) p07](https://quirekit.github.io/docx-bench/img/kdocs/C04/p07.webp)
+
+*C05-04 Columns · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![WPS Office (web) p09](https://quirekit.github.io/docx-bench/img/kdocs/C05/p09.webp)
+- ![WPS Office (web) p10](https://quirekit.github.io/docx-bench/img/kdocs/C05/p10.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![WPS Office (web) p12](https://quirekit.github.io/docx-bench/img/kdocs/C07/p12.webp)
+
+*C08-08 Text box and linked text boxes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WPS Office (web) p09](https://quirekit.github.io/docx-bench/img/kdocs/C08/p09.webp)
+
+*C09-03 Pie and doughnut charts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C09/p03.webp)
+
+*C11-02 Long footnote continued across pages · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C11/p03.webp)
+- ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C11/p04.webp)
+
+*C12-01 Insertion and deletion tracked changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS Office (web) p01](https://quirekit.github.io/docx-bench/img/kdocs/C12/p01.webp)
+
+*C12-05 Comments, replies and resolved · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![WPS Office (web) p05](https://quirekit.github.io/docx-bench/img/kdocs/C12/p05.webp)
+
+*C12-06 Multiple authors · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![WPS Office (web) p06](https://quirekit.github.io/docx-bench/img/kdocs/C12/p06.webp)
+
+*C15-01 Content controls · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![WPS Office (web) p01](https://quirekit.github.io/docx-bench/img/kdocs/C15/p01.webp)
+
+*C01-12 Text effects · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WPS Office (web) p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
+
+*C05-08 Page vertical alignment · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![WPS Office (web) p14](https://quirekit.github.io/docx-bench/img/kdocs/C05/p14.webp)
+- ![WPS Office (web) p15](https://quirekit.github.io/docx-bench/img/kdocs/C05/p15.webp)
+
+*C08-03 Positioning base · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C08/p03.webp)
+- ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C08/p04.webp)
+
+*C15-03 Legacy form fields · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
+
+*C03-03 Character styles and linked styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C03/p04.webp)
+
+*C03-04 Table styles and conditional formatting · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![WPS Office (web) p05](https://quirekit.github.io/docx-bench/img/kdocs/C03/p05.webp)
+
+*C08-10 WordArt · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![WPS Office (web) p11](https://quirekit.github.io/docx-bench/img/kdocs/C08/p11.webp)
+
+*C09-04 Scatter chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C09/p04.webp)
+
+*C11-04 Footnote separator and continuation separator · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS Office (web) p06](https://quirekit.github.io/docx-bench/img/kdocs/C11/p06.webp)
+- ![WPS Office (web) p07](https://quirekit.github.io/docx-bench/img/kdocs/C11/p07.webp)
+
+*C12-03 Moved tracked change · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C12/p03.webp)
+
+*C12-04 Table row insert and delete tracked changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C12/p04.webp)
+
+*C14-03 Horizontal in vertical · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C14/p03.webp)
+
+*C17-02 Compatibility mode · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![WPS Office (web) p02](https://quirekit.github.io/docx-bench/img/kdocs/C17/p02.webp)
+
+*C17-04 Theme · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C17/p04.webp)
+
+*C16-03 Complex scripts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C16/p03.webp)
 
 ## Editing deductions (33 below full marks, 41 full marks)
 
@@ -126,6 +256,173 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C10-01 Table of contents](https://quirekit.github.io/docx-bench/en/probes/C10-01/index.md#kdocs) | Common | Partial | After applying "Heading 2" to a new paragraph, the TOC tool's "Update entire table" shows the new entry; but the new heading is pushed alone to the next page in WPS Office (web), and the TOC page number still reads 1, so the display and the TOC disagree |
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md#kdocs) | Common | Partial | Insert → Footnote/Endnote dropdown → Insert Endnote adds the iii-th endnote and the export preserves it, but the endnote settings dialog has only number format, numbering method and apply-to scope, and no position (end of section / end of document) option |
 
+### Screenshots of editing deductions
+
+*C02-06 Paragraph borders and shading · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-06-after.webp)
+
+*C04-02 Chinese numbering · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-02-after.webp)
+
+*C04-05 Legal-style numbering · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-05-after.webp)
+
+*C05-05 Document grid · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-05-after.webp)
+
+*C06-03 Link to previous section and unlink · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-03-after.webp)
+
+*C06-04 Page number format and restart · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-04-after.webp)
+
+*C09-01 Column chart and bar chart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-01-after.webp)
+
+*C09-02 Line chart and combo chart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-02-after.webp)
+
+*C09-03 Pie and doughnut charts · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-03-after.webp)
+
+*C10-02 Caption · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-03-after.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-03-after.webp)
+
+*C13-04 Matrix and piecewise function · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-04-after.webp)
+
+*C13-05 Integral, summation and limit · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-05-after.webp)
+
+*C14-01 Phonetic guide · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C14/edit/C14-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C14/edit/C14-01-after.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-05-after.webp)
+
+*C01-06 Character spacing and scale · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-06-after.webp)
+
+*C01-07 Highlight and character shading · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-07-after.webp)
+
+*C01-09 Emphasis mark · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-09-after.webp)
+
+*C02-07 Pagination control · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-07-after.webp)
+
+*C05-02 Margins and gutter · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-02-after.webp)
+
+*C05-03 Section break types · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-03-after.webp)
+
+*C06-01 Different first page · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-01-after.webp)
+
+*C06-05 Page X of Y · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-05-after.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-06-after.webp)
+
+*C07-05 Diagonal header · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-05-after.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-06-after.webp)
+
+*C07-07 Fixed column width and autofit to contents. · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-07-after.webp)
+
+*C07-10 Table alignment and indent · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-10-after.webp)
+
+*C07-11 Irregular table · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-11-after.webp)
+
+*C08-01 In-line pictures · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-01-after.webp)
+
+*C10-01 Table of contents · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-01-after.webp)
+
+*C11-03 Endnote position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-03-after.webp)
+
 ## Round trip deductions (5 below full marks, 116 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -135,6 +432,38 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#kdocs) | Common | Partial | The two comments and the reply are shown in the comment pane, but a resolved thread looks the same as an unresolved one (Word dims it); round trip: the comment author initials are lost, and [甲1] becomes [1] |
 | [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#kdocs) | Common | Partial | The tracked changes and comments of all four authors are shown, but all tracked-change colors are red and are not distinguished by author. Round trip: some comment author initials are lost, and [丙3] becomes [3]. |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#kdocs) | Ordinary | Partial | Short separator and the continuation of footnote 4 across pages are correct, but the “(continued on next page)” continuation notice is missing; round trip: the “(continued on next page)” continuation notice is lost |
+
+### Screenshots of round trip deductions
+
+*C04-06 Bullets · Round trip Partial · Round trip: WPS Office (web)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word opening WPS Office (web)'s as-opened export](https://quirekit.github.io/docx-bench/img/kdocs/C04/reopen/export/p06.webp)
+- ![Word opening WPS Office (web)'s edited export](https://quirekit.github.io/docx-bench/img/kdocs/C04/reopen/export-edited/p06.webp)
+
+*C11-02 Long footnote continued across pages · Round trip Partial · Round trip: WPS Office (web)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word opening WPS Office (web)'s as-opened export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p03.webp)
+- ![Word opening WPS Office (web)'s edited export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p03.webp)
+
+*C12-05 Comments, replies and resolved · Round trip Partial · Round trip: WPS Office (web)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word opening WPS Office (web)'s as-opened export](https://quirekit.github.io/docx-bench/img/kdocs/C12/reopen/export/p05.webp)
+- ![Word opening WPS Office (web)'s edited export](https://quirekit.github.io/docx-bench/img/kdocs/C12/reopen/export-edited/p05.webp)
+
+*C12-06 Multiple authors · Round trip Partial · Round trip: WPS Office (web)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word opening WPS Office (web)'s as-opened export](https://quirekit.github.io/docx-bench/img/kdocs/C12/reopen/export/p06.webp)
+- ![Word opening WPS Office (web)'s edited export](https://quirekit.github.io/docx-bench/img/kdocs/C12/reopen/export-edited/p06.webp)
+
+*C11-04 Footnote separator and continuation separator · Round trip Partial · Round trip: WPS Office (web)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word opening WPS Office (web)'s as-opened export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p07.webp)
+- ![Word opening WPS Office (web)'s edited export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p07.webp)
 
 ## Compare with another editor
 

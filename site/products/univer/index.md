@@ -17,43 +17,6 @@
 
 结果只代表测试时的版本。Univer 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 典型显示问题截图
-
-下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
-
-*C13-04 矩阵与分段函数 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C13/p04.webp)
-
-*C04-06 项目符号 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
-- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C04/p06.webp)
-
-*C05-05 文档网格 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
-- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C05/p11.webp)
-- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C05/p12.webp)
-- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C05/p13.webp)
-
-*C09-02 折线图与组合图 · 显示判定: 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
-- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C09/p02.webp)
-
-*C01-03 下划线类型 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C01/p03.webp)
-
-*C01-05 上标与下标、位置提升降低 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
-- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C01/p05.webp)
-
 ## 显示扣分项（57 项未得满分，45 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -115,6 +78,301 @@
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#univer) | 冷门 | 错误 | RTL 段落按左对齐显示，希伯来文与混排行的词序错乱；RTL 表格第一列在最左侧；往返后段落正确，但表格从右到左失效、第一列移到最左侧；编辑导出“【已编辑】”只出现在首段标题末尾 |
 | [C16-03 复杂文字](https://quirekit.github.io/docx-bench/probes/C16-03/index.md#univer) | 冷门 | 错误 | 天城文与泰文字形正确，但泰文长句不换行，超出页面右边界被截断 |
 | [C08-11 绘图画布](https://quirekit.github.io/docx-bench/probes/C08-11/index.md#univer) | 冷门 | 偏差 | 画布、底色、形状与图片正确，但两条连接线缺少箭头；导出后箭头丢失 |
+
+### 显示扣分项截图
+
+*C01-03 下划线类型 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C01/p03.webp)
+
+*C01-05 上标与下标、位置提升降低 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C01/p05.webp)
+
+*C01-07 突出显示与字符底纹 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C01/p07.webp)
+
+*C01-09 着重号 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C01/p09.webp)
+
+*C02-01 对齐方式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C02/p01.webp)
+
+*C02-05 制表位 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C02/p05.webp)
+
+*C02-06 段落边框与底纹 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C02/p06.webp)
+
+*C02-09 中文版式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C02/p13.webp)
+
+*C03-05 直接格式覆盖样式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C03/p05.webp)
+
+*C04-02 中文编号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C04/p02.webp)
+
+*C04-06 项目符号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C04/p06.webp)
+
+*C05-05 文档网格 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C05/p11.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C05/p12.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C05/p13.webp)
+
+*C07-05 斜线表头 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Univer p08](https://quirekit.github.io/docx-bench/img/univer/C07/p08.webp)
+
+*C08-05 预设形状与填充线条 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C08/p06.webp)
+
+*C08-08 文本框与链接文本框 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C08/p09.webp)
+
+*C08-12 VML 旧式形状 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C08/p13.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C11/p01.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C11/p02.webp)
+
+*C13-04 矩阵与分段函数 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C13/p04.webp)
+
+*C13-05 积分、求和与极限 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C13/p05.webp)
+
+*C14-01 拼音指南 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C14/p01.webp)
+
+*C02-04 段前段后 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C02/p04.webp)
+
+*C02-10 大纲级别 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![Univer p14](https://quirekit.github.io/docx-bench/img/univer/C02/p14.webp)
+
+*C03-01 样式继承链 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C03/p01.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C07/p09.webp)
+
+*C07-09 边框冲突与单元格底纹 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C07/p12.webp)
+
+*C09-01 柱形图与条形图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C09/p01.webp)
+
+*C09-02 折线图与组合图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C09/p02.webp)
+
+*C09-03 饼图与圆环图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C09/p03.webp)
+
+*C13-01 行内公式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C13/p01.webp)
+
+*C13-02 显示公式与公式编号 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C13/p02.webp)
+
+*C13-03 分式、根式、上下标 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C13/p03.webp)
+
+*C15-01 内容控件 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C15/p01.webp)
+
+*C01-08 字符边框 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Univer p08](https://quirekit.github.io/docx-bench/img/univer/C01/p08.webp)
+
+*C01-12 文字效果 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C01/p12.webp)
+
+*C02-08 首字下沉与悬挂 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C02/p12.webp)
+
+*C05-10 页面背景色 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
+- ![Univer p35](https://quirekit.github.io/docx-bench/img/univer/C05/p35.webp)
+- ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
+- ![Univer p37](https://quirekit.github.io/docx-bench/img/univer/C05/p37.webp)
+- ![Univer p38](https://quirekit.github.io/docx-bench/img/univer/C05/p38.webp)
+
+*C08-03 定位基准 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C08/p03.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C08/p04.webp)
+
+*C08-06 自由曲线与箭头 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C08/p07.webp)
+
+*C08-10 艺术字 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C08/p11.webp)
+
+*C14-02 带圈字符 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C14/p02.webp)
+
+*C14-03 纵横混排 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C14/p03.webp)
+
+*C14-04 双行合一 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C14/p04.webp)
+
+*C14-05 合并字符 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C14/p05.webp)
+
+*C14-06 竖排文字 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C14/p06.webp)
+
+*C15-03 旧式窗体域 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C15/p03.webp)
+
+*C17-01 限制编辑与只读推荐 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C17/p01.webp)
+
+*C03-03 字符样式与链接样式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C03/p03.webp)
+
+*C03-04 表格样式与条件格式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C03/p04.webp)
+
+*C08-04 裁剪、旋转与翻转 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C08/p05.webp)
+
+*C09-04 散点图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C09/p04.webp)
+
+*C15-02 重复节内容控件 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C15/p02.webp)
+
+*C16-02 中日韩与拉丁、阿拉伯混排 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C16/p02.webp)
+
+*C17-02 兼容模式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C17/p02.webp)
+
+*C17-03 文档属性与自定义属性 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C17/p03.webp)
+
+*C16-01 从右到左段落与表格 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C16/p01.webp)
+
+*C16-03 复杂文字 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C16/p03.webp)
+
+*C08-11 绘图画布 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C08/p12.webp)
 
 ## 编辑扣分项（60 项未得满分，14 项满分）
 
@@ -181,6 +439,308 @@
 | [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md#univer) | 常用 | 部分 | 矩阵可在 LaTeX 编辑框把 −1 改 −5 并导出保留，但分段函数显示为纯文本，点击无公式编辑框；导出核对：矩阵元素有改动（9→9 个单元）；分段函数行数 2→None（eqArr 或矩阵写法均计） |
 | [C01-04 删除线与双删除线](https://quirekit.github.io/docx-bench/probes/C01-04/index.md#univer) | 一般 | 部分 | 开始选项卡删除线按钮可增删单删除线，但无双删除线入口，对双删除线文字点按钮会直接清除（导出 strike 与 dstrike 均为 0） |
 
+### 编辑扣分项截图
+
+*C01-03 下划线类型 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-03-after.webp)
+
+*C01-06 字符间距与缩放 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-06-after.webp)
+
+*C01-09 着重号 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-09-after.webp)
+
+*C02-01 对齐方式 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-01-after.webp)
+
+*C02-05 制表位 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-05-after.webp)
+
+*C02-06 段落边框与底纹 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-06-after.webp)
+
+*C02-07 分页控制 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-07-after.webp)
+
+*C02-09 中文版式 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-09-after.webp)
+
+*C02-10 大纲级别 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-10-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C02/edit/C02-10-after.webp)
+
+*C03-01 样式继承链 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-01-after.webp)
+
+*C03-02 文档默认格式与正文样式 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-02-after.webp)
+
+*C04-02 中文编号 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-02-after.webp)
+
+*C04-03 标题编号与标题样式关联 · 编辑 受损：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-03-after.webp)
+
+*C04-05 正规形式编号 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-05-after.webp)
+
+*C05-05 文档网格 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-05-after.webp)
+
+*C05-09 文字水印与图片水印 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-09-after.webp)
+
+*C07-05 斜线表头 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-05-after.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-06-after.webp)
+
+*C07-07 固定列宽与根据内容调整 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-07-after.webp)
+
+*C10-01 目录 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-01-after.webp)
+
+*C10-02 题注 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-02-after.webp)
+
+*C10-03 交叉引用 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-03-after.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C11/edit/C11-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C11/edit/C11-01-after.webp)
+
+*C11-03 尾注位置 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C11/edit/C11-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C11/edit/C11-03-after.webp)
+
+*C12-01 插入与删除修订 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-01-after.webp)
+
+*C12-02 格式修订 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-02-after.webp)
+
+*C12-05 批注、回复与已解决 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-05-after.webp)
+
+*C12-06 多作者 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-06-after.webp)
+
+*C13-05 积分、求和与极限 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-05-after.webp)
+
+*C13-06 旧式公式对象 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-06-after.webp)
+
+*C14-01 拼音指南 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C14/edit/C14-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C14/edit/C14-01-after.webp)
+
+*C01-01 中西文分设字体 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-01-after.webp)
+
+*C01-05 上标与下标、位置提升降低 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-05-after.webp)
+
+*C01-07 突出显示与字符底纹 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-07-after.webp)
+
+*C03-05 直接格式覆盖样式 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-05-after.webp)
+
+*C04-04 继续编号与重新开始 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-04-after.webp)
+
+*C04-06 项目符号 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C04/edit/C04-06-after.webp)
+
+*C05-02 页边距与装订线 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-02-after.webp)
+
+*C05-03 分节符类型 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-03-after.webp)
+
+*C05-04 分栏 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-04-after.webp)
+
+*C06-01 首页不同 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-01-after.webp)
+
+*C06-03 链接到前一节与断开 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-03-after.webp)
+
+*C06-04 页码格式与重新起始 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-04-after.webp)
+
+*C06-05 第 X 页共 Y 页 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-05-after.webp)
+
+*C06-06 页眉中的图片、表格与浮动对象 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-06-after.webp)
+
+*C06-07 页眉边框线与距边界距离 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C06/edit/C06-07-after.webp)
+
+*C07-01 横向与纵向合并 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-01-after.webp)
+
+*C07-02 跨页重复标题行 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-02-after.webp)
+
+*C07-09 边框冲突与单元格底纹 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-09-after.webp)
+
+*C07-10 表格对齐与缩进 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-10-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-10-after.webp)
+
+*C07-11 不规则表格 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-11-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C07/edit/C07-11-after.webp)
+
+*C08-01 嵌入型图片 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-01-after.webp)
+
+*C08-02 环绕方式 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-02-after.webp)
+
+*C08-05 预设形状与填充线条 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-05-after.webp)
+
+*C08-08 文本框与链接文本框 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-08-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-08-after.webp)
+
+*C08-12 VML 旧式形状 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-12-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-12-after.webp)
+
+*C09-02 折线图与组合图 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C09/edit/C09-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C09/edit/C09-02-after.webp)
+
+*C10-04 超链接与书签 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C10/edit/C10-04-after.webp)
+
+*C13-04 矩阵与分段函数 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C13/edit/C13-04-after.webp)
+
+*C01-04 删除线与双删除线 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-04-after.webp)
+
 ## 往返扣分项（48 项未得满分，69 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -233,6 +793,291 @@
 | [C17-03 文档属性与自定义属性](https://quirekit.github.io/docx-bench/probes/C17-03/index.md#univer) | 一般 | 部分 | “已审核”行的值“是”下沉并被单元格下边框截断；导出丢失作者（dc:creator 置空）与经理（Manager）属性，自定义属性与单位保留，页面上的值只是缓存结果 |
 | [C08-11 绘图画布](https://quirekit.github.io/docx-bench/probes/C08-11/index.md#univer) | 冷门 | 部分 | 画布、底色、形状与图片正确，但两条连接线缺少箭头；导出后箭头丢失 |
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#univer) | 冷门 | 部分 | RTL 段落按左对齐显示，希伯来文与混排行的词序错乱；RTL 表格第一列在最左侧；往返后段落正确，但表格从右到左失效、第一列移到最左侧；编辑导出“【已编辑】”只出现在首段标题末尾 |
+
+### 往返扣分项截图
+
+*C01-09 着重号 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p09.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p09.webp)
+
+*C07-05 斜线表头 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export/p08.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p08.webp)
+
+*C08-12 VML 旧式形状 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p12.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p12.webp)
+
+*C12-01 插入与删除修订 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p01.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p01.webp)
+
+*C12-02 格式修订 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p02.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p02.webp)
+
+*C12-05 批注、回复与已解决 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p05.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p05.webp)
+
+*C12-06 多作者 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p06.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p06.webp)
+
+*C13-04 矩阵与分段函数 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export/p04.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export-edited/p04.webp)
+
+*C13-05 积分、求和与极限 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export/p05.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export-edited/p05.webp)
+
+*C14-01 拼音指南 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p01.webp)
+
+*C01-03 下划线类型 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p03.webp)
+
+*C01-05 上标与下标、位置提升降低 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p05.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p05.webp)
+
+*C02-01 对齐方式 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p01.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p01.webp)
+
+*C02-05 制表位 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p05.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p05.webp)
+
+*C02-09 中文版式 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p13.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p13.webp)
+
+*C03-05 直接格式覆盖样式 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export/p05.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export-edited/p05.webp)
+
+*C05-04 分栏 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p09.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p09.webp)
+
+*C05-09 文字水印与图片水印 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p15.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p15.webp)
+
+*C07-01 横向与纵向合并 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p01.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p01.webp)
+
+*C07-09 边框冲突与单元格底纹 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export/p12.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p12.webp)
+
+*C08-02 环绕方式 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p02.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p02.webp)
+
+*C08-05 预设形状与填充线条 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p05.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p05.webp)
+
+*C08-08 文本框与链接文本框 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p08.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p08.webp)
+
+*C09-02 折线图与组合图 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export/p02.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export-edited/p02.webp)
+
+*C09-03 饼图与圆环图 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export-edited/p03.webp)
+
+*C13-01 行内公式 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C13/reopen/export/p01.webp)
+
+*C01-08 字符边框 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p08.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p08.webp)
+
+*C01-12 文字效果 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p12.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p12.webp)
+
+*C05-07 行号 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p12.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p12.webp)
+
+*C05-08 页面垂直对齐 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export/p13.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C05/reopen/export-edited/p13.webp)
+
+*C08-10 艺术字 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p10.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p10.webp)
+
+*C12-03 移动修订 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p03.webp)
+
+*C12-04 表格行插入删除修订 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p04.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p04.webp)
+
+*C14-03 纵横混排 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p03.webp)
+
+*C14-04 双行合一 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p04.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p04.webp)
+
+*C14-06 竖排文字 · 往返 丢失 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p03.webp)
+
+*C02-08 首字下沉与悬挂 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export/p12.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C02/reopen/export-edited/p12.webp)
+
+*C03-04 表格样式与条件格式 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export/p04.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export-edited/p04.webp)
+
+*C07-04 嵌套表格 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p07.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C07/reopen/export-edited/p07.webp)
+
+*C08-03 定位基准 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p03.webp)
+
+*C08-04 裁剪、旋转与翻转 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p04.webp)
+
+*C08-06 自由曲线与箭头 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p06.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p06.webp)
+
+*C09-04 散点图 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export/p04.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C09/reopen/export-edited/p04.webp)
+
+*C14-02 带圈字符 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p02.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p02.webp)
+
+*C16-02 中日韩与拉丁、阿拉伯混排 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export/p02.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export-edited/p02.webp)
+
+*C17-03 文档属性与自定义属性 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C17/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C17/reopen/export-edited/p03.webp)
+
+*C08-11 绘图画布 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p11.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p11.webp)
+
+*C16-01 从右到左段落与表格 · 往返 部分 · 往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export/p01.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C16/reopen/export-edited/p01.webp)
 
 ## 与其他产品逐项对比
 

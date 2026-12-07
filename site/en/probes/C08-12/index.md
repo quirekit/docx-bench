@@ -75,6 +75,11 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 **Export check** (Preserved): Shapes 5→5; new fill colors: ['ffff00']; VML position styles changed: ['roundRect', 'line'] (XML comparison only).
 
+*WPS Office (web) display (p13)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![WPS Office (web) p13](https://quirekit.github.io/docx-bench/img/kdocs/C08/p13.webp)
+
 *WPS Office (web) before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-12-before.webp)
@@ -94,6 +99,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
 - ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p12.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p11.webp)
 
 *LibreOffice before / after editing*
 
@@ -135,6 +145,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
 - ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p12.webp)
 
+*Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p12.webp)
+
 *WordCraft before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C08/edit/C08-12-before.webp)
@@ -170,6 +185,11 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
 - ![Euro-Office p12](https://quirekit.github.io/docx-bench/img/euro-office/C08/p12.webp)
+
+*Round trip: Euro-Office's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C08/reopen/export/p12.webp)
 
 ### [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) Docs Community / Desktop 10.0.0
 
@@ -246,6 +266,12 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Lost · Round tri
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
 - ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C08/p13.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export/p12.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C08/reopen/export-edited/p12.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C08/edit/C08-12-before.webp)
@@ -265,6 +291,12 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
 - ![JitWord p06](https://quirekit.github.io/docx-bench/img/jitword/C08/p06.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p07.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p07.webp)
 
 *JitWord before / after editing*
 

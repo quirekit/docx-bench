@@ -17,42 +17,6 @@ the Word view is one continuous unpaginated sheet, and pages, sections, headers 
 
 Results reflect only the version tested. Later updates to JitWord are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C09-01 Column chart and bar chart · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
-- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
-
-*C06-05 Page X of Y · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
-- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
-
-*C11-01 Footnote number format and per-page restart · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
-- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C11/p01.webp)
-
-*C05-04 Columns · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
-- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
-
-*C01-06 Character spacing and scale · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
-
-*C01-09 Emphasis mark · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
-- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
-
 ## Display deductions (84 below full marks, 29 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -142,6 +106,452 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C16-02 Mixed CJK, Latin and Arabic text](https://quirekit.github.io/docx-bench/en/probes/C16-02/index.md#jitword) | Ordinary | Deviation | Automatic spacing between Chinese and English does not take effect ("Word测试2026年版本v1.2"); the export loses the autoSpaceDE/DN off setting, and after the round trip the "turn off automatic spacing" line is also spaced |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#jitword) | Rare | Wrong | The RTL paragraph is shown left-aligned, the full stop is at the right end, and the order of the mixed line "Word 2016/120/2026" is wrong; the first column of the RTL table is at the far left; the export loses all bidi/rtl/bidiVisual, and after the round trip both paragraphs and tables become left to right; in the edited export, "【已编辑】" appears only at the end of the first heading paragraph; the Word view is continuous unpaginated paper, so slices do not correspond to real pages |
 
+### Screenshots of display deductions
+
+*C01-06 Character spacing and scale · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*C01-09 Emphasis mark · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
+
+*C02-05 Tab stops · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C02/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C02/p03.webp)
+
+*C02-06 Paragraph borders and shading · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C02/p03.webp)
+
+*C02-07 Pagination control · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p07.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C02/p03.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C02/p04.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C02/p05.webp)
+- ![JitWord p06](https://quirekit.github.io/docx-bench/img/jitword/C02/p06.webp)
+
+*C02-09 Asian typography · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![JitWord p06](https://quirekit.github.io/docx-bench/img/jitword/C02/p06.webp)
+
+*C03-05 Direct formatting overriding styles · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C03/p02.webp)
+
+*C04-06 Bullets · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C04/p02.webp)
+
+*C05-01 Mixed paper sizes and orientations · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+
+*C05-02 Margins and gutter · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+
+*C05-03 Section break types · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+
+*C05-04 Columns · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
+
+*C05-09 Text watermark and picture watermark · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C05/p04.webp)
+
+*C06-02 Different odd and even · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C06-03 Link to previous section and unlink · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C06-04 Page number format and restart · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C06-05 Page X of Y · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C06/p02.webp)
+
+*C07-02 Repeat header rows across pages · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C07/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C07/p02.webp)
+
+*C07-05 Diagonal header · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+
+*C08-02 Wrapping style · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C08/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C08/p02.webp)
+
+*C08-05 Preset shapes with fill and line · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
+
+*C08-08 Text box and linked text boxes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C08/p05.webp)
+
+*C08-12 VML legacy shapes · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![JitWord p06](https://quirekit.github.io/docx-bench/img/jitword/C08/p06.webp)
+
+*C09-01 Column chart and bar chart · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*C09-02 Line chart and combo chart · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*C09-03 Pie and doughnut charts · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*C11-01 Footnote number format and per-page restart · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C11/p01.webp)
+
+*C11-02 Long footnote continued across pages · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C11/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
+
+*C11-03 Endnote position · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
+
+*C13-04 Matrix and piecewise function · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C13/p01.webp)
+
+*C13-06 Legacy equation object · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C13/p01.webp)
+
+*C14-01 Phonetic guide · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C14/p01.webp)
+
+*C01-03 Underline type · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*C02-01 Alignment · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C02/p01.webp)
+
+*C02-03 Line spacing · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C02/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C02/p02.webp)
+
+*C02-04 Spacing before and after · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p04.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C02/p02.webp)
+
+*C04-02 Chinese numbering · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C04/p01.webp)
+
+*C04-03 Heading numbering linked to heading styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C04/p01.webp)
+
+*C04-05 Legal-style numbering · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C04/p02.webp)
+
+*C05-05 Document grid · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
+
+*C06-01 Different first page · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C06-07 Header border line and distance from the edge · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C06/p02.webp)
+
+*C07-01 Horizontal and vertical merging · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C07/p01.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C07/p05.webp)
+
+*C10-01 Table of contents · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C10/p01.webp)
+
+*C10-04 Hyperlinks and bookmarks · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C10/p02.webp)
+
+*C13-01 Inline equation · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C13/p01.webp)
+
+*C13-02 Display equations and equation numbers · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C13/p01.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C13/p01.webp)
+
+*C01-08 Character border · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*C01-12 Text effects · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
+
+*C02-08 Drop cap and in margin · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![JitWord p06](https://quirekit.github.io/docx-bench/img/jitword/C02/p06.webp)
+
+*C03-04 Table styles and conditional formatting · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C03/p02.webp)
+
+*C04-07 Tab and space after the number · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C04/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C04/p03.webp)
+
+*C05-06 Page border · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
+
+*C05-07 Line numbers · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
+
+*C05-08 Page vertical alignment · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
+
+*C05-10 Page background color · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C05/p04.webp)
+
+*C07-03 Rows breaking across pages and not breaking · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C07/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C07/p03.webp)
+
+*C07-08 Floating tables and text wrapping · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C07/p05.webp)
+
+*C08-03 Positioning base · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C08/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
+
+*C08-04 Crop, rotate and flip · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C08/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
+
+*C08-06 Freeform curve and arrow · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
+
+*C08-10 WordArt · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C08/p05.webp)
+
+*C09-04 Scatter chart · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*C10-06 Calculation fields and IF fields · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C10/p03.webp)
+
+*C10-07 Mail merge field · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C10/p03.webp)
+
+*C11-04 Footnote separator and continuation separator · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C11/p03.webp)
+
+*C14-02 Enclosed characters · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C14/p01.webp)
+
+*C14-03 Horizontal in vertical · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C14/p01.webp)
+
+*C14-04 Combine characters (two lines in one) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C14/p01.webp)
+
+*C14-05 Combine characters (merged characters) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C14/p01.webp)
+
+*C14-06 Vertical text · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C14/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C14/p02.webp)
+
+*C15-03 Legacy form fields · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C15/p01.webp)
+
+*C15-04 Embedded Excel object · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C15/p01.webp)
+
+*C17-01 Restrict editing and read-only recommended · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C17/p01.webp)
+
+*C01-04 Strikethrough and double strikethrough · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*C07-04 Nested tables · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p07.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C07/p03.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+
+*C08-07 Group object · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
+
+*C10-08 Index · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C10/p03.webp)
+
+*C16-02 Mixed CJK, Latin and Arabic text · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C16/p01.webp)
+
+*C16-01 Right-to-left paragraphs and tables · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C16/p01.webp)
+
 ## Editing deductions (63 below full marks, 11 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -209,6 +619,323 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#jitword) | Common | Partial | After import the matrix has lost its rows and columns; it can only be rewritten as a bmatrix in the LaTeX equation editor with one element changed, and the piecewise function rewritten as a three-row cases, which the editor displays correctly; on export it becomes “$$…$$” text and the equations are lost; Export check: There is no OMML equation in the export (originally 2). |
 | [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#jitword) | Common | Partial | In the LaTeX equation editor the integral upper limit 1 was changed to 2; display and exported OMML are correct; only the source can be edited |
 | [C01-04 Strikethrough and double strikethrough](https://quirekit.github.io/docx-bench/en/probes/C01-04/index.md#jitword) | Ordinary | Partial | "Home → Strikethrough" has only single strikethrough and no double strikethrough entry (imported double strikethrough is also shown as a single line); removing strikethrough works |
+
+### Screenshots of editing deductions
+
+*C01-09 Emphasis mark · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-09-after.webp)
+
+*C02-05 Tab stops · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-05-after.webp)
+
+*C02-07 Pagination control · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-07-after.webp)
+
+*C02-09 Asian typography · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-09-after.webp)
+
+*C03-01 Style inheritance chain · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C03/edit/C03-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C03/edit/C03-01-after.webp)
+
+*C03-02 Document defaults and the Normal style · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C03/edit/C03-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C03/edit/C03-02-after.webp)
+
+*C04-05 Legal-style numbering · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C04/edit/C04-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C04/edit/C04-05-after.webp)
+
+*C05-01 Mixed paper sizes and orientations · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-01-after.webp)
+
+*C05-03 Section break types · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-03-after.webp)
+
+*C05-04 Columns · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-04-after.webp)
+
+*C05-05 Document grid · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-05-after.webp)
+
+*C05-09 Text watermark and picture watermark · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-09-after.webp)
+
+*C06-02 Different odd and even · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-02-after.webp)
+
+*C06-03 Link to previous section and unlink · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-03-after.webp)
+
+*C06-04 Page number format and restart · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-04-after.webp)
+
+*C06-05 Page X of Y · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-05-after.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-06-after.webp)
+
+*C06-07 Header border line and distance from the edge · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-07-after.webp)
+
+*C07-05 Diagonal header · Editing Unavailable (no entry point in the UI, so the display is shown instead)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+
+*C07-10 Table alignment and indent · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-10-after.webp)
+
+*C08-12 VML legacy shapes · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-12-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-12-after.webp)
+
+*C09-01 Column chart and bar chart · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C09/edit/C09-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C09/edit/C09-01-after.webp)
+
+*C09-02 Line chart and combo chart · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C09/edit/C09-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C09/edit/C09-02-after.webp)
+
+*C09-03 Pie and doughnut charts · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C09/edit/C09-03-after.webp)
+
+*C10-02 Caption · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-03-after.webp)
+
+*C11-01 Footnote number format and per-page restart · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C11/edit/C11-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C11/edit/C11-01-after.webp)
+
+*C11-02 Long footnote continued across pages · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C11/edit/C11-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C11/edit/C11-02-after.webp)
+
+*C11-03 Endnote position · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C11/edit/C11-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C11/edit/C11-03-after.webp)
+
+*C12-02 Tracked formatting changes · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C12/edit/C12-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C12/edit/C12-02-after.webp)
+
+*C12-05 Comments, replies and resolved · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C12/edit/C12-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C12/edit/C12-05-after.webp)
+
+*C13-06 Legacy equation object · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-06-after.webp)
+
+*C14-01 Phonetic guide · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C14/edit/C14-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C14/edit/C14-01-after.webp)
+
+*C15-01 Content controls · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C15/edit/C15-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C15/edit/C15-01-after.webp)
+
+*C01-03 Underline type · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-03-after.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-05-after.webp)
+
+*C01-06 Character spacing and scale · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-06-after.webp)
+
+*C01-07 Highlight and character shading · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-07-after.webp)
+
+*C02-02 Indent · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-02-after.webp)
+
+*C02-04 Spacing before and after · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-04-after.webp)
+
+*C02-06 Paragraph borders and shading · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-06-after.webp)
+
+*C02-10 Outline level · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C02/edit/C02-10-after.webp)
+
+*C03-05 Direct formatting overriding styles · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C03/edit/C03-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C03/edit/C03-05-after.webp)
+
+*C04-03 Heading numbering linked to heading styles · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C04/edit/C04-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C04/edit/C04-03-after.webp)
+
+*C04-06 Bullets · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C04/edit/C04-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C04/edit/C04-06-after.webp)
+
+*C05-02 Margins and gutter · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-02-after.webp)
+
+*C06-01 Different first page · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C06/edit/C06-01-after.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-06-after.webp)
+
+*C07-07 Fixed column width and autofit to contents. · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-07-after.webp)
+
+*C07-09 Border conflicts and cell shading · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-09-after.webp)
+
+*C07-11 Irregular table · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C07/edit/C07-11-after.webp)
+
+*C08-02 Wrapping style · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-02-after.webp)
+
+*C08-05 Preset shapes with fill and line · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-05-after.webp)
+
+*C08-08 Text box and linked text boxes · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C08/edit/C08-08-after.webp)
+
+*C10-01 Table of contents · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-01-after.webp)
+
+*C10-04 Hyperlinks and bookmarks · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C10/edit/C10-04-after.webp)
+
+*C12-06 Multiple authors · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C12/edit/C12-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C12/edit/C12-06-after.webp)
+
+*C13-01 Inline equation · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-01-after.webp)
+
+*C13-02 Display equations and equation numbers · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-02-after.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-03-after.webp)
+
+*C13-04 Matrix and piecewise function · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-04-after.webp)
+
+*C13-05 Integral, summation and limit · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C13/edit/C13-05-after.webp)
+
+*C01-04 Strikethrough and double strikethrough · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/jitword/C01/edit/C01-04-after.webp)
 
 ## Round trip deductions (77 below full marks, 42 full marks)
 
@@ -291,6 +1018,445 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C16-02 Mixed CJK, Latin and Arabic text](https://quirekit.github.io/docx-bench/en/probes/C16-02/index.md#jitword) | Ordinary | Partial | Automatic spacing between Chinese and English does not take effect ("Word测试2026年版本v1.2"); the export loses the autoSpaceDE/DN off setting, and after the round trip the "turn off automatic spacing" line is also spaced |
 | [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#jitword) | Ordinary | Partial | Theme colors, Georgia/Verdana and bold accent color are correct; the Chinese HeiTi/KaiTi are font substitution; the exported theme part is the same, but the theme font and theme color references in the body are changed to direct font and color values |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#jitword) | Rare | Lost | The RTL paragraph is shown left-aligned, the full stop is at the right end, and the order of the mixed line "Word 2016/120/2026" is wrong; the first column of the RTL table is at the far left; the export loses all bidi/rtl/bidiVisual, and after the round trip both paragraphs and tables become left to right; in the edited export, "【已编辑】" appears only at the end of the first heading paragraph; the Word view is continuous unpaginated paper, so slices do not correspond to real pages |
+
+### Screenshots of round trip deductions
+
+*C01-09 Emphasis mark · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p03.webp)
+
+*C02-06 Paragraph borders and shading · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export-edited/p03.webp)
+
+*C02-07 Pagination control · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p07.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export-edited/p03.webp)
+
+*C02-10 Outline level · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export/p08.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export-edited/p08.webp)
+
+*C07-05 Diagonal header · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p05.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p05.webp)
+
+*C08-05 Preset shapes with fill and line · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p03.webp)
+
+*C08-12 VML legacy shapes · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p07.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p07.webp)
+
+*C09-01 Column chart and bar chart · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export-edited/p01.webp)
+
+*C09-02 Line chart and combo chart · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export-edited/p01.webp)
+
+*C09-03 Pie and doughnut charts · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export-edited/p01.webp)
+
+*C11-01 Footnote number format and per-page restart · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export-edited/p01.webp)
+
+*C11-02 Long footnote continued across pages · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export-edited/p02.webp)
+
+*C11-03 Endnote position · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export-edited/p03.webp)
+
+*C12-02 Tracked formatting changes · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
+
+*C12-05 Comments, replies and resolved · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
+
+*C13-01 Inline equation · Round trip Corrupted: Word cannot open the exported file, so there is no page to show.*
+
+*C13-02 Display equations and equation numbers · Round trip Corrupted: Word cannot open the exported file, so there is no page to show.*
+
+*C13-03 Fraction, radical, superscript/subscript · Round trip Corrupted: Word cannot open the exported file, so there is no page to show.*
+
+*C13-04 Matrix and piecewise function · Round trip Corrupted: Word cannot open the exported file, so there is no page to show.*
+
+*C13-05 Integral, summation and limit · Round trip Corrupted: Word cannot open the exported file, so there is no page to show.*
+
+*C13-06 Legacy equation object · Round trip Corrupted: Word cannot open the exported file, so there is no page to show.*
+
+*C14-01 Phonetic guide · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export/p01.webp)
+
+*C15-01 Content controls · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export-edited/p01.webp)
+
+*C01-03 Underline type · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p02.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p02.webp)
+
+*C02-04 Spacing before and after · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export-edited/p02.webp)
+
+*C02-09 Asian typography · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export/p07.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export-edited/p07.webp)
+
+*C03-05 Direct formatting overriding styles · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export-edited/p02.webp)
+
+*C04-05 Legal-style numbering · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export-edited/p02.webp)
+
+*C04-06 Bullets · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export-edited/p02.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C06/reopen/export/p13.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C06/reopen/export-edited/p13.webp)
+
+*C07-02 Repeat header rows across pages · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p01.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p05.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p05.webp)
+
+*C07-09 Border conflicts and cell shading · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p06.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p06.webp)
+
+*C08-02 Wrapping style · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p01.webp)
+
+*C08-08 Text box and linked text boxes · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p05.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p05.webp)
+
+*C10-01 Table of contents · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p01.webp)
+
+*C10-02 Caption · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p01.webp)
+
+*C10-03 Cross-reference · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p01.webp)
+
+*C10-04 Hyperlinks and bookmarks · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p02.webp)
+
+*C12-06 Multiple authors · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
+
+*C01-08 Character border · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p03.webp)
+
+*C01-10 Hidden text · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p03.webp)
+
+*C01-12 Text effects · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p03.webp)
+
+*C02-08 Drop cap and in margin · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export/p07.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C02/reopen/export-edited/p07.webp)
+
+*C05-10 Page background color · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C05/reopen/export/p17.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C05/reopen/export-edited/p17.webp)
+
+*C07-03 Rows breaking across pages and not breaking · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p02.webp)
+
+*C08-06 Freeform curve and arrow · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p04.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p04.webp)
+
+*C08-10 WordArt · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p06.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p06.webp)
+
+*C09-04 Scatter chart · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C09/reopen/export-edited/p01.webp)
+
+*C10-06 Calculation fields and IF fields · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p03.webp)
+
+*C10-07 Mail merge field · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p03.webp)
+
+*C11-04 Footnote separator and continuation separator · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export-edited/p03.webp)
+
+*C12-03 Moved tracked change · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
+
+*C14-02 Enclosed characters · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export-edited/p01.webp)
+
+*C14-03 Horizontal in vertical · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export-edited/p01.webp)
+
+*C14-04 Combine characters (two lines in one) · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export-edited/p01.webp)
+
+*C14-05 Combine characters (merged characters) · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export-edited/p01.webp)
+
+*C15-02 Repeating section content control · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export-edited/p01.webp)
+
+*C15-03 Legacy form fields · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export-edited/p01.webp)
+
+*C15-04 Embedded Excel object · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export-edited/p01.webp)
+
+*C17-01 Restrict editing and read-only recommended · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p01.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export-edited/p01.webp)
+
+*C17-03 Document properties and custom properties · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export-edited/p01.webp)
+
+*C01-04 Strikethrough and double strikethrough · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p02.webp)
+
+*C03-04 Table styles and conditional formatting · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export-edited/p02.webp)
+
+*C04-07 Tab and space after the number · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export-edited/p02.webp)
+
+*C05-07 Line numbers · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C05/reopen/export/p12.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C05/reopen/export-edited/p12.webp)
+
+*C08-03 Positioning base · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p02.webp)
+
+*C08-04 Crop, rotate and flip · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p03.webp)
+
+*C08-07 Group object · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p05.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p05.webp)
+
+*C10-05 Date and document property fields · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p03.webp)
+
+*C10-08 Index · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p04.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p04.webp)
+
+*C12-04 Table row insert and delete tracked changes · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
+
+*C14-06 Vertical text · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export-edited/p01.webp)
+
+*C16-02 Mixed CJK, Latin and Arabic text · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C16/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C16/reopen/export-edited/p01.webp)
+
+*C17-04 Theme · Round trip Partial · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export-edited/p01.webp)
+
+*C16-01 Right-to-left paragraphs and tables · Round trip Lost · Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C16/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C16/reopen/export-edited/p01.webp)
 
 ## Compare with another editor
 
