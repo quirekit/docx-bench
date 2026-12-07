@@ -17,6 +17,44 @@
 
 结果只代表测试时的版本。MROffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C04-06 项目符号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
+
+*C08-08 文本框与链接文本框 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C08/p08.webp)
+
+*C06-05 第 X 页共 Y 页 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C06/p11.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C06/p12.webp)
+
+*C11-02 跨页续排的长脚注 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
+
+*C02-05 制表位 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C02/p05.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
+
 ## 显示扣分项（48 项未得满分，63 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |

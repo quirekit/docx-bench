@@ -19,6 +19,40 @@
 
 结果只代表测试时的版本。QuireKit Classic 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C01-09 着重号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C01/p09.webp)
+
+*C05-04 分栏 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C05/p09.webp)
+
+*C08-05 预设形状与填充线条 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C08/p05.webp)
+
+*C08-12 VML 旧式形状 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C08/p12.webp)
+
+*C07-08 浮动表格与文字环绕 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
+
+*C08-10 艺术字 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C08/p10.webp)
+
 ## 显示扣分项（28 项未得满分，88 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |

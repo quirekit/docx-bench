@@ -19,6 +19,40 @@ Progress on fixing these deductions is public item by item on [Classic progress]
 
 Results reflect only the version tested. Later updates to QuireKit Classic are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C01-09 Emphasis mark · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C01/p09.webp)
+
+*C05-04 Columns · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C05/p09.webp)
+
+*C08-05 Preset shapes with fill and line · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C08/p05.webp)
+
+*C08-12 VML legacy shapes · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C08/p12.webp)
+
+*C07-08 Floating tables and text wrapping · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
+
+*C08-10 WordArt · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C08/p10.webp)
+
 ## Display deductions (28 below full marks, 88 full marks)
 
 | Probe | Tier | Verdict | Reason |

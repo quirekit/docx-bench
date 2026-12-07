@@ -17,6 +17,44 @@ round trip preserves everything (unchanged parts stay byte for byte). On display
 
 Results reflect only the version tested. Later updates to MROffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C04-06 Bullets · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
+
+*C08-08 Text box and linked text boxes · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C08/p08.webp)
+
+*C06-05 Page X of Y · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C06/p11.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C06/p12.webp)
+
+*C11-02 Long footnote continued across pages · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
+
+*C02-05 Tab stops · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C02/p05.webp)
+
+*C11-01 Footnote number format and per-page restart · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
+
 ## Display deductions (48 below full marks, 63 full marks)
 
 | Probe | Tier | Verdict | Reason |

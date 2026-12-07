@@ -17,6 +17,40 @@
 
 结果只代表测试时的版本。WPS 桌面版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C13-02 显示公式与公式编号 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
+
+*C09-03 饼图与圆环图 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
+
+*C12-01 插入与删除修订 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+
+*C13-04 矩阵与分段函数 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
+
+*C01-07 突出显示与字符底纹 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+
+*C02-01 对齐方式 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
+
 ## 显示扣分项（20 项未得满分，97 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |

@@ -17,6 +17,41 @@
 
 结果只代表测试时的版本。WPS 网页版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C01-03 下划线类型 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C01/p03.webp)
+
+*C01-12 文字效果 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
+
+*C08-03 定位基准 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C08/p03.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C08/p04.webp)
+
+*C08-08 文本框与链接文本框 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C08/p09.webp)
+
+*C15-03 旧式窗体域 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
+
+*C01-07 突出显示与字符底纹 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
+
 ## 显示扣分项（31 项未得满分，86 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |

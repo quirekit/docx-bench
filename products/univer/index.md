@@ -17,6 +17,43 @@
 
 结果只代表测试时的版本。Univer 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C13-04 矩阵与分段函数 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C13/p04.webp)
+
+*C04-06 项目符号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C04/p06.webp)
+
+*C05-05 文档网格 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C05/p11.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C05/p12.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C05/p13.webp)
+
+*C09-02 折线图与组合图 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C09/p02.webp)
+
+*C01-03 下划线类型 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C01/p03.webp)
+
+*C01-05 上标与下标、位置提升降低 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C01/p05.webp)
+
 ## 显示扣分项（57 项未得满分，45 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |

@@ -17,6 +17,40 @@ round trip preserves everything. On display, equations (skewed fractions, piecew
 
 Results reflect only the version tested. Later updates to GenOffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C13-04 Matrix and piecewise function · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C13/p04.webp)
+
+*C09-02 Line chart and combo chart · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C09/p02.webp)
+
+*C08-05 Preset shapes with fill and line · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C08/p05.webp)
+
+*C08-08 Text box and linked text boxes · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C08/p08.webp)
+
+*C01-06 Character spacing and scale · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C01/p06.webp)
+
+*C02-05 Tab stops · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C02/p05.webp)
+
 ## Display deductions (51 below full marks, 66 full marks)
 
 | Probe | Tier | Verdict | Reason |

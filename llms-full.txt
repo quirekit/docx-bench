@@ -622,46 +622,46 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 
 **斜线表头（C07-05，常用）**：WPS、Classic、MROffice、GenOffice、docx-editor、OfficeCLI 画出两条斜线；LibreOffice、ONLYOFFICE 系、WordCraft、Univer、JitWord 都没有。
 
-![C07-05 斜线表头](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)
+[![C07-05 斜线表头](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)
 
 **拼音指南（C14-01，常用）**：ONLYOFFICE、Euro-Office、docx-editor 连同基础文字一起不显示，读者看到的是缺字的句子；LibreOffice 只剩零散字母；Univer、JitWord 把拼音和汉字排成一行。
 
-![C14-01 拼音指南](https://quirekit.github.io/docx-bench/img/overview/zh/C14-01.webp)
+[![C14-01 拼音指南](https://quirekit.github.io/docx-bench/img/overview/zh/C14-01.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C14-01.webp)
 
 **下划线类型（C01-03，常用）**：ONLYOFFICE 与 Euro-Office 把六种线型都画成单线；Univer、docx-editor、OfficeCLI、JitWord 把“仅字下划线”画成连续线；WPS 网页版的“仅字下划线”整行不画。
 
-![C01-03 下划线类型](https://quirekit.github.io/docx-bench/img/overview/zh/C01-03.webp)
+[![C01-03 下划线类型](https://quirekit.github.io/docx-bench/img/overview/zh/C01-03.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C01-03.webp)
 
 **链接文本框（C08-08）**：WPS 两端、Classic、LibreOffice、WordCraft 让文字从第一个框续排到第二个框；其余产品第二个框为空，第一个框溢出或截断。
 
-![C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/img/overview/zh/C08-08.webp)
+[![C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/img/overview/zh/C08-08.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C08-08.webp)
 
 **组合图（C09-02）**：GenOffice、WordCraft 丢掉折线与次坐标轴，只剩柱形；JitWord 图表整体不显示，导出也不含图表。
 
-![C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/img/overview/zh/C09-02.webp)
+[![C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/img/overview/zh/C09-02.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C09-02.webp)
 
 **分段函数（C13-04）**：Univer、GenOffice、LibreOffice、docx-editor、JitWord 把对齐符 `&` 当文字显示，分段函数退化为一行文本。
 
-![C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/img/overview/zh/C13-04.webp)
+[![C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/img/overview/zh/C13-04.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C13-04.webp)
 
 以上只是几个代表例子。121 个探针每个都有同样的总图，并附各产品的大图与判定原因，见网站的[探针页](https://quirekit.github.io/docx-bench/probes/)；图由 `tools/report/figures.py` 生成。
 
 ## 四、各产品要点
 
-只写本轮测到的事实，按总分排列。逐项说明见 `verdicts/C*.csv` 与 `edit/<产品>.csv`。
+只写本轮测到的事实，按总分排列。每个产品附一张截图：取文字里点名的问题，左为 Word，右为该产品，标题旁是显示判定。逐项说明见 `verdicts/C*.csv` 与 `edit/<产品>.csv`，每项的截图见网站的产品页与探针页。
 
-- **WPS 桌面版**：常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。
-- **QuireKit Classic**：显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。
-- **WPS 网页版**：显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。
-- **LibreOffice**：编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。
-- **MROffice**：往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。
-- **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。
-- **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。
-- **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。
-- **docx-editor**：显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。
-- **OfficeCLI**：没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.3）。命令行修改与导出稳定，往返全部保留。
-- **Univer**：图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。
-- **JitWord**：Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 `&` 未转义 Word 无法打开。
+- **WPS 桌面版**：常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。 [![WPS 桌面版 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wps.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wps.webp)
+- **QuireKit Classic**：显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。 [![QuireKit Classic 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)
+- **WPS 网页版**：显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。 [![WPS 网页版 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)
+- **LibreOffice**：编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。 [![LibreOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)
+- **MROffice**：往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。 [![MROffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)
+- **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。 [![WordCraft 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)
+- **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。 [![GenOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)
+- **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。 [![ONLYOFFICE / Euro-Office 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)
+- **docx-editor**：显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。 [![docx-editor 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)
+- **OfficeCLI**：没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.3）。命令行修改与导出稳定，往返全部保留。 [![OfficeCLI 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)
+- **Univer**：图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。 [![Univer 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-univer.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-univer.webp)
+- **JitWord**：Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 `&` 未转义 Word 无法打开。 [![JitWord 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-jitword.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-jitword.webp)
 
 ## 五、内核溯源
 
@@ -734,7 +734,7 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 
 本轮测评在 QuireKit Classic 上发现了 46 处短板。我们正在逐项补齐，常用与一般功能优先，每修好一项就在这里打钩。
 
-**14 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
+**16 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
 
 打钩表示修复已进入 QuireKit 代码，不代表测评已经确认。本站的分数仍是测试版本的分数；已修复的项在下一轮测评中复测，通过后才计入。冷门功能按需排期。
 
@@ -788,12 +788,12 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 - 字体列表缺黑体与 Arial[C01-01 中西文分设字体](https://quirekit.github.io/docx-bench/probes/C01-01/index.md#classic)常用待修
 - 文档级标点挤压没有设置入口[C02-09 中文版式](https://quirekit.github.io/docx-bench/probes/C02-09/index.md#classic)常用待修
 
-## 导出：界面里改了，导出没带全 0 / 5
+## 导出：界面里改了，导出没带全 2 / 5
 
+- 字符间距紧缩没有带进导出[C01-06 字符间距与缩放](https://quirekit.github.io/docx-bench/probes/C01-06/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
+- 行级居中残留，可能盖过表格右对齐[C07-10 表格对齐与缩进](https://quirekit.github.io/docx-bench/probes/C07-10/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
 - 字符位置提升没有带进导出[C01-05 上标与下标、位置提升降低](https://quirekit.github.io/docx-bench/probes/C01-05/index.md#classic)常用待修
-- 字符间距紧缩没有带进导出[C01-06 字符间距与缩放](https://quirekit.github.io/docx-bench/probes/C01-06/index.md#classic)常用待修
 - 悬挂缩进写到了相邻段落[C02-02 缩进](https://quirekit.github.io/docx-bench/probes/C02-02/index.md#classic)常用待修
-- 行级居中残留，可能盖过表格右对齐[C07-10 表格对齐与缩进](https://quirekit.github.io/docx-bench/probes/C07-10/index.md#classic)常用待修
 - 脚注与尾注文档编辑后的导出 Word 打不开[C11-01 脚注编号格式与每页重新编号](https://quirekit.github.io/docx-bench/probes/C11-01/index.md#classic)常用待修
 
 ---
@@ -848,6 +848,40 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。
 
 结果只代表测试时的版本。WPS 桌面版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C13-02 显示公式与公式编号 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
+
+*C09-03 饼图与圆环图 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
+
+*C12-01 插入与删除修订 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+
+*C13-04 矩阵与分段函数 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
+
+*C01-07 突出显示与字符底纹 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+
+*C02-01 对齐方式 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
 
 ## 显示扣分项（20 项未得满分，97 项满分）
 
@@ -913,6 +947,41 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。
 
 结果只代表测试时的版本。WPS 网页版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C01-03 下划线类型 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C01/p03.webp)
+
+*C01-12 文字效果 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
+
+*C08-03 定位基准 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C08/p03.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C08/p04.webp)
+
+*C08-08 文本框与链接文本框 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C08/p09.webp)
+
+*C15-03 旧式窗体域 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
+
+*C01-07 突出显示与字符底纹 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
 
 ## 显示扣分项（31 项未得满分，86 项满分）
 
@@ -1027,6 +1096,40 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 这些扣分项的修复进度逐项公开在 [Classic 短板补齐进度](https://quirekit.github.io/docx-bench/classic-progress/index.md)，修好一项打一个钩，下一轮测评复测。
 
 结果只代表测试时的版本。QuireKit Classic 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C01-09 着重号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C01/p09.webp)
+
+*C05-04 分栏 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C05/p09.webp)
+
+*C08-05 预设形状与填充线条 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C08/p05.webp)
+
+*C08-12 VML 旧式形状 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C08/p12.webp)
+
+*C07-08 浮动表格与文字环绕 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
+
+*C08-10 艺术字 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C08/p10.webp)
 
 ## 显示扣分项（28 项未得满分，88 项满分）
 
@@ -1153,6 +1256,41 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。
 
 结果只代表测试时的版本。LibreOffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C10-02 题注 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p02.webp)
+
+*C10-03 交叉引用 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p03.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p01.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p02.webp)
+
+*C02-09 中文版式 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p13.webp)
+
+*C03-05 直接格式覆盖样式 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
+
+*C07-05 斜线表头 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p08.webp)
 
 ## 显示扣分项（37 项未得满分，80 项满分）
 
@@ -1294,6 +1432,40 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。
 
 结果只代表测试时的版本。ONLYOFFICE 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C01-03 下划线类型 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p03.webp)
+
+*C02-01 对齐方式 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p01.webp)
+
+*C01-09 着重号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p09.webp)
+
+*C14-01 拼音指南 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p01.webp)
+
+*C01-06 字符间距与缩放 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p06.webp)
+
+*C02-05 制表位 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p05.webp)
 
 ## 显示扣分项（50 项未得满分，67 项满分）
 
@@ -1441,6 +1613,40 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 
 结果只代表测试时的版本。Euro-Office 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C01-03 下划线类型 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C01/p03.webp)
+
+*C02-01 对齐方式 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C02/p01.webp)
+
+*C01-09 着重号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C01/p09.webp)
+
+*C14-01 拼音指南 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C14/p01.webp)
+
+*C01-06 字符间距与缩放 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C01/p06.webp)
+
+*C02-05 制表位 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C02/p05.webp)
+
 ## 显示扣分项（50 项未得满分，64 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -1552,6 +1758,44 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。
 
 结果只代表测试时的版本。MROffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C04-06 项目符号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
+
+*C08-08 文本框与链接文本框 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C08/p08.webp)
+
+*C06-05 第 X 页共 Y 页 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C06/p11.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C06/p12.webp)
+
+*C11-02 跨页续排的长脚注 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
+
+*C02-05 制表位 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C02/p05.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
 
 ## 显示扣分项（48 项未得满分，63 项满分）
 
@@ -1668,6 +1912,40 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。
 
 结果只代表测试时的版本。WordCraft 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C02-05 制表位 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p05.webp)
+
+*C02-09 中文版式 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![WordCraft p13](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p13.webp)
+
+*C04-06 项目符号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p06.webp)
+
+*C09-02 折线图与组合图 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p02.webp)
+
+*C07-05 斜线表头 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p08.webp)
+
+*C08-05 预设形状与填充线条 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p05.webp)
 
 ## 显示扣分项（49 项未得满分，68 项满分）
 
@@ -1801,6 +2079,40 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 
 结果只代表测试时的版本。GenOffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C13-04 矩阵与分段函数 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C13/p04.webp)
+
+*C09-02 折线图与组合图 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C09/p02.webp)
+
+*C08-05 预设形状与填充线条 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C08/p05.webp)
+
+*C08-08 文本框与链接文本框 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C08/p08.webp)
+
+*C01-06 字符间距与缩放 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C01/p06.webp)
+
+*C02-05 制表位 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C02/p05.webp)
+
 ## 显示扣分项（51 项未得满分，66 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -1925,6 +2237,40 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。
 
 结果只代表测试时的版本。docx-editor 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C14-01 拼音指南 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p01.webp)
+
+*C13-01 行内公式 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p01.webp)
+
+*C08-08 文本框与链接文本框 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p08.webp)
+
+*C01-09 着重号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p09.webp)
+
+*C08-12 VML 旧式形状 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p12.webp)
+
+*C13-04 矩阵与分段函数 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p04.webp)
 
 ## 显示扣分项（35 项未得满分，76 项满分）
 
@@ -2090,6 +2436,45 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 
 结果只代表测试时的版本。OfficeCLI 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C06-04 页码格式与重新起始 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![OfficeCLI p09](https://quirekit.github.io/docx-bench/img/officecli/C06/p09.webp)
+- ![OfficeCLI p10](https://quirekit.github.io/docx-bench/img/officecli/C06/p10.webp)
+- ![OfficeCLI p11](https://quirekit.github.io/docx-bench/img/officecli/C06/p11.webp)
+- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C06/p12.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C11/p01.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C11/p02.webp)
+
+*C05-04 分栏 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C05/p12.webp)
+- ![OfficeCLI p13](https://quirekit.github.io/docx-bench/img/officecli/C05/p13.webp)
+
+*C09-03 饼图与圆环图 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C09/p03.webp)
+
+*C01-06 字符间距与缩放 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C01/p06.webp)
+
+*C01-07 突出显示与字符底纹 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C01/p07.webp)
+
 ## 显示扣分项（83 项未得满分，33 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -2234,6 +2619,43 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。
 
 结果只代表测试时的版本。Univer 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C13-04 矩阵与分段函数 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C13/p04.webp)
+
+*C04-06 项目符号 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C04/p06.webp)
+
+*C05-05 文档网格 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C05/p11.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C05/p12.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C05/p13.webp)
+
+*C09-02 折线图与组合图 · 显示判定: 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C09/p02.webp)
+
+*C01-03 下划线类型 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C01/p03.webp)
+
+*C01-05 上标与下标、位置提升降低 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C01/p05.webp)
 
 ## 显示扣分项（57 项未得满分，45 项满分）
 
@@ -2442,6 +2864,42 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 & 未转义 Word 无法打开。
 
 结果只代表测试时的版本。JitWord 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
+
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C09-01 柱形图与条形图 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*C06-05 第 X 页共 Y 页 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C11/p01.webp)
+
+*C05-04 分栏 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
+
+*C01-06 字符间距与缩放 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*C01-09 着重号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
 
 ## 显示扣分项（84 项未得满分，29 项满分）
 
