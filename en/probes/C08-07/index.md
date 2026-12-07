@@ -191,6 +191,12 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p05.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p05.webp)
+
 [← C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md) · [C08-08 Text box and linked text boxes →](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md)
 
 ---

@@ -129,6 +129,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![Euro-Office p12](https://quirekit.github.io/docx-bench/img/euro-office/C01/p12.webp)
 
+*往返：Euro-Office 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word 打开Euro-Office原样导出](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p12.webp)
+
 ### [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/index.md) Docs 社区版 / Desktop 10.0.0
 
 显示: 缺失 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
@@ -139,6 +144,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p12.webp)
+
+*往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p12.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p12.webp)
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
 
@@ -180,6 +191,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C01/p12.webp)
 
+*往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p12.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p12.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
 显示: 缺失 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
@@ -190,6 +207,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p03.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p03.webp)
 
 [← C01-11 全部大写与小型大写字母](https://quirekit.github.io/docx-bench/probes/C01-11/index.md) · [C01-13 主题字体与主题颜色 →](https://quirekit.github.io/docx-bench/probes/C01-13/index.md)
 

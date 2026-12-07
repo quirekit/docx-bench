@@ -100,6 +100,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p03.webp)
 
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C03/reopen/export/p02.webp)
+
 *LibreOffice 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-02-before.webp)

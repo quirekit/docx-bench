@@ -140,6 +140,12 @@ Display: Missing · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
 - ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/p03.webp)
 
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export/p03.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export-edited/p03.webp)
+
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -190,6 +196,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C15/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export-edited/p01.webp)
 
 [← C15-02 Repeating section content control](https://quirekit.github.io/docx-bench/en/probes/C15-02/index.md) · [C15-04 Embedded Excel object →](https://quirekit.github.io/docx-bench/en/probes/C15-04/index.md)
 

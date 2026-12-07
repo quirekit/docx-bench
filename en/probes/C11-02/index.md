@@ -86,6 +86,12 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C11/p03.webp)
 - ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C11/p04.webp)
 
+*Round trip: WPS Office (web)'s saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word opening WPS Office (web)'s as-opened export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p03.webp)
+- ![Word opening WPS Office (web)'s edited export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p03.webp)
+
 *WPS Office (web) before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-02-before.webp)
@@ -107,6 +113,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p03.webp)
 - ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p04.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p05.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C11/reopen/export/p03.webp)
 
 *LibreOffice before / after editing*
 
@@ -294,6 +305,12 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C11/p01.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export-edited/p02.webp)
 
 *JitWord before / after editing*
 

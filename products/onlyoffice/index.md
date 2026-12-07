@@ -17,40 +17,6 @@
 
 结果只代表测试时的版本。ONLYOFFICE 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 典型显示问题截图
-
-下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
-
-*C01-03 下划线类型 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p03.webp)
-
-*C02-01 对齐方式 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
-- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p01.webp)
-
-*C01-09 着重号 · 显示判定: 缺失*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p09.webp)
-
-*C14-01 拼音指南 · 显示判定: 缺失*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
-- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p01.webp)
-
-*C01-06 字符间距与缩放 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p06.webp)
-
-*C02-05 制表位 · 显示判定: 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
-- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p05.webp)
-
 ## 显示扣分项（50 项未得满分，67 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -106,6 +72,270 @@
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#onlyoffice) | 冷门 | 错误 | 混排行中“Word 2016”显示为“2016 Word”；RTL 表格第一列在最左侧，单元格内“第一列 1”顺序颠倒；往返：从右到左段落保留，表格的从右到左方向丢失，列顺序反了 |
 | [C08-11 绘图画布](https://quirekit.github.io/docx-bench/probes/C08-11/index.md#onlyoffice) | 冷门 | 偏差 | 画布内对象正确，画布浅灰底色与边框未显示；往返：画布的底色和边框丢失 |
 
+### 显示扣分项截图
+
+*C01-03 下划线类型 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p03.webp)
+
+*C01-06 字符间距与缩放 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p06.webp)
+
+*C01-09 着重号 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p09.webp)
+
+*C02-01 对齐方式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p01.webp)
+
+*C02-05 制表位 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p05.webp)
+
+*C02-09 中文版式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![ONLYOFFICE p13](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p13.webp)
+
+*C03-05 直接格式覆盖样式 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C03/p05.webp)
+
+*C04-06 项目符号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C04/p06.webp)
+
+*C05-03 分节符类型 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p05.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p06.webp)
+- ![ONLYOFFICE p07](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p07.webp)
+
+*C05-05 文档网格 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p09.webp)
+
+*C07-05 斜线表头 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p08.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p09.webp)
+
+*C08-08 文本框与链接文本框 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p08.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p01.webp)
+- ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p02.webp)
+
+*C14-01 拼音指南 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p01.webp)
+
+*C02-03 行距 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p03.webp)
+
+*C05-09 文字水印与图片水印 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![ONLYOFFICE p14](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p14.webp)
+- ![ONLYOFFICE p15](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p15.webp)
+
+*C06-07 页眉边框线与距边界距离 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![ONLYOFFICE p14](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/p14.webp)
+
+*C07-09 边框冲突与单元格底纹 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p12.webp)
+
+*C08-02 环绕方式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p02.webp)
+
+*C08-05 预设形状与填充线条 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p05.webp)
+
+*C08-12 VML 旧式形状 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p12.webp)
+
+*C09-03 饼图与圆环图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C09/p03.webp)
+
+*C11-02 跨页续排的长脚注 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p03.webp)
+- ![ONLYOFFICE p04](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p04.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p05.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p06.webp)
+
+*C11-03 尾注位置 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![ONLYOFFICE p07](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p07.webp)
+- ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p08.webp)
+- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p09.webp)
+- ![ONLYOFFICE p10](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p10.webp)
+
+*C12-05 批注、回复与已解决 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/p05.webp)
+
+*C12-06 多作者 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/p06.webp)
+
+*C13-03 分式、根式、上下标 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C13/p03.webp)
+
+*C13-05 积分、求和与极限 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C13/p05.webp)
+
+*C01-08 字符边框 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p08.webp)
+
+*C01-10 隐藏文字 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
+- ![ONLYOFFICE p10](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p10.webp)
+
+*C01-12 文字效果 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p12.webp)
+
+*C05-08 页面垂直对齐 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p12.webp)
+- ![ONLYOFFICE p13](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p13.webp)
+
+*C08-03 定位基准 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p03.webp)
+
+*C14-02 带圈字符 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p02.webp)
+
+*C14-03 纵横混排 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p03.webp)
+
+*C14-04 双行合一 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![ONLYOFFICE p04](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p04.webp)
+
+*C14-05 合并字符 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p05.webp)
+
+*C14-06 竖排文字 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p06.webp)
+
+*C15-03 旧式窗体域 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/p03.webp)
+
+*C02-08 首字下沉与悬挂 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p12.webp)
+
+*C05-06 页面边框 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![ONLYOFFICE p10](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p10.webp)
+
+*C08-06 自由曲线与箭头 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p06.webp)
+
+*C08-07 组合对象 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![ONLYOFFICE p07](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p07.webp)
+
+*C08-10 艺术字 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![ONLYOFFICE p10](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p10.webp)
+
+*C11-04 脚注分隔线与续接分隔线 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p09.webp)
+- ![ONLYOFFICE p10](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p10.webp)
+
+*C16-02 中日韩与拉丁、阿拉伯混排 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/p02.webp)
+
+*C17-02 兼容模式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C17/p02.webp)
+
+*C16-01 从右到左段落与表格 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/p01.webp)
+
+*C08-11 绘图画布 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![ONLYOFFICE p11](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p11.webp)
+
 ## 编辑扣分项（21 项未得满分，53 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
@@ -131,6 +361,113 @@
 | [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#onlyoffice) | 常用 | 部分 | 选中饼图，图表设计 → 编辑数据把产品丁由 14 改为 30，各扇区比例正确重算；图表元素 → 数据标签 → 居中 可移动标签，但标签随即多出“3000%”式的值，图表高级设置的数据标签只有系列名称、分类名称、值，没有百分比选项，无法保持原“类别：百分比”标签 |
 | [C11-01 脚注编号格式与每页重新编号](https://quirekit.github.io/docx-bench/probes/C11-01/index.md#onlyoffice) | 常用 | 部分 | 引用 → 脚注 → 插入脚注可新增脚注，后续编号顺延；笔记设置把数字格式改为 i, ii, iii、每页重新编号后生效（“应用更改于”选“当前章节”时实际改到了文档最后一节，需选“整个文件”）。但原有带圈数字格式未显示（显示为 1、2、3），设置框格式栏显示为“15”、编号栏为“每节重编行号”，格式列表没有带圈数字，无法设回原格式 |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#onlyoffice) | 常用 | 部分 | 协作选项卡的同意只有“当前更改/所有更改”，显示模式也没有按审阅者筛选；只能用下一个逐条查看气球中的作者，手动同意审阅者甲的“第一阶段”插入，无法一次只接受某一位作者的修订 |
+
+### 编辑扣分项截图
+
+*C01-03 下划线类型 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-03-after.webp)
+
+*C01-09 着重号 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-09-after.webp)
+
+*C02-01 对齐方式 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-01-after.webp)
+
+*C02-09 中文版式 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-09-after.webp)
+
+*C04-05 正规形式编号 · 编辑 仅保留：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C04/edit/C04-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C04/edit/C04-05-after.webp)
+
+*C05-05 文档网格 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/edit/C05-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/edit/C05-05-after.webp)
+
+*C07-05 斜线表头 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/edit/C07-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/edit/C07-05-after.webp)
+
+*C14-01 拼音指南 · 编辑 不可用：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/edit/C14-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/edit/C14-01-after.webp)
+
+*C01-06 字符间距与缩放 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-06-after.webp)
+
+*C01-07 突出显示与字符底纹 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-07-after.webp)
+
+*C02-05 制表位 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-05-after.webp)
+
+*C02-06 段落边框与底纹 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/edit/C02-06-after.webp)
+
+*C05-03 分节符类型 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/edit/C05-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/edit/C05-03-after.webp)
+
+*C05-09 文字水印与图片水印 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/edit/C05-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/edit/C05-09-after.webp)
+
+*C06-07 页眉边框线与距边界距离 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/edit/C06-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/edit/C06-07-after.webp)
+
+*C07-10 表格对齐与缩进 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/edit/C07-10-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/edit/C07-10-after.webp)
+
+*C07-11 不规则表格 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/edit/C07-11-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/edit/C07-11-after.webp)
+
+*C09-02 折线图与组合图 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C09/edit/C09-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C09/edit/C09-02-after.webp)
+
+*C09-03 饼图与圆环图 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C09/edit/C09-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C09/edit/C09-03-after.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/edit/C11-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/edit/C11-01-after.webp)
+
+*C12-06 多作者 · 编辑 部分：编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/edit/C12-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/edit/C12-06-after.webp)
 
 ## 往返扣分项（32 项未得满分，85 项满分）
 
@@ -168,6 +505,197 @@
 | [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md#onlyoffice) | 一般 | 部分 | 主题色与 Georgia/Verdana 正确，中文楷体为字体替换；往返：主题中的黑体、楷体丢失，中文不再用楷体 |
 | [C08-11 绘图画布](https://quirekit.github.io/docx-bench/probes/C08-11/index.md#onlyoffice) | 冷门 | 部分 | 画布内对象正确，画布浅灰底色与边框未显示；往返：画布的底色和边框丢失 |
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#onlyoffice) | 冷门 | 部分 | 混排行中“Word 2016”显示为“2016 Word”；RTL 表格第一列在最左侧，单元格内“第一列 1”顺序颠倒；往返：从右到左段落保留，表格的从右到左方向丢失，列顺序反了 |
+
+### 往返扣分项截图
+
+*C01-03 下划线类型 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p03.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p03.webp)
+
+*C01-09 着重号 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p09.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p09.webp)
+
+*C05-05 文档网格 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export/p10.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export-edited/p10.webp)
+
+*C07-05 斜线表头 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export/p08.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export-edited/p08.webp)
+
+*C08-08 文本框与链接文本框 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/reopen/export/p08.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/reopen/export-edited/p08.webp)
+
+*C14-01 拼音指南 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export/p01.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export-edited/p01.webp)
+
+*C01-06 字符间距与缩放 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p06.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p06.webp)
+
+*C02-01 对齐方式 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/reopen/export/p01.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/reopen/export-edited/p01.webp)
+
+*C02-09 中文版式 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/reopen/export/p13.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/reopen/export-edited/p13.webp)
+
+*C04-06 项目符号 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C04/reopen/export/p06.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C04/reopen/export-edited/p06.webp)
+
+*C05-09 文字水印与图片水印 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export/p15.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export-edited/p15.webp)
+
+*C06-07 页眉边框线与距边界距离 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/reopen/export/p14.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C06/reopen/export-edited/p14.webp)
+
+*C07-09 边框冲突与单元格底纹 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export/p12.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/reopen/export-edited/p12.webp)
+
+*C12-02 格式修订 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/reopen/export/p02.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/reopen/export-edited/p02.webp)
+
+*C01-08 字符边框 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p08.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p08.webp)
+
+*C01-12 文字效果 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p12.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p12.webp)
+
+*C05-08 页面垂直对齐 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export/p13.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export-edited/p13.webp)
+
+*C14-03 纵横混排 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export/p03.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export-edited/p03.webp)
+
+*C14-04 双行合一 · 往返 丢失 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export/p04.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export-edited/p04.webp)
+
+*C01-13 主题字体与主题颜色 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p13.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p13.webp)
+
+*C05-06 页面边框 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export/p11.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export-edited/p11.webp)
+
+*C05-07 行号 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export/p12.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/reopen/export-edited/p12.webp)
+
+*C10-05 日期与文档属性域 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C10/reopen/export/p05.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C10/reopen/export-edited/p05.webp)
+
+*C14-06 竖排文字 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export/p03.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export-edited/p03.webp)
+
+*C15-02 重复节内容控件 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export/p02.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export-edited/p02.webp)
+
+*C15-03 旧式窗体域 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export/p03.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export-edited/p03.webp)
+
+*C16-02 中日韩与拉丁、阿拉伯混排 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/reopen/export/p02.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/reopen/export-edited/p02.webp)
+
+*C17-01 限制编辑与只读推荐 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p01.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C17/reopen/export/p01.webp)
+
+*C17-02 兼容模式 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C17/reopen/export/p02.webp)
+
+*C17-04 主题 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C17/reopen/export/p04.webp)
+
+*C08-11 绘图画布 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/reopen/export/p11.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/reopen/export-edited/p11.webp)
+
+*C16-01 从右到左段落与表格 · 往返 部分 · 往返：ONLYOFFICE 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![Word 打开ONLYOFFICE原样导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/reopen/export/p01.webp)
+- ![Word 打开ONLYOFFICE编辑后导出](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/reopen/export-edited/p01.webp)
 
 ## 与其他产品逐项对比
 

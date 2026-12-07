@@ -183,6 +183,12 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
 - ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p06.webp)
 
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p06.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p06.webp)
+
 *ONLYOFFICE before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/edit/C01-06-before.webp)

@@ -17,40 +17,6 @@ round trip preserves everything. On display, equations (skewed fractions, piecew
 
 Results reflect only the version tested. Later updates to GenOffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C13-04 Matrix and piecewise function · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C13/p04.webp)
-
-*C09-02 Line chart and combo chart · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
-- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C09/p02.webp)
-
-*C08-05 Preset shapes with fill and line · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C08/p05.webp)
-
-*C08-08 Text box and linked text boxes · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C08/p08.webp)
-
-*C01-06 Character spacing and scale · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C01/p06.webp)
-
-*C02-05 Tab stops · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
-- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C02/p05.webp)
-
 ## Display deductions (51 below full marks, 66 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -107,6 +73,276 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#genoffice) | Ordinary | Deviation | Theme accent color, hyperlink color and Georgia/Verdana are correct, but the Chinese in the accent color line is not bold; the Chinese in the body does not use KaiTi (font substitution: shown in a sans-serif font); round trip: an unmodified document is not rewritten on save, and the as-opened export is byte-for-byte identical to the original; a local edit changes only the target paragraph, and Word opens it normally |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md#genoffice) | Rare | Wrong | The canvas's light gray background and border are missing, the three shapes are stacked vertically, the two connectors detach from the shapes and land below, and the picture inside the canvas is missing; round trip: an unmodified document is not rewritten on save, so the as-opened export is byte-identical to the original file; a local edit changes only the target paragraph, and Word opens it normally |
 
+### Screenshots of display deductions
+
+*C01-06 Character spacing and scale · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C01/p06.webp)
+
+*C02-05 Tab stops · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C02/p05.webp)
+
+*C02-06 Paragraph borders and shading · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C02/p06.webp)
+
+*C05-04 Columns · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C05/p09.webp)
+
+*C08-05 Preset shapes with fill and line · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C08/p05.webp)
+
+*C08-08 Text box and linked text boxes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C08/p08.webp)
+
+*C08-12 VML legacy shapes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C08/p12.webp)
+
+*C09-02 Line chart and combo chart · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C09/p02.webp)
+
+*C11-01 Footnote number format and per-page restart · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C11/p01.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C11/p02.webp)
+
+*C11-03 Endnote position · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C11/p06.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C11/p09.webp)
+
+*C13-01 Inline equation · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C13/p01.webp)
+
+*C13-04 Matrix and piecewise function · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C13/p04.webp)
+
+*C02-01 Alignment · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C02/p01.webp)
+
+*C02-09 Asian typography · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![GenOffice p13](https://quirekit.github.io/docx-bench/img/genoffice/C02/p13.webp)
+
+*C04-03 Heading numbering linked to heading styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C04/p03.webp)
+
+*C04-06 Bullets · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C04/p06.webp)
+
+*C06-01 Different first page · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C06/p01.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C06/p02.webp)
+
+*C06-02 Different odd and even · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C06/p03.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C06/p04.webp)
+
+*C06-04 Page number format and restart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C06/p07.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C06/p08.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C06/p09.webp)
+- ![GenOffice p10](https://quirekit.github.io/docx-bench/img/genoffice/C06/p10.webp)
+
+*C06-05 Page X of Y · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![GenOffice p11](https://quirekit.github.io/docx-bench/img/genoffice/C06/p11.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C06/p12.webp)
+
+*C06-07 Header border line and distance from the edge · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![GenOffice p14](https://quirekit.github.io/docx-bench/img/genoffice/C06/p14.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C07/p12.webp)
+
+*C08-02 Wrapping style · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C08/p02.webp)
+
+*C09-01 Column chart and bar chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C09/p01.webp)
+
+*C09-03 Pie and doughnut charts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C09/p03.webp)
+
+*C11-02 Long footnote continued across pages · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C11/p03.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C11/p04.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C11/p05.webp)
+
+*C12-05 Comments, replies and resolved · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C12/p05.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C13/p03.webp)
+
+*C13-05 Integral, summation and limit · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C13/p05.webp)
+
+*C03-04 Table styles and conditional formatting · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C03/p04.webp)
+
+*C05-06 Page border · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![GenOffice p11](https://quirekit.github.io/docx-bench/img/genoffice/C05/p11.webp)
+
+*C05-07 Line numbers · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C05/p12.webp)
+
+*C08-03 Positioning base · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C08/p03.webp)
+
+*C08-06 Freeform curve and arrow · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C08/p06.webp)
+
+*C08-07 Group object · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C08/p07.webp)
+
+*C08-10 WordArt · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![GenOffice p10](https://quirekit.github.io/docx-bench/img/genoffice/C08/p10.webp)
+
+*C14-04 Combine characters (two lines in one) · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C14/p04.webp)
+
+*C14-05 Combine characters (merged characters) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C14/p05.webp)
+
+*C15-03 Legacy form fields · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C15/p03.webp)
+
+*C01-08 Character border · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C01/p08.webp)
+
+*C01-12 Text effects · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C01/p12.webp)
+
+*C02-08 Drop cap and in margin · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![GenOffice p12](https://quirekit.github.io/docx-bench/img/genoffice/C02/p12.webp)
+
+*C03-03 Character styles and linked styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C03/p03.webp)
+
+*C07-03 Rows breaking across pages and not breaking · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C07/p04.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C07/p05.webp)
+- ![GenOffice p06](https://quirekit.github.io/docx-bench/img/genoffice/C07/p06.webp)
+
+*C08-04 Crop, rotate and flip · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C08/p04.webp)
+
+*C09-04 Scatter chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C09/p04.webp)
+
+*C11-04 Footnote separator and continuation separator · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C11/p07.webp)
+- ![GenOffice p08](https://quirekit.github.io/docx-bench/img/genoffice/C11/p08.webp)
+
+*C14-02 Enclosed characters · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C14/p02.webp)
+
+*C14-03 Horizontal in vertical · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C14/p03.webp)
+
+*C17-04 Theme · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C17/p04.webp)
+
+*C08-11 Drawing canvas · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![GenOffice p11](https://quirekit.github.io/docx-bench/img/genoffice/C08/p11.webp)
+
 ## Editing deductions (32 below full marks, 42 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -143,6 +379,168 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#genoffice) | Common | Partial | References → Insert Footnote adds a footnote before the original footnote, and the following numbers shift to 2, 3, 4; right-click footnote → Footnote and Endnote Options changes the number format to a, b, c and applies it; the new footnote text is saved but is not shown at the bottom of the page. |
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md#genoffice) | Common | Partial | Double-click the long footnote that spans pages to open a plain-text "Edit Footnote" box; add "【已改】" at the start and confirm. footnotes.xml is written on export and the three-part structure is kept, but the footnote does not refresh on screen; the file must be reopened to show the new text. Footnotes can only be edited as plain text, not formatted. |
 | [C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md#genoffice) | Common | Partial | The check box can be checked with a click, and export is w14:checked=1; text can be typed in the plain text control, but after export that w:sdt disappears and only plain text remains; the drop-down list and date control are shown as plain text, and neither click nor right-click gives an option list or date picker.; Export check: Reflected 1/4: check box; export defect: plain text. |
+
+### Screenshots of editing deductions
+
+*C09-01 Column chart and bar chart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-01-after.webp)
+
+*C09-02 Line chart and combo chart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-02-after.webp)
+
+*C09-03 Pie and doughnut charts · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C09/edit/C09-03-after.webp)
+
+*C13-04 Matrix and piecewise function · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C13/edit/C13-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C13/edit/C13-04-after.webp)
+
+*C01-01 Separate East Asian and Latin fonts · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C01/edit/C01-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C01/edit/C01-01-after.webp)
+
+*C02-02 Indent · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C02/edit/C02-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C02/edit/C02-02-after.webp)
+
+*C04-02 Chinese numbering · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-02-after.webp)
+
+*C04-03 Heading numbering linked to heading styles · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-03-after.webp)
+
+*C04-05 Legal-style numbering · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-05-after.webp)
+
+*C04-06 Bullets · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C04/edit/C04-06-after.webp)
+
+*C05-02 Margins and gutter · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-02-after.webp)
+
+*C05-03 Section break types · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-03-after.webp)
+
+*C05-09 Text watermark and picture watermark · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C05/edit/C05-09-after.webp)
+
+*C06-01 Different first page · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-01-after.webp)
+
+*C06-02 Different odd and even · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-02-after.webp)
+
+*C06-03 Link to previous section and unlink · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-03-after.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-06-after.webp)
+
+*C06-07 Header border line and distance from the edge · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C06/edit/C06-07-after.webp)
+
+*C07-01 Horizontal and vertical merging · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-01-after.webp)
+
+*C07-05 Diagonal header · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-05-after.webp)
+
+*C07-09 Border conflicts and cell shading · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-09-after.webp)
+
+*C07-10 Table alignment and indent · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C07/edit/C07-10-after.webp)
+
+*C08-02 Wrapping style · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-02-after.webp)
+
+*C08-05 Preset shapes with fill and line · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-05-after.webp)
+
+*C08-08 Text box and linked text boxes · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-08-after.webp)
+
+*C08-12 VML legacy shapes · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-12-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C08/edit/C08-12-after.webp)
+
+*C10-01 Table of contents · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-01-after.webp)
+
+*C10-02 Caption · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C10/edit/C10-03-after.webp)
+
+*C11-01 Footnote number format and per-page restart · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-01-after.webp)
+
+*C11-02 Long footnote continued across pages · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C11/edit/C11-02-after.webp)
+
+*C15-01 Content controls · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/genoffice/C15/edit/C15-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/genoffice/C15/edit/C15-01-after.webp)
 
 ## Round trip deductions (0 below full marks, 121 full marks)
 

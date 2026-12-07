@@ -75,6 +75,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 **导出核对**（保留）：“标题1+直接格式”的直接格式已清除
 
+*WPS 网页版 显示 (p06)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C03/p06.webp)
+
 *WPS 网页版 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-05-before.webp)
@@ -244,6 +249,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
 - ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C03/p05.webp)
 
+*往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export/p05.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export-edited/p05.webp)
+
 *Univer 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-05-before.webp)
@@ -263,6 +274,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C03/p02.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export/p02.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export-edited/p02.webp)
 
 *JitWord 编辑前 / 编辑后*
 

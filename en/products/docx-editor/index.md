@@ -17,40 +17,6 @@ Peer · ranked #10 by total score
 
 Results reflect only the version tested. Later updates to docx-editor are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C14-01 Phonetic guide · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
-- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p01.webp)
-
-*C13-01 Inline equation · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
-- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p01.webp)
-
-*C08-08 Text box and linked text boxes · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p08.webp)
-
-*C01-09 Emphasis mark · Display verdict: Missing*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p09.webp)
-
-*C08-12 VML legacy shapes · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p12.webp)
-
-*C13-04 Matrix and piecewise function · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p04.webp)
-
 ## Display deductions (35 below full marks, 76 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -90,6 +56,183 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md#docx-editor) | Ordinary | Deviation | Curves, connectors and arrows all display, but the red Bezier curve is distorted |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md#docx-editor) | Rare | Missing | The canvas shows only an "Unsupported drawing canvas" placeholder box |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#docx-editor) | Rare | Wrong | Arabic letters are not joined and overlap each other (first paragraph and mixed line), and the order of Arabic letters in the table is reversed; paragraph direction and table direction are correct; in the edited export, “【已编辑】” appears only at the end of the first paragraph heading |
+
+### Screenshots of display deductions
+
+*C01-09 Emphasis mark · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p09.webp)
+
+*C08-08 Text box and linked text boxes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p08.webp)
+
+*C08-12 VML legacy shapes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p12.webp)
+
+*C13-01 Inline equation · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p01.webp)
+
+*C13-04 Matrix and piecewise function · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p04.webp)
+
+*C13-05 Integral, summation and limit · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p05.webp)
+
+*C14-01 Phonetic guide · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p01.webp)
+
+*C01-03 Underline type · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p03.webp)
+
+*C04-03 Heading numbering linked to heading styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p03.webp)
+
+*C04-06 Bullets · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C04/p06.webp)
+
+*C05-05 Document grid · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![docx-editor p10](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p10.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p09.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p12.webp)
+
+*C07-11 Irregular table · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
+- ![docx-editor p14](https://quirekit.github.io/docx-bench/img/docx-editor/C07/p14.webp)
+
+*C09-01 Column chart and bar chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p01.webp)
+
+*C09-02 Line chart and combo chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p02.webp)
+
+*C09-03 Pie and doughnut charts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p03.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p03.webp)
+
+*C01-12 Text effects · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p12.webp)
+
+*C05-07 Line numbers · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p12.webp)
+
+*C05-10 Page background color · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
+- ![docx-editor p17](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p17.webp)
+
+*C08-10 WordArt · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![docx-editor p10](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p10.webp)
+
+*C10-08 Index · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C10/p08.webp)
+
+*C14-02 Enclosed characters · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p02.webp)
+
+*C14-03 Horizontal in vertical · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p03.webp)
+
+*C14-04 Combine characters (two lines in one) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p04.webp)
+
+*C14-05 Combine characters (merged characters) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![docx-editor p05](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p05.webp)
+
+*C14-06 Vertical text · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p06.webp)
+
+*C16-02 Mixed CJK, Latin and Arabic text · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C16/p02.webp)
+
+*C02-08 Drop cap and in margin · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C02/p12.webp)
+
+*C03-04 Table styles and conditional formatting · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C03/p04.webp)
+
+*C08-04 Crop, rotate and flip · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p04.webp)
+
+*C08-06 Freeform curve and arrow · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![docx-editor p06](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p06.webp)
+
+*C08-11 Drawing canvas · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![docx-editor p11](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p11.webp)
+
+*C16-01 Right-to-left paragraphs and tables · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C16/p01.webp)
 
 ## Editing deductions (87 below full marks, 30 full marks)
 
@@ -182,6 +325,443 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C15-03 Legacy form fields](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md#docx-editor) | Ordinary | Partial | Clicking the legacy unchecked check box makes it checked; clicking or double-clicking the drop-down form field "乙方案" only selects the whole field, no options pop up, and no other item can be chosen |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md#docx-editor) | Rare | Unavailable | The drawing canvas shows only an “Unsupported drawing canvas” placeholder box, and the shapes in it cannot be displayed or selected |
 | [C15-05 Embedded fonts](https://quirekit.github.io/docx-bench/en/probes/C15-05/index.md#docx-editor) | Rare | Partial | Typing "新字" after the sample text succeeds (font Source Han Serif SC); the probe does not yet have a real embedded font made in Word, so whether the new characters display with the embedded font cannot be verified. |
+
+### Screenshots of editing deductions
+
+*C01-03 Underline type · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-03-after.webp)
+
+*C01-06 Character spacing and scale · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-06-after.webp)
+
+*C01-09 Emphasis mark · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-09-after.webp)
+
+*C02-06 Paragraph borders and shading · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-06-after.webp)
+
+*C02-09 Asian typography · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-09-after.webp)
+
+*C02-10 Outline level · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-10-after.webp)
+
+*C03-01 Style inheritance chain · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-01-after.webp)
+
+*C03-02 Document defaults and the Normal style · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-02-after.webp)
+
+*C04-02 Chinese numbering · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-02-after.webp)
+
+*C04-04 Continue numbering and restart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-04-after.webp)
+
+*C04-05 Legal-style numbering · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-05-after.webp)
+
+*C04-06 Bullets · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-06-after.webp)
+
+*C05-03 Section break types · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-03-after.webp)
+
+*C05-04 Columns · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-04-after.webp)
+
+*C05-05 Document grid · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-05-after.webp)
+
+*C05-09 Text watermark and picture watermark · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-09-after.webp)
+
+*C06-04 Page number format and restart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C06/edit/C06-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C06/edit/C06-04-after.webp)
+
+*C07-10 Table alignment and indent · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-10-after.webp)
+
+*C07-11 Irregular table · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-11-after.webp)
+
+*C08-12 VML legacy shapes · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-12-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-12-after.webp)
+
+*C10-02 Caption · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-03-after.webp)
+
+*C13-01 Inline equation · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-01-after.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-03-after.webp)
+
+*C13-04 Matrix and piecewise function · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-04-after.webp)
+
+*C13-05 Integral, summation and limit · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-05-after.webp)
+
+*C13-06 Legacy equation object · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-06-after.webp)
+
+*C14-01 Phonetic guide · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-01-after.webp)
+
+*C01-02 Font size and Chinese size names · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-02-after.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-05-after.webp)
+
+*C01-07 Highlight and character shading · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-07-after.webp)
+
+*C02-01 Alignment · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-01-after.webp)
+
+*C03-05 Direct formatting overriding styles · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-05-after.webp)
+
+*C04-03 Heading numbering linked to heading styles · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-03-after.webp)
+
+*C05-02 Margins and gutter · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-02-after.webp)
+
+*C06-07 Header border line and distance from the edge · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C06/edit/C06-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C06/edit/C06-07-after.webp)
+
+*C07-02 Repeat header rows across pages · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-02-after.webp)
+
+*C07-05 Diagonal header · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-05-after.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-06-after.webp)
+
+*C07-07 Fixed column width and autofit to contents. · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-07-after.webp)
+
+*C08-01 In-line pictures · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-01-after.webp)
+
+*C08-05 Preset shapes with fill and line · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-05-after.webp)
+
+*C08-08 Text box and linked text boxes · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-08-after.webp)
+
+*C09-02 Line chart and combo chart · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-02-after.webp)
+
+*C09-03 Pie and doughnut charts · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-03-after.webp)
+
+*C10-04 Hyperlinks and bookmarks · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-04-after.webp)
+
+*C12-01 Insertion and deletion tracked changes · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C12/edit/C12-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C12/edit/C12-01-after.webp)
+
+*C13-02 Display equations and equation numbers · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C13/edit/C13-02-after.webp)
+
+*C15-01 Content controls · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-01-after.webp)
+
+*C01-08 Character border · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-08-after.webp)
+
+*C01-10 Hidden text · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-10-after.webp)
+
+*C01-11 All caps and small caps · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-11-after.webp)
+
+*C01-12 Text effects · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-12-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-12-after.webp)
+
+*C02-08 Drop cap and in margin · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C02/edit/C02-08-after.webp)
+
+*C03-03 Character styles and linked styles · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-03-after.webp)
+
+*C03-04 Table styles and conditional formatting · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C03/edit/C03-04-after.webp)
+
+*C04-07 Tab and space after the number · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C04/edit/C04-07-after.webp)
+
+*C05-06 Page border · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-06-after.webp)
+
+*C05-07 Line numbers · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-07-after.webp)
+
+*C05-08 Page vertical alignment · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-08-after.webp)
+
+*C05-10 Page background color · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C05/edit/C05-10-after.webp)
+
+*C07-03 Rows breaking across pages and not breaking · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-03-after.webp)
+
+*C07-08 Floating tables and text wrapping · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C07/edit/C07-08-after.webp)
+
+*C08-03 Positioning base · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-03-after.webp)
+
+*C08-04 Crop, rotate and flip · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-04-after.webp)
+
+*C08-06 Freeform curve and arrow · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-06-after.webp)
+
+*C08-07 Group object · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-07-after.webp)
+
+*C08-09 SmartArt · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-09-after.webp)
+
+*C09-04 Scatter chart · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C09/edit/C09-04-after.webp)
+
+*C10-05 Date and document property fields · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-05-after.webp)
+
+*C10-06 Calculation fields and IF fields · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-06-after.webp)
+
+*C10-07 Mail merge field · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-07-after.webp)
+
+*C10-08 Index · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C10/edit/C10-08-after.webp)
+
+*C14-02 Enclosed characters · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-02-after.webp)
+
+*C14-03 Horizontal in vertical · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-03-after.webp)
+
+*C14-04 Combine characters (two lines in one) · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-04-after.webp)
+
+*C14-05 Combine characters (merged characters) · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-05-after.webp)
+
+*C14-06 Vertical text · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C14/edit/C14-06-after.webp)
+
+*C15-02 Repeating section content control · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-02-after.webp)
+
+*C15-04 Embedded Excel object · Editing Preserved only: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-04-after.webp)
+
+*C01-04 Strikethrough and double strikethrough · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-04-after.webp)
+
+*C01-13 Theme fonts and theme colors · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-13-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C01/edit/C01-13-after.webp)
+
+*C08-10 WordArt · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-10-after.webp)
+
+*C11-04 Footnote separator and continuation separator · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C11/edit/C11-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C11/edit/C11-04-after.webp)
+
+*C15-03 Legacy form fields · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-03-after.webp)
+
+*C08-11 Drawing canvas · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C08/edit/C08-11-after.webp)
+
+*C15-05 Embedded fonts · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/docx-editor/C15/edit/C15-05-after.webp)
 
 ## Round trip deductions (0 below full marks, 117 full marks)
 

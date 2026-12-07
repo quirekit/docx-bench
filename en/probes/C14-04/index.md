@@ -85,6 +85,11 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C14/p04.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p04.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -129,6 +134,11 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C14/p04.webp)
 
+*Round trip: Euro-Office's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C14/reopen/export/p04.webp)
+
 ### [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) Docs Community / Desktop 10.0.0
 
 Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -139,6 +149,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![ONLYOFFICE p04](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p04.webp)
+
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export/p04.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/reopen/export-edited/p04.webp)
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
@@ -180,6 +196,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C14/p04.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export/p04.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C14/reopen/export-edited/p04.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -190,6 +212,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C14/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C14/reopen/export-edited/p01.webp)
 
 [← C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md) · [C14-05 Combine characters (merged characters) →](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md)
 

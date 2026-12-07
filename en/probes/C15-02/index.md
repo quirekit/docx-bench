@@ -140,6 +140,12 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
 - ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/p02.webp)
 
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export/p02.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C15/reopen/export-edited/p02.webp)
+
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
 Display: Correct · Editing: Preserved only · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -190,6 +196,12 @@ Display: Correct · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C15/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C15/reopen/export-edited/p01.webp)
 
 [← C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md) · [C15-03 Legacy form fields →](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md)
 

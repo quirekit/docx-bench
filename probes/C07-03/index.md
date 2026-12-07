@@ -215,6 +215,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C07/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C07/p03.webp)
 
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p02.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p02.webp)
+
 [← C07-02 跨页重复标题行](https://quirekit.github.io/docx-bench/probes/C07-02/index.md) · [C07-04 嵌套表格 →](https://quirekit.github.io/docx-bench/probes/C07-04/index.md)
 
 ---

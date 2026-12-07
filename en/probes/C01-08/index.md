@@ -129,6 +129,11 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
 - ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C01/p08.webp)
 
+*Round trip: Euro-Office's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p08.webp)
+
 ### [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) Docs Community / Desktop 10.0.0
 
 Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -139,6 +144,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
 - ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p08.webp)
+
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p08.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p08.webp)
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
@@ -178,6 +189,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip ·
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
 - ![Univer p08](https://quirekit.github.io/docx-bench/img/univer/C01/p08.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p08.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p08.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -188,6 +205,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p03.webp)
 
 [← C01-07 Highlight and character shading](https://quirekit.github.io/docx-bench/en/probes/C01-07/index.md) · [C01-09 Emphasis mark →](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md)
 

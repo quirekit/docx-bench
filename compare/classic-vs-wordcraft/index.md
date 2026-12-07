@@ -7,7 +7,7 @@
 | 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
 | 2 | [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) | **78.4** | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 | 0.20.1 |
 
-下表只列两者判定不同的探针（64 个），按维度标出各自的等级；相同的维度标“同”。加权计，QuireKit Classic 领先 146 分权重，WordCraft 领先 75 分权重。点探针名看两者的截图与原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（64 个），按维度标出各自的等级；相同的维度标“同”。加权计，QuireKit Classic 领先 146 分权重，WordCraft 领先 75 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -76,6 +76,618 @@
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md) | 一般 | 缺失 | 偏差 | 同 |  | 同 |  |
 | [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md) | 常用 | 偏差 | 正确 | 部分 | 可编辑 | 同 |  |
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md) | 冷门 | 错误 | 偏差 | 同 |  | 同 |  |
+
+## 逐项截图
+
+*C01-01 中西文分设字体：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p01.webp)
+- ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C01/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p01.webp)
+
+*C01-01 中西文分设字体：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C01/edit/C01-01-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-01-after.webp)
+
+*C01-07 突出显示与字符底纹：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C01/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p07.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C01/reopen/export/p07.webp)
+
+*C01-08 字符边框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![QuireKit Classic p08](https://quirekit.github.io/docx-bench/img/classic/C01/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p08.webp)
+
+*C01-09 着重号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C01/p09.webp)
+- ![WordCraft p09](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p09.webp)
+
+*C01-09 着重号：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C01/edit/C01-09-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-09-after.webp)
+
+*C02-01 对齐方式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C02/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p01.webp)
+
+*C02-02 缩进：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C02/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p02.webp)
+
+*C02-02 缩进：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C02/edit/C02-02-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C02/edit/C02-02-after.webp)
+
+*C02-05 制表位：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C02/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p05.webp)
+
+*C02-05 制表位：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C02/edit/C02-05-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C02/edit/C02-05-after.webp)
+
+*C02-06 段落边框与底纹：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C02/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p06.webp)
+
+*C02-08 首字下沉与悬挂：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C02/p12.webp)
+- ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p12.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C02/reopen/export/p12.webp)
+
+*C02-09 中文版式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![QuireKit Classic p13](https://quirekit.github.io/docx-bench/img/classic/C02/p13.webp)
+- ![WordCraft p13](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p13.webp)
+
+*C02-09 中文版式：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C02/edit/C02-09-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C02/edit/C02-09-after.webp)
+
+*C02-10 大纲级别：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![QuireKit Classic p14](https://quirekit.github.io/docx-bench/img/classic/C02/p14.webp)
+- ![WordCraft p14](https://quirekit.github.io/docx-bench/img/wordcraft/C02/p14.webp)
+
+*C02-10 大纲级别：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C02/edit/C02-10-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C02/edit/C02-10-after.webp)
+
+*C03-02 文档默认格式与正文样式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C03/p02.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p03.webp)
+
+*C03-02 文档默认格式与正文样式：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C03/edit/C03-02-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C03/edit/C03-02-after.webp)
+
+*C03-04 表格样式与条件格式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![QuireKit Classic p04](https://quirekit.github.io/docx-bench/img/classic/C03/p04.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p05.webp)
+
+*C03-05 直接格式覆盖样式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C03/p05.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p06.webp)
+
+*C04-02 中文编号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C04/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p02.webp)
+
+*C04-02 中文编号：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C04/edit/C04-02-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C04/edit/C04-02-after.webp)
+
+*C04-05 正规形式编号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C04/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p05.webp)
+
+*C04-05 正规形式编号：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C04/edit/C04-05-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C04/edit/C04-05-after.webp)
+
+*C04-06 项目符号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C04/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p06.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C04/reopen/export/p06.webp)
+
+*C05-05 文档网格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C05/p10.webp)
+- ![WordCraft p10](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p10.webp)
+
+*C05-06 页面边框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C05/p11.webp)
+- ![WordCraft p11](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p11.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C05/reopen/export/p11.webp)
+
+*C05-09 文字水印与图片水印：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![QuireKit Classic p15](https://quirekit.github.io/docx-bench/img/classic/C05/p15.webp)
+- ![WordCraft p15](https://quirekit.github.io/docx-bench/img/wordcraft/C05/p15.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C05/reopen/export/p15.webp)
+
+*C06-03 链接到前一节与断开：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C06/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C06/p05.webp)
+
+*C06-03 链接到前一节与断开：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C06/edit/C06-03-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-03-after.webp)
+
+*C06-04 页码格式与重新起始：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C06/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C06/p07.webp)
+
+*C06-04 页码格式与重新起始：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C06/edit/C06-04-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-04-after.webp)
+
+*C06-06 页眉中的图片、表格与浮动对象：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![QuireKit Classic p13](https://quirekit.github.io/docx-bench/img/classic/C06/p13.webp)
+- ![WordCraft p13](https://quirekit.github.io/docx-bench/img/wordcraft/C06/p13.webp)
+
+*C06-06 页眉中的图片、表格与浮动对象：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C06/edit/C06-06-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C06/edit/C06-06-after.webp)
+
+*C07-05 斜线表头：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![QuireKit Classic p08](https://quirekit.github.io/docx-bench/img/classic/C07/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p08.webp)
+
+*C07-05 斜线表头：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C07/edit/C07-05-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-05-after.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C07/reopen/export/p08.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C07/p09.webp)
+- ![WordCraft p09](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p09.webp)
+
+*C07-07 固定列宽与根据内容调整：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
+- ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C07/p10.webp)
+- ![WordCraft p10](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p10.webp)
+
+*C07-07 固定列宽与根据内容调整：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C07/edit/C07-07-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-07-after.webp)
+
+*C07-08 浮动表格与文字环绕：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
+- ![WordCraft p11](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p11.webp)
+
+*C07-09 边框冲突与单元格底纹：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C07/p12.webp)
+- ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p12.webp)
+
+*C07-09 边框冲突与单元格底纹：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C07/edit/C07-09-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-09-after.webp)
+
+*C07-10 表格对齐与缩进：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![QuireKit Classic p13](https://quirekit.github.io/docx-bench/img/classic/C07/p13.webp)
+- ![WordCraft p13](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p13.webp)
+
+*C07-10 表格对齐与缩进：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C07/edit/C07-10-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C07/edit/C07-10-after.webp)
+
+*C07-11 不规则表格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
+- ![QuireKit Classic p14](https://quirekit.github.io/docx-bench/img/classic/C07/p14.webp)
+- ![WordCraft p14](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p14.webp)
+
+*C08-02 环绕方式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C08/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p02.webp)
+
+*C08-02 环绕方式：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C08/edit/C08-02-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C08/edit/C08-02-after.webp)
+
+*C08-03 定位基准：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C08/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p03.webp)
+
+*C08-05 预设形状与填充线条：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C08/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p05.webp)
+
+*C08-05 预设形状与填充线条：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C08/edit/C08-05-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C08/edit/C08-05-after.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p05.webp)
+
+*C08-06 自由曲线与箭头：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C08/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p06.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p06.webp)
+
+*C08-07 组合对象：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C08/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p07.webp)
+
+*C08-10 艺术字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C08/p10.webp)
+- ![WordCraft p10](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p10.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p10.webp)
+
+*C08-11 绘图画布：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C08/p11.webp)
+- ![WordCraft p11](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p11.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p11.webp)
+
+*C08-12 VML 旧式形状：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C08/p12.webp)
+- ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p12.webp)
+
+*C08-12 VML 旧式形状：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C08/edit/C08-12-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C08/edit/C08-12-after.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C08/reopen/export/p12.webp)
+
+*C09-01 柱形图与条形图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C09/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p01.webp)
+
+*C09-01 柱形图与条形图：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C09/edit/C09-01-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-01-after.webp)
+
+*C09-02 折线图与组合图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C09/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p02.webp)
+
+*C09-03 饼图与圆环图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C09/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p03.webp)
+
+*C09-03 饼图与圆环图：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C09/edit/C09-03-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C09/edit/C09-03-after.webp)
+
+*C09-04 散点图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![QuireKit Classic p04](https://quirekit.github.io/docx-bench/img/classic/C09/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C09/p04.webp)
+
+*C10-02 题注：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C10/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p02.webp)
+
+*C10-02 题注：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C10/edit/C10-02-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-02-after.webp)
+
+*C10-03 交叉引用：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C10/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p03.webp)
+
+*C10-03 交叉引用：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C10/edit/C10-03-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-03-after.webp)
+
+*C10-04 超链接与书签：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![QuireKit Classic p04](https://quirekit.github.io/docx-bench/img/classic/C10/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p04.webp)
+
+*C10-04 超链接与书签：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C10/edit/C10-04-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C10/edit/C10-04-after.webp)
+
+*C10-05 日期与文档属性域：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C10/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p05.webp)
+
+*C10-06 计算域与 IF 域：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C10/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p06.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C10/reopen/export/p06.webp)
+
+*C10-07 邮件合并域：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C10/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p07.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C10/reopen/export/p07.webp)
+
+*C10-08 索引：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![QuireKit Classic p08](https://quirekit.github.io/docx-bench/img/classic/C10/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C10/p08.webp)
+
+*C11-01 脚注编号格式与每页重新编号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C11/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p01.webp)
+
+*C11-02 跨页续排的长脚注：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C11/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p03.webp)
+
+*C11-03 尾注位置：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C11/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p06.webp)
+
+*C11-03 尾注位置：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C11/edit/C11-03-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C11/edit/C11-03-after.webp)
+
+*C11-04 脚注分隔线与续接分隔线：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C11/p07.webp)
+- ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C11/p07.webp)
+
+*C12-02 格式修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C12/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C12/p02.webp)
+
+*C12-03 移动修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C12/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C12/p03.webp)
+
+*往返：QuireKit Classic 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word 打开QuireKit Classic原样导出](https://quirekit.github.io/docx-bench/img/classic/C12/reopen/export/p03.webp)
+- ![Word 打开QuireKit Classic编辑后导出](https://quirekit.github.io/docx-bench/img/classic/C12/reopen/export-edited/p03.webp)
+
+*C13-04 矩阵与分段函数：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![QuireKit Classic p04](https://quirekit.github.io/docx-bench/img/classic/C13/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C13/p04.webp)
+
+*C13-04 矩阵与分段函数：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C13/edit/C13-04-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C13/edit/C13-04-after.webp)
+
+*C13-05 积分、求和与极限：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C13/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C13/p05.webp)
+
+*C13-06 旧式公式对象：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
+- ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C13/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C13/p06.webp)
+
+*C13-06 旧式公式对象：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C13/edit/C13-06-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C13/edit/C13-06-after.webp)
+
+*C14-01 拼音指南：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C14/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p01.webp)
+
+*C14-01 拼音指南：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C14/edit/C14-01-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C14/edit/C14-01-after.webp)
+
+*C14-02 带圈字符：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C14/p02.webp)
+- ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p02.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C14/reopen/export/p02.webp)
+
+*C14-05 合并字符：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C14/p05.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p05.webp)
+
+*往返：WordCraft 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![Word 打开WordCraft原样导出](https://quirekit.github.io/docx-bench/img/wordcraft/C14/reopen/export/p05.webp)
+
+*C14-06 竖排文字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C14/p06.webp)
+- ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p06.webp)
+
+*C15-01 内容控件：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C15/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C15/p01.webp)
+
+*C15-01 内容控件：编辑后*
+
+- ![QuireKit Classic 编辑后](https://quirekit.github.io/docx-bench/img/classic/C15/edit/C15-01-after.webp)
+- ![WordCraft 编辑后](https://quirekit.github.io/docx-bench/img/wordcraft/C15/edit/C15-01-after.webp)
+
+*C16-01 从右到左段落与表格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C16/p01.webp)
+- ![WordCraft p01](https://quirekit.github.io/docx-bench/img/wordcraft/C16/p01.webp)
 
 [QuireKit Classic 全部扣分项](https://quirekit.github.io/docx-bench/products/classic/index.md)[WordCraft 全部扣分项](https://quirekit.github.io/docx-bench/products/wordcraft/index.md)[换一组对比](https://quirekit.github.io/docx-bench/compare/index.md)
 

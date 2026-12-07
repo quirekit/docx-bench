@@ -100,6 +100,11 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
 - ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p13.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p13.webp)
+
 *LibreOffice before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-10-before.webp)

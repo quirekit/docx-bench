@@ -69,6 +69,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 **显示与往返**：界面截图判定；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
 
+*WPS 网页版 显示 (p08)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C04/p08.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
@@ -184,6 +189,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C04/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C04/p03.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export/p02.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export-edited/p02.webp)
 
 [← C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md) · [C05-01 纸张与方向混排 →](https://quirekit.github.io/docx-bench/probes/C05-01/index.md)
 

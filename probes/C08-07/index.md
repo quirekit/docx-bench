@@ -191,6 +191,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
 
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p05.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p05.webp)
+
 [← C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md) · [C08-08 文本框与链接文本框 →](https://quirekit.github.io/docx-bench/probes/C08-08/index.md)
 
 ---

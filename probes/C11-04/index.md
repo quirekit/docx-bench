@@ -77,6 +77,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C11/p06.webp)
 - ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C11/p07.webp)
 
+*往返：WPS 网页版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word 打开WPS 网页版原样导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p07.webp)
+- ![Word 打开WPS 网页版编辑后导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p07.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 偏差 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
@@ -88,6 +94,11 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p07.webp)
 - ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p08.webp)
+
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C11/reopen/export/p07.webp)
 
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
@@ -203,6 +214,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C11/p03.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export/p03.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export-edited/p03.webp)
 
 [← C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md) · [C12-01 插入与删除修订 →](https://quirekit.github.io/docx-bench/probes/C12-01/index.md)
 

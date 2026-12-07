@@ -186,6 +186,12 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C10/p03.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export/p04.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C10/reopen/export-edited/p04.webp)
+
 [← C10-07 Mail merge field](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md) · [C11-01 Footnote number format and per-page restart →](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md)
 
 ---

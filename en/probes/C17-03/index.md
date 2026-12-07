@@ -78,6 +78,11 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p03.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p03.webp)
+
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -166,6 +171,12 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C17/p03.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C17/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C17/reopen/export-edited/p03.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Correct · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -176,6 +187,12 @@ Display: Correct · Editing: — · Round trip · as opened: Lost · Round trip 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C17/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C17/reopen/export-edited/p01.webp)
 
 [← C17-02 Compatibility mode](https://quirekit.github.io/docx-bench/en/probes/C17-02/index.md) · [C17-04 Theme →](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md)
 

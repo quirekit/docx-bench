@@ -187,6 +187,12 @@ Display: Correct · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p03.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p03.webp)
+
 [← C01-09 Emphasis mark](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md) · [C01-11 All caps and small caps →](https://quirekit.github.io/docx-bench/en/probes/C01-11/index.md)
 
 ---

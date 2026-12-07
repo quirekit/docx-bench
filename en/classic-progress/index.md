@@ -4,7 +4,7 @@
 
 This round found 46 shortcomings in QuireKit Classic. We are closing them, common and ordinary features first, and tick each one here as its fix lands.
 
-**16 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
+**18 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
 
 A tick means the fix has landed in QuireKit's code, not that the benchmark has confirmed it. The scores on this site stay those of the tested version; fixed items are re-tested in the next round and only then counted. Rare features are scheduled as needed.
 
@@ -42,8 +42,9 @@ A tick means the fix has landed in QuireKit's code, not that the benchmark has c
 
 - Right-to-left text and mixed-direction order[C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#classic)RareTo do
 
-## Editing: common features not yet editable in the UI 11 / 13
+## Editing: common features not yet editable in the UI 12 / 13
 
+- No setting for document-level punctuation compression[C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - No spacing before and after in style settings[C03-02 Document defaults and the Normal style](https://quirekit.github.io/docx-bench/en/probes/C03-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Clear formatting also resets the paragraph style to Normal[C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - No gutter setting[C05-02 Margins and gutter](https://quirekit.github.io/docx-bench/en/probes/C05-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
@@ -56,15 +57,14 @@ A tick means the fix has landed in QuireKit's code, not that the benchmark has c
 - Square and top-and-bottom pictures snap back after dragging[C08-02 Wrapping style](https://quirekit.github.io/docx-bench/en/probes/C08-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Export fails after setting a text box to move with text[C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#classic)OrdinaryFixed, to be re-tested next round · 2026-12-06
 - The font list lacks SimHei and Arial[C01-01 Separate East Asian and Latin fonts](https://quirekit.github.io/docx-bench/en/probes/C01-01/index.md#classic)CommonTo do
-- No setting for document-level punctuation compression[C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#classic)CommonTo do
 
-## Export: changed in the UI but not fully exported 2 / 5
+## Export: changed in the UI but not fully exported 3 / 5
 
 - Condensed character spacing is not in the export[C01-06 Character spacing and scale](https://quirekit.github.io/docx-bench/en/probes/C01-06/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Row-level centring remains and may override the table's right alignment[C07-10 Table alignment and indent](https://quirekit.github.io/docx-bench/en/probes/C07-10/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
+- Word cannot open the export after editing the footnote and endnote document[C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Raised character position is not in the export[C01-05 Superscript and subscript, raised and lowered position](https://quirekit.github.io/docx-bench/en/probes/C01-05/index.md#classic)CommonTo do
 - The hanging indent is written to the adjacent paragraph[C02-02 Indent](https://quirekit.github.io/docx-bench/en/probes/C02-02/index.md#classic)CommonTo do
-- Word cannot open the export after editing the footnote and endnote document[C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#classic)CommonTo do
 
 ---
 

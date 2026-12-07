@@ -100,6 +100,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
 - ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p09.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p09.webp)
+
 *LibreOffice before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-before.webp)
@@ -270,6 +275,12 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Partial · Ro
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p05.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p05.webp)
 
 *JitWord before / after editing*
 

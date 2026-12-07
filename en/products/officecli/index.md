@@ -17,45 +17,6 @@ no editing interface; display comes from its HTML preview, with many errors in s
 
 Results reflect only the version tested. Later updates to OfficeCLI are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Screenshots of typical display problems
-
-The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
-
-*C06-04 Page number format and restart · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
-- ![OfficeCLI p09](https://quirekit.github.io/docx-bench/img/officecli/C06/p09.webp)
-- ![OfficeCLI p10](https://quirekit.github.io/docx-bench/img/officecli/C06/p10.webp)
-- ![OfficeCLI p11](https://quirekit.github.io/docx-bench/img/officecli/C06/p11.webp)
-- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C06/p12.webp)
-
-*C11-01 Footnote number format and per-page restart · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
-- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C11/p01.webp)
-- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C11/p02.webp)
-
-*C05-04 Columns · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C05/p12.webp)
-- ![OfficeCLI p13](https://quirekit.github.io/docx-bench/img/officecli/C05/p13.webp)
-
-*C09-03 Pie and doughnut charts · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
-- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C09/p03.webp)
-
-*C01-06 Character spacing and scale · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C01/p06.webp)
-
-*C01-07 Highlight and character shading · Display verdict: Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C01/p07.webp)
-
 ## Display deductions (83 below full marks, 33 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -144,6 +105,450 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#officecli) | Rare | Deviation | Paragraph and table directions are correct, but the table cell "1 第一列" displays as "第一列 1" and row height is larger; in the edited export, "【已编辑】" appears only at the end of the first paragraph's heading |
 | [C16-03 Complex scripts](https://quirekit.github.io/docx-bench/en/probes/C16-03/index.md#officecli) | Rare | Deviation | Glyph composition is correct and Thai breaks lines at word boundaries; line spacing is tight, and the top line of the Devanagari presses into the Chinese on the line above. |
 
+### Screenshots of display deductions
+
+*C01-06 Character spacing and scale · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C01/p06.webp)
+
+*C01-07 Highlight and character shading · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C01/p07.webp)
+
+*C02-04 Spacing before and after · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C02/p04.webp)
+
+*C02-05 Tab stops · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C02/p05.webp)
+
+*C02-06 Paragraph borders and shading · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C02/p06.webp)
+
+*C02-09 Asian typography · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![OfficeCLI p13](https://quirekit.github.io/docx-bench/img/officecli/C02/p13.webp)
+
+*C03-05 Direct formatting overriding styles · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C03/p05.webp)
+
+*C05-03 Section break types · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C05/p04.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C05/p05.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C05/p06.webp)
+- ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C05/p07.webp)
+
+*C05-04 Columns · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C05/p12.webp)
+- ![OfficeCLI p13](https://quirekit.github.io/docx-bench/img/officecli/C05/p13.webp)
+
+*C05-05 Document grid · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![OfficeCLI p15](https://quirekit.github.io/docx-bench/img/officecli/C05/p15.webp)
+
+*C05-09 Text watermark and picture watermark · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C05/p01.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C05/p02.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C05/p03.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C05/p04.webp)
+
+*C06-04 Page number format and restart · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![OfficeCLI p09](https://quirekit.github.io/docx-bench/img/officecli/C06/p09.webp)
+- ![OfficeCLI p10](https://quirekit.github.io/docx-bench/img/officecli/C06/p10.webp)
+- ![OfficeCLI p11](https://quirekit.github.io/docx-bench/img/officecli/C06/p11.webp)
+- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C06/p12.webp)
+
+*C06-06 Pictures, tables and floating objects in headers · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![OfficeCLI p17](https://quirekit.github.io/docx-bench/img/officecli/C06/p17.webp)
+- ![OfficeCLI p18](https://quirekit.github.io/docx-bench/img/officecli/C06/p18.webp)
+
+*C07-11 Irregular table · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
+- ![OfficeCLI p16](https://quirekit.github.io/docx-bench/img/officecli/C07/p16.webp)
+
+*C08-02 Wrapping style · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C08/p02.webp)
+
+*C08-05 Preset shapes with fill and line · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C08/p05.webp)
+
+*C08-08 Text box and linked text boxes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![OfficeCLI p08](https://quirekit.github.io/docx-bench/img/officecli/C08/p08.webp)
+
+*C08-12 VML legacy shapes · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C08/p12.webp)
+
+*C09-02 Line chart and combo chart · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C09/p02.webp)
+
+*C09-03 Pie and doughnut charts · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C09/p03.webp)
+
+*C11-01 Footnote number format and per-page restart · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C11/p01.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C11/p02.webp)
+
+*C11-02 Long footnote continued across pages · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C11/p03.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C11/p04.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C11/p05.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C11/p06.webp)
+
+*C11-03 Endnote position · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![OfficeCLI p25](https://quirekit.github.io/docx-bench/img/officecli/C11/p25.webp)
+- ![OfficeCLI p47](https://quirekit.github.io/docx-bench/img/officecli/C11/p47.webp)
+
+*C01-03 Underline type · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C01/p03.webp)
+
+*C01-09 Emphasis mark · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![OfficeCLI p09](https://quirekit.github.io/docx-bench/img/officecli/C01/p09.webp)
+
+*C02-01 Alignment · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C02/p01.webp)
+
+*C02-03 Line spacing · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C02/p03.webp)
+
+*C02-10 Outline level · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![OfficeCLI p14](https://quirekit.github.io/docx-bench/img/officecli/C02/p14.webp)
+
+*C04-01 Multilevel list · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C04/p01.webp)
+
+*C04-02 Chinese numbering · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C04/p02.webp)
+
+*C04-03 Heading numbering linked to heading styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C04/p03.webp)
+
+*C04-05 Legal-style numbering · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C04/p05.webp)
+
+*C04-06 Bullets · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C04/p06.webp)
+
+*C05-02 Margins and gutter · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C05/p05.webp)
+
+*C06-01 Different first page · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C06/p01.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C06/p02.webp)
+
+*C06-02 Different odd and even · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C06/p03.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C06/p04.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C06/p05.webp)
+
+*C06-05 Page X of Y · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![OfficeCLI p14](https://quirekit.github.io/docx-bench/img/officecli/C06/p14.webp)
+- ![OfficeCLI p15](https://quirekit.github.io/docx-bench/img/officecli/C06/p15.webp)
+- ![OfficeCLI p16](https://quirekit.github.io/docx-bench/img/officecli/C06/p16.webp)
+
+*C07-06 Cell margins, vertical alignment and text direction · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![OfficeCLI p11](https://quirekit.github.io/docx-bench/img/officecli/C07/p11.webp)
+
+*C07-09 Border conflicts and cell shading · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![OfficeCLI p14](https://quirekit.github.io/docx-bench/img/officecli/C07/p14.webp)
+
+*C07-10 Table alignment and indent · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![OfficeCLI p15](https://quirekit.github.io/docx-bench/img/officecli/C07/p15.webp)
+
+*C09-01 Column chart and bar chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C09/p01.webp)
+
+*C10-01 Table of contents · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C10/p01.webp)
+
+*C12-01 Insertion and deletion tracked changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C12/p01.webp)
+
+*C12-02 Tracked formatting changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C12/p02.webp)
+
+*C12-05 Comments, replies and resolved · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C12/p05.webp)
+
+*C12-06 Multiple authors · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C12/p06.webp)
+
+*C13-01 Inline equation · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C13/p01.webp)
+
+*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C13/p03.webp)
+
+*C13-04 Matrix and piecewise function · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C13/p04.webp)
+
+*C13-05 Integral, summation and limit · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C13/p05.webp)
+
+*C15-01 Content controls · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C15/p01.webp)
+
+*C01-13 Theme fonts and theme colors · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
+- ![OfficeCLI p13](https://quirekit.github.io/docx-bench/img/officecli/C01/p13.webp)
+
+*C02-08 Drop cap and in margin · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C02/p12.webp)
+
+*C04-07 Tab and space after the number · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C04/p07.webp)
+
+*C05-10 Page background color · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
+- ![OfficeCLI p27](https://quirekit.github.io/docx-bench/img/officecli/C05/p27.webp)
+
+*C08-03 Positioning base · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C08/p03.webp)
+
+*C08-06 Freeform curve and arrow · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C08/p06.webp)
+
+*C08-07 Group object · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C08/p07.webp)
+
+*C08-10 WordArt · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![OfficeCLI p10](https://quirekit.github.io/docx-bench/img/officecli/C08/p10.webp)
+
+*C10-08 Index · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![OfficeCLI p08](https://quirekit.github.io/docx-bench/img/officecli/C10/p08.webp)
+
+*C11-04 Footnote separator and continuation separator · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![OfficeCLI p26](https://quirekit.github.io/docx-bench/img/officecli/C11/p26.webp)
+- ![OfficeCLI p27](https://quirekit.github.io/docx-bench/img/officecli/C11/p27.webp)
+- ![OfficeCLI p28](https://quirekit.github.io/docx-bench/img/officecli/C11/p28.webp)
+- ![OfficeCLI p29](https://quirekit.github.io/docx-bench/img/officecli/C11/p29.webp)
+
+*C14-02 Enclosed characters · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C14/p02.webp)
+
+*C14-03 Horizontal in vertical · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C14/p03.webp)
+
+*C14-04 Combine characters (two lines in one) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C14/p04.webp)
+
+*C14-05 Combine characters (merged characters) · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C14/p05.webp)
+
+*C14-06 Vertical text · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C14/p06.webp)
+
+*C15-02 Repeating section content control · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C15/p02.webp)
+
+*C01-08 Character border · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
+- ![OfficeCLI p08](https://quirekit.github.io/docx-bench/img/officecli/C01/p08.webp)
+
+*C01-12 Text effects · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![OfficeCLI p12](https://quirekit.github.io/docx-bench/img/officecli/C01/p12.webp)
+
+*C03-03 Character styles and linked styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C03/p03.webp)
+
+*C03-04 Table styles and conditional formatting · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C03/p04.webp)
+
+*C05-06 Page border · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![OfficeCLI p16](https://quirekit.github.io/docx-bench/img/officecli/C05/p16.webp)
+- ![OfficeCLI p17](https://quirekit.github.io/docx-bench/img/officecli/C05/p17.webp)
+
+*C05-07 Line numbers · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![OfficeCLI p19](https://quirekit.github.io/docx-bench/img/officecli/C05/p19.webp)
+
+*C07-03 Rows breaking across pages and not breaking · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![OfficeCLI p05](https://quirekit.github.io/docx-bench/img/officecli/C07/p05.webp)
+- ![OfficeCLI p06](https://quirekit.github.io/docx-bench/img/officecli/C07/p06.webp)
+- ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C07/p07.webp)
+
+*C08-04 Crop, rotate and flip · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C08/p04.webp)
+
+*C09-04 Scatter chart · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C09/p04.webp)
+
+*C12-03 Moved tracked change · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C12/p03.webp)
+
+*C15-03 Legacy form fields · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C15/p03.webp)
+
+*C16-02 Mixed CJK, Latin and Arabic text · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![OfficeCLI p02](https://quirekit.github.io/docx-bench/img/officecli/C16/p02.webp)
+
+*C17-04 Theme · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C17/p04.webp)
+
+*C08-11 Drawing canvas · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![OfficeCLI p11](https://quirekit.github.io/docx-bench/img/officecli/C08/p11.webp)
+
+*C16-01 Right-to-left paragraphs and tables · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![OfficeCLI p01](https://quirekit.github.io/docx-bench/img/officecli/C16/p01.webp)
+
+*C16-03 Complex scripts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C16/p03.webp)
+
 ## Editing deductions (20 below full marks, 54 full marks)
 
 | Probe | Tier | Verdict | Reason |
@@ -168,6 +573,108 @@ The items where this editor is furthest from Word, Word's reference on the left;
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md#officecli) | Common | Partial | add --type endnote adds an endnote at the end of a paragraph; the endnote position can only be written to the section properties with set /section[3] endnotePr.pos=sectEnd, and the document-level endnote position that Word reads (settings) has no corresponding property, so only raw-set works |
 | [C13-06 Legacy equation object](https://quirekit.github.io/docx-bench/en/probes/C13-06/index.md#officecli) | Common | Partial | The legacy equation object is exposed only as an ordinary run (query ole returns nothing), and move can place it after "x²+y²=r²"; there is no entry to edit the object's content |
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md#officecli) | Common | Partial | Via the generic path, set .../ruby[1]/rt[1]/r[2] text=ǐ changed the pinyin text, and each rt run size=7pt changed the pinyin font size; setting the phonetic guide properties rubyPr/hps reports success but is not written, and ruby is not an element in help; Export check: Phonetic guides 11→11; new phonetic text ['pǐn']; new phonetic font size (half-points) none |
+
+### Screenshots of editing deductions
+
+*C05-05 Document grid · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C05/edit/C05-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C05/edit/C05-05-after.webp)
+
+*C08-01 In-line pictures · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-01-after.webp)
+
+*C08-02 Wrapping style · Editing Damaged: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-02-after.webp)
+
+*C08-12 VML legacy shapes · Editing Unavailable: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-12-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-12-after.webp)
+
+*C02-04 Spacing before and after · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C02/edit/C02-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C02/edit/C02-04-after.webp)
+
+*C03-05 Direct formatting overriding styles · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C03/edit/C03-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C03/edit/C03-05-after.webp)
+
+*C05-09 Text watermark and picture watermark · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C05/edit/C05-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C05/edit/C05-09-after.webp)
+
+*C07-01 Horizontal and vertical merging · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-01-after.webp)
+
+*C07-07 Fixed column width and autofit to contents. · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-07-after.webp)
+
+*C07-10 Table alignment and indent · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-10-after.webp)
+
+*C07-11 Irregular table · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-11-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C07/edit/C07-11-after.webp)
+
+*C08-05 Preset shapes with fill and line · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C08/edit/C08-05-after.webp)
+
+*C09-03 Pie and doughnut charts · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C09/edit/C09-03-after.webp)
+
+*C10-01 Table of contents · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C10/edit/C10-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C10/edit/C10-01-after.webp)
+
+*C10-02 Caption · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C10/edit/C10-02-after.webp)
+
+*C10-03 Cross-reference · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C10/edit/C10-03-after.webp)
+
+*C11-02 Long footnote continued across pages · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C11/edit/C11-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C11/edit/C11-02-after.webp)
+
+*C11-03 Endnote position · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C11/edit/C11-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C11/edit/C11-03-after.webp)
+
+*C13-06 Legacy equation object · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C13/edit/C13-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C13/edit/C13-06-after.webp)
+
+*C14-01 Phonetic guide · Editing Partial: before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/officecli/C14/edit/C14-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/officecli/C14/edit/C14-01-after.webp)
 
 ## Round trip deductions (0 below full marks, 117 full marks)
 

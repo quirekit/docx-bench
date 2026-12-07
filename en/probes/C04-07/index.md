@@ -69,6 +69,11 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 **Display and round trip**: Judged by interface screenshots; the export lowers compatibility mode to 14 (Word 2010); after reopening in Word, the last line of justified text, spacing and line breaks between Asian and Latin text, and table left margins change slightly, and the C08-03 text box is misplaced after reflowing with the columns; these changes are not counted in any single probe
 
+*WPS Office (web) display (p08)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![WPS Office (web) p08](https://quirekit.github.io/docx-bench/img/kdocs/C04/p08.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -184,6 +189,12 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C04/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C04/p03.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C04/reopen/export-edited/p02.webp)
 
 [← C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md) · [C05-01 Mixed paper sizes and orientations →](https://quirekit.github.io/docx-bench/en/probes/C05-01/index.md)
 

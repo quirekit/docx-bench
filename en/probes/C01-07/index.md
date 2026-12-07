@@ -134,6 +134,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
 - ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p07.webp)
 
+*Round trip: WordCraft's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![Word opening WordCraft's as-opened export](https://quirekit.github.io/docx-bench/img/wordcraft/C01/reopen/export/p07.webp)
+
 *WordCraft before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-07-before.webp)

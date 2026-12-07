@@ -58,6 +58,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C12/p03.webp)
 
+*往返：QuireKit Classic 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word 打开QuireKit Classic原样导出](https://quirekit.github.io/docx-bench/img/classic/C12/reopen/export/p03.webp)
+- ![Word 打开QuireKit Classic编辑后导出](https://quirekit.github.io/docx-bench/img/classic/C12/reopen/export-edited/p03.webp)
+
 *QuireKit Classic 编辑前 / 编辑后*
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/classic/C12/edit/C12-03-before.webp)
@@ -180,6 +186,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C12/p03.webp)
 
+*往返：Univer 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word 打开Univer原样导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p03.webp)
+- ![Word 打开Univer编辑后导出](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p03.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
 显示: 待复核 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
@@ -190,6 +202,12 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+
+*往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
 
 [← C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md) · [C12-04 表格行插入删除修订 →](https://quirekit.github.io/docx-bench/probes/C12-04/index.md)
 

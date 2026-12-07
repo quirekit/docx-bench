@@ -75,6 +75,11 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 **Export check** (Preserved): The direct formatting of "标题1+直接格式" is cleared
 
+*WPS Office (web) display (p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WPS Office (web) p06](https://quirekit.github.io/docx-bench/img/kdocs/C03/p06.webp)
+
 *WPS Office (web) before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-05-before.webp)
@@ -244,6 +249,12 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
 - ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C03/p05.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export/p05.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C03/reopen/export-edited/p05.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C03/edit/C03-05-before.webp)
@@ -263,6 +274,12 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C03/p02.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C03/reopen/export-edited/p02.webp)
 
 *JitWord before / after editing*
 

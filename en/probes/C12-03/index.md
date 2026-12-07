@@ -58,6 +58,12 @@ Display: Deviation · Editing: Unavailable · Round trip · as opened: Partial �
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C12/p03.webp)
 
+*Round trip: QuireKit Classic's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word opening QuireKit Classic's as-opened export](https://quirekit.github.io/docx-bench/img/classic/C12/reopen/export/p03.webp)
+- ![Word opening QuireKit Classic's edited export](https://quirekit.github.io/docx-bench/img/classic/C12/reopen/export-edited/p03.webp)
+
 *QuireKit Classic before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/classic/C12/edit/C12-03-before.webp)
@@ -180,6 +186,12 @@ Display: Pending review · Editing: — · Round trip · as opened: Lost · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C12/p03.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p03.webp)
+
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
 Display: Pending review · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
@@ -190,6 +202,12 @@ Display: Pending review · Editing: — · Round trip · as opened: Lost · Roun
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
 
 [← C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md) · [C12-04 Table row insert and delete tracked changes →](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md)
 

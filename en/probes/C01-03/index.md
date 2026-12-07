@@ -104,6 +104,11 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p03.webp)
 
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C01/reopen/export/p03.webp)
+
 *LibreOffice before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-03-before.webp)
@@ -182,6 +187,11 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
 - ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C01/p03.webp)
 
+*Round trip: Euro-Office's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p03.webp)
+
 *Euro-Office before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/euro-office/C01/edit/C01-03-before.webp)
@@ -201,6 +211,12 @@ Display: Wrong · Editing: Unavailable · Round trip · as opened: Lost · Round
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
 - ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p03.webp)
+
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export/p03.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/reopen/export-edited/p03.webp)
 
 *ONLYOFFICE before / after editing*
 
@@ -262,6 +278,12 @@ Display: Wrong · Editing: Preserved only · Round trip · as opened: Partial ·
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C01/p03.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export/p03.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C01/reopen/export-edited/p03.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C01/edit/C01-03-before.webp)
@@ -281,6 +303,12 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Partial · Ro
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C01/reopen/export-edited/p02.webp)
 
 *JitWord before / after editing*
 

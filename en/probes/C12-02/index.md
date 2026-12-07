@@ -191,6 +191,12 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
 - ![ONLYOFFICE p02](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/p02.webp)
 
+*Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/reopen/export/p02.webp)
+- ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/reopen/export-edited/p02.webp)
+
 *ONLYOFFICE before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C12/edit/C12-02-before.webp)
@@ -251,6 +257,12 @@ Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
 - ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C12/p02.webp)
 
+*Round trip: Univer's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Word opening Univer's as-opened export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export/p02.webp)
+- ![Word opening Univer's edited export](https://quirekit.github.io/docx-bench/img/univer/C12/reopen/export-edited/p02.webp)
+
 *Univer before / after editing*
 
 - ![Before](https://quirekit.github.io/docx-bench/img/univer/C12/edit/C12-02-before.webp)
@@ -270,6 +282,12 @@ Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export/p01.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C12/reopen/export-edited/p01.webp)
 
 *JitWord before / after editing*
 

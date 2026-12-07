@@ -215,6 +215,12 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C07/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C07/p03.webp)
 
+*Round trip: JitWord's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![Word opening JitWord's as-opened export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export/p02.webp)
+- ![Word opening JitWord's edited export](https://quirekit.github.io/docx-bench/img/jitword/C07/reopen/export-edited/p02.webp)
+
 [← C07-02 Repeat header rows across pages](https://quirekit.github.io/docx-bench/en/probes/C07-02/index.md) · [C07-04 Nested tables →](https://quirekit.github.io/docx-bench/en/probes/C07-04/index.md)
 
 ---

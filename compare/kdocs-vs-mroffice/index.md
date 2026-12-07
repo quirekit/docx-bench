@@ -7,7 +7,7 @@
 | 1 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
 | 2 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
 
-下表只列两者判定不同的探针（72 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 129 分权重，MROffice 领先 103 分权重。点探针名看两者的截图与原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（72 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 129 分权重，MROffice 领先 103 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -84,6 +84,648 @@
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md) | 冷门 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C16-03 复杂文字](https://quirekit.github.io/docx-bench/probes/C16-03/index.md) | 冷门 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C17-02 兼容模式](https://quirekit.github.io/docx-bench/probes/C17-02/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
+
+## 逐项截图
+
+*C01-02 字号与中文字号名：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C01/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C01/p02.webp)
+
+*C01-02 字号与中文字号名：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-02-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-02-after.webp)
+
+*C01-03 下划线类型：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C01/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C01/p03.webp)
+
+*C01-05 上标与下标、位置提升降低：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C01/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C01/p05.webp)
+
+*C01-05 上标与下标、位置提升降低：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-05-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-05-after.webp)
+
+*C01-06 字符间距与缩放：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C01/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C01/p06.webp)
+
+*C01-06 字符间距与缩放：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-06-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-06-after.webp)
+
+*C01-07 突出显示与字符底纹：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C01/p07.webp)
+
+*C01-07 突出显示与字符底纹：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-07-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-07-after.webp)
+
+*C01-09 着重号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C01/p09.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C01/p09.webp)
+
+*C01-09 着重号：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-09-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-09-after.webp)
+
+*C01-12 文字效果：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C01/p12.webp)
+
+*C02-01 对齐方式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C02/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C02/p01.webp)
+
+*C02-05 制表位：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C02/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C02/p05.webp)
+
+*C02-06 段落边框与底纹：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C02/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C02/p06.webp)
+
+*C02-06 段落边框与底纹：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-06-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-after.webp)
+
+*C02-07 分页控制：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p07.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C02/p07.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C02/p07.webp)
+
+*C02-07 分页控制：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-07-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-07-after.webp)
+
+*C02-08 首字下沉与悬挂：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C02/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C02/p12.webp)
+
+*C02-09 中文版式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C02/p13.webp)
+- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C02/p13.webp)
+
+*C03-01 样式继承链：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C03/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C03/p01.webp)
+
+*C03-01 样式继承链：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-01-after.webp)
+
+*C03-02 文档默认格式与正文样式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C03/p03.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C03/p02.webp)
+
+*C03-02 文档默认格式与正文样式：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-02-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-02-after.webp)
+
+*C03-05 直接格式覆盖样式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C03/p06.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C03/p05.webp)
+
+*C03-05 直接格式覆盖样式：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-05-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-05-after.webp)
+
+*C04-01 多级列表：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C04/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C04/p01.webp)
+
+*C04-01 多级列表：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-01-after.webp)
+
+*C04-02 中文编号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C04/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C04/p02.webp)
+
+*C04-02 中文编号：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-02-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-after.webp)
+
+*C04-03 标题编号与标题样式关联：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C04/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C04/p03.webp)
+
+*C04-06 项目符号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C04/p07.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
+
+*往返：WPS 网页版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Word 打开WPS 网页版原样导出](https://quirekit.github.io/docx-bench/img/kdocs/C04/reopen/export/p06.webp)
+- ![Word 打开WPS 网页版编辑后导出](https://quirekit.github.io/docx-bench/img/kdocs/C04/reopen/export-edited/p06.webp)
+
+*C04-07 编号后的制表符与空格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C04/p08.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C04/p07.webp)
+
+*C05-02 页边距与装订线：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C05/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C05/p04.webp)
+
+*C05-02 页边距与装订线：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-02-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-02-after.webp)
+
+*C05-03 分节符类型：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C05/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C05/p05.webp)
+
+*C05-03 分节符类型：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-03-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-03-after.webp)
+
+*C05-05 文档网格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![WPS 网页版 p11](https://quirekit.github.io/docx-bench/img/kdocs/C05/p11.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C05/p09.webp)
+
+*C05-05 文档网格：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-05-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-05-after.webp)
+
+*C05-06 页面边框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C05/p12.webp)
+- ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C05/p10.webp)
+
+*C05-07 行号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C05/p13.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C05/p11.webp)
+
+*C05-08 页面垂直对齐：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![WPS 网页版 p14](https://quirekit.github.io/docx-bench/img/kdocs/C05/p14.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C05/p12.webp)
+
+*C05-09 文字水印与图片水印：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![WPS 网页版 p16](https://quirekit.github.io/docx-bench/img/kdocs/C05/p16.webp)
+- ![MROffice p14](https://quirekit.github.io/docx-bench/img/mroffice/C05/p14.webp)
+
+*C05-09 文字水印与图片水印：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-09-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-09-after.webp)
+
+*C06-01 首页不同：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C06/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C06/p01.webp)
+
+*C06-01 首页不同：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-01-after.webp)
+
+*C06-03 链接到前一节与断开：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C06/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C06/p05.webp)
+
+*C06-03 链接到前一节与断开：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-03-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-03-after.webp)
+
+*C06-05 第 X 页共 Y 页：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![WPS 网页版 p11](https://quirekit.github.io/docx-bench/img/kdocs/C06/p11.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C06/p11.webp)
+
+*C06-05 第 X 页共 Y 页：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-05-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-05-after.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C07/p09.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C07/p09.webp)
+
+*C07-06 单元格边距、垂直对齐与文字方向：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-06-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-06-after.webp)
+
+*C07-07 固定列宽与根据内容调整：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
+- ![WPS 网页版 p10](https://quirekit.github.io/docx-bench/img/kdocs/C07/p10.webp)
+- ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C07/p10.webp)
+
+*C07-07 固定列宽与根据内容调整：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-07-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-07-after.webp)
+
+*C07-10 表格对齐与缩进：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C07/p13.webp)
+- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C07/p13.webp)
+
+*C07-10 表格对齐与缩进：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-10-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-10-after.webp)
+
+*C08-01 嵌入型图片：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C08/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C08/p01.webp)
+
+*C08-01 嵌入型图片：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-01-after.webp)
+
+*C08-02 环绕方式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C08/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C08/p02.webp)
+
+*C08-02 环绕方式：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-02-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-02-after.webp)
+
+*C08-04 裁剪、旋转与翻转：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C08/p05.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C08/p04.webp)
+
+*C08-07 组合对象：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
+- ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C08/p08.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C08/p07.webp)
+
+*C08-08 文本框与链接文本框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C08/p09.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C08/p08.webp)
+
+*C08-08 文本框与链接文本框：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-08-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-08-after.webp)
+
+*C08-10 艺术字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![WPS 网页版 p11](https://quirekit.github.io/docx-bench/img/kdocs/C08/p11.webp)
+- ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C08/p10.webp)
+
+*C08-12 VML 旧式形状：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C08/p13.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C08/p12.webp)
+
+*C09-01 柱形图与条形图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C09/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C09/p01.webp)
+
+*C09-01 柱形图与条形图：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-01-after.webp)
+
+*C09-02 折线图与组合图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C09/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C09/p02.webp)
+
+*C09-02 折线图与组合图：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-02-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-02-after.webp)
+
+*C09-03 饼图与圆环图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C09/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C09/p03.webp)
+
+*C09-03 饼图与圆环图：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-03-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-03-after.webp)
+
+*C09-04 散点图：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C09/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C09/p04.webp)
+
+*C10-01 目录：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C10/p01.webp)
+
+*C10-01 目录：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-after.webp)
+
+*C10-02 题注：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C10/p02.webp)
+
+*C10-02 题注：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-02-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-after.webp)
+
+*C10-03 交叉引用：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C10/p03.webp)
+
+*C10-03 交叉引用：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-03-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-after.webp)
+
+*C10-05 日期与文档属性域：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C10/p05.webp)
+
+*C10-08 索引：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C10/p08.webp)
+
+*C11-01 脚注编号格式与每页重新编号：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C11/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
+
+*C11-01 脚注编号格式与每页重新编号：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-after.webp)
+
+*C11-02 跨页续排的长脚注：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C11/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
+
+*往返：WPS 网页版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![Word 打开WPS 网页版原样导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p03.webp)
+- ![Word 打开WPS 网页版编辑后导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p03.webp)
+
+*C11-03 尾注位置：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C11/p05.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C11/p06.webp)
+
+*C11-04 脚注分隔线与续接分隔线：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C11/p06.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C11/p07.webp)
+
+*往返：WPS 网页版 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![Word 打开WPS 网页版原样导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p07.webp)
+- ![Word 打开WPS 网页版编辑后导出](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p07.webp)
+
+*C12-01 插入与删除修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C12/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C12/p01.webp)
+
+*C12-01 插入与删除修订：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-after.webp)
+
+*C12-06 多作者：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C12/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C12/p06.webp)
+
+*C12-06 多作者：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-06-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-06-after.webp)
+
+*C13-01 行内公式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C13/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C13/p01.webp)
+
+*C13-03 分式、根式、上下标：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C13/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C13/p03.webp)
+
+*C13-03 分式、根式、上下标：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-03-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-03-after.webp)
+
+*C13-04 矩阵与分段函数：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C13/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C13/p04.webp)
+
+*C13-04 矩阵与分段函数：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-04-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-after.webp)
+
+*C13-05 积分、求和与极限：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C13/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C13/p05.webp)
+
+*C13-05 积分、求和与极限：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-05-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-05-after.webp)
+
+*C14-01 拼音指南：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C14/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C14/p01.webp)
+
+*C14-01 拼音指南：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C14/edit/C14-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-after.webp)
+
+*C14-02 带圈字符：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C14/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C14/p02.webp)
+
+*C14-03 纵横混排：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C14/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C14/p03.webp)
+
+*C14-04 双行合一：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C14/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C14/p04.webp)
+
+*C14-05 合并字符：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
+- ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C14/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C14/p05.webp)
+
+*C14-06 竖排文字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C14/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C14/p06.webp)
+
+*C15-01 内容控件：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C15/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C15/p01.webp)
+
+*C15-01 内容控件：编辑后*
+
+- ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C15/edit/C15-01-after.webp)
+- ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C15/edit/C15-01-after.webp)
+
+*C15-02 重复节内容控件：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C15/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C15/p02.webp)
+
+*C15-03 旧式窗体域：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C15/p03.webp)
+
+*C16-01 从右到左段落与表格：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![WPS 网页版 p01](https://quirekit.github.io/docx-bench/img/kdocs/C16/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C16/p01.webp)
+
+*C16-03 复杂文字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C16/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C16/p03.webp)
+
+*C17-02 兼容模式：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C17/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C17/p02.webp)
 
 [WPS 网页版 全部扣分项](https://quirekit.github.io/docx-bench/products/kdocs/index.md)[MROffice 全部扣分项](https://quirekit.github.io/docx-bench/products/mroffice/index.md)[换一组对比](https://quirekit.github.io/docx-bench/compare/index.md)
 
