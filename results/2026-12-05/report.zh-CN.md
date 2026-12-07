@@ -93,20 +93,56 @@ OfficeCLI 没有编辑界面，编辑分来自它的命令行 `set` 操作，与
 
 ## 四、各产品要点
 
-只写本轮测到的事实，按总分排列。逐项说明见 `verdicts/C*.csv` 与 `edit/<产品>.csv`。
+只写本轮测到的事实，按总分排列。每个产品附一张截图：取文字里点名的问题，左为 Word，右为该产品，标题旁是显示判定。逐项说明见 `verdicts/C*.csv` 与 `edit/<产品>.csv`，每项的截图见网站的产品页与探针页。
 
 - **WPS 桌面版**：常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。
+
+    ![WPS 桌面版 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-wps.png)
+
 - **QuireKit Classic**：显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。
+
+    ![QuireKit Classic 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-classic.png)
+
 - **WPS 网页版**：显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。
+
+    ![WPS 网页版 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-kdocs.png)
+
 - **LibreOffice**：编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。
+
+    ![LibreOffice 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-libreoffice.png)
+
 - **MROffice**：往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。
+
+    ![MROffice 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-mroffice.png)
+
 - **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。
+
+    ![WordCraft 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-wordcraft.png)
+
 - **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。
+
+    ![GenOffice 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-genoffice.png)
+
 - **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。
+
+    ![ONLYOFFICE / Euro-Office 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-onlyoffice.png)
+
 - **docx-editor**：显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。
+
+    ![docx-editor 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-docx-editor.png)
+
 - **OfficeCLI**：没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.3）。命令行修改与导出稳定，往返全部保留。
+
+    ![OfficeCLI 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-officecli.png)
+
 - **Univer**：图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。
+
+    ![Univer 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-univer.png)
+
 - **JitWord**：Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 `&` 未转义 Word 无法打开。
+
+    ![JitWord 的典型显示问题：左为 Word，右为该产品](report-figures/evidence-jitword.png)
+
 
 ## 五、内核溯源
 

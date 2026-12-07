@@ -292,33 +292,69 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <h2 id="3-typical-differences">3. Typical differences</h2>
 <p>In each figure Word is at the top left and the other products follow in total-score order, with each product's display verdict beside its title.</p>
 <p><strong>Diagonal header (C07-05, common)</strong>: WPS, Classic, MROffice, GenOffice, docx-editor and OfficeCLI draw both diagonal lines; LibreOffice, the ONLYOFFICE family, WordCraft, Univer and JitWord draw none.</p>
-<p><img alt="C07-05 diagonal header" src="/docx-bench/img/overview/en/C07-05.webp" /></p>
+<p><a href="/docx-bench/img/overview/en/C07-05.webp" class="zoom"><img alt="C07-05 diagonal header" src="/docx-bench/img/overview/en/C07-05.webp" /></a></p>
 <p><strong>Phonetic guide (C14-01, common)</strong>: ONLYOFFICE, Euro-Office and docx-editor drop the base text together with the guide, so readers see a sentence with missing characters; LibreOffice leaves only scattered letters; Univer and JitWord put the pinyin and the characters on one line.</p>
-<p><img alt="C14-01 phonetic guide" src="/docx-bench/img/overview/en/C14-01.webp" /></p>
+<p><a href="/docx-bench/img/overview/en/C14-01.webp" class="zoom"><img alt="C14-01 phonetic guide" src="/docx-bench/img/overview/en/C14-01.webp" /></a></p>
 <p><strong>Underline styles (C01-03, common)</strong>: ONLYOFFICE and Euro-Office draw all six styles as a single line; Univer, docx-editor, OfficeCLI and JitWord draw "words only" as a continuous line; WPS Office (web) draws no "words only" underline on the whole line.</p>
-<p><img alt="C01-03 underline styles" src="/docx-bench/img/overview/en/C01-03.webp" /></p>
+<p><a href="/docx-bench/img/overview/en/C01-03.webp" class="zoom"><img alt="C01-03 underline styles" src="/docx-bench/img/overview/en/C01-03.webp" /></a></p>
 <p><strong>Linked text boxes (C08-08)</strong>: both WPS versions, Classic, LibreOffice and WordCraft flow the text from the first box into the second; in the other products the second box is empty and the first overflows or is cut off.</p>
-<p><img alt="C08-08 text boxes and linked text boxes" src="/docx-bench/img/overview/en/C08-08.webp" /></p>
+<p><a href="/docx-bench/img/overview/en/C08-08.webp" class="zoom"><img alt="C08-08 text boxes and linked text boxes" src="/docx-bench/img/overview/en/C08-08.webp" /></a></p>
 <p><strong>Combo chart (C09-02)</strong>: GenOffice and WordCraft drop the line series and the secondary axis, leaving only the columns; JitWord does not show the chart at all, and its export has no chart either.</p>
-<p><img alt="C09-02 line and combo charts" src="/docx-bench/img/overview/en/C09-02.webp" /></p>
+<p><a href="/docx-bench/img/overview/en/C09-02.webp" class="zoom"><img alt="C09-02 line and combo charts" src="/docx-bench/img/overview/en/C09-02.webp" /></a></p>
 <p><strong>Piecewise function (C13-04)</strong>: Univer, GenOffice, LibreOffice, docx-editor and JitWord show the alignment character <code>&amp;</code> as text, so the piecewise function degrades into a line of text.</p>
-<p><img alt="C13-04 matrices and piecewise functions" src="/docx-bench/img/overview/en/C13-04.webp" /></p>
+<p><a href="/docx-bench/img/overview/en/C13-04.webp" class="zoom"><img alt="C13-04 matrices and piecewise functions" src="/docx-bench/img/overview/en/C13-04.webp" /></a></p>
 <p>These are only a few representative examples. Every one of the 121 probes has the same overview figure, plus each editor's full-size page and verdict reason, on the site's <a href="https://quirekit.github.io/docx-bench/en/probes/">probe pages</a>; the figures are drawn by <code>tools/report/figures.py</code>.</p>
 <h2 id="4-notes-on-each-product">4. Notes on each product</h2>
-<p>Only facts measured in this round, in total-score order. Per-probe notes are in <code>verdicts/C*.csv</code> and <code>edit/&lt;product&gt;.csv</code>.</p>
+<p>Only facts measured in this round, in total-score order. Each product has one figure of the problems its note names: Word on the left, the product on the right, with the display verdict beside each title. Per-probe notes are in <code>verdicts/C*.csv</code> and <code>edit/&lt;product&gt;.csv</code>; screenshots of every item are on the product and probe pages of the website.</p>
 <ul>
-<li><strong>WPS Office (desktop)</strong>: only 13 deviations among common probes, with no wrong or missing items. The deviations concentrate on equation math-font fallback, pie-chart labels moved outside, and deletions not shown inline.</li>
-<li><strong>QuireKit Classic</strong>: 88.7 on common display probes; round trip preserves almost everything. The problems are the comma-style emphasis mark, unequal-width columns, gradient and pattern fills on shapes, legacy VML shapes, and tracked changes coloured by type instead of by author. On editing, 10 common items, including header/footer page-number settings, gutter and section-break type, are not yet "Editable"; they are in the backlog and being fixed.</li>
-<li><strong>WPS Office (web)</strong>: display is close to the desktop version, but a "continuous" section break is treated as next page, and the export lowers the compatibility mode to Word 2010, so after reopening the last line of justified paragraphs and the spacing between Asian and Latin text change. Editing lacks entry points for distributed alignment, phonetic guides and others.</li>
-<li><strong>LibreOffice</strong>: the most complete set of editing entry points (61 of 73 common probes editable). On display, captions and cross-references show "Error: Reference source not found", footnotes do not restart numbering per page, and Asian typography (punctuation compression, line-breaking rule switches) has no effect; round trip has 9 Lost and 33 Partial items.</li>
-<li><strong>MROffice</strong>: round trip preserves everything (unchanged parts stay byte for byte). On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.</li>
-<li><strong>WordCraft</strong>: many deviations, few errors on display; the main errors are decimal tab stops, punctuation compression, picture bullets, combo charts, and a text watermark spreading across the whole document.</li>
-<li><strong>GenOffice</strong>: round trip preserves everything. On display, equations (skewed fractions, piecewise functions), combo charts, preset shape fills and linked text boxes are wrong; pagination often leaves a paragraph's first character "第" on the previous page.</li>
-<li><strong>ONLYOFFICE / Euro-Office</strong>: the two display almost identically. Underline styles, distributed alignment, emphasis marks, phonetic guides, document grid, odd/even-page section breaks and picture bullets are the main gaps among common probes, and round trips mostly drop these settings too.</li>
-<li><strong>docx-editor</strong>: 81.6 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash.</li>
-<li><strong>OfficeCLI</strong>: no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.3). Command-line edits and export are stable, and round trip preserves everything.</li>
-<li><strong>Univer</strong>: many problems with charts, equations, bullets and the document grid (one character per line, one page expanding to about 24); round trip loses 39 items.</li>
-<li><strong>JitWord</strong>: the Word view is one continuous unpaginated sheet, and pages, sections, headers and footers, charts and footnotes are not shown; export regenerates the file, losing every chart and footnote, and equation documents cannot be opened in Word because <code>&amp;</code> is not escaped.</li>
+<li>
+<p><strong>WPS Office (desktop)</strong>: only 13 deviations among common probes, with no wrong or missing items. The deviations concentrate on equation math-font fallback, pie-chart labels moved outside, and deletions not shown inline.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-wps.webp" class="zoom"><img alt="Typical display problems of WPS Office (desktop): Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-wps.webp" /></a></p>
+</li>
+<li>
+<p><strong>QuireKit Classic</strong>: 88.7 on common display probes; round trip preserves almost everything. The problems are the comma-style emphasis mark, unequal-width columns, gradient and pattern fills on shapes, legacy VML shapes, and tracked changes coloured by type instead of by author. On editing, 10 common items, including header/footer page-number settings, gutter and section-break type, are not yet "Editable"; they are in the backlog and being fixed.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-classic.webp" class="zoom"><img alt="Typical display problems of QuireKit Classic: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-classic.webp" /></a></p>
+</li>
+<li>
+<p><strong>WPS Office (web)</strong>: display is close to the desktop version, but a "continuous" section break is treated as next page, and the export lowers the compatibility mode to Word 2010, so after reopening the last line of justified paragraphs and the spacing between Asian and Latin text change. Editing lacks entry points for distributed alignment, phonetic guides and others.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-kdocs.webp" class="zoom"><img alt="Typical display problems of WPS Office (web): Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-kdocs.webp" /></a></p>
+</li>
+<li>
+<p><strong>LibreOffice</strong>: the most complete set of editing entry points (61 of 73 common probes editable). On display, captions and cross-references show "Error: Reference source not found", footnotes do not restart numbering per page, and Asian typography (punctuation compression, line-breaking rule switches) has no effect; round trip has 9 Lost and 33 Partial items.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-libreoffice.webp" class="zoom"><img alt="Typical display problems of LibreOffice: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-libreoffice.webp" /></a></p>
+</li>
+<li>
+<p><strong>MROffice</strong>: round trip preserves everything (unchanged parts stay byte for byte). On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-mroffice.webp" class="zoom"><img alt="Typical display problems of MROffice: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-mroffice.webp" /></a></p>
+</li>
+<li>
+<p><strong>WordCraft</strong>: many deviations, few errors on display; the main errors are decimal tab stops, punctuation compression, picture bullets, combo charts, and a text watermark spreading across the whole document.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-wordcraft.webp" class="zoom"><img alt="Typical display problems of WordCraft: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-wordcraft.webp" /></a></p>
+</li>
+<li>
+<p><strong>GenOffice</strong>: round trip preserves everything. On display, equations (skewed fractions, piecewise functions), combo charts, preset shape fills and linked text boxes are wrong; pagination often leaves a paragraph's first character "第" on the previous page.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-genoffice.webp" class="zoom"><img alt="Typical display problems of GenOffice: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-genoffice.webp" /></a></p>
+</li>
+<li>
+<p><strong>ONLYOFFICE / Euro-Office</strong>: the two display almost identically. Underline styles, distributed alignment, emphasis marks, phonetic guides, document grid, odd/even-page section breaks and picture bullets are the main gaps among common probes, and round trips mostly drop these settings too.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-onlyoffice.webp" class="zoom"><img alt="Typical display problems of ONLYOFFICE / Euro-Office: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-onlyoffice.webp" /></a></p>
+</li>
+<li>
+<p><strong>docx-editor</strong>: 81.6 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-docx-editor.webp" class="zoom"><img alt="Typical display problems of docx-editor: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-docx-editor.webp" /></a></p>
+</li>
+<li>
+<p><strong>OfficeCLI</strong>: no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.3). Command-line edits and export are stable, and round trip preserves everything.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-officecli.webp" class="zoom"><img alt="Typical display problems of OfficeCLI: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-officecli.webp" /></a></p>
+</li>
+<li>
+<p><strong>Univer</strong>: many problems with charts, equations, bullets and the document grid (one character per line, one page expanding to about 24); round trip loses 39 items.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-univer.webp" class="zoom"><img alt="Typical display problems of Univer: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-univer.webp" /></a></p>
+</li>
+<li>
+<p><strong>JitWord</strong>: the Word view is one continuous unpaginated sheet, and pages, sections, headers and footers, charts and footnotes are not shown; export regenerates the file, losing every chart and footnote, and equation documents cannot be opened in Word because <code>&amp;</code> is not escaped.</p>
+<p><a href="/docx-bench/img/overview/en/evidence-jitword.webp" class="zoom"><img alt="Typical display problems of JitWord: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-jitword.webp" /></a></p>
+</li>
 </ul>
 <h2 id="5-engine-lineage">5. Engine lineage</h2>
 <p>Products that reuse a mature engine are only sampled, and the conclusion is stated as "matches / does not match engine X". Sample details are in <code>kernel-check/</code>.</p>

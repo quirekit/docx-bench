@@ -17,6 +17,40 @@ Peer · ranked #10 by total score
 
 Results reflect only the version tested. Later updates to docx-editor are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C14-01 Phonetic guide · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C14/p01.webp)
+
+*C13-01 Inline equation · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![docx-editor p01](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p01.webp)
+
+*C08-08 Text box and linked text boxes · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![docx-editor p08](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p08.webp)
+
+*C01-09 Emphasis mark · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C01/p09.webp)
+
+*C08-12 VML legacy shapes · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![docx-editor p12](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p12.webp)
+
+*C13-04 Matrix and piecewise function · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![docx-editor p04](https://quirekit.github.io/docx-bench/img/docx-editor/C13/p04.webp)
+
 ## Display deductions (35 below full marks, 76 full marks)
 
 | Probe | Tier | Verdict | Reason |

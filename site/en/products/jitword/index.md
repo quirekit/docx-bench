@@ -17,6 +17,42 @@ the Word view is one continuous unpaginated sheet, and pages, sections, headers 
 
 Results reflect only the version tested. Later updates to JitWord are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C09-01 Column chart and bar chart · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*C06-05 Page X of Y · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C11-01 Footnote number format and per-page restart · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C11/p01.webp)
+
+*C05-04 Columns · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
+
+*C01-06 Character spacing and scale · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*C01-09 Emphasis mark · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
+
 ## Display deductions (84 below full marks, 29 full marks)
 
 | Probe | Tier | Verdict | Reason |

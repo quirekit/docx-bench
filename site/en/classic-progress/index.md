@@ -4,7 +4,7 @@
 
 This round found 46 shortcomings in QuireKit Classic. We are closing them, common and ordinary features first, and tick each one here as its fix lands.
 
-**14 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
+**16 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
 
 A tick means the fix has landed in QuireKit's code, not that the benchmark has confirmed it. The scores on this site stay those of the tested version; fixed items are re-tested in the next round and only then counted. Rare features are scheduled as needed.
 
@@ -58,12 +58,12 @@ A tick means the fix has landed in QuireKit's code, not that the benchmark has c
 - The font list lacks SimHei and Arial[C01-01 Separate East Asian and Latin fonts](https://quirekit.github.io/docx-bench/en/probes/C01-01/index.md#classic)CommonTo do
 - No setting for document-level punctuation compression[C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#classic)CommonTo do
 
-## Export: changed in the UI but not fully exported 0 / 5
+## Export: changed in the UI but not fully exported 2 / 5
 
+- Condensed character spacing is not in the export[C01-06 Character spacing and scale](https://quirekit.github.io/docx-bench/en/probes/C01-06/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
+- Row-level centring remains and may override the table's right alignment[C07-10 Table alignment and indent](https://quirekit.github.io/docx-bench/en/probes/C07-10/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Raised character position is not in the export[C01-05 Superscript and subscript, raised and lowered position](https://quirekit.github.io/docx-bench/en/probes/C01-05/index.md#classic)CommonTo do
-- Condensed character spacing is not in the export[C01-06 Character spacing and scale](https://quirekit.github.io/docx-bench/en/probes/C01-06/index.md#classic)CommonTo do
 - The hanging indent is written to the adjacent paragraph[C02-02 Indent](https://quirekit.github.io/docx-bench/en/probes/C02-02/index.md#classic)CommonTo do
-- Row-level centring remains and may override the table's right alignment[C07-10 Table alignment and indent](https://quirekit.github.io/docx-bench/en/probes/C07-10/index.md#classic)CommonTo do
 - Word cannot open the export after editing the footnote and endnote document[C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#classic)CommonTo do
 
 ---

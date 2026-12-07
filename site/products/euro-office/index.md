@@ -17,6 +17,40 @@
 
 结果只代表测试时的版本。Euro-Office 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C01-03 下划线类型 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C01/p03.webp)
+
+*C02-01 对齐方式 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C02/p01.webp)
+
+*C01-09 着重号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C01/p09.webp)
+
+*C14-01 拼音指南 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![Euro-Office p01](https://quirekit.github.io/docx-bench/img/euro-office/C14/p01.webp)
+
+*C01-06 字符间距与缩放 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C01/p06.webp)
+
+*C02-05 制表位 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C02/p05.webp)
+
 ## 显示扣分项（50 项未得满分，64 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |

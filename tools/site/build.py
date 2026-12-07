@@ -131,6 +131,15 @@ def overviews(rnd: Round, out: Path) -> dict:
                 im.save(dst, "WEBP", quality=74, method=6)
             with Image.open(dst) as im:
                 found[(lang, probe.id)] = (url(f"img/overview/{lang}/{probe.id}.webp"), *im.size)
+        # Evidence figures of the report's product notes, drawn from every verdict sheet.
+        for product in PRODUCTS:
+            dst = out / "img/overview" / lang / f"evidence-{product.id}.webp"
+            if not dst.exists() or dst.stat().st_mtime < max(code, *sheets.values()):
+                im = figures.evidence(rnd, product.id, lang)
+                if im is None:
+                    continue
+                im.thumbnail((2000, 4000), Image.LANCZOS)
+                im.save(dst, "WEBP", quality=74, method=6)
     return found
 
 
@@ -185,7 +194,7 @@ def site_pages(rnd: Round, out: Path, shots: dict, pages: list[str]) -> None:
         write(root, f"probes/{probe.id}/", probe_page(rnd, probe, shots), pages)
     write(root, "products/", product_index(rnd), pages)
     for product in PRODUCTS:
-        write(root, f"products/{product.id}/", product_page(rnd, product), pages)
+        write(root, f"products/{product.id}/", product_page(rnd, product, shots), pages)
     write(root, "compare/", compare_index(rnd), pages)
     for a, b in itertools.combinations(PRODUCTS, 2):
         write(root, f"compare/{a.id}-vs-{b.id}/", compare_pair(rnd, a, b), pages)

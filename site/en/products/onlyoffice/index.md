@@ -17,6 +17,40 @@ the two display almost identically. Underline styles, distributed alignment, emp
 
 Results reflect only the version tested. Later updates to ONLYOFFICE are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C01-03 Underline type · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p03.webp)
+
+*C02-01 Alignment · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p01.webp)
+
+*C01-09 Emphasis mark · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p09.webp)
+
+*C14-01 Phonetic guide · Display verdict: Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![ONLYOFFICE p01](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C14/p01.webp)
+
+*C01-06 Character spacing and scale · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p06.webp)
+
+*C02-05 Tab stops · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C02/p05.webp)
+
 ## Display deductions (50 below full marks, 67 full marks)
 
 | Probe | Tier | Verdict | Reason |

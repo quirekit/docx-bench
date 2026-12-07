@@ -17,6 +17,43 @@ many problems with charts, equations, bullets and the document grid (one charact
 
 Results reflect only the version tested. Later updates to Univer are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C13-04 Matrix and piecewise function · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C13/p04.webp)
+
+*C04-06 Bullets · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C04/p06.webp)
+
+*C05-05 Document grid · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
+- ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C05/p11.webp)
+- ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C05/p12.webp)
+- ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C05/p13.webp)
+
+*C09-02 Line chart and combo chart · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C09/p02.webp)
+
+*C01-03 Underline type · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C01/p03.webp)
+
+*C01-05 Superscript and subscript, raised and lowered position · Display verdict: Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![Univer p05](https://quirekit.github.io/docx-bench/img/univer/C01/p05.webp)
+
 ## Display deductions (57 below full marks, 45 full marks)
 
 | Probe | Tier | Verdict | Reason |

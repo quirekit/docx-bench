@@ -64,46 +64,46 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 
 **斜线表头（C07-05，常用）**：WPS、Classic、MROffice、GenOffice、docx-editor、OfficeCLI 画出两条斜线；LibreOffice、ONLYOFFICE 系、WordCraft、Univer、JitWord 都没有。
 
-![C07-05 斜线表头](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)
+[![C07-05 斜线表头](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C07-05.webp)
 
 **拼音指南（C14-01，常用）**：ONLYOFFICE、Euro-Office、docx-editor 连同基础文字一起不显示，读者看到的是缺字的句子；LibreOffice 只剩零散字母；Univer、JitWord 把拼音和汉字排成一行。
 
-![C14-01 拼音指南](https://quirekit.github.io/docx-bench/img/overview/zh/C14-01.webp)
+[![C14-01 拼音指南](https://quirekit.github.io/docx-bench/img/overview/zh/C14-01.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C14-01.webp)
 
 **下划线类型（C01-03，常用）**：ONLYOFFICE 与 Euro-Office 把六种线型都画成单线；Univer、docx-editor、OfficeCLI、JitWord 把“仅字下划线”画成连续线；WPS 网页版的“仅字下划线”整行不画。
 
-![C01-03 下划线类型](https://quirekit.github.io/docx-bench/img/overview/zh/C01-03.webp)
+[![C01-03 下划线类型](https://quirekit.github.io/docx-bench/img/overview/zh/C01-03.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C01-03.webp)
 
 **链接文本框（C08-08）**：WPS 两端、Classic、LibreOffice、WordCraft 让文字从第一个框续排到第二个框；其余产品第二个框为空，第一个框溢出或截断。
 
-![C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/img/overview/zh/C08-08.webp)
+[![C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/img/overview/zh/C08-08.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C08-08.webp)
 
 **组合图（C09-02）**：GenOffice、WordCraft 丢掉折线与次坐标轴，只剩柱形；JitWord 图表整体不显示，导出也不含图表。
 
-![C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/img/overview/zh/C09-02.webp)
+[![C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/img/overview/zh/C09-02.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C09-02.webp)
 
 **分段函数（C13-04）**：Univer、GenOffice、LibreOffice、docx-editor、JitWord 把对齐符 `&` 当文字显示，分段函数退化为一行文本。
 
-![C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/img/overview/zh/C13-04.webp)
+[![C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/img/overview/zh/C13-04.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/C13-04.webp)
 
 以上只是几个代表例子。121 个探针每个都有同样的总图，并附各产品的大图与判定原因，见网站的[探针页](https://quirekit.github.io/docx-bench/probes/)；图由 `tools/report/figures.py` 生成。
 
 ## 四、各产品要点
 
-只写本轮测到的事实，按总分排列。逐项说明见 `verdicts/C*.csv` 与 `edit/<产品>.csv`。
+只写本轮测到的事实，按总分排列。每个产品附一张截图：取文字里点名的问题，左为 Word，右为该产品，标题旁是显示判定。逐项说明见 `verdicts/C*.csv` 与 `edit/<产品>.csv`，每项的截图见网站的产品页与探针页。
 
-- **WPS 桌面版**：常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。
-- **QuireKit Classic**：显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。
-- **WPS 网页版**：显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。
-- **LibreOffice**：编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。
-- **MROffice**：往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。
-- **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。
-- **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。
-- **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。
-- **docx-editor**：显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。
-- **OfficeCLI**：没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.3）。命令行修改与导出稳定，往返全部保留。
-- **Univer**：图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。
-- **JitWord**：Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 `&` 未转义 Word 无法打开。
+- **WPS 桌面版**：常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。 [![WPS 桌面版 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wps.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wps.webp)
+- **QuireKit Classic**：显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。 [![QuireKit Classic 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)
+- **WPS 网页版**：显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。 [![WPS 网页版 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)
+- **LibreOffice**：编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。 [![LibreOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)
+- **MROffice**：往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。 [![MROffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)
+- **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。 [![WordCraft 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)
+- **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。 [![GenOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)
+- **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。 [![ONLYOFFICE / Euro-Office 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)
+- **docx-editor**：显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。 [![docx-editor 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)
+- **OfficeCLI**：没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.3）。命令行修改与导出稳定，往返全部保留。 [![OfficeCLI 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)
+- **Univer**：图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。 [![Univer 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-univer.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-univer.webp)
+- **JitWord**：Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 `&` 未转义 Word 无法打开。 [![JitWord 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-jitword.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-jitword.webp)
 
 ## 五、内核溯源
 

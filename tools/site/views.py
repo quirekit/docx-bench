@@ -7,6 +7,8 @@ from pathlib import Path
 
 import markdown
 
+from tools.report import figures
+
 from . import content
 from .data import DISPLAY_CREDIT, EDIT_CREDIT, PRODUCTS, ROOT, RT_CREDIT, TIERS, Probe, Product, Round
 from .html import REPO, asset, chip, e, num, page, tone, url
@@ -247,7 +249,9 @@ def report_page(rnd: Round) -> str:
     @returns Document.
     """
     title = L(f"DOCX 兼容性测评报告（{rnd.date} 第一轮）", f"DOCX Compatibility Benchmark Report ({rnd.date}, round 1)")
-    body = f'<h1>{e(title)}</h1><article class="prose">{doc(rnd.results / "report.zh-CN.md", f"round-{rnd.date}.md")}</article>'
+    text = doc(rnd.results / "report.zh-CN.md", f"round-{rnd.date}.md")
+    text = re.sub(r'(<img [^>]*src="([^"]*/img/overview/[^"]+)"[^>]*>)', r'<a href="\2" class="zoom">\1</a>', text)
+    body = f'<h1>{e(title)}</h1><article class="prose">{text}</article>'
     return page("report/", title,
                 L("13 款文档编辑器 DOCX 兼容性测评的完整报告：结论、总分、典型差异对比图、各产品要点、内核溯源与编辑导出核对。",
                   "Full report of the DOCX compatibility benchmark of 13 document editors: conclusions, scores, typical differences, notes per product, engine lineage and the export check of edits."),
@@ -589,11 +593,33 @@ def progress_link() -> str:
              f'<p class="note">Progress on fixing these deductions is public item by item on <a href="{url("classic-progress/")}">Classic progress</a>: each fix gets a tick and is re-tested in the next round.</p>')
 
 
-def product_page(rnd: Round, product: Product) -> str:
+def problem_figures(rnd: Round, product: Product, shots: dict) -> str:
+    """Screenshots of a product's typical display problems, each beside Word's page.
+
+    @param rnd Round.
+    @param product Product.
+    @param shots Screenshots from build.images.
+    @returns HTML, empty when the product has none.
+    """
+    chosen = figures.problems(rnd, product.id, 6)
+    parts = [display_figure(shots, p, product,
+                            f"{p.id} {pn(p)} · {L('显示判定', 'Display verdict')}: {tr(p.display[product.id]['显示'])}")
+             for p in chosen]
+    parts = [x for x in parts if x]
+    if not parts:
+        return ""
+    head = L("典型显示问题截图", "Screenshots of typical display problems")
+    lead = L("下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。",
+             "The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.")
+    return f'<h2 id="shots">{head}</h2><p class="muted">{lead}</p>' + "".join(parts)
+
+
+def product_page(rnd: Round, product: Product, shots: dict) -> str:
     """One product with all its deductions.
 
     @param rnd Round.
     @param product Product.
+    @param shots Screenshots from build.images.
     @returns Document.
     """
     rank = [p.id for p in ranked(rnd)].index(product.id) + 1
@@ -611,7 +637,7 @@ def product_page(rnd: Round, product: Product) -> str:
 <dt>Project</dt><dd><a href="{e(product.url)}" rel="nofollow noopener">{e(product.url)}</a></dd>
 </dl>"""
         caveat = f'Results reflect only the version tested. Later updates to {e(name)} are not covered; if you think a verdict is wrong, please report it in <a href="{REPO}/issues">GitHub Issues</a>.'
-        toc = '<nav class="toc"><a href="#display">Display deductions</a><a href="#edit">Editing deductions</a><a href="#rt">Round-trip deductions</a></nav>'
+        toc = '<nav class="toc"><a href="#shots">Screenshots</a><a href="#display">Display deductions</a><a href="#edit">Editing deductions</a><a href="#rt">Round-trip deductions</a></nav>'
         cmp_head = "Compare with another editor"
         desc = (f"{name} {tr(product.version)} on 121 Word feature probes: total {num(s.get('总分'))}, display {num(s.get('显示'))}, "
                 f"editing {num(s.get('编辑'))}, round trip {num(s.get('往返'))}, with every deduction and its reason.")
@@ -626,7 +652,7 @@ def product_page(rnd: Round, product: Product) -> str:
 <dt>项目地址</dt><dd><a href="{e(product.url)}" rel="nofollow noopener">{e(product.url)}</a></dd>
 </dl>"""
         caveat = f'结果只代表测试时的版本。{e(name)} 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 <a href="{REPO}/issues">GitHub Issues</a> 反馈。'
-        toc = '<nav class="toc"><a href="#display">显示扣分</a><a href="#edit">编辑扣分</a><a href="#rt">往返扣分</a></nav>'
+        toc = '<nav class="toc"><a href="#shots">问题截图</a><a href="#display">显示扣分</a><a href="#edit">编辑扣分</a><a href="#rt">往返扣分</a></nav>'
         cmp_head = "与其他产品逐项对比"
         desc = (f"{name} {product.version} 在 121 个 Word 特性探针上的 DOCX 兼容性测评：总分 {num(s.get('总分'))}，"
                 f"显示 {num(s.get('显示'))}、编辑 {num(s.get('编辑'))}、往返 {num(s.get('往返'))}，列出每一项扣分与原因。")
@@ -637,6 +663,7 @@ def product_page(rnd: Round, product: Product) -> str:
 {progress_link() if product.id == "classic" else ""}
 <p class="note">{caveat}</p>
 {toc}
+{problem_figures(rnd, product, shots)}
 {deductions(rnd, product)}
 <h2>{cmp_head}</h2>
 <p class="pills">{others}</p>"""

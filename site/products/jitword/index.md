@@ -17,6 +17,42 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 
 结果只代表测试时的版本。JitWord 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
+## 典型显示问题截图
+
+下面是该产品与 Word 差得最多的几项，左为 Word 参考，右为该产品；其余扣分项的截图在各探针页。
+
+*C09-01 柱形图与条形图 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C09/p01.webp)
+
+*C06-05 第 X 页共 Y 页 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C06/p01.webp)
+
+*C11-01 脚注编号格式与每页重新编号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C11/p01.webp)
+
+*C05-04 分栏 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
+
+*C01-06 字符间距与缩放 · 显示判定: 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+
+*C01-09 着重号 · 显示判定: 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
+
 ## 显示扣分项（84 项未得满分，29 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |

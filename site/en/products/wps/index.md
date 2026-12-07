@@ -17,6 +17,40 @@ only 13 deviations among common probes, with no wrong or missing items. The devi
 
 Results reflect only the version tested. Later updates to WPS Office (desktop) are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
+## Screenshots of typical display problems
+
+The items where this editor is furthest from Word, Word's reference on the left; screenshots of every other deduction are on each probe page.
+
+*C13-02 Display equations and equation numbers · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
+
+*C09-03 Pie and doughnut charts · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C09/p03.webp)
+
+*C12-01 Insertion and deletion tracked changes · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+
+*C13-04 Matrix and piecewise function · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
+
+*C01-07 Highlight and character shading · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+
+*C02-01 Alignment · Display verdict: Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C02/p01.webp)
+
 ## Display deductions (20 below full marks, 97 full marks)
 
 | Probe | Tier | Verdict | Reason |
