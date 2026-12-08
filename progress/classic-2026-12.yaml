@@ -52,7 +52,8 @@ items:
   - {probe: C07-08, dim: display, status: todo, zh: 浮动表格的定位与环绕, en: Positioning and wrapping of floating tables}
   - {probe: C08-10, dim: display, status: todo, zh: 艺术字的填充、轮廓、阴影与变形, en: WordArt fills, outlines, shadows and transforms}
   - {probe: C08-12, dim: display, status: todo, zh: VML 旧式形状, en: Legacy VML shapes}
-  - {probe: C10-08, dim: display, status: todo, zh: 索引首条被拆开, en: The first index entry is split}
+  # C10-08: the INDEX instruction's w:tab was imported as result text; it now stays in the instruction (quirekit 200b4e62c7).
+  - {probe: C10-08, dim: display, status: fixed, date: 2026-12-08, zh: 索引首条被拆开, en: The first index entry is split}
   - {probe: C12-03, dim: display, status: todo, zh: 移动修订的显示与导出, en: Display and export of move revisions}
   - {probe: C14-02, dim: display, status: todo, zh: 带圈字符, en: Enclosed characters}
   - {probe: C14-03, dim: display, status: todo, zh: 纵横混排, en: Horizontal in vertical}
