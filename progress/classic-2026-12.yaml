@@ -25,7 +25,7 @@ items:
   # C08-03: see side-session note float-positioning-handover.md; the anchor paragraph swings between columns and Word's rule must be measured in Word first.
   - {probe: C08-03, dim: display, status: todo,
      zh: 锚定在右栏的文本框所在段落首行留在左栏, en: The first line of a paragraph anchoring a right-column text box stays in the left column}
-  # C08-04: Word clips the 30-degree rotated inline picture to its table cell; Classic paints the overflow. Needs Word measurement of cell clipping and a cell clip in the table paint path.
+  # C08-04: measured in Word 2026-12-08 (side-session note c08-04-rotated-picture-in-cell.md): a 90-degree inline picture takes its swapped size (needs effectExtent in the drawing model), a 30-degree one is clipped to the cell border box (needs a cell clip in the table paint model). Left open: too large for this pass.
   - {probe: C08-04, dim: display, status: todo,
      zh: 旋转图片越出单元格, en: A rotated picture moves out of its table cell}
   # C08-05: gradient/pattern fills, shadows and compound lines are a new drawing feature (model, import/export, both backends, editing UI); needs a research packet.
