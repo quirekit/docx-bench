@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -94,29 +94,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-07-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: After the round trip, extra gaps appear between Asian and Latin text; pagination is unchanged.
-
-**Editing** (UI verdict: Editable): Format → Paragraph → Text Flow: Keep with next paragraph checked, Allow to split unchecked (keep lines together), and Insert page break before; pagination changes immediately in the UI
-
-**Export check** (Partial): Keep with next toggled in 1 place, keep lines together toggled in 1 place, page break before added in 0 places
-
-*LibreOffice display (p07-p11)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p07.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p07.webp)
-- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p08.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p09.webp)
-- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p10.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-07-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-07-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -139,6 +116,29 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-07-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: After the round trip, extra gaps appear between Asian and Latin text; pagination is unchanged.
+
+**Editing** (UI verdict: Editable): Format → Paragraph → Text Flow: Keep with next paragraph checked, Allow to split unchecked (keep lines together), and Insert page break before; pagination changes immediately in the UI
+
+**Export check** (Partial): Keep with next toggled in 1 place, keep lines together toggled in 1 place, page break before added in 0 places
+
+*LibreOffice display (p07-p11)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p07.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p07.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p08.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p09.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p10.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-07-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C13 公式 · 常用
 | [WPS 桌面版](#wps) | 待复核 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 待复核 | 部分 | 待复核 | 待复核 |
 | [WPS 网页版](#kdocs) | 待复核 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 待复核 | 部分 | 待复核 | — |
 | [MROffice](#mroffice) | 待复核 | 可编辑 | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 待复核 | 部分 | 待复核 | — |
 | [WordCraft](#wordcraft) | 待复核 | 可编辑 | 待复核 | — |
 | [GenOffice](#genoffice) | 待复核 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 待复核 | — | 待复核 | — |
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-06-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 待复核 · 编辑: 部分 · 往返·原样: 待复核 · 往返·编辑后: —
-
-**显示与往返**：探针尚未在 Word 中手工制作真实 OLE 对象；当前预览图各方均显示
-
-**编辑操作**（界面判定 部分）：旧式公式对象可选中，剪切粘贴可移到行尾（拖动只改垂直偏移）；对象只带预览图，不能修改公式内容
-
-**导出核对**（保留）：对象在段落中的位置变化（前文 7→26 字）；预览图仍在，内容未改（样本预期不可编辑）
-
-*LibreOffice 显示 (p06)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p06.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 待复核 · 编辑: 可编辑 · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -124,6 +104,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-06-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 待复核 · 编辑: 部分 · 往返·原样: 待复核 · 往返·编辑后: —
+
+**显示与往返**：探针尚未在 Word 中手工制作真实 OLE 对象；当前预览图各方均显示
+
+**编辑操作**（界面判定 部分）：旧式公式对象可选中，剪切粘贴可移到行尾（拖动只改垂直偏移）；对象只带预览图，不能修改公式内容
+
+**导出核对**（保留）：对象在段落中的位置变化（前文 7→26 字）；预览图仍在，内容未改（样本预期不可编辑）
+
+*LibreOffice 显示 (p06)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p06.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

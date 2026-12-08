@@ -19,8 +19,8 @@ C06 页眉页脚与页码 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-06-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：页眉图片、表格与浮动图片一致
-
-**编辑操作**（界面判定 可编辑）：点选页眉浮动图片后用方向键左移（本次鼠标拖动未生效），双击页眉表格单元格把“公开”改为“内部”
-
-**导出核对**（保留）：浮动图片位置已变；表格单元格文字已改
-
-*LibreOffice 显示 (p13)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
-- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p13.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-06-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-06-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -124,6 +104,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-06-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：页眉图片、表格与浮动图片一致
+
+**编辑操作**（界面判定 可编辑）：点选页眉浮动图片后用方向键左移（本次鼠标拖动未生效），双击页眉表格单元格把“公开”改为“内部”
+
+**导出核对**（保留）：浮动图片位置已变；表格单元格文字已改
+
+*LibreOffice 显示 (p13)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C06/p13.webp)
+- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p13.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-06-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

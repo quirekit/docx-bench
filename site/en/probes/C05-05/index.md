@@ -19,8 +19,8 @@ C05 Pages and sections · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p11)*
+*WPS Office (desktop) display (p09)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,26 +85,6 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Chinese characters are laid out on the 28-characters / 22-lines grid, but Latin text and digits do not fall into the character grid ("28字" and "22行" are squeezed together); there are also spread line numbers
-
-**Editing** (UI verdict: Editable): Format → Page Style → Text Grid changes lines per page to 24 and characters per line to 30; the layout reflows accordingly
-
-**Export check** (Preserved): Converted to 30 characters per line and 24 lines per page
-
-*LibreOffice display (p09)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p09.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-05-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Chinese characters are laid out on the 28-characters / 22-lines grid, but Latin text and digits do not fall into the character grid ("28字" and "22行" are squeezed together); there are also spread line numbers
+
+**Editing** (UI verdict: Editable): Format → Page Style → Text Grid changes lines per page to 24 and characters per line to 30; the layout reflows accordingly
+
+**Export check** (Preserved): Converted to 30 characters per line and 24 lines per page
+
+*LibreOffice display (p09)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p09.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

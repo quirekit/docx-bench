@@ -11,13 +11,13 @@ Peer · ranked #11 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/index.md) | **68.7** | 47.3 | 83.6 | 100.0 | 47.9 | 46.4 | 33.3 | 1.0.163 |
+| 1 | [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/index.md) | **68.6** | 47.0 | 83.6 | 100.0 | 47.9 | 45.3 | 33.3 | 1.0.163 |
 
-no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.3). Command-line edits and export are stable, and round trip preserves everything.
+no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.0). Command-line edits and export are stable, and round trip preserves everything.
 
 Results reflect only the version tested. Later updates to OfficeCLI are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (83 below full marks, 33 full marks)
+## Display deductions (84 below full marks, 33 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -79,6 +79,7 @@ Results reflect only the version tested. Later updates to OfficeCLI are not cove
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#officecli) | Ordinary | Wrong | The box relative to the margin moves to the upper part of the page, the boxes relative to the column and paragraph are placed into the left column, and the box relative to the page goes outside the left edge of the page and is clipped |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md#officecli) | Ordinary | Wrong | The freeform curve and connector are shown as rectangular boxes, the arrowheads are missing, and the shapes are stacked vertically |
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md#officecli) | Ordinary | Wrong | The nested groups (arrow and five-pointed star) in the two groups are missing, and the body text layout below the floating copy is disordered |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#officecli) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示，也未保留占位高度 |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#officecli) | Ordinary | Wrong | The first row shows the gradient, but the arch and wave warps do not take effect, and the last two rows are ordinary bold text |
 | [C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#officecli) | Ordinary | Wrong | The first index entry “表格 2, 6” is pushed to the right end of the line and preceded by a whole line of leader; all leaders are displayed as solid lines instead of dotted |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#officecli) | Ordinary | Wrong | Footnotes are stacked repeatedly in the preview, the long footnote 4 is not continued, and there is no continuation separator or “(continued on next page)” |
@@ -418,6 +419,11 @@ Results reflect only the version tested. Later updates to OfficeCLI are not cove
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
 - ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C08/p07.webp)
 
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![OfficeCLI p09](https://quirekit.github.io/docx-bench/img/officecli/C08/p09.webp)
+
 *C08-10 WordArt · Display Wrong*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -682,7 +688,7 @@ No deductions.
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-officecli/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-officecli/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-officecli/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-officecli/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-officecli/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-officecli/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-officecli/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-officecli/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-officecli/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-officecli/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-officecli/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-officecli/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-officecli/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-officecli/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-officecli/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-officecli/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-officecli/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-officecli/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-jitword/index.md)
 
 ---
 

@@ -4,15 +4,16 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **78.4** | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 | 0.20.1 |
-| 2 | [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/index.md) | **68.7** | 47.3 | 83.6 | 100.0 | 47.9 | 46.4 | 33.3 | 1.0.163 |
+| 1 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **77.6** | 71.3 | 77.4 | 93.8 | 74.3 | 64.0 | 66.7 | 0.20.1 |
+| 2 | [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/index.md) | **68.6** | 47.0 | 83.6 | 100.0 | 47.9 | 45.3 | 33.3 | 1.0.163 |
 
-The table lists only the 80 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WordCraft leads by 174 weight points and OfficeCLI by 99. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 80 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WordCraft leads by 172 weight points and OfficeCLI by 101. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Probe | Tier | WordCraft | OfficeCLI | WordCraft | OfficeCLI | WordCraft | OfficeCLI |
 | [C01-03 Underline type](https://quirekit.github.io/docx-bench/en/probes/C01-03/index.md) | Common | Correct | Deviation | same |  | same |  |
+| [C01-04 Strikethrough and double strikethrough](https://quirekit.github.io/docx-bench/en/probes/C01-04/index.md) | Ordinary | Deviation | Correct | same |  | same |  |
 | [C01-05 Superscript and subscript, raised and lowered position](https://quirekit.github.io/docx-bench/en/probes/C01-05/index.md) | Common | same |  | Partial | Editable | same |  |
 | [C01-06 Character spacing and scale](https://quirekit.github.io/docx-bench/en/probes/C01-06/index.md) | Common | Correct | Wrong | Partial | Editable | same |  |
 | [C01-07 Highlight and character shading](https://quirekit.github.io/docx-bench/en/probes/C01-07/index.md) | Common | Deviation | Wrong | same |  | Partial | Preserved |
@@ -24,7 +25,6 @@ The table lists only the 80 probes where their verdicts differ, with each side's
 | [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md) | Ordinary | same |  | same |  | Partial | Preserved |
 | [C02-10 Outline level](https://quirekit.github.io/docx-bench/en/probes/C02-10/index.md) | Common | Correct | Deviation | Partial | Editable | same |  |
 | [C03-03 Character styles and linked styles](https://quirekit.github.io/docx-bench/en/probes/C03-03/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
-| [C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md) | Common | Deviation | Wrong | same |  | same |  |
 | [C04-01 Multilevel list](https://quirekit.github.io/docx-bench/en/probes/C04-01/index.md) | Common | Correct | Deviation | same |  | same |  |
 | [C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md) | Common | same |  | Partial | Editable | same |  |
@@ -59,7 +59,7 @@ The table lists only the 80 probes where their verdicts differ, with each side's
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md) | Common | same |  | same |  | Partial | Preserved |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md) | Ordinary | same |  | same |  | Partial | Preserved |
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md) | Ordinary | Deviation | Wrong | same |  | same |  |
-| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md) | Common | Correct | Wrong | same |  | same |  |
+| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md) | Common | Deviation | Wrong | same |  | same |  |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md) | Ordinary | same |  | same |  | Partial | Preserved |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md) | Rare | Deviation | Wrong | same |  | Partial | Preserved |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md) | Common | Deviation | Missing | Editable | Unavailable | Partial | Preserved |
@@ -100,6 +100,12 @@ The table lists only the 80 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
 - ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p03.webp)
 - ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C01/p03.webp)
+
+*C01-04 Strikethrough and double strikethrough: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p04.webp)
+- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C01/p04.webp)
 
 *C01-05 Superscript and subscript, raised and lowered position: display, Word's reference on the left*
 
@@ -201,12 +207,6 @@ The table lists only the 80 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
 - ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p04.webp)
 - ![OfficeCLI p03](https://quirekit.github.io/docx-bench/img/officecli/C03/p03.webp)
-
-*C03-04 Table styles and conditional formatting: display, Word's reference on the left*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
-- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p05.webp)
-- ![OfficeCLI p04](https://quirekit.github.io/docx-bench/img/officecli/C03/p04.webp)
 
 *C03-05 Direct formatting overriding styles: display, Word's reference on the left*
 

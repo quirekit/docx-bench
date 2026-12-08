@@ -19,8 +19,8 @@ C15 控件与对象 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C15/edit/C15-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C15/edit/C15-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：与 Word 一致
-
-**编辑操作**（界面判定 可编辑）：在纯文本控件中输入，下拉列表选“选项三”，日期选择器选 3 月 20 日，点击勾选复选框；导出均保留
-
-**导出核对**（保留）：已体现 4/4：文字、下拉项、日期、复选框
-
-*LibreOffice 显示 (p01)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p01.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -125,11 +105,31 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C15/edit/C15-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C15/edit/C15-01-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：五种控件内容都在，复选框 ☒/☐ 正确（字符略小）；但格式文本中的“可含加粗”在界面中未显示加粗；控件灰色底纹为编辑器字段标记，不计
+
+**编辑操作**（界面判定 可编辑）：在纯文本控件中输入，下拉列表选“选项三”，日期选择器选 3 月 20 日，点击勾选复选框；导出均保留
+
+**导出核对**（保留）：已体现 4/4：文字、下拉项、日期、复选框
+
+*LibreOffice 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p01.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：与 Word 一致（复选框字符略小）
+**显示与往返**：与 Word 一致，“可含加粗”加粗显示（复选框字符略小）
 
 **编辑操作**（界面判定 可编辑）：纯文本控件内输入 xy；下拉列表点箭头选 选项三；日期控件弹出日历选 3 月 20 日；点击复选框勾选；导出 sdt 内容、fullDate 与 checked 均更新
 

@@ -19,8 +19,8 @@ C10 Fields and references · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Partial | Lost | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | Partial | Lost | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -80,6 +80,26 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Figure 1-1 and Tables 2-1 to 2-3 are numbered correctly by chapter.
+
+**Editing** (UI verdict: Partial): References → Insert Caption can insert a "表" caption above the table, and the following captions shift accordingly (the original 表 2-3 becomes 表 2-4); but "Include chapter number" in the dialog cannot be checked (it prompts to enable heading numbering first), so the new caption can only be "表 3 新增表", exported as SEQ 表 \* Arabic with no chapter number.
+
+**Export check** (Preserved): "表" captions 3→4; numbers [1, 2, 3, 4]
+
+*MROffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C10/p02.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: Partial · Round trip · as opened: Lost · Round trip · after editing: —
@@ -104,26 +124,6 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Lost · Round tri
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Figure 1-1 and Tables 2-1 to 2-3 are numbered correctly by chapter.
-
-**Editing** (UI verdict: Partial): References → Insert Caption can insert a "表" caption above the table, and the following captions shift accordingly (the original 表 2-3 becomes 表 2-4); but "Include chapter number" in the dialog cannot be checked (it prompts to enable heading numbering first), so the new caption can only be "表 3 新增表", exported as SEQ 表 \* Arabic with no chapter number.
-
-**Export check** (Preserved): "表" captions 3→4; numbers [1, 2, 3, 4]
-
-*MROffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C10/p02.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

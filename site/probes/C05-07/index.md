@@ -19,15 +19,15 @@ C05 页面与分节 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | — | 部分 | — |
 | [MROffice](#mroffice) | 缺失 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | — | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | — | 部分 | 部分 |
 | [docx-editor](#docx-editor) | 缺失 | 不可用 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | — | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | — | 丢失 | 丢失 |
+| [Univer](#univer) | 缺失 | — | 丢失 | 丢失 |
 | [JitWord](#jitword) | 缺失 | — | 部分 | 部分 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
@@ -40,10 +40,11 @@ C05 页面与分节 · 一般
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p13)*
+*WPS 桌面版 显示 (p11-p12)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
+- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -74,6 +75,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C05/p13.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：行号未显示
+
+*MROffice 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C05/p11.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
@@ -89,17 +101,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C05/reopen/export/p12.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：行号未显示
-
-*MROffice 显示 (p11)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
-- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C05/p11.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
@@ -182,9 +183,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 缺失 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：产品页截图只截到页面下半部，无法核对行号；导出后 Word 中行号丢失
+**显示与往返**：行号未显示；导出后 Word 中行号丢失
 
 *Univer 显示 (p36)*
 

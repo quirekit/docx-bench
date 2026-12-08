@@ -19,8 +19,8 @@ C04 编号与列表 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 仅保留 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -85,6 +85,24 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**编辑操作**（界面判定 可编辑）：开始 → 编号下拉“定义新编号格式…”选一, 二, 三，前文字填“第”、后文字“、”，起始值 2，显示“第二、”，导出带 startOverride 2
+
+**导出核对**（保留）：一级编号 chineseCounting “第%1、”，起始值 2
+
+*MROffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C04/p02.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
@@ -104,24 +122,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**编辑操作**（界面判定 可编辑）：开始 → 编号下拉“定义新编号格式…”选一, 二, 三，前文字填“第”、后文字“、”，起始值 2，显示“第二、”，导出带 startOverride 2
-
-**导出核对**（保留）：一级编号 chineseCounting “第%1、”，起始值 2
-
-*MROffice 显示 (p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C04/p02.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

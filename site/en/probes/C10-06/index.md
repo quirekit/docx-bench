@@ -19,8 +19,8 @@ C10 Fields and references · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Lost | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Lost | — |
 | [WordCraft](#wordcraft) | Correct | — | Partial | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -69,22 +69,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 **Display and round trip**: Formula results, SUM/AVERAGE and nested IF results are correct; bold in the table header and “域代码示例：” is not shown (not a check point); the export lowers compatibility mode to 14 (Word 2010); when reopened in Word, the last line of justified paragraphs, spacing and line wrapping between Asian and Latin text, and the table left margin change slightly, and the C08-03 text box is misplaced after text reflows with the columns; these changes are not counted against individual probes
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Lost · Round trip · after editing: —
-
-**Display and round trip**: After the round trip, the nested IF field result becomes "3" and "FORMULA".
-
-*LibreOffice display (p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p06.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p06.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -96,11 +80,27 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
 - ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C10/p06.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Lost · Round trip · after editing: —
+
+**Display and round trip**: 计算结果与 IF 域正确；表头与“域代码示例：”加粗未显示（非检查点）；往返后嵌套 IF 域结果变为“3”和“FORMULA”
+
+*LibreOffice display (p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p06.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p06.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: After the round trip, the nested IF field result "条件成立" becomes "3".
+**Display and round trip**: 计算结果与 IF 域正确；表头加粗未显示（非检查点）；往返后嵌套 IF 域结果“条件成立”变为“3”
 
 *WordCraft display (p06)*
 

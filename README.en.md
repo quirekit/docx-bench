@@ -16,27 +16,27 @@ Out of 100. Total = display × 0.5 + editing × 0.3 + round trip × 0.2; probes 
 
 | # | Editor | Version tested | Total | Display | Editing | Round trip |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/) | 12.1.29182 | **96.7** | 93.9 | 100.0 | 98.5 |
-| 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/) | main 0402ffd43f | **84.9** | 84.3 | 76.0 | 99.7 |
-| 3 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/) | 2026-12 | **82.2** | 85.0 | 67.1 | 97.7 |
-| 4 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/) | 26.8.3 | **80.1** | 76.9 | 86.3 | 78.7 |
-| 5 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/) | 0.1.10 | **79.0** | 70.8 | 78.8 | 100.0 |
-| 6 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/) | 0.20.1 | **78.4** | 72.9 | 77.4 | 93.8 |
-| 7 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/) | 0.14.96 | **77.2** | 69.1 | 75.3 | 100.0 |
-| 8 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/) | 9.3.8 | **75.1*** | 66.7 | 80.1* | 88.6 |
-| 9 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/) | Docs 社区版 / Desktop 10.0.0 | **74.6** | 67.8 | 80.1 | 83.1 |
-| 10 | [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/) | 2.43.0 | **72.8** | 77.2 | 47.3 | 100.0 |
-| 11 | [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/) | 1.0.163 | **68.7** | 47.3 | 83.6 | 100.0 |
-| 12 | [Univer](https://quirekit.github.io/docx-bench/en/products/univer/) | 1.6.3 | **54.0** | 55.7 | 38.4 | 73.1 |
-| 13 | [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/) | 4.4 | **38.5** | 36.3 | 34.2 | 50.5 |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/) | 12.1.29182 | **96.8** | 94.1 | 100.0 | 98.5 |
+| 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/) | main 0402ffd43f | **84.6** | 83.8 | 76.0 | 99.7 |
+| 3 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/) | 2026-12 | **82.5** | 85.6 | 67.1 | 97.7 |
+| 4 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/) | 0.1.10 | **78.8** | 70.4 | 78.8 | 100.0 |
+| 5 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/) | 26.8.3 | **78.6** | 73.9 | 86.3 | 78.7 |
+| 6 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/) | 0.20.1 | **77.6** | 71.3 | 77.4 | 93.8 |
+| 7 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/) | 0.14.96 | **76.9** | 68.7 | 75.3 | 100.0 |
+| 8 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/) | 9.3.8 | **75.0*** | 66.4 | 80.1* | 88.6 |
+| 9 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/) | Docs 社区版 / Desktop 10.0.0 | **74.7** | 68.0 | 80.1 | 83.1 |
+| 10 | [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/) | 2.43.0 | **72.6** | 76.9 | 47.3 | 100.0 |
+| 11 | [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/) | 1.0.163 | **68.6** | 47.0 | 83.6 | 100.0 |
+| 12 | [Univer](https://quirekit.github.io/docx-bench/en/products/univer/) | 1.6.3 | **53.0** | 53.7 | 38.4 | 73.1 |
+| 13 | [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/) | 4.4 | **38.9** | 37.1 | 34.2 | 50.5 |
 
 \* Euro-Office is an ONLYOFFICE fork; its editing sample of 9 probes all matched ONLYOFFICE, so it inherits ONLYOFFICE's editing score. WPS Office (desktop) is the reference line of a mature office suite and is credited full editing by convention. OfficeCLI has no editing UI; its edits were made on the command line. Reference: Microsoft Word for Mac 16.115.2.
 
 ## Key findings
 
-- **WPS Office (desktop) is the only product close to Word**: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
-- **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
-- **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
+- **WPS Office (desktop) is the only product close to Word**: display 94.1, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.6, but offers noticeably fewer editing entry points than the desktop version (67.1).
+- **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 68.0 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
+- **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 68–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 76.9 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
 - **Round trip is generally better than display**: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).
 - **Products that reuse an engine mostly match it**: all 9 sampled edits in Euro-Office matched ONLYOFFICE. Most display and round-trip samples of ElyDoc matched LibreOffice; its editing has fewer entry points because of its own interface.
 

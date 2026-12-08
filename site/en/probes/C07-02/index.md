@@ -19,8 +19,8 @@ C07 Table · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -40,12 +40,11 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p02-p04)*
+*WPS Office (desktop) display (p02-p03)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
 - ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C07/p02.webp)
 - ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C07/p03.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C07/p04.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -89,27 +88,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The two heading rows repeat on the continuation page
-
-**Editing** (UI verdict: Editable): Table → Insert → Rows Below inserts a row below the header row; after Table → Header Rows Repeat is turned off, page 2 no longer repeats it, and it is restored by checking repeat for the first 2 rows in Table Properties → Text Flow
-
-**Export check** (Preserved): Rows 74→75; header rows repeated 2→2, finally still on (a round trip of turning off and on again cannot be distinguished in XML)
-
-*LibreOffice display (p02-p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p02.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p03.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -130,6 +108,27 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-02-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The two heading rows repeat on the continuation page
+
+**Editing** (UI verdict: Editable): Table → Insert → Rows Below inserts a row below the header row; after Table → Header Rows Repeat is turned off, page 2 no longer repeats it, and it is restored by checking repeat for the first 2 rows in Table Properties → Text Flow
+
+**Export check** (Preserved): Rows 74→75; header rows repeated 2→2, finally still on (a round trip of turning off and on again cannot be distinguished in XML)
+
+*LibreOffice display (p02-p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p02.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p03.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

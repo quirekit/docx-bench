@@ -26,7 +26,7 @@ from .data import PRODUCTS, ROOT, Round, load
 from .html import SITE_URL, page, prefix, url
 from .i18n import L, load_translations, set_lang
 from . import images as images_module
-from .images import PAGE_WIDTH, SHOT_WIDTH, WHOLE_PAGE, find, webp
+from .images import PAGE_WIDTH, SHOT_WIDTH, WHOLE_PAGE, display_page, find, webp
 from .mdview import to_markdown
 from .og import og_image
 from .progress import progress_page
@@ -113,8 +113,8 @@ def images(rnd: Round, out: Path) -> dict:
             continue
         shots = []
         for name in probe.word_pages[:4]:
-            src = rnd.results / "word" / cat / "pages" / f"{name}.png"
-            if src.exists():
+            src = display_page(rnd.results / "word" / cat, name)
+            if src:
                 w, h = webp(src, out / "img/word" / probe.category / f"{name}.webp", PAGE_WIDTH, crop=probe.category not in WHOLE_PAGE)
                 shots.append((url(f"img/word/{probe.category}/{name}.webp"), w, h, name))
         found["word"][probe.id] = shots
@@ -124,10 +124,7 @@ def images(rnd: Round, out: Path) -> dict:
             shots = []
             from .data import pages as page_names
             for name in page_names(row["页码"])[:4] if row else []:
-                if product.id == "wps" and probe.category == "C13":
-                    src = find(rnd.results / folder / cat / "ui", name) or find(rnd.results / folder / cat / "pages", name)
-                else:
-                    src = find(rnd.results / folder / cat / "pages", name) or find(rnd.results / folder / cat / "ui", name)
+                src = display_page(rnd.results / folder / cat, name)
                 if src:
                     w, h = webp(src, out / "img" / folder / probe.category / f"{name}.webp", PAGE_WIDTH, crop=probe.category not in WHOLE_PAGE)
                     shots.append((url(f"img/{folder}/{probe.category}/{name}.webp"), w, h, name))

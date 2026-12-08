@@ -190,7 +190,7 @@ There are three tiers. The **public set** goes into this repository and is open 
 
 ### 2.1 Feature probes (public)
 
-Each Word feature has one probe. Probes are grouped by category into probe documents: one document covers one category of features, and each probe takes its own page, with the probe id and the verdict points at the top of the page, so a screenshot can be attributed to a specific feature. Probe documents are made and saved with Microsoft Word, which guarantees the XML is how Word really writes it; the PDF exported by Word is also saved as the reference answer. The feature list is in `documents/probes/catalog.yaml`.
+Each Word feature has one probe. Probes are grouped by category into probe documents: one document covers one category of features, and each probe takes its own page, with the probe id and the verdict points at the top of the page, so a screenshot can be attributed to a specific feature. Probe documents are made and saved with Microsoft Word, which guarantees the XML is how Word really writes it; page-by-page screenshots of Word's Print Layout are saved as the reference answer for display, and the PDF exported by Word as the reference for round trip and PDF export. The feature list is in `documents/probes/catalog.yaml`.
 
 ### 2.2 Real-scenario composite documents (public)
 
@@ -235,7 +235,7 @@ Each probe is judged on three items for each product, and composite documents ge
 
 ### 3.1 Display
 
-Compared with the PDF exported by Word.
+Compared with screenshots of Word's editing interface (Print Layout).
 
 | Grade | Meaning |
 | --- | --- |
@@ -293,9 +293,9 @@ The user's experience after importing a document goes in this order: did the app
 
 Other metrics such as open time, performance and PDF export are listed separately and do not count toward the total score.
 
-**Capture basis for display**: display is judged on the product's editing interface, which is what the user sees when opening the document. Web products and ONLYOFFICE (the local Docs web editor) are captured directly from the editing interface; for WPS Office (desktop), the editing interface is captured page by page: the PDF it exports often differs from the interface (enlarged line spacing, complex script not formed, font fallback, lost shading) and cannot stand in for the interface. For LibreOffice the layout is taken from the PDF it exports itself, and content that printing does not output (hidden text, page background, tracked changes and comments, form controls) is checked item by item in the interface.
+**Capture basis for display**: display is judged on editing-interface screenshots only, which is what the user sees when opening the document; the Word reference is likewise a screenshot of Print Layout. No product's display is judged from a PDF or printout: an exported PDF often differs from the interface (enlarged line spacing, complex script not formed, font fallback, lost shading), and tracked changes, comments, hidden text and page backgrounds are not output. Web products and ONLYOFFICE (the local Docs web editor) are captured from the web editing interface; the desktop editors Word, WPS, LibreOffice, Euro-Office and WordCraft are captured page by page in Print Layout, with spelling squiggles off and review markup as each product shows it by default. OfficeCLI has no editing interface; its display is taken from its built-in HTML preview, which is not fully comparable with the other products' interfaces.
 
-**PDF export**: each product outputs with its own "Export PDF" function, compared with the PDF exported by Word, and we also check whether the text can be extracted, whether fonts are embedded, and whether hyperlinks and bookmarks are preserved. This dimension is published separately and does not count toward the total score.
+**PDF export**: each product outputs with its own "Export PDF" function, compared with the PDF exported by Word, and we also check whether the text can be extracted, whether fonts are embedded, and whether hyperlinks and bookmarks are preserved. PDF is used only for this metric, which is published separately and does not count toward the total score.
 
 Within each dimension, probes are weighted by the catalog's `weight` (3 Common, 2 Ordinary, 1 Rare). The weight is the highest tier given by three bases (details in `documents/probes/weights-draft.zh-CN.md`, script `tools/weights/draft.py`): sampling: the occurrence rate in real Chinese-language source documents (public institution websites, gov.cn/edu.cn/org.cn from Common Crawl, real official documents; test suites and export artifacts excluded), 10% or more counts as 3, 2% or more as 2; standard: features reachable with one click on the Word and WPS ribbons count as at least 2; scenario: features needed by the scenarios of theses, official documents, contracts, reports, résumés, exam papers and forms count as 3, secondary uses count as 2. Display: Correct 1, Deviation 0.5, Wrong and Missing 0. Editing: Editable 1, Partial 0.5, the rest 0, counting only the Common probes tested on every product, with the number of probes in the comparison published with the results. Round trip: Preserved 1, Partial 0.5, the rest 0, with the as-opened export and the after-editing export each taking half. Items pending review count in neither numerator nor denominator. Besides the total score, the dimension scores and the three tier scores are published together, so that a single total does not hide a product's orientation.
 
@@ -314,12 +314,12 @@ Within each dimension, probes are weighted by the catalog's `weight` (3 Common, 
 
 Evidence for each product and each file is kept in `results/<date>/<product>/<file>/`:
 
-- `pages/`: page-by-page screenshots;
+- `ui/`: page-by-page screenshots of the editing interface, the basis for display (web products keep them in `pages/`; for desktop products `pages/` is the rendering of the exported PDF, used only for PDF export);
 - `export.docx`, `export-edited.docx`: the exported files;
-- `word-reopen/`: screenshots of the exported files in Word;
+- `word-reopen/`: page-by-page renderings of the exported files reopened in Word, through the same path as Word's PDF reference, used only for round trip;
 - `verdict.json`: per-probe verdicts and remarks.
 
-Scripts are in `tools/`: producing PDFs locally from Word, WPS and LibreOffice, screenshot alignment and diff images, XML semantic comparison, and summary report generation.
+Scripts are in `tools/`: page-by-page interface capture of the desktop editors (`tools/ui/`), producing PDFs locally from Word, WPS and LibreOffice, screenshot alignment and diff images, XML semantic comparison, and summary report generation.
 
 ## 6. Improvement loop
 
@@ -333,8 +333,9 @@ Item-by-item verdicts follow these rules. The grade definitions are in section 3
 
 Under one round's results directory `results/<date>/`:
 
-- `word/<file>/pages/pNN.png`: Word's own rendering, used as the reference (identical to the PDFs in `documents/reference/word/`).
-- `<product>/<file>/pages/pNN.png`: the product's rendering.
+- `word/<file>/ui/pNN.png`: screenshots of Word's Print Layout, the reference for display.
+- `<product>/<file>/ui/pNN.png`: page-by-page screenshots of the product's editing interface, the basis for display; web products keep them in `pages/`. Display never uses a PDF. OfficeCLI has no editing interface; its HTML preview (`pages/`) is used.
+- `word/<file>/pages/pNN.png`: the rendering of the PDF exported by Word (identical to `documents/reference/word/`), the reference for round trip.
 - `<product>/<file>/word-reopen/<export name>/pNN.png`: the DOCX exported by the product, reopened in Word and rendered. `export` is the as-opened export; `export-edited` is the export after typing "【已编辑】" at the end of the first non-empty paragraph.
 - The original probe file `documents/probes/docx/<file>.docx`; the verdict points are in `check` in `documents/probes/catalog.yaml`.
 
@@ -342,7 +343,7 @@ Each probe page has a probe id heading at the top. Use the heading to find the m
 
 ## Verdicts
 
-- **Display**: compare the product page with the Word page and give "Correct / Deviation / Wrong / Missing" according to the verdict points.
+- **Display**: compare the product's interface screenshot with Word's and give "Correct / Deviation / Wrong / Missing" according to the verdict points.
 - **Round trip**: compare the pages of the exported file reopened in Word with the Word reference pages and give "Preserved / Partial / Lost / Corrupted / Cannot export". For the after-editing export, also check that "【已编辑】" appears only at the target position and that nothing else was changed.
 - If you cannot see clearly, zoom in on a crop of the page first; if you still cannot tell what the probe should look like, read the XML of the probe DOCX to check.
 - When the evidence is insufficient, write "Pending review". Do not guess.
@@ -351,14 +352,14 @@ Each probe page has a probe id heading at the top. Use the heading to find the m
 
 - A different page count, or a page break moved a few lines earlier or later; judge only when pagination causes a specific error (a table losing its header row across pages, "keep lines together" failing, content overflowing or being cut off, misplaced page numbers, etc.).
 - Glyph differences caused by a missing font are recorded as "Font substitution" in the notes and do not lower the grade; line-break differences caused by changed character widths likewise do not lower the grade.
-- C05-10 page background: Word does not print background color, so a reference page without background is normal; judge on "the background color should show on screen".
+- C05-10 page background: Word's interface shows the background color, while printing and PDF do not; judge on "the background color should show on screen".
 - C10-05 date and time field: it refreshes on opening, so check only the format.
 - An overall line spacing difference caused by the document grid (some products show line spacing about twice Word's, or tighter): judge it only on the C05-05 document grid probe; for other probes, write it in the notes and do not lower the grade.
 - Editor interface markers (spell-check wavy lines, page corner marks, headers and footers faded while editing) are not differences.
 
 ## Features that can be judged only in the interface
 
-Tracked-change marks, comments and replies, and the resolved state of comments are shown in the editing interface, and exported PDFs or printouts usually do not include them. For these probes (the whole C12 category), the "display" verdict is not based on rendered images; instead, open the file in the product's interface and view it, saving screenshots as `<product>/<file>/ui/*.png`. If the interface evidence is missing, write "Pending review".
+Tracked-change marks, comments and replies, and the resolved state of comments are shown only in the editing interface, and exported PDFs or printouts usually do not include them. Display is judged on interface screenshots only, so these probes (the whole C12 category) are judged like any other. If the interface evidence is missing, write "Pending review".
 
 ## Records
 
@@ -390,8 +391,8 @@ Generated by `tools/judge/blind.py`, re-runnable in one command:
 - Each probe has one directory `pack/probes/<probe>/`: `overview.png` is the overview (Word reference at top left, the other products as A, B, C…), and `ref.png` and `<letter>.png` are full-size crops for zooming in.
 - The product order is shuffled separately for each probe, and reshuffled on every generation; the letter-to-product mapping is written only in the sealed file.
 - Probe location follows the rules in the "Inputs" section of this document: locate by the probe id heading on the page, crop up to the next probe heading, and stitch pages in order when a probe spans pages. Headings are recognized by OCR; where a page cannot be recognized, crop by the positions of the neighboring probes and note it in the "notes" of `probes.json`.
-- The capture basis is the same as METHODOLOGY 3.5: ONLYOFFICE uses Docs web editor screenshots, WPS uses editing interface screenshots `ui/` (paragraph drag handles on the left painted white), and WPS Office (web) uses the page area of editing interface screenshots (toolbar and status bar removed); for WPS Office (web), capture the whole page page by page without popup menus, otherwise probes cannot be located.
-- Interface screenshots use the window's native pixels (such as macOS `screencapture -l <window>`), at no fewer than 3 pixels per point (WPS at 150% or above). At too low a resolution, the editor draws thin lines as whole pixels, and a 0.5 pt table line looks more than twice as thick as in the Word reference.
+- The capture basis is the same as METHODOLOGY 3.5: the Word reference and the desktop products use editing interface screenshots `ui/` (WPS paragraph drag handles on the left painted white), ONLYOFFICE uses Docs web editor screenshots, and WPS Office (web) uses the page area of editing interface screenshots (toolbar and status bar removed); for WPS Office (web), capture the whole page page by page without popup menus, otherwise probes cannot be located.
+- Interface screenshots use the window's native pixels (such as macOS `screencapture -l <window>`), at no fewer than 3 pixels per point (Word at 150%, LibreOffice at 86%, Euro-Office at 113%; WordCraft uses its editor's page rendering at 3 pixels per point). In the 2026-12-05 round the WPS desktop screenshots are about 1.24 pixels per point, below this requirement; judge line weights on enlarged views. At too low a resolution, the editor draws thin lines as whole pixels, and a 0.5 pt table line looks more than twice as thick as in the Word reference.
 - Keep only the page content area: crop away the interface background outside the page, the editor corner marks and page frame at the page edge, then tighten all four sides to the text ink, so that no product interface element appears. C05 page and sections and C06 header and footer are judged on page-level features, so the whole page is kept and not tightened.
 - `pack/probes.json` lists each probe's name, verdict points (`check` in `catalog.yaml`), file, letters and notes; `pack/answer-template.csv` is the answer sheet template, with the columns `探针, 字母, 显示, 说明` (Probe, Letter, Display, Notes; column names stay in Chinese).
 - The C12 review category can be judged only in the product interface (see the section above), and interface screenshots necessarily reveal the product, so it does not enter blind review by default; it is still judged by the original process and noted in the report.

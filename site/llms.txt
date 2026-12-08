@@ -6,19 +6,19 @@ QuireKit 自己做文档编辑器（参评的 QuireKit Classic），这套测评
 
 ## 总分（满分 100；显示:编辑:往返 = 5:3:2）
 
-1. WPS 桌面版 12.1.29182：总分 96.7，显示 93.9，编辑 100.0，往返 98.5
-2. QuireKit Classic main 0402ffd43f：总分 84.9，显示 84.3，编辑 76.0，往返 99.7
-3. WPS 网页版 2026-12：总分 82.2，显示 85.0，编辑 67.1，往返 97.7
-4. LibreOffice 26.8.3：总分 80.1，显示 76.9，编辑 86.3，往返 78.7
-5. MROffice 0.1.10：总分 79.0，显示 70.8，编辑 78.8，往返 100.0
-6. WordCraft 0.20.1：总分 78.4，显示 72.9，编辑 77.4，往返 93.8
-7. GenOffice 0.14.96：总分 77.2，显示 69.1，编辑 75.3，往返 100.0
-8. Euro-Office 9.3.8：总分 75.1，显示 66.7，编辑 80.1，往返 88.6
-9. ONLYOFFICE Docs 社区版 / Desktop 10.0.0：总分 74.6，显示 67.8，编辑 80.1，往返 83.1
-10. docx-editor 2.43.0：总分 72.8，显示 77.2，编辑 47.3，往返 100.0
-11. OfficeCLI 1.0.163：总分 68.7，显示 47.3，编辑 83.6，往返 100.0
-12. Univer 1.6.3：总分 54.0，显示 55.7，编辑 38.4，往返 73.1
-13. JitWord 4.4：总分 38.5，显示 36.3，编辑 34.2，往返 50.5
+1. WPS 桌面版 12.1.29182：总分 96.8，显示 94.1，编辑 100.0，往返 98.5
+2. QuireKit Classic main 0402ffd43f：总分 84.6，显示 83.8，编辑 76.0，往返 99.7
+3. WPS 网页版 2026-12：总分 82.5，显示 85.6，编辑 67.1，往返 97.7
+4. MROffice 0.1.10：总分 78.8，显示 70.4，编辑 78.8，往返 100.0
+5. LibreOffice 26.8.3：总分 78.6，显示 73.9，编辑 86.3，往返 78.7
+6. WordCraft 0.20.1：总分 77.6，显示 71.3，编辑 77.4，往返 93.8
+7. GenOffice 0.14.96：总分 76.9，显示 68.7，编辑 75.3，往返 100.0
+8. Euro-Office 9.3.8：总分 75.0，显示 66.4，编辑 80.1，往返 88.6
+9. ONLYOFFICE Docs 社区版 / Desktop 10.0.0：总分 74.7，显示 68.0，编辑 80.1，往返 83.1
+10. docx-editor 2.43.0：总分 72.6，显示 76.9，编辑 47.3，往返 100.0
+11. OfficeCLI 1.0.163：总分 68.6，显示 47.0，编辑 83.6，往返 100.0
+12. Univer 1.6.3：总分 53.0，显示 53.7，编辑 38.4，往返 73.1
+13. JitWord 4.4：总分 38.9，显示 37.1，编辑 34.2，往返 50.5
 
 Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌面版编辑按约定记满分。
 
@@ -40,8 +40,8 @@ Euro-Office（ONLYOFFICE 分支）编辑沿用 ONLYOFFICE 抽样结果；WPS 桌
 - [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md)
 - [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md)
 - [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md)
-- [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md)
 - [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md)
+- [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md)
 - [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md)
 - [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md)
 - [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md)

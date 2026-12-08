@@ -11,13 +11,13 @@ Benchmark · ranked #9 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) | **74.6** | 67.8 | 80.1 | 83.1 | 69.4 | 64.3 | 50.0 | Docs Community / Desktop 10.0.0 |
+| 1 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) | **74.7** | 68.0 | 80.1 | 83.1 | 69.4 | 65.1 | 50.0 | Docs Community / Desktop 10.0.0 |
 
 the two display almost identically. Underline styles, distributed alignment, emphasis marks, phonetic guides, document grid, odd/even-page section breaks and picture bullets are the main gaps among common probes, and round trips mostly drop these settings too.
 
 Results reflect only the version tested. Later updates to ONLYOFFICE are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (50 below full marks, 67 full marks)
+## Display deductions (50 below full marks, 68 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -699,7 +699,7 @@ Results reflect only the version tested. Later updates to ONLYOFFICE are not cov
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-onlyoffice/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-onlyoffice/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-onlyoffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-onlyoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-euro-office/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-onlyoffice/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-onlyoffice/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-onlyoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-onlyoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-euro-office/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-jitword/index.md)
 
 ---
 

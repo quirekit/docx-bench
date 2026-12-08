@@ -19,8 +19,8 @@ C01 Character formatting · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p06)*
+*WPS Office (desktop) display (p05)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
-- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -83,6 +83,24 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-05-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Editing** (UI verdict: Editable): Selected the 2 in m², then Home → Subscript button takes effect; “lowered” changed the position to raised 3 pt on the Advanced page of the Font dialog, and the export has position 6
+
+**Export check** (Preserved): Superscript 1→0, subscript 1→2; new text raised 3 pt: 降低
+
+*MROffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C01/p05.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-05-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -102,24 +120,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-05-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Editing** (UI verdict: Editable): Selected the 2 in m², then Home → Subscript button takes effect; “lowered” changed the position to raised 3 pt on the Advanced page of the Font dialog, and the export has position 6
-
-**Export check** (Preserved): Superscript 1→0, subscript 1→2; new text raised 3 pt: 降低
-
-*MROffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C01/p05.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

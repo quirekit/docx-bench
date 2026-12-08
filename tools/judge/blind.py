@@ -34,19 +34,22 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[2]
 FONT = ImageFont.truetype("/System/Library/Fonts/Hiragino Sans GB.ttc", 30)
 
-# Verdict product name -> (folder, subfolder, kind). Display follows METHODOLOGY 3.5: ONLYOFFICE is judged on the
-# Docs web editor, WPS and 金山文档 on editor screenshots (their PDF output differs from the editor).
+# Verdict product name -> (folder, subfolder, kind). Display follows METHODOLOGY 3.5: every product is judged on
+# screenshots of its editor, never on its PDF output. ONLYOFFICE is the Docs web editor; the desktop editors' page
+# screenshots are in ui/, the web editors' in pages/.
 PAGE_DIRS = {
     "classic": ("classic", "pages", "pages"),
+    "euro-office": ("euro-office", "ui", "pages"),
     "docx-editor": ("docx-editor", "pages", "pages"),
     "genoffice": ("genoffice", "pages", "pages"),
     "jitword": ("jitword", "pages", "pages"),
     "kdocs": ("kdocs", "ui", "kdocs-ui"),
-    "libreoffice": ("libreoffice", "pages", "pages"),
+    "libreoffice": ("libreoffice", "ui", "pages"),
     "mroffice": ("mroffice", "pages", "pages"),
     "officecli": ("officecli", "pages", "pages"),
     "onlyoffice": ("onlyoffice-web", "pages", "pages"),
     "univer": ("univer", "pages", "pages"),
+    "wordcraft": ("wordcraft", "ui", "pages"),
     "wps": ("wps", "ui", "wps-ui"),
 }
 UI_PAGE = re.compile(r"^p\d+\.(png|jpg)$")  # editor screenshots; zoomed extras such as p03-200.jpg are left out
@@ -56,7 +59,7 @@ FULL_PAGE = ("C05", "C06")  # page setup and headers/footers: judged on whole pa
 WIDTH = 900  # every page segment is scaled to this width
 GRADES = ("正确", "偏差", "错误", "缺失", "待复核")
 PROBE_RE = re.compile(r"[Cc]([0-9OoIl]{2})[-–—]?([0-9OoIl]{2})")
-LOOSE_RE = re.compile(r"[6G(|\\]?([0-9OoIl]{2})[-–—]([0-9OoIl]{2})")  # the leading C misread or dropped
+LOOSE_RE = re.compile(r"[06G(|\\]?([0-9OoIl]{2})[-–—]([0-9OoIl]{2})")  # the leading C misread or dropped
 
 
 def catalog() -> list[dict]:
@@ -126,6 +129,18 @@ class OcrCache:
         return out
 
 
+def _runs(mask) -> list[tuple[int, int, int]]:
+    """@returns (length, start, end) of each run of True."""
+    runs, start = [], None
+    for i, v in enumerate(list(mask) + [False]):
+        if v and start is None:
+            start = i
+        elif not v and start is not None:
+            runs.append((i - start, start, i))
+            start = None
+    return runs
+
+
 def kdocs_page(im: Image.Image) -> Image.Image:
     """Cut the page out of a 金山文档 editor screenshot: the white sheet on the gray canvas, without toolbar or status bar.
 
@@ -145,6 +160,10 @@ def kdocs_page(im: Image.Image) -> Image.Image:
             start = None
     _, x0, x1 = max(runs)
     rows = gray[:, x0:x1].mean(axis=1) > 0.6  # gray rows separate toolbar, page and status bar
+    # Thin gray lines inside the page (a heading rule) are not separators.
+    for y0_, y1_ in [(y, y + n) for n, y, _ in _runs(rows)]:
+        if y1_ - y0_ < 4:
+            rows[y0_:y1_] = False
     runs, start = [], None
     for y, v in enumerate(list(~rows) + [False]):
         if v and start is None:
@@ -383,7 +402,7 @@ def prepare(results: Path, exclude: tuple[str, ...], products: list[str], pack_n
             continue
         stem = f"{cat['id']}-{cat['name']}"
         order = [p["id"] for p in cat["probes"]]
-        pages = {"word": sorted((results / "word" / stem / "pages").glob("p*.png"))}
+        pages = {"word": sorted((results / "word" / stem / "ui").glob("p*.png"))}
         pages |= {p: source_pages(results, p, stem) for p in products}
         heads = cache.get_many([p for ps in pages.values() for p in ps])
         for probe in cat["probes"]:

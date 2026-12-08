@@ -19,8 +19,8 @@ C17 Document-level settings · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Pending review | Pending review |
 | [QuireKit Classic](#classic) | Correct | — | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Pending review |
-| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Pending review |
+| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -67,6 +67,17 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
 - ![WPS Office (web) p02](https://quirekit.github.io/docx-bench/img/kdocs/C17/p02.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
+
+**Display and round trip**: 行尾空格下划线、手动换行不拉伸与表格行高与 Word 一致；导出保留 compatibilityMode 11 与兼容选项；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
+
+*MROffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C17/p02.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -82,17 +93,6 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p02.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
-
-**Display and round trip**: 行尾空格下划线、手动换行不拉伸与表格行高与 Word 一致；导出保留 compatibilityMode 11 与兼容选项；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
-
-*MROffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C17/p02.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

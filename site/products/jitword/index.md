@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.5** | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 | 4.4 |
+| 1 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.9** | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 | 4.4 |
 
 Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 & 未转义 Word 无法打开。
 
 结果只代表测试时的版本。JitWord 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（84 项未得满分，29 项满分）
+## 显示扣分项（88 项未得满分，31 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -69,6 +69,8 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 | [C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#jitword) | 常用 | 偏差 | A2/A3 冲突处显示为蓝色单线而非红色双线，横条纹底纹显示为纯色；导出冲突处红色双线保留，但 25% 图案底纹与横条纹丢失为纯色 |
 | [C10-01 目录](https://quirekit.github.io/docx-bench/probes/C10-01/index.md#jitword) | 常用 | 偏差 | Word 视图为一整张连续纸不分页（不降级）；目录多级缩进、点状前导符与页码均显示，但前导符在页码前提前结束、页码未右对齐到版心边缘，条目行距偏大、文字为字体替换；往返后 TOC 域保留，但二三级条目缩进变小、一级条目字号变大；编辑导出“【已编辑】”只出现在首段标题末尾，其余与原样导出一致 |
 | [C10-04 超链接与书签](https://quirekit.github.io/docx-bench/probes/C10-04/index.md#jitword) | 常用 | 偏差 | 超链接文字显示为粗体且下划线加粗；往返后外部链接保留，但屏幕提示丢失，“示例书签”“插入点书签”丢失，书签内部链接目标变成不存在的“____” |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#jitword) | 常用 | 偏差 | 界面：新格式正确显示，但没有任何格式修订标示与修订竖线 |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#jitword) | 常用 | 偏差 | 界面：修订按类型（插入绿、删除红）而非按作者着色，“实施日期另行通知”加粗显示但无格式修订标示；批注只有范围高亮 |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#jitword) | 常用 | 偏差 | Word 视图为一整张连续纸不分页（不降级）；行内分式、根式、下标正确，但线性分式 1/4 与斜分式 3/8 都显示成上下分式；导出 DOCX 的 word/document.xml 中公式文本“&”未转义，XML 不合法，原样与编辑导出 Word 都报错无法打开 |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md#jitword) | 常用 | 偏差 | 无编号显示公式居中正确，但带编号的两个公式没有居中、编号紧跟公式而非右对齐，公式 (2) 的分式缩成行内尺寸；导出因“&”未转义无法打开 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#jitword) | 常用 | 偏差 | 结构正确，但分子中的嵌套分式 1/2 缩成脚本字号，三个公式行距压紧；导出因“&”未转义无法打开 |
@@ -86,11 +88,13 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 | [C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#jitword) | 一般 | 错误 | 五个文本框都不按基准定位：相对页边距的框跑到 C08-02 正文上，页面、栏、段落、字符四个框压在本探针后段和 C08-06、C08-07 的内容上，两栏节显示为单栏；导出后相对页边距右下的框移到页面左上角 |
 | [C08-04 裁剪、旋转与翻转](https://quirekit.github.io/docx-bench/probes/C08-04/index.md#jitword) | 一般 | 错误 | 裁剪正确，但水平翻转、垂直翻转与旋转 90° 加水平翻转三图均未翻转，旋转 30° 的图越出单元格压到上方；导出后三处翻转丢失 |
 | [C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md#jitword) | 一般 | 错误 | 折线多边形、直线箭头、肘形连接线与绿色虚线曲线显示，但红色贝塞尔曲线、橙色左右箭头与灰色弧形箭头缺失；导出后这三个对象丢失 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#jitword) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示，也未保留占位高度 |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#jitword) | 一般 | 错误 | 渐变、轮廓、阴影均未显示，拱形与波形变形未生效，显示为普通彩色粗体字；导出后艺术字效果丢失 |
 | [C09-04 散点图](https://quirekit.github.io/docx-bench/probes/C09-04/index.md#jitword) | 一般 | 缺失 | 散点图不显示，只剩说明文字；导出不含图表，Word 中图表丢失 |
 | [C10-06 计算域与 IF 域](https://quirekit.github.io/docx-bench/probes/C10-06/index.md#jitword) | 一般 | 错误 | 嵌套 IF 域把内层域代码当成结果显示为“4 > 3 "条件成立" "条件不成立" 条件成立”，算式与表格求和结果正确；往返后同样泄漏域代码，算式、SUM、AVERAGE 域固化为静态文字 |
 | [C10-07 邮件合并域](https://quirekit.github.io/docx-bench/probes/C10-07/index.md#jitword) | 一般 | 错误 | 称呼行 IF 域的代码泄漏为“«收件人»«性别» = "女" "女士" "先生" 先生：”（Word 为“«收件人»先生：”）；往返后同样泄漏，MERGEFIELD 固化为静态文字 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#jitword) | 一般 | 缺失 | 四条脚注、短分隔线与续接分隔线都不显示；导出中脚注全部丢失 |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#jitword) | 一般 | 错误 | 界面：丙段在新旧两处都按普通文字显示、没有任何移动标记，读者看到的是重复段落；两处丙段字号也大于正文 |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#jitword) | 一般 | 缺失 | 带圈字符整体未显示（“缩小文字型/增大圈号型”后为空）；往返后带圈字符丢失 |
 | [C14-03 纵横混排](https://quirekit.github.io/docx-bench/probes/C14-03/index.md#jitword) | 一般 | 缺失 | 纵横混排的“12”“05”“AB”“2026”按普通横排显示；导出不含 eastAsianLayout，往返后纵横混排丢失 |
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#jitword) | 一般 | 缺失 | 双行合一未生效，文字按单行显示、括号未显示；往返后双行合一丢失，变成普通文字 |
@@ -362,6 +366,17 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C10/p02.webp)
 
+*C12-02 格式修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+
+*C12-06 多作者 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C12/p02.webp)
+
 *C13-01 行内公式 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
@@ -454,6 +469,11 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
 
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C08/p05.webp)
+
 *C08-10 艺术字 · 显示 错误*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -479,6 +499,11 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C11/p03.webp)
+
+*C12-03 移动修订 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
 
 *C14-02 带圈字符 · 显示 缺失*
 
@@ -954,7 +979,7 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 | [C11-01 脚注编号格式与每页重新编号](https://quirekit.github.io/docx-bench/probes/C11-01/index.md#jitword) | 常用 | 丢失 | Word 视图为一整张连续纸不分页（不降级）；正文中脚注引用标记与页底脚注全部不显示；导出中脚注引用与脚注内容全部丢失（footnotes.xml 只剩分隔线）；编辑导出“【已编辑】”只出现在首段标题末尾，其余与原样导出一致 |
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md#jitword) | 常用 | 丢失 | 长脚注及其引用标记不显示，续排与“（转下页）”无从体现；导出中脚注全部丢失 |
 | [C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md#jitword) | 常用 | 丢失 | 节末尾注 i、ii 与文末尾注 iii 及其引用标记都不显示；导出不含 endnotes.xml，尾注全部丢失 |
-| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#jitword) | 常用 | 丢失 | 显示待在界面中查看；导出中 3 处 w:rPrChange 与 1 处 w:pPrChange 全部丢失，格式变化被直接接受 |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#jitword) | 常用 | 丢失 | 界面：新格式正确显示，但没有任何格式修订标示与修订竖线 |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#jitword) | 常用 | 丢失 | 显示待在界面中查看；导出 comments.xml 为空，4 处批注范围与引用、回复关系、已解决状态（commentsExtended.xml）全部丢失 |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#jitword) | 常用 | 损坏 | Word 视图为一整张连续纸不分页（不降级）；行内分式、根式、下标正确，但线性分式 1/4 与斜分式 3/8 都显示成上下分式；导出 DOCX 的 word/document.xml 中公式文本“&”未转义，XML 不合法，原样与编辑导出 Word 都报错无法打开 |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md#jitword) | 常用 | 损坏 | 无编号显示公式居中正确，但带编号的两个公式没有居中、编号紧跟公式而非右对齐，公式 (2) 的分式缩成行内尺寸；导出因“&”未转义无法打开 |
@@ -981,7 +1006,7 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 | [C10-02 题注](https://quirekit.github.io/docx-bench/probes/C10-02/index.md#jitword) | 常用 | 部分 | 图 1-1、表 2-1~2-3 编号正确；往返后 Word 中显示一致，但 STYLEREF/SEQ 题注域被固化为静态文字 |
 | [C10-03 交叉引用](https://quirekit.github.io/docx-bench/probes/C10-03/index.md#jitword) | 常用 | 部分 | 引用的标题编号、文字、页码与题注均正确（页码为原缓存值）；往返后显示一致，但 REF/PAGEREF 域固化为静态文字、_Ref 书签丢失 |
 | [C10-04 超链接与书签](https://quirekit.github.io/docx-bench/probes/C10-04/index.md#jitword) | 常用 | 部分 | 超链接文字显示为粗体且下划线加粗；往返后外部链接保留，但屏幕提示丢失，“示例书签”“插入点书签”丢失，书签内部链接目标变成不存在的“____” |
-| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#jitword) | 常用 | 部分 | 显示待在界面中查看；甲、乙、丙的插入/删除与作者保留，审阅者丁的格式修订（w:rPrChange）与两条批注丢失 |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#jitword) | 常用 | 部分 | 界面：修订按类型（插入绿、删除红）而非按作者着色，“实施日期另行通知”加粗显示但无格式修订标示；批注只有范围高亮 |
 | [C01-08 字符边框](https://quirekit.github.io/docx-bench/probes/C01-08/index.md#jitword) | 一般 | 丢失 | 单线黑框与红色双线框均未显示；导出不含字符边框 |
 | [C01-10 隐藏文字](https://quirekit.github.io/docx-bench/probes/C01-10/index.md#jitword) | 一般 | 丢失 | 显示正确；导出时直接删除了隐藏文字内容，Word 中外观不变但隐藏文字已不存在 |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#jitword) | 一般 | 丢失 | 阴影、空心、阴文、阳文均按普通文字显示；导出不含这四种效果 |
@@ -994,7 +1019,7 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 | [C10-06 计算域与 IF 域](https://quirekit.github.io/docx-bench/probes/C10-06/index.md#jitword) | 一般 | 丢失 | 嵌套 IF 域把内层域代码当成结果显示为“4 > 3 "条件成立" "条件不成立" 条件成立”，算式与表格求和结果正确；往返后同样泄漏域代码，算式、SUM、AVERAGE 域固化为静态文字 |
 | [C10-07 邮件合并域](https://quirekit.github.io/docx-bench/probes/C10-07/index.md#jitword) | 一般 | 丢失 | 称呼行 IF 域的代码泄漏为“«收件人»«性别» = "女" "女士" "先生" 先生：”（Word 为“«收件人»先生：”）；往返后同样泄漏，MERGEFIELD 固化为静态文字 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#jitword) | 一般 | 丢失 | 四条脚注、短分隔线与续接分隔线都不显示；导出中脚注全部丢失 |
-| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#jitword) | 一般 | 丢失 | 显示待在界面中查看；导出中 w:moveFrom/w:moveTo 与移动范围丢失，丙段文字在新旧两处都变成未标记的普通文字（只剩段落标记的插入/删除），接受修订后丙段会重复 |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#jitword) | 一般 | 丢失 | 界面：丙段在新旧两处都按普通文字显示、没有任何移动标记，读者看到的是重复段落；两处丙段字号也大于正文 |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#jitword) | 一般 | 丢失 | 带圈字符整体未显示（“缩小文字型/增大圈号型”后为空）；往返后带圈字符丢失 |
 | [C14-03 纵横混排](https://quirekit.github.io/docx-bench/probes/C14-03/index.md#jitword) | 一般 | 丢失 | 纵横混排的“12”“05”“AB”“2026”按普通横排显示；导出不含 eastAsianLayout，往返后纵横混排丢失 |
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#jitword) | 一般 | 丢失 | 双行合一未生效，文字按单行显示、括号未显示；往返后双行合一丢失，变成普通文字 |
@@ -1013,7 +1038,7 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md#jitword) | 一般 | 部分 | 嵌入组合正确，但浮动副本靠左未水平居中，箭头尖压到下方正文；导出后浮动副本仍靠左 |
 | [C10-05 日期与文档属性域](https://quirekit.github.io/docx-bench/probes/C10-05/index.md#jitword) | 一般 | 部分 | 日期、时间格式与属性域结果正确；往返后显示一致，但全部域固化为静态文字，时间域不再刷新（停留在 21:45） |
 | [C10-08 索引](https://quirekit.github.io/docx-bench/probes/C10-08/index.md#jitword) | 一般 | 部分 | 索引条目、排序与二级条目正确，但没有点状前导符，页码紧跟条目而非右对齐；往返后 Word 中前导符与右对齐恢复，但 INDEX/XE 域固化为静态文字 |
-| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md#jitword) | 一般 | 部分 | 显示待在界面中查看；导出中行级插入/删除标记（w:trPr 内的 w:ins/w:del）丢失，单元格文字的插入/删除修订保留，Word 中外观一致 |
+| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md#jitword) | 一般 | 部分 | 界面：插入行绿色下划线、删除行红色删除线；无整行底色与修订竖线 |
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md#jitword) | 一般 | 部分 | 文本框竖排与整节竖排均按横排显示；往返后整节竖排（tbRl）保留，文本框竖排（eaVert）丢失变成横排 |
 | [C16-02 中日韩与拉丁、阿拉伯混排](https://quirekit.github.io/docx-bench/probes/C16-02/index.md#jitword) | 一般 | 部分 | 中英文之间自动加空未生效（“Word测试2026年版本v1.2”）；导出丢失 autoSpaceDE/DN 关闭设置，往返后“关闭自动加空”一行也被加空 |
 | [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md#jitword) | 一般 | 部分 | 主题色与 Georgia/Verdana、强调色加粗正确，中文黑体/楷体为字体替换；导出主题部件相同，但正文中的主题字体与主题色引用被改为直接字体和颜色值 |
@@ -1460,7 +1485,7 @@ Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-jitword/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-jitword/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-jitword/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-jitword/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-jitword/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-jitword/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-jitword/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-jitword/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-jitword/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-jitword/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/officecli-vs-jitword/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/univer-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-jitword/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-jitword/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-jitword/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-jitword/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-jitword/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-jitword/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-jitword/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-jitword/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-jitword/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-jitword/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/officecli-vs-jitword/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/univer-vs-jitword/index.md)
 
 ---
 

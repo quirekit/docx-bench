@@ -19,8 +19,8 @@ C04 Numbering and lists · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,6 +85,24 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Editing** (UI verdict: Editable): Home → Numbering drop-down "Define New Number Format…": choose 一, 二, 三, text before "第", text after "、", start value 2; shown as "第二、", and export has startOverride 2.
+
+**Export check** (Preserved): Level 1 numbering chineseCounting "第%1、", start value 2
+
+*MROffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C04/p02.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -104,24 +122,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Editing** (UI verdict: Editable): Home → Numbering drop-down "Define New Number Format…": choose 一, 二, 三, text before "第", text after "、", start value 2; shown as "第二、", and export has startOverride 2.
-
-**Export check** (Preserved): Level 1 numbering chineseCounting "第%1、", start value 2
-
-*MROffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C04/p02.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

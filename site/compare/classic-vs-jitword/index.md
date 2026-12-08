@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
-| 2 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.5** | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 | 4.4 |
+| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.6** | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 | main 0402ffd43f |
+| 2 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.9** | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 | 4.4 |
 
-下表只列两者判定不同的探针（102 个），按维度标出各自的等级；相同的维度标“同”。加权计，QuireKit Classic 领先 510 分权重，JitWord 领先 8 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（102 个），按维度标出各自的等级；相同的维度标“同”。加权计，QuireKit Classic 领先 512 分权重，JitWord 领先 8 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@
 | [C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md) | 常用 | 正确 | 缺失 | 可编辑 | 不可用 | 保留 | 丢失 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md) | 一般 | 正确 | 缺失 | 同 |  | 保留 | 丢失 |
 | [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md) | 常用 | 同 |  | 可编辑 | 不可用 | 保留 | 丢失 |
-| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) | 一般 | 同 |  | 同 |  | 部分 | 丢失 |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) | 一般 | 偏差 | 错误 | 同 |  | 部分 | 丢失 |
 | [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md) | 一般 | 同 |  | 同 |  | 保留 | 部分 |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md) | 常用 | 同 |  | 可编辑 | 不可用 | 保留 | 丢失 |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 同 |  | 保留 | 部分 |

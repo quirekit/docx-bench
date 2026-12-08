@@ -19,8 +19,8 @@ C01 Character formatting · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Wrong | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Partial | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p04)*
+*WPS Office (desktop) display (p03)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C01/p03.webp)
 
 *WPS Office (desktop) before / after editing*
 
@@ -89,6 +89,26 @@ Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Rou
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: The seven line styles, words-only underline and red underline are all correct
+
+**Editing** (UI verdict: Editable): Home → Underline drop-down "Underline style and color": choose wavy and red; export is a wave underline with color DC2626.
+
+**Export check** (Preserved): Underline is wave, color DC2626
+
+*MROffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C01/p03.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -113,26 +133,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: The seven line styles, words-only underline and red underline are all correct
-
-**Editing** (UI verdict: Editable): Home → Underline drop-down "Underline style and color": choose wavy and red; export is a wave underline with color DC2626.
-
-**Export check** (Preserved): Underline is wave, color DC2626
-
-*MROffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C01/p03.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

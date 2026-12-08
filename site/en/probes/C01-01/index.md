@@ -19,8 +19,8 @@ C01 Character formatting · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -90,26 +90,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Font substitution: KaiTi Chinese falls back to Heiti-style glyphs (SimHei falls back to MiSans), and the Latin fonts are correct.
-
-**Editing** (UI verdict: Editable): Format → Character: with the whole line selected, the Western font changed to Arial and the Asian font to 黑体 (SimHei); takes effect immediately in the UI
-
-**Export check** (Preserved): East Asian font SimHei (黑体), Latin font Arial
-
-*LibreOffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p01.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -129,6 +109,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 中西文字体分设正确；字体替换：黑体回退为另一种无衬线字形（MiSans），英文字体正确
+
+**Editing** (UI verdict: Editable): Format → Character: with the whole line selected, the Western font changed to Arial and the Asian font to 黑体 (SimHei); takes effect immediately in the UI
+
+**Export check** (Preserved): East Asian font SimHei (黑体), Latin font Arial
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

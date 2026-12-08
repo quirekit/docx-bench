@@ -19,8 +19,8 @@ C13 公式 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：行内分式、根式、下标与基线对齐正确；斜分式 3/8 字号明显小于 Word；原样导出与原文件逐字节相同，【已编辑】只出现在首行标题末尾
+
+**编辑操作**（界面判定 可编辑）：双击公式打开公式编辑器，把 m 改为 M 后点页面外提交，导出 OMML 为 E=Mc²
+
+**导出核对**（保留）：公式 6→6 个；改动 [('E=mc^{2}', 'E=Mc^{2}')]
+
+*MROffice 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C13/p01.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：行内分式、根式、下标与基线对齐正确；斜分式 3/8 字号明显小于 Word；原样导出与原文件逐字节相同，【已编辑】只出现在首行标题末尾
-
-**编辑操作**（界面判定 可编辑）：双击公式打开公式编辑器，把 m 改为 M 后点页面外提交，导出 OMML 为 E=Mc²
-
-**导出核对**（保留）：公式 6→6 个；改动 [('E=mc^{2}', 'E=Mc^{2}')]
-
-*MROffice 显示 (p01)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C13/p01.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

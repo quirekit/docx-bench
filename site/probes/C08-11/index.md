@@ -19,8 +19,8 @@ C08 图片与绘图 · 冷门
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 仅保留 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | — | 部分 | — |
 | [GenOffice](#genoffice) | 错误 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 部分 | — |
@@ -40,10 +40,10 @@ C08 图片与绘图 · 冷门
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p13)*
+*WPS 桌面版 显示 (p11)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C08/p13.webp)
+- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C08/p11.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
 - ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C08/p12.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：与 Word 一致
-
-*LibreOffice 显示 (p11)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
-- ![LibreOffice p11](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p11.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -95,6 +84,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
 - ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C08/p11.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：与 Word 一致
+
+*LibreOffice 显示 (p11)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
+- ![LibreOffice p11](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p11.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

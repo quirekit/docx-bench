@@ -19,8 +19,8 @@ C08 图片与绘图 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 受损 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 错误 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | — | 部分 | — |
 | [MROffice](#mroffice) | 错误 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | — | 部分 | — |
 | [WordCraft](#wordcraft) | 错误 | — | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 保留 | — |
@@ -40,11 +40,10 @@ C08 图片与绘图 · 一般
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p04-p05)*
+*WPS 桌面版 显示 (p03)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
-- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C08/p05.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -76,6 +75,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C08/p03.webp)
 - ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C08/p04.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：相对页面、页边距、段落定位正确，但相对栏与相对字符的两个文本框不让开正文，直接压在文字上（Word 为四周环绕）
+
+*MROffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C08/p03.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
@@ -91,17 +101,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p03.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：相对页面、页边距、段落定位正确，但相对栏与相对字符的两个文本框不让开正文，直接压在文字上（Word 为四周环绕）
-
-*MROffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C08/p03.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

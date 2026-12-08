@@ -19,15 +19,15 @@ C05 Pages and sections · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | — | Partial | — |
 | [GenOffice](#genoffice) | Missing | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Deviation | — | Partial | Partial |
 | [docx-editor](#docx-editor) | Correct | Preserved only | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | — | Preserved | Preserved |
-| [Univer](#univer) | Pending review | — | Preserved | Preserved |
+| [Univer](#univer) | Correct | — | Preserved | Preserved |
 | [JitWord](#jitword) | Missing | — | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p12)*
+*WPS Office (desktop) display (p10)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
-- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C05/p10.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -74,17 +74,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
 - ![WPS Office (web) p12](https://quirekit.github.io/docx-bench/img/kdocs/C05/p12.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The thick-thin double line and its position match
-
-*LibreOffice display (p10)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
-- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p10.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -96,11 +85,22 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
 - ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C05/p10.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The thick-thin double line and its position match
+
+*LibreOffice display (p10)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p10.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Deviation · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: The page border is drawn as a 3 pt thick single line, losing the thick-outside/thin-inside or thin-outside/thick-inside double line; after the round trip the double line is preserved, but the measurement base changes from the page edge to the text, and the border moves inward
+**Display and round trip**: 页面边框画成粗单线，丢失外粗内细/外细内粗的双线（新材料裁掉了页面边框，按界面整页截图 p11 核对）；往返后双线保留，但度量基准由页面边缘改为正文，边框向内收缩
 
 *WordCraft display (p11)*
 
@@ -127,7 +127,7 @@ Display: Missing · Editing: — · Round trip · as opened: Preserved · Round 
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Border position and color are correct, but the thick-thin double line is displayed as a single line
+**Display and round trip**: 边框位置与颜色正确，但粗细双线显示为单线（新材料裁掉了页面边框，按界面整页截图 p10 核对）
 
 *Euro-Office display (p10)*
 
@@ -183,9 +183,9 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The border page screenshot is only a few pixels wide and cannot be judged
+**Display and round trip**: 四边深蓝粗细双线页面边框，位置与 Word 界面一致；页面未显示背景色（见 C05-10）
 
 *Univer display (p34-p35)*
 

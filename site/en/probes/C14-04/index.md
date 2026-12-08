@@ -19,8 +19,8 @@ C14 Special Chinese typography · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Missing | Unavailable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [MROffice](#mroffice) | Wrong | — | Preserved | Pending review |
+| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [WordCraft](#wordcraft) | Missing | — | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -74,6 +74,17 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C14/p04.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
+
+**Display and round trip**: 双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
+
+*MROffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C14/p04.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -89,17 +100,6 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p04.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
-
-**Display and round trip**: 双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
-
-*MROffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C14/p04.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,15 +19,15 @@ C05 页面与分节 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [docx-editor](#docx-editor) | 正确 | 可编辑 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 正确 | 可编辑 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 可编辑 | 保留 | 待复核 |
+| [Univer](#univer) | 正确 | 可编辑 | 保留 | 待复核 |
 | [JitWord](#jitword) | 缺失 | 不可用 | 保留 | 保留 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
@@ -91,28 +91,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：三种纸张与方向正确；页面左侧多出行号（C05-07 的行号扩散到全文）；往返后全文带行号、段末行被分散对齐，纸张不变
-
-**编辑操作**（界面判定 可编辑）：Format → Page Style → Page：横向节改为 Portrait，B5（JIS）节改为 A4，各节页面随之变化
-
-**导出核对**（保留）：横向节现为 11906×16838，B5 节现为 11906×16838（纵向、A4）
-
-*LibreOffice 显示 (p01-p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p02.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p03.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -134,6 +112,28 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：三种纸张与方向正确；页面左侧多出行号（C05-07 的行号扩散到全文）；往返后全文带行号、段末行被分散对齐，纸张不变
+
+**编辑操作**（界面判定 可编辑）：Format → Page Style → Page：横向节改为 Portrait，B5（JIS）节改为 A4，各节页面随之变化
+
+**导出核对**（保留）：横向节现为 11906×16838，B5 节现为 11906×16838（纵向、A4）
+
+*LibreOffice 显示 (p01-p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p01.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p02.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p03.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
@@ -183,7 +183,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：A4 纵向、A4 横向、B5 三种纸张与方向正确；行距偏紧（文档网格未生效，见 C05-05），各页均显示文档背景色
+**显示与往返**：A4 纵向、A4 横向、B5 三种纸张与方向正确（新材料裁到文字区，按界面整页截图核对）；行距偏紧（文档网格未生效，见 C05-05），各页均显示文档背景色
 
 *Euro-Office 显示 (p01-p03)*
 
@@ -260,9 +260,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 待复核
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 待复核
 
-**显示与往返**：产品页截图只截到各页下半部，无法核对纸张与方向；原样导出三种纸张保留；编辑导出“【已编辑】”落在第 3 段（第 1 页正文段）末尾而非首段标题末尾，疑为脚本定位，待复核
+**显示与往返**：新材料为完整页面：A4 纵向、A4 横向、B5 纵向三种纸张与方向正确；页面未显示背景色（见 C05-10）
 
 **编辑操作**（界面判定 可编辑）：右键 Section Settings 把 B5 节宽高改为 793.7×1122.5px、把横向节的 Orientation 改为 Portrait，两页均按新尺寸重排
 

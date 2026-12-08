@@ -19,8 +19,8 @@ C10 域与引用 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
 | [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
 | [WordCraft](#wordcraft) | 错误 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 部分 | — |
@@ -69,22 +69,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 **显示与往返**：域结果与格式正确；表头中文加粗未显示、域代码列未用等宽字体（非检查点）；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
-
-**显示与往返**：往返后关键词属性分隔符由“;”变为“,”
-
-*LibreOffice 显示 (p05)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p05.webp)
-
-*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
-
-- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
-- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p05.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -95,6 +79,22 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
 - ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C10/p05.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
+
+**显示与往返**：域结果与格式正确；文件名域显示截图时打开的副本名“benchui-C10-350000.docx”（测试环境所致，不计）；关键词分隔符显示为“,”（Word 为“;”）；往返后关键词属性分隔符由“;”变为“,”
+
+*LibreOffice 显示 (p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p05.webp)
+
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p05.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

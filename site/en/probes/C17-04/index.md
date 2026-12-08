@@ -19,8 +19,8 @@ C17 Document-level settings · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Pending review | Pending review |
 | [QuireKit Classic](#classic) | Correct | — | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Pending review |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Pending review |
+| [LibreOffice](#libreoffice) | Deviation | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -67,17 +67,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
 - ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C17/p04.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Theme colors and theme fonts are correct (the Chinese KaiTi is font substitution); after the round trip the character spacing of the first paragraph changes slightly
-
-*LibreOffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p04.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
@@ -88,6 +77,17 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C17/p04.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 主题色与 Georgia/Verdana、中文黑体/楷体主题字体正确，但强调色行中文未加粗；往返后首段字距略有变化
+
+*LibreOffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p04.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

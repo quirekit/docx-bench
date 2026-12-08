@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Partial | — |
@@ -85,26 +85,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: After the round trip, the line-break position of the first line changes slightly (the punctuation hanging setting changes).
-
-**Editing** (UI verdict: Editable): Format → Paragraph → Alignment: the centered paragraph changed to Justified with the last line also set to Justified, i.e. distributed alignment
-
-**Export check** (Preserved): The alignment of the centered paragraph is distribute.
-
-*LibreOffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p01.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: After the round trip, the line-break position of the first line changes slightly (the punctuation hanging setting changes).
+
+**Editing** (UI verdict: Editable): Format → Paragraph → Alignment: the centered paragraph changed to Justified with the last line also set to Justified, i.e. distributed alignment
+
+**Export check** (Preserved): The alignment of the centered paragraph is distribute.
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
-| 2 | [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) | **72.8** | 77.2 | 47.3 | 100.0 | 81.6 | 67.5 | 33.3 | 2.43.0 |
+| 1 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **78.8** | 70.4 | 78.8 | 100.0 | 74.6 | 59.3 | 83.3 | 0.1.10 |
+| 2 | [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) | **72.6** | 76.9 | 47.3 | 100.0 | 81.4 | 67.4 | 33.3 | 2.43.0 |
 
-下表只列两者判定不同的探针（72 个），按维度标出各自的等级；相同的维度标“同”。加权计，MROffice 领先 161 分权重，docx-editor 领先 94 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（73 个），按维度标出各自的等级；相同的维度标“同”。加权计，MROffice 领先 161 分权重，docx-editor 领先 96 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,6 +70,7 @@
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md) | 常用 | 错误 | 正确 | 同 |  | 同 |  |
 | [C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md) | 常用 | 错误 | 正确 | 部分 | 可编辑 | 同 |  |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md) | 一般 | 错误 | 正确 | 同 |  | 同 |  |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md) | 常用 | 偏差 | 错误 | 可编辑 | 仅保留 | 同 |  |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 同 |  |
@@ -639,6 +640,12 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C11/p07.webp)
 - ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C11/p07.webp)
+
+*C12-03 移动修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C12/p03.webp)
 
 *C12-06 多作者：显示*
 

@@ -19,8 +19,8 @@ C15 Controls and objects · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -74,17 +74,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
 - ![WPS Office (web) p02](https://quirekit.github.io/docx-bench/img/kdocs/C15/p02.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Matches Word (row height slightly tighter)
-
-*LibreOffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p02.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -96,11 +85,22 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
 - ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C15/p02.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 重复节表格三行成员正确，但表头“姓名/职责”在界面中未显示加粗；行高略紧
+
+*LibreOffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p02.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Matches Word (row height slightly larger)
+**Display and round trip**: 与 Word 一致，表头加粗（行高略大）
 
 *WordCraft display (p02)*
 

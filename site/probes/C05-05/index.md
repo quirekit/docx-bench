@@ -19,8 +19,8 @@ C05 页面与分节 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 仅保留 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 保留 | — |
@@ -40,10 +40,10 @@ C05 页面与分节 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p11)*
+*WPS 桌面版 显示 (p09)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：汉字按 28 字/22 行网格排版，但西文数字未落入字符网格（“28字”“22行”挤在一起）；另有扩散的行号
-
-**编辑操作**（界面判定 可编辑）：Format → Page Style → Text Grid 把每页行数改为 24、每行字数改为 30，版面随之重排
-
-**导出核对**（保留）：换算为每行 30 字、每页 24 行
-
-*LibreOffice 显示 (p09)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p09.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -124,6 +104,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-05-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：汉字按 28 字/22 行网格排版，但西文数字未落入字符网格（“28字”“22行”挤在一起）；另有扩散的行号
+
+**编辑操作**（界面判定 可编辑）：Format → Page Style → Text Grid 把每页行数改为 24、每行字数改为 30，版面随之重排
+
+**导出核对**（保留）：换算为每行 30 字、每页 24 行
+
+*LibreOffice 显示 (p09)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p09.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

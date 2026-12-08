@@ -4,15 +4,16 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | **75.1*** | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 | 9.3.8 |
-| 2 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **78.4** | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 | 0.20.1 |
+| 1 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | **75.0*** | 66.4 | 80.1* | 88.6 | 68.1 | 62.8 | 50.0 | 9.3.8 |
+| 2 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **77.6** | 71.3 | 77.4 | 93.8 | 74.3 | 64.0 | 66.7 | 0.20.1 |
 
-The table lists only the 51 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, Euro-Office leads by 66 weight points and WordCraft by 103. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 55 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, Euro-Office leads by 72 weight points and WordCraft by 106. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Probe | Tier | Euro-Office | WordCraft | Euro-Office | WordCraft | Euro-Office | WordCraft |
 | [C01-03 Underline type](https://quirekit.github.io/docx-bench/en/probes/C01-03/index.md) | Common | Wrong | Correct | same |  | Partial | Preserved |
+| [C01-04 Strikethrough and double strikethrough](https://quirekit.github.io/docx-bench/en/probes/C01-04/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C01-06 Character spacing and scale](https://quirekit.github.io/docx-bench/en/probes/C01-06/index.md) | Common | Wrong | Correct | same |  | same |  |
 | [C01-07 Highlight and character shading](https://quirekit.github.io/docx-bench/en/probes/C01-07/index.md) | Common | Correct | Deviation | same |  | Preserved | Partial |
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md) | Ordinary | Missing | Deviation | same |  | Lost | Preserved |
@@ -23,8 +24,10 @@ The table lists only the 51 probes where their verdicts differ, with each side's
 | [C02-03 Line spacing](https://quirekit.github.io/docx-bench/en/probes/C02-03/index.md) | Common | Deviation | Correct | same |  | same |  |
 | [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md) | Ordinary | Deviation | Wrong | same |  | Preserved | Partial |
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md) | Common | same |  | same |  | Partial | Preserved |
+| [C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md) | Common | Wrong | Deviation | same |  | same |  |
 | [C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md) | Common | Correct | Deviation | same |  | same |  |
+| [C04-03 Heading numbering linked to heading styles](https://quirekit.github.io/docx-bench/en/probes/C04-03/index.md) | Common | Deviation | Correct | same |  | same |  |
 | [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md) | Common | Wrong | Correct | same |  | same |  |
 | [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md) | Common | Correct | Deviation | same |  | same |  |
 | [C05-05 Document grid](https://quirekit.github.io/docx-bench/en/probes/C05-05/index.md) | Common | Missing | Deviation | same |  | same |  |
@@ -40,7 +43,8 @@ The table lists only the 51 probes where their verdicts differ, with each side's
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md) | Common | Deviation | Wrong | same |  | Preserved | Partial |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md) | Ordinary | Deviation | Wrong | same |  | Preserved | Partial |
-| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md) | Common | Wrong | Correct | same |  | same |  |
+| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md) | Common | Wrong | Deviation | same |  | same |  |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md) | Ordinary | Correct | Missing | same |  | same |  |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md) | Ordinary | Deviation | Wrong | same |  | Preserved | Partial |
 | [C09-01 Column chart and bar chart](https://quirekit.github.io/docx-bench/en/probes/C09-01/index.md) | Common | Correct | Deviation | same |  | same |  |
 | [C09-02 Line chart and combo chart](https://quirekit.github.io/docx-bench/en/probes/C09-02/index.md) | Common | Correct | Wrong | same |  | same |  |
@@ -76,6 +80,12 @@ The table lists only the 51 probes where their verdicts differ, with each side's
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
 - ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C01/reopen/export/p03.webp)
+
+*C01-04 Strikethrough and double strikethrough: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C01/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p04.webp)
 
 *C01-06 Character spacing and scale: display, Word's reference on the left*
 
@@ -172,6 +182,12 @@ The table lists only the 51 probes where their verdicts differ, with each side's
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
 - ![Word opening Euro-Office's as-opened export](https://quirekit.github.io/docx-bench/img/euro-office/C02/reopen/export/p13.webp)
 
+*C03-04 Table styles and conditional formatting: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![Euro-Office p04](https://quirekit.github.io/docx-bench/img/euro-office/C03/p04.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p05.webp)
+
 *C03-05 Direct formatting overriding styles: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
@@ -183,6 +199,12 @@ The table lists only the 51 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
 - ![Euro-Office p02](https://quirekit.github.io/docx-bench/img/euro-office/C04/p02.webp)
 - ![WordCraft p02](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p02.webp)
+
+*C04-03 Heading numbering linked to heading styles: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C04/p03.webp)
+- ![WordCraft p03](https://quirekit.github.io/docx-bench/img/wordcraft/C04/p03.webp)
 
 *C05-03 Section break types: display, Word's reference on the left*
 
@@ -299,6 +321,12 @@ The table lists only the 51 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
 - ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C08/p08.webp)
 - ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p08.webp)
+
+*C08-09 SmartArt: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C08/p09.webp)
+- ![WordCraft p09](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p09.webp)
 
 *C08-10 WordArt: display, Word's reference on the left*
 

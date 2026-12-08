@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -36,7 +36,7 @@ The editing column applies the export check: a change made in the UI but missing
 
 Display: Correct · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The Navigation pane levels cannot be checked from the printed page. Round trip: after WPS saves, Word opens it page-for-page identical, and a local edit changes only the target paragraph.
+**Display and round trip**: 导航窗格层级无法从页面核对；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
@@ -49,7 +49,7 @@ WPS Office (desktop) is credited full editing by convention as the reference lin
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: Indents and bold (stroked bold for Chinese) of the outline-level paragraphs are correct; the Navigation pane levels cannot be checked from the printed page.
+**Display and round trip**: 大纲级别段落缩进与加粗（中文描边加粗）正确；导航窗格层级无法从页面核对
 
 **Editing** (UI verdict: Editable): Format Settings → Paragraph → Outline level changes level 2 to level 1, and the outline on the left updates accordingly
 
@@ -85,26 +85,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-10-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-10-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The Navigation pane levels cannot be checked from the printed page.
-
-**Editing** (UI verdict: Editable): Format → Paragraph → Outline & List changes the "实施步骤" paragraph from Level 2 to Level 1, and the Navigation pane level changes accordingly
-
-**Export check** (Preserved): The outline level of "大纲2级：实施步" changes from level 2 to level 1 (the actual Navigation pane display must be checked in the UI)
-
-*LibreOffice display (p14)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
-- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p14.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -125,11 +105,31 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-10-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-10-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 缩进与层级正确；界面中大纲段落只有数字加粗，“大纲”“级：总体说明”等中文未加粗（Word 整行加粗）；导航窗格层级无法从界面截图核对
+
+**Editing** (UI verdict: Editable): Format → Paragraph → Outline & List changes the "实施步骤" paragraph from Level 2 to Level 1, and the Navigation pane level changes accordingly
+
+**Export check** (Preserved): The outline level of "大纲2级：实施步" changes from level 2 to level 1 (the actual Navigation pane display must be checked in the UI)
+
+*LibreOffice display (p14)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p14.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: The Navigation pane levels cannot be checked from the printed page.
+**Display and round trip**: 导航窗格层级无法从界面截图核对
 
 **Editing** (UI verdict: Partial): View → Outline → Level drop-down changed the “Outline level 2” paragraph to level 1, and the Navigation pane levels update; but the paragraph is given the Heading 1 style, its font size and color change, and the paragraph dialog has no outline level item
 
@@ -149,7 +149,7 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The Navigation pane levels cannot be checked from the printed page. Round trip: an unmodified document is not rewritten on save, and the as-opened export is byte-for-byte identical to the original file; a local edit changes only the target paragraph, and Word opens it normally.
+**Display and round trip**: 导航窗格层级无法从页面核对；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
 
 **Editing** (UI verdict: Editable): Right-click → Paragraph… → Outline level drop-down: change "大纲 2 级：适用范围" to level 1; in View → Navigation pane the entry moves up to level 1, the original sub-items are grouped under it, and export is outlineLvl 0.
 
@@ -169,7 +169,7 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Bold and indentation of the outline paragraphs at each level match Word; the Navigation pane levels cannot be checked from the printed page.
+**Display and round trip**: 各级大纲段落的加粗与缩进与 Word 一致；导航窗格层级无法从界面截图核对
 
 *Euro-Office display (p14)*
 

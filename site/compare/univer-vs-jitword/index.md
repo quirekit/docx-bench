@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) | **54.0** | 55.7 | 38.4 | 73.1 | 58.1 | 51.4 | 16.7 | 1.6.3 |
-| 2 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.5** | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 | 4.4 |
+| 1 | [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) | **53.0** | 53.7 | 38.4 | 73.1 | 57.1 | 46.5 | 16.7 | 1.6.3 |
+| 2 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.9** | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 | 4.4 |
 
-下表只列两者判定不同的探针（90 个），按维度标出各自的等级；相同的维度标“同”。加权计，Univer 领先 267 分权重，JitWord 领先 126 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（92 个），按维度标出各自的等级；相同的维度标“同”。加权计，Univer 领先 281 分权重，JitWord 领先 134 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -37,10 +37,12 @@
 | [C04-05 正规形式编号](https://quirekit.github.io/docx-bench/probes/C04-05/index.md) | 常用 | 正确 | 偏差 | 同 |  | 保留 | 部分 |
 | [C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md) | 常用 | 同 |  | 同 |  | 保留 | 部分 |
 | [C04-07 编号后的制表符与空格](https://quirekit.github.io/docx-bench/probes/C04-07/index.md) | 一般 | 正确 | 错误 | 同 |  | 保留 | 部分 |
-| [C05-01 纸张与方向混排](https://quirekit.github.io/docx-bench/probes/C05-01/index.md) | 常用 | 同 |  | 可编辑 | 不可用 | 同 |  |
-| [C05-03 分节符类型](https://quirekit.github.io/docx-bench/probes/C05-03/index.md) | 常用 | 同 |  | 部分 | 不可用 | 同 |  |
-| [C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md) | 常用 | 同 |  | 部分 | 不可用 | 部分 | 保留 |
+| [C05-01 纸张与方向混排](https://quirekit.github.io/docx-bench/probes/C05-01/index.md) | 常用 | 正确 | 缺失 | 可编辑 | 不可用 | 同 |  |
+| [C05-02 页边距与装订线](https://quirekit.github.io/docx-bench/probes/C05-02/index.md) | 常用 | 正确 | 缺失 | 同 |  | 同 |  |
+| [C05-03 分节符类型](https://quirekit.github.io/docx-bench/probes/C05-03/index.md) | 常用 | 正确 | 缺失 | 部分 | 不可用 | 同 |  |
+| [C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md) | 常用 | 偏差 | 缺失 | 部分 | 不可用 | 部分 | 保留 |
 | [C05-05 文档网格](https://quirekit.github.io/docx-bench/probes/C05-05/index.md) | 常用 | 错误 | 偏差 | 同 |  | 同 |  |
+| [C05-06 页面边框](https://quirekit.github.io/docx-bench/probes/C05-06/index.md) | 一般 | 正确 | 缺失 | 同 |  | 同 |  |
 | [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md) | 一般 | 同 |  | 同 |  | 丢失 | 部分 |
 | [C05-08 页面垂直对齐](https://quirekit.github.io/docx-bench/probes/C05-08/index.md) | 一般 | 同 |  | 同 |  | 丢失 | 保留 |
 | [C05-09 文字水印与图片水印](https://quirekit.github.io/docx-bench/probes/C05-09/index.md) | 常用 | 同 |  | 同 |  | 部分 | 保留 |
@@ -83,9 +85,9 @@
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md) | 常用 | 正确 | 缺失 | 可编辑 | 不可用 | 保留 | 丢失 |
 | [C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md) | 常用 | 正确 | 缺失 | 同 |  | 保留 | 丢失 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md) | 一般 | 正确 | 缺失 | 同 |  | 保留 | 丢失 |
-| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md) | 常用 | 同 |  | 不可用 | 可编辑 | 丢失 | 保留 |
-| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md) | 一般 | 同 |  | 同 |  | 丢失 | 部分 |
-| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 不可用 | 部分 | 丢失 | 部分 |
+| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md) | 常用 | 缺失 | 正确 | 不可用 | 可编辑 | 丢失 | 保留 |
+| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md) | 一般 | 错误 | 正确 | 同 |  | 丢失 | 部分 |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 缺失 | 偏差 | 不可用 | 部分 | 丢失 | 部分 |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 部分 | 损坏 |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 保留 | 损坏 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 保留 | 损坏 |
@@ -399,6 +401,12 @@
 - ![Univer 编辑后](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-01-after.webp)
 - ![JitWord 编辑后](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-01-after.webp)
 
+*C05-02 页边距与装订线：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C05/p04.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+
 *C05-03 分节符类型：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
@@ -432,6 +440,12 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
 - ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
+
+*C05-06 页面边框：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![Univer p34](https://quirekit.github.io/docx-bench/img/univer/C05/p34.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
 
 *C05-07 行号：显示*
 

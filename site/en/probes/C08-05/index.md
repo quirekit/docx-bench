@@ -19,8 +19,8 @@ C08 Pictures and drawing · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Wrong | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Wrong | Partial | Partial | — |
 | [GenOffice](#genoffice) | Wrong | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p07)*
+*WPS Office (desktop) display (p05)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C08/p05.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,6 +85,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-05-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Fill, line style and shadow of the eight shapes match; the text in the shapes is shown in a bold sans-serif font (the original file sets no bold, and Word shows regular weight; recorded as font substitution), and the text in the "no fill" triangle is not clipped
+
+**Editing** (UI verdict: Editable): Selected the rectangle, Shape Format → Shape Fill drop-down chose red, Shape Outline → Dashes chose “Dash”, and double-clicking the shape can type text in it; the export has solidFill FF0000, prstDash dash, and the shape text is “纯色填充（新）”
+
+**Export check** (Preserved): Shapes 8→8; changed: fill, line style, text.
+
+*MROffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C08/p05.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-05-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Fill, line style and shadow of the eight shapes match; the text in the shapes is shown in a bold sans-serif font (the original file sets no bold, and Word shows regular weight; recorded as font substitution), and the text in the "no fill" triangle is not clipped
-
-**Editing** (UI verdict: Editable): Selected the rectangle, Shape Format → Shape Fill drop-down chose red, Shape Outline → Dashes chose “Dash”, and double-clicking the shape can type text in it; the export has solidFill FF0000, prstDash dash, and the shape text is “纯色填充（新）”
-
-**Export check** (Preserved): Shapes 8→8; changed: fill, line style, text.
-
-*MROffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C08/p05.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

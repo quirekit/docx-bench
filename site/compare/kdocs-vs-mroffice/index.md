@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
-| 2 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
+| 1 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.5** | 85.6 | 67.1 | 97.7 | 88.2 | 79.1 | 83.3 | 2026-12 |
+| 2 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **78.8** | 70.4 | 78.8 | 100.0 | 74.6 | 59.3 | 83.3 | 0.1.10 |
 
-下表只列两者判定不同的探针（74 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 132 分权重，MROffice 领先 108 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（75 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 134 分权重，MROffice 领先 105 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 | [C01-03 下划线类型](https://quirekit.github.io/docx-bench/probes/C01-03/index.md) | 常用 | 错误 | 正确 | 同 |  | 同 |  |
 | [C01-05 上标与下标、位置提升降低](https://quirekit.github.io/docx-bench/probes/C01-05/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
 | [C01-06 字符间距与缩放](https://quirekit.github.io/docx-bench/probes/C01-06/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
-| [C01-07 突出显示与字符底纹](https://quirekit.github.io/docx-bench/probes/C01-07/index.md) | 常用 | 偏差 | 正确 | 部分 | 可编辑 | 同 |  |
+| [C01-07 突出显示与字符底纹](https://quirekit.github.io/docx-bench/probes/C01-07/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
 | [C01-09 着重号](https://quirekit.github.io/docx-bench/probes/C01-09/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md) | 一般 | 错误 | 偏差 | 同 |  | 同 |  |
 | [C02-01 对齐方式](https://quirekit.github.io/docx-bench/probes/C02-01/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
@@ -51,6 +51,7 @@
 | [C08-04 裁剪、旋转与翻转](https://quirekit.github.io/docx-bench/probes/C08-04/index.md) | 一般 | 正确 | 错误 | 同 |  | 同 |  |
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md) | 常用 | 偏差 | 错误 | 可编辑 | 部分 | 同 |  |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md) | 一般 | 正确 | 缺失 | 同 |  | 同 |  |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md) | 一般 | 偏差 | 错误 | 同 |  | 同 |  |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md) | 常用 | 同 |  | 仅保留 | 可编辑 | 同 |  |
@@ -453,6 +454,12 @@
 
 - ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-08-after.webp)
 - ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-08-after.webp)
+
+*C08-09 SmartArt：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![WPS 网页版 p10](https://quirekit.github.io/docx-bench/img/kdocs/C08/p10.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C08/p09.webp)
 
 *C08-10 艺术字：显示*
 

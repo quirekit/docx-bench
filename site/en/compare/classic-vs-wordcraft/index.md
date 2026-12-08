@@ -4,15 +4,16 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
-| 2 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **78.4** | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 | 0.20.1 |
+| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.6** | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 | main 0402ffd43f |
+| 2 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **77.6** | 71.3 | 77.4 | 93.8 | 74.3 | 64.0 | 66.7 | 0.20.1 |
 
-The table lists only the 64 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, QuireKit Classic leads by 146 weight points and WordCraft by 75. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 65 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, QuireKit Classic leads by 151 weight points and WordCraft by 73. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Probe | Tier | QuireKit Classic | WordCraft | QuireKit Classic | WordCraft | QuireKit Classic | WordCraft |
 | [C01-01 Separate East Asian and Latin fonts](https://quirekit.github.io/docx-bench/en/probes/C01-01/index.md) | Common | same |  | Partial | Editable | same |  |
+| [C01-04 Strikethrough and double strikethrough](https://quirekit.github.io/docx-bench/en/probes/C01-04/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C01-07 Highlight and character shading](https://quirekit.github.io/docx-bench/en/probes/C01-07/index.md) | Common | Correct | Deviation | same |  | Preserved | Partial |
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C01-09 Emphasis mark](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md) | Common | Wrong | Deviation | Partial | Preserved only | same |  |
@@ -24,7 +25,6 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md) | Common | Correct | Wrong | Partial | Editable | same |  |
 | [C02-10 Outline level](https://quirekit.github.io/docx-bench/en/probes/C02-10/index.md) | Common | same |  | Editable | Partial | same |  |
 | [C03-02 Document defaults and the Normal style](https://quirekit.github.io/docx-bench/en/probes/C03-02/index.md) | Common | same |  | Partial | Editable | same |  |
-| [C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md) | Ordinary | Deviation | Correct | same |  | same |  |
 | [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md) | Common | Correct | Deviation | same |  | same |  |
 | [C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md) | Common | same |  | Editable | Partial | same |  |
 | [C04-05 Legal-style numbering](https://quirekit.github.io/docx-bench/en/probes/C04-05/index.md) | Common | same |  | Preserved only | Partial | same |  |
@@ -47,6 +47,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md) | Common | same |  | Editable | Partial | Preserved | Partial |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md) | Ordinary | Correct | Wrong | same |  | Preserved | Partial |
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
+| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md) | Common | Correct | Deviation | same |  | same |  |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md) | Ordinary | same |  | same |  | Preserved | Partial |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md) | Rare | Correct | Deviation | same |  | Preserved | Partial |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md) | Common | Missing | Deviation | Partial | Editable | Preserved | Partial |
@@ -89,6 +90,12 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 
 - ![QuireKit Classic after editing](https://quirekit.github.io/docx-bench/img/classic/C01/edit/C01-01-after.webp)
 - ![WordCraft after editing](https://quirekit.github.io/docx-bench/img/wordcraft/C01/edit/C01-01-after.webp)
+
+*C01-04 Strikethrough and double strikethrough: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![QuireKit Classic p04](https://quirekit.github.io/docx-bench/img/classic/C01/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p04.webp)
 
 *C01-07 Highlight and character shading: display, Word's reference on the left*
 
@@ -195,12 +202,6 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 
 - ![QuireKit Classic after editing](https://quirekit.github.io/docx-bench/img/classic/C03/edit/C03-02-after.webp)
 - ![WordCraft after editing](https://quirekit.github.io/docx-bench/img/wordcraft/C03/edit/C03-02-after.webp)
-
-*C03-04 Table styles and conditional formatting: display, Word's reference on the left*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
-- ![QuireKit Classic p04](https://quirekit.github.io/docx-bench/img/classic/C03/p04.webp)
-- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p05.webp)
 
 *C03-05 Direct formatting overriding styles: display, Word's reference on the left*
 
@@ -418,6 +419,12 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
 - ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C08/p07.webp)
 - ![WordCraft p07](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p07.webp)
+
+*C08-08 Text box and linked text boxes: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![QuireKit Classic p08](https://quirekit.github.io/docx-bench/img/classic/C08/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p08.webp)
 
 *C08-10 WordArt: display, Word's reference on the left*
 

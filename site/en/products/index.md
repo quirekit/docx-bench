@@ -9,8 +9,8 @@ Ordered by total score. Benchmark: mature office suites, used as reference lines
 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | Benchmark | 12.1.29182 | Native | macOS desktop app |
 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | Peer | main 0402ffd43f | In-house LitAST codec | Classic demo page |
 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/index.md) | Benchmark | 2026-12 | Native | Kdocs web app |
-| [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) | Benchmark | 26.8.3 | Import/export filters | macOS local app |
 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | Peer | 0.1.10 | Tiptap/ProseMirror editor + closed-source DOCX component | mroffice.ai |
+| [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) | Benchmark | 26.8.3 | Import/export filters | macOS local app |
 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | Peer | 0.20.1 | In-house Rust implementation | Desktop app from GitHub Releases |
 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md) | Peer | 0.14.96 | Native OOXML, rewrites only changed parts | macOS local app |
 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | Lineage | 9.3.8 | ONLYOFFICE fork | Desktop Editors |

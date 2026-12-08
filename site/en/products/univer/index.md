@@ -11,13 +11,13 @@ Peer · ranked #12 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) | **54.0** | 55.7 | 38.4 | 73.1 | 58.1 | 51.4 | 16.7 | 1.6.3 |
+| 1 | [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) | **53.0** | 53.7 | 38.4 | 73.1 | 57.1 | 46.5 | 16.7 | 1.6.3 |
 
 many problems with charts, equations, bullets and the document grid (one character per line, one page expanding to about 24); round trip loses 39 items.
 
 Results reflect only the version tested. Later updates to Univer are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (57 below full marks, 45 full marks)
+## Display deductions (67 below full marks, 49 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -33,22 +33,27 @@ Results reflect only the version tested. Later updates to Univer are not covered
 | [C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md#univer) | Common | Wrong | Level-5 ①② are shown as ordinary numerals 1, 2; an extra tab gap follows level-1 “一、” |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#univer) | Common | Wrong | The Symbol font dot and the two picture bullets are shown as boxes; the level 5 宋体 ● becomes a small dot; Wingdings arrow, square and check mark are correct |
 | [C05-05 Document grid](https://quirekit.github.io/docx-bench/en/probes/C05-05/index.md#univer) | Common | Wrong | The document grid lays out one character per line; the title and body become a single column, and the grid page grows from 1 page to about 24 pages |
+| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#univer) | Common | Wrong | 文字水印“内部资料”变成标题旁不旋转的大字压住标题，图片水印移到页面左上角、未冲蚀并压住正文 |
 | [C07-05 Diagonal header](https://quirekit.github.io/docx-bench/en/probes/C07-05/index.md#univer) | Common | Missing | Neither the top-left diagonal line nor the backslash diagonal line in the last row is shown; the diagonal lines are lost after export. |
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#univer) | Common | Wrong | The diagonal-hatch pattern fill displays as solid dark teal, the triangle's dashed line displays as solid, the star's double line displays as a thick single line, and the arrow shadow is missing; after export the pattern, dashes and shadow are lost |
 | [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md#univer) | Common | Wrong | The floating text box extends past the text area to the right edge of the page, linked text boxes do not flow on and the text overflows the left box, and the borderless text box sits on top of the body text; after export the floating text box extends past the text area |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#univer) | Common | Wrong | Only the ellipse is shown; the rectangular text box and triangle are missing, the rectangle's text overlaps the title, the rounded rectangle has no fill or border, and the dashed arrow is missing. These shapes are lost after export. |
 | [C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#univer) | Common | Wrong | Footnote numbers are shown as Arabic numerals 1, 2, 3 (should be circled numerals ①②③), and per-page restart is correct; 7 pages in total (Word: 9 pages); round trip matches the original file, and 【已编辑】 appears only in the first paragraph |
+| [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md#univer) | Common | Missing | 界面不显示任何修订标记：删除内容消失、插入内容成为普通文字，整段删除段落不见，相当于修订被直接接受 |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#univer) | Common | Missing | 界面：多作者修订全部不标示（删除内容消失、插入成普通文字），只剩批注范围下划线 |
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#univer) | Common | Wrong | Matrix correct; the piecewise function degrades to plain text “fx=x, &x≥0−x, &x<0” with the alignment marker & shown as a literal character; after the round trip the piecewise function is likewise plain text |
 | [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#univer) | Common | Wrong | The definite integral and double integral degrade to plain text "01x2dx=13" and "Dfx, ydxdy", and the lower limit of lim is placed at the lower right; after the round trip the integrals likewise become plain text. |
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md#univer) | Common | Wrong | The phonetic text is not placed above the characters but shrunk to small text together with the base text on one line (such as "pīn 拼 yīn 音"); after the round trip it is likewise expanded into small inline text and the phonetic guide is lost; in the edited export, "【已编辑】" appears only at the end of the first paragraph's heading |
 | [C02-04 Spacing before and after](https://quirekit.github.io/docx-bench/en/probes/C02-04/index.md#univer) | Common | Deviation | Paragraph spacing in points and its merging are correct; spacing in lines, 1 line before and 0.5 line after, is about 3 to 4 pt smaller than in Word |
 | [C02-10 Outline level](https://quirekit.github.io/docx-bench/en/probes/C02-10/index.md#univer) | Common | Deviation | Indents of the outline-level paragraphs are correct, but the Chinese in the paragraphs is not shown bold (only the digits are bold); the Navigation pane levels cannot be checked from the page. |
 | [C03-01 Style inheritance chain](https://quirekit.github.io/docx-bench/en/probes/C03-01/index.md#univer) | Common | Deviation | Inheritance and overrides are basically correct (level 2 KaiTi bold is correct); but the Chinese in “一级标题（标题 1）” and the derived heading is not shown bold (same weight as regular text of the same size on the same page, only the digits are bold); font substitution: KaiTi falls back to a sans-serif (Hei) face; derived heading line spacing is larger than in Word; in the edited export, “【已编辑】” appears only at the end of this probe’s heading |
+| [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#univer) | Common | Deviation | 两栏、不等宽三栏栏宽与栏中分栏符正确，但两组分栏的栏间分隔线均未显示 |
 | [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#univer) | Common | Deviation | Margins and vertical alignment are correct and vertical text is correct, but the rotate 90° and 270° cells are displayed horizontally |
 | [C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#univer) | Common | Deviation | The red double line at the A2/A3 conflict is shown as a thin single line, the 25% pattern shading is not shown, and horizontal stripes are shown as solid; after export the conflict becomes a blue line, and the pattern shading and stripes are lost |
 | [C09-01 Column chart and bar chart](https://quirekit.github.io/docx-bench/en/probes/C09-01/index.md#univer) | Common | Deviation | Data, colors and axes of the column and bar charts are all correct, but neither chart has a chart frame and the legend font size is larger; the round trip matches the original file, and "【已编辑】" appears only in the first paragraph |
 | [C09-02 Line chart and combo chart](https://quirekit.github.io/docx-bench/en/probes/C09-02/index.md#univer) | Common | Deviation | The dashed registrations line displays as solid, the combo chart's left axis interval becomes 10 and its labels crowd together, and there is no chart frame; after the round trip the dashed registrations line becomes solid and the combo chart's axis titles overlap the ticks |
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#univer) | Common | Deviation | Data labels become "产品甲：(42%)" as colored text in parentheses and are all placed outside the slices, with no chart frame; after the round trip the labels become two lines "category/percentage", move outside the slices, and the font size increases |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#univer) | Common | Deviation | 界面：红色斜体、居中缩进显示，但“这几个字改为加粗”未加粗，且没有任何格式修订标示与修订竖线 |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#univer) | Common | Deviation | The inline fraction is not shrunk and enlarges the line spacing, and the linear fraction 1/4 and skewed fraction 3/8 are both shown as stacked fractions; after the round trip both become stacked fractions as well; in the edited export, “【已编辑】” appears only at the end of the first paragraph heading |
 | [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md#univer) | Common | Deviation | The fraction in equation (2) is enlarged to display size and is taller than in Word |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#univer) | Common | Deviation | The nested fraction 1/2 in the numerator shrinks to script size, and the line spacing of the three equations is compressed |
@@ -56,10 +61,15 @@ Results reflect only the version tested. Later updates to Univer are not covered
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md#univer) | Ordinary | Wrong | The character border is drawn as a separate small box per character and misplaced, and the red double-line border is mostly drawn as a black single line; after the round trip both character borders are lost. |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#univer) | Ordinary | Missing | Shadow, outline, engrave and emboss are all not displayed; after the round trip all four effects are lost |
 | [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#univer) | Ordinary | Wrong | Drop cap and in margin are both shown as a large letter on a line of its own with the body below it; after the round trip the dropped letter is slightly smaller and sits higher |
+| [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md#univer) | Ordinary | Missing | 行号未显示；导出后 Word 中行号丢失 |
+| [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#univer) | Ordinary | Missing | 垂直居中页与底端对齐页的内容都停在页面顶部；导出后 Word 中两页都变成顶端对齐 |
 | [C05-10 Page background color](https://quirekit.github.io/docx-bench/en/probes/C05-10/index.md#univer) | Ordinary | Missing | The visible page area is all white and the light yellow background is not shown; export keeps w:background FFF2CC. |
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#univer) | Ordinary | Wrong | The box relative to the margin moves to the upper-right corner of the page, the boxes positioned by column and character are not placed at their anchor positions, the character box drops to after the paragraph, and the two-column layout does not place boxes by column either; after export the position of each box is offset |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md#univer) | Ordinary | Wrong | All arrowheads are missing, and the green dashed curve is shown as a solid line with a different direction; after export, the arrowheads and dashes are lost. |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#univer) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#univer) | Ordinary | Wrong | Gradient, outline and shadow are all not displayed, and the arch and wave warps do not take effect, so it displays as ordinary colored bold text; the WordArt effects are lost after export |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#univer) | Ordinary | Missing | 界面：丙段只在新位置以普通文字出现，原位置与移动标记都不显示，修订被直接接受 |
+| [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md#univer) | Ordinary | Wrong | 界面：插入行按普通文字显示，删除行内容消失只剩一条空行，修订标记全无 |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#univer) | Ordinary | Missing | The enclosed characters are not shown at all; after the round trip the enclosures are still there, but the position of "优", "急" and "秘" relative to the enclosures shifts slightly down. |
 | [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#univer) | Ordinary | Missing | The horizontal-in-vertical “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text; horizontal in vertical is lost after the round trip |
 | [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#univer) | Ordinary | Missing | Combine characters (two lines in one) does not take effect: the text is shown on a single line and the brackets are not shown either. After the round trip, combine characters is lost and becomes ordinary text. |
@@ -144,6 +154,12 @@ Results reflect only the version tested. Later updates to Univer are not covered
 - ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C05/p12.webp)
 - ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C05/p13.webp)
 
+*C05-09 Text watermark and picture watermark · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Univer p37](https://quirekit.github.io/docx-bench/img/univer/C05/p37.webp)
+- ![Univer p38](https://quirekit.github.io/docx-bench/img/univer/C05/p38.webp)
+
 *C07-05 Diagonal header · Display Missing*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
@@ -169,6 +185,16 @@ Results reflect only the version tested. Later updates to Univer are not covered
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
 - ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C11/p01.webp)
 - ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C11/p02.webp)
+
+*C12-01 Insertion and deletion tracked changes · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C12/p01.webp)
+
+*C12-06 Multiple authors · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C12/p06.webp)
 
 *C13-04 Matrix and piecewise function · Display Wrong*
 
@@ -200,6 +226,11 @@ Results reflect only the version tested. Later updates to Univer are not covered
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
 - ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C03/p01.webp)
 
+*C05-04 Columns · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C05/p09.webp)
+
 *C07-06 Cell margins, vertical alignment and text direction · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
@@ -224,6 +255,11 @@ Results reflect only the version tested. Later updates to Univer are not covered
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C09/p03.webp)
+
+*C12-02 Tracked formatting changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C12/p02.webp)
 
 *C13-01 Inline equation · Display Deviation*
 
@@ -260,6 +296,17 @@ Results reflect only the version tested. Later updates to Univer are not covered
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
 - ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C02/p12.webp)
 
+*C05-07 Line numbers · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
+
+*C05-08 Page vertical alignment · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
+- ![Univer p37](https://quirekit.github.io/docx-bench/img/univer/C05/p37.webp)
+
 *C05-10 Page background color · Display Missing*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
@@ -279,10 +326,25 @@ Results reflect only the version tested. Later updates to Univer are not covered
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
 - ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C08/p07.webp)
 
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C08/p10.webp)
+
 *C08-10 WordArt · Display Wrong*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C08/p11.webp)
+
+*C12-03 Moved tracked change · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C12/p03.webp)
+
+*C12-04 Table row insert and delete tracked changes · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C12/p04.webp)
 
 *C14-02 Enclosed characters · Display Missing*
 
@@ -748,10 +810,10 @@ Results reflect only the version tested. Later updates to Univer are not covered
 | [C01-09 Emphasis mark](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md#univer) | Common | Lost | Neither kind of emphasis mark is shown; the emphasis marks are lost after the round trip |
 | [C07-05 Diagonal header](https://quirekit.github.io/docx-bench/en/probes/C07-05/index.md#univer) | Common | Lost | Neither the top-left diagonal line nor the backslash diagonal line in the last row is shown; the diagonal lines are lost after export. |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#univer) | Common | Lost | Only the ellipse is shown; the rectangular text box and triangle are missing, the rectangle's text overlaps the title, the rounded rectangle has no fill or border, and the dashed arrow is missing. These shapes are lost after export. |
-| [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md#univer) | Common | Lost | Display to be checked in the interface; in the exported DOCX all w:ins/w:del are gone, the tracked changes are directly accepted (deleted content is dropped, inserted content becomes plain text), and the comments part is also deleted; "【已编辑】" appears only in the first paragraph |
-| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#univer) | Common | Lost | In export, w:rPrChange/w:pPrChange are all lost; the formatting changes are accepted directly. |
+| [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md#univer) | Common | Lost | 界面不显示任何修订标记：删除内容消失、插入内容成为普通文字，整段删除段落不见，相当于修订被直接接受 |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#univer) | Common | Lost | 界面：红色斜体、居中缩进显示，但“这几个字改为加粗”未加粗，且没有任何格式修订标示与修订竖线 |
 | [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#univer) | Common | Lost | In export, comment parts such as comments.xml and commentsExtended.xml and the comment ranges are all lost. |
-| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#univer) | Common | Lost | In export, the tracked changes and comments of multiple authors are all lost; the changes are accepted directly. |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#univer) | Common | Lost | 界面：多作者修订全部不标示（删除内容消失、插入成普通文字），只剩批注范围下划线 |
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#univer) | Common | Lost | Matrix correct; the piecewise function degrades to plain text “fx=x, &x≥0−x, &x<0” with the alignment marker & shown as a literal character; after the round trip the piecewise function is likewise plain text |
 | [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#univer) | Common | Lost | The definite integral and double integral degrade to plain text "01x2dx=13" and "Dfx, ydxdy", and the lower limit of lim is placed at the lower right; after the round trip the integrals likewise become plain text. |
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md#univer) | Common | Lost | The phonetic text is not placed above the characters but shrunk to small text together with the base text on one line (such as "pīn 拼 yīn 音"); after the round trip it is likewise expanded into small inline text and the phonetic guide is lost; in the edited export, "【已编辑】" appears only at the end of the first paragraph's heading |
@@ -761,8 +823,8 @@ Results reflect only the version tested. Later updates to Univer are not covered
 | [C02-05 Tab stops](https://quirekit.github.io/docx-bench/en/probes/C02-05/index.md#univer) | Common | Partial | Left/center/right alignment and the leaders are correct; the decimal-aligned tab stop does not take effect and the numbers are laid out left-aligned; after the round trip, decimal alignment becomes left alignment. |
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#univer) | Common | Partial | Punctuation compression and full-stop hanging are correct; the paragraphs with punctuation overflow off and kinsoku off are still laid out by default, with the opening bracket left at the end of the line, and the paragraph with auto adjustment off still gets spaces; after the round trip the three settings of punctuation compression, kinsoku off and auto space off are lost |
 | [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md#univer) | Common | Partial | "切换属性示例" is shown as bold, while Word cancels the bold because of the toggle property; the Chinese in "保留样式格式" and "标题 1 + 直接格式" is not shown as bold; after the round trip it also becomes bold in Word |
-| [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#univer) | Common | Partial | The product page screenshot is cut off and shows only a narrow column about one character wide, so it cannot be judged; after export the column widths are kept but the lines between at both places are lost |
-| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#univer) | Common | Partial | The product page screenshot is cut off, so the watermark cannot be checked; after export the text watermark becomes large unrotated text beside the heading, and the picture watermark moves to the top left corner of the page and covers the body text |
+| [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#univer) | Common | Partial | 两栏、不等宽三栏栏宽与栏中分栏符正确，但两组分栏的栏间分隔线均未显示 |
+| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#univer) | Common | Partial | 文字水印“内部资料”变成标题旁不旋转的大字压住标题，图片水印移到页面左上角、未冲蚀并压住正文 |
 | [C07-01 Horizontal and vertical merging](https://quirekit.github.io/docx-bench/en/probes/C07-01/index.md#univer) | Common | Partial | Horizontal and vertical merges match Word; in the edited export, "【已编辑】" appears only at the end of the first paragraph's heading, but the font of "×" in "2 × 2" in the table is changed |
 | [C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#univer) | Common | Partial | The red double line at the A2/A3 conflict is shown as a thin single line, the 25% pattern shading is not shown, and horizontal stripes are shown as solid; after export the conflict becomes a blue line, and the pattern shading and stripes are lost |
 | [C08-02 Wrapping style](https://quirekit.github.io/docx-bench/en/probes/C08-02/index.md#univer) | Common | Partial | The product page screenshot captures only an enlarged part, so it cannot be judged; after export, the square, tight and through objects move to the page edge, and the positions of pictures behind text and in front of text shift |
@@ -773,11 +835,11 @@ Results reflect only the version tested. Later updates to Univer are not covered
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#univer) | Common | Partial | The inline fraction is not shrunk and enlarges the line spacing, and the linear fraction 1/4 and skewed fraction 3/8 are both shown as stacked fractions; after the round trip both become stacked fractions as well; in the edited export, “【已编辑】” appears only at the end of the first paragraph heading |
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md#univer) | Ordinary | Lost | The character border is drawn as a separate small box per character and misplaced, and the red double-line border is mostly drawn as a black single line; after the round trip both character borders are lost. |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#univer) | Ordinary | Lost | Shadow, outline, engrave and emboss are all not displayed; after the round trip all four effects are lost |
-| [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md#univer) | Ordinary | Lost | The product page screenshot captures only the lower half of the page, so line numbers cannot be checked; after export the line numbers are lost in Word |
-| [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#univer) | Ordinary | Lost | The product page screenshot captures only the lower half of the page, so it cannot be checked; after export both pages become top-aligned in Word |
+| [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md#univer) | Ordinary | Lost | 行号未显示；导出后 Word 中行号丢失 |
+| [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#univer) | Ordinary | Lost | 垂直居中页与底端对齐页的内容都停在页面顶部；导出后 Word 中两页都变成顶端对齐 |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#univer) | Ordinary | Lost | Gradient, outline and shadow are all not displayed, and the arch and wave warps do not take effect, so it displays as ordinary colored bold text; the WordArt effects are lost after export |
-| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#univer) | Ordinary | Lost | In export, w:moveFrom/w:moveTo are lost; the move is accepted directly, leaving only the moved "丙段". |
-| [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md#univer) | Ordinary | Lost | In export, the table row w:ins/w:del are lost: the inserted row is kept and the deleted row is simply removed. |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#univer) | Ordinary | Lost | 界面：丙段只在新位置以普通文字出现，原位置与移动标记都不显示，修订被直接接受 |
+| [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md#univer) | Ordinary | Lost | 界面：插入行按普通文字显示，删除行内容消失只剩一条空行，修订标记全无 |
 | [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#univer) | Ordinary | Lost | The horizontal-in-vertical “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text; horizontal in vertical is lost after the round trip |
 | [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#univer) | Ordinary | Lost | Combine characters (two lines in one) does not take effect: the text is shown on a single line and the brackets are not shown either. After the round trip, combine characters is lost and becomes ordinary text. |
 | [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#univer) | Ordinary | Lost | Text box vertical text and whole-section vertical text (p07) are both displayed as horizontal; after the round trip both vertical texts become horizontal |
@@ -1081,7 +1143,7 @@ Results reflect only the version tested. Later updates to Univer are not covered
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-univer/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-univer/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-univer/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-univer/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-univer/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-univer/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-univer/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-univer/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-univer/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-univer/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/univer-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-univer/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-univer/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-univer/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-univer/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-univer/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-univer/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-univer/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-univer/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-univer/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-univer/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/univer-vs-jitword/index.md)
 
 ---
 

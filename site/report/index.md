@@ -6,9 +6,9 @@
 
 ## 一、结论
 
-- **WPS 桌面版是唯一接近 Word 的产品**：显示 93.9 分，局部编辑后在 Word 中逐页一致。WPS 网页版显示 85.0，排第二，但编辑入口比桌面版少一截（67.1）。
-- **成熟内核里，LibreOffice 编辑最强、ONLYOFFICE 往返偏弱**：LibreOffice 编辑 86.3，常用探针几乎都有入口；ONLYOFFICE 显示 67.8，下划线线型、分散对齐、着重号、拼音、文档网格这类中文常用格式缺得多，往返也常把它们一起丢掉。
-- **新一批开源与 AI 编辑器差距很大**：QuireKit Classic、WordCraft、MROffice、GenOffice 显示在 69～84 分，常用格式大体可用，问题集中在图表、浮动对象、公式和中文版式；docx-editor 显示 77.2，但编辑多为“仅保留”；Univer、OfficeCLI、JitWord 显示低于 56 分。
+- **WPS 桌面版是唯一接近 Word 的产品**：显示 94.1 分，局部编辑后在 Word 中逐页一致。WPS 网页版显示 85.6，排第二，但编辑入口比桌面版少一截（67.1）。
+- **成熟内核里，LibreOffice 编辑最强、ONLYOFFICE 往返偏弱**：LibreOffice 编辑 86.3，常用探针几乎都有入口；ONLYOFFICE 显示 68.0，下划线线型、分散对齐、着重号、拼音、文档网格这类中文常用格式缺得多，往返也常把它们一起丢掉。
+- **新一批开源与 AI 编辑器差距很大**：QuireKit Classic、WordCraft、MROffice、GenOffice 显示在 68～84 分，常用格式大体可用，问题集中在图表、浮动对象、公式和中文版式；docx-editor 显示 76.9，但编辑多为“仅保留”；Univer、OfficeCLI、JitWord 显示低于 56 分。
 - **往返普遍比显示好**：多数产品保存时不重写没改过的部分，Word 重开基本完好。例外是 JitWord、Univer 与 LibreOffice（往返 50.5、73.1、78.7）。
 - **复用内核的产品与原内核基本一致**：Euro-Office 9 项编辑抽样与 ONLYOFFICE 全部一致；ElyDoc 显示与往返抽样多数与 LibreOffice 一致，编辑因自制界面入口更少。
 
@@ -18,23 +18,23 @@
 
 | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示-常用 | 显示-一般 | 显示-冷门 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| WPS 桌面版 | 96.7 | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 |
-| QuireKit Classic | 84.9 | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 |
-| WPS 网页版 | 82.2 | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 |
-| LibreOffice | 80.1 | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 |
-| MROffice | 79.0 | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 |
-| WordCraft | 78.4 | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 |
-| GenOffice | 77.2 | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 |
-| Euro-Office | 75.1* | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 |
-| ONLYOFFICE | 74.6 | 67.8 | 80.1 | 83.1 | 69.4 | 64.3 | 50.0 |
-| docx-editor | 72.8 | 77.2 | 47.3 | 100.0 | 81.6 | 67.5 | 33.3 |
-| OfficeCLI | 68.7 | 47.3 | 83.6 | 100.0 | 47.9 | 46.4 | 33.3 |
-| Univer | 54.0 | 55.7 | 38.4 | 73.1 | 58.1 | 51.4 | 16.7 |
-| JitWord | 38.5 | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 |
+| WPS 桌面版 | 96.8 | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 |
+| QuireKit Classic | 84.6 | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 |
+| WPS 网页版 | 82.5 | 85.6 | 67.1 | 97.7 | 88.2 | 79.1 | 83.3 |
+| MROffice | 78.8 | 70.4 | 78.8 | 100.0 | 74.6 | 59.3 | 83.3 |
+| LibreOffice | 78.6 | 73.9 | 86.3 | 78.7 | 75.0 | 70.9 | 83.3 |
+| WordCraft | 77.6 | 71.3 | 77.4 | 93.8 | 74.3 | 64.0 | 66.7 |
+| GenOffice | 76.9 | 68.7 | 75.3 | 100.0 | 71.5 | 61.6 | 66.7 |
+| Euro-Office | 75.0* | 66.4 | 80.1* | 88.6 | 68.1 | 62.8 | 50.0 |
+| ONLYOFFICE | 74.7 | 68.0 | 80.1 | 83.1 | 69.4 | 65.1 | 50.0 |
+| docx-editor | 72.6 | 76.9 | 47.3 | 100.0 | 81.4 | 67.4 | 33.3 |
+| OfficeCLI | 68.6 | 47.0 | 83.6 | 100.0 | 47.9 | 45.3 | 33.3 |
+| Univer | 53.0 | 53.7 | 38.4 | 73.1 | 57.1 | 46.5 | 16.7 |
+| JitWord | 38.9 | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 |
 
 * Euro-Office 的编辑按内核溯源只抽样复测，9 项与 ONLYOFFICE 全部一致，编辑分沿用 ONLYOFFICE。
 
-QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他产品相同，失败同样公开（见 [classic-backlog.zh-CN.md](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md)）。 OfficeCLI 没有编辑界面，编辑分来自它的命令行 `set` 操作，与其他产品的界面操作不完全可比。
+QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他产品相同，失败同样公开（见 [classic-backlog.zh-CN.md](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md)）。 OfficeCLI 没有编辑界面，编辑分来自它的命令行 `set` 操作，与其他产品的界面操作不完全可比。 显示一律按编辑界面判定：Word 参考与各产品都取页面视图的界面截图，WordCraft 取编辑器画布的页面渲染，OfficeCLI 没有编辑界面、取其 HTML 预览；PDF 只用于单列的“PDF 导出”核对，不计入总分。2026-12-09 按此口径重判了显示，改动见 [rejudge/diff.csv](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/rejudge/diff.csv)。
 
 ### 原始计数（不加权）
 
@@ -42,21 +42,21 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 
 | 产品 | 显示：正确 / 偏差 / 错误 / 缺失 | 编辑：可编辑 / 部分 / 仅保留 / 受损 / 不可用 | 往返：保留 / 部分 / 丢失 / 损坏 |
 | --- | --- | --- | --- |
-| WPS 桌面版 | 102 / 15 / 0 / 0 | 按约定记满分 | 228 / 6 / 0 / 0 |
-| WPS 网页版 | 86 / 25 / 5 / 1 | 42 / 17 / 11 / 3 / 1 | 228 / 10 / 0 / 0 |
-| QuireKit Classic | 88 / 16 / 6 / 6 | 68 / 29 / 12 / 1 / 7（117 项） | 232 / 2 / 0 / 0 |
-| LibreOffice | 80 / 21 / 12 / 4 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
-| ONLYOFFICE | 67 / 23 / 15 / 12 | 55 / 11 / 1 / 0 / 7 | 169 / 39 / 22 / 0 |
-| Euro-Office | 64 / 22 / 16 / 12 | 抽样 9 项 | 97 / 12 / 8 / 0 |
-| MROffice | 65 / 32 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 214 / 0 / 0 / 0 |
-| WordCraft | 68 / 33 / 12 / 4 | 50 / 15 / 6 / 1 / 1 | 103 / 14 / 1 / 0 |
-| GenOffice | 66 / 28 / 20 / 3 | 44 / 26 / 3 / 1 / 0 | 242 / 0 / 0 / 0 |
-| docx-editor | 76 / 15 / 10 / 10 | 33 / 24 / 47 / 2 / 11（117 项） | 234 / 0 / 0 / 0 |
-| OfficeCLI | 33 / 43 / 32 / 8 | 55 / 15 / 0 / 2 / 2 | 234 / 0 / 0 / 0 |
-| Univer | 45 / 21 / 25 / 11 | 17 / 26 / 16 / 1 / 14 | 142 / 52 / 39 / 0 |
-| JitWord | 29 / 23 / 22 / 39 | 11 / 29 / 8 / 0 / 26 | 85 / 62 / 79 / 12 |
+| WPS 桌面版 | 104 / 14 / 0 / 0 | 按约定记满分 | 228 / 6 / 0 / 0 |
+| WPS 网页版 | 88 / 24 / 5 / 1 | 42 / 17 / 11 / 3 / 1 | 228 / 10 / 0 / 0 |
+| QuireKit Classic | 88 / 16 / 6 / 7 | 68 / 29 / 12 / 1 / 7（117 项） | 232 / 2 / 0 / 0 |
+| LibreOffice | 72 / 30 / 11 / 5 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
+| ONLYOFFICE | 68 / 23 / 15 / 12 | 55 / 11 / 1 / 0 / 7 | 169 / 39 / 22 / 0 |
+| Euro-Office | 65 / 25 / 16 / 12 | 抽样 9 项 | 97 / 12 / 8 / 0 |
+| MROffice | 65 / 32 / 16 / 4 | 50 / 19 / 1 / 4 / 0 | 214 / 0 / 0 / 0 |
+| WordCraft | 65 / 36 / 12 / 5 | 50 / 15 / 6 / 1 / 1 | 103 / 14 / 1 / 0 |
+| GenOffice | 66 / 28 / 20 / 4 | 44 / 26 / 3 / 1 / 0 | 242 / 0 / 0 / 0 |
+| docx-editor | 79 / 16 / 10 / 11 | 33 / 24 / 47 / 2 / 11（117 项） | 234 / 0 / 0 / 0 |
+| OfficeCLI | 33 / 43 / 32 / 9 | 55 / 15 / 0 / 2 / 2 | 234 / 0 / 0 / 0 |
+| Univer | 49 / 23 / 27 / 17 | 17 / 26 / 16 / 1 / 14 | 142 / 52 / 39 / 0 |
+| JitWord | 31 / 25 / 23 / 40 | 11 / 29 / 8 / 0 / 26 | 85 / 62 / 79 / 12 |
 
-显示共 121 个探针，“待复核”的项不计入（各产品 4～19 项，多为探针本身待完善）。往返的原样导出与局部编辑导出各计一次；桌面软件（LibreOffice、WordCraft、Euro-Office）只做了原样导出。
+显示共 121 个探针，“待复核”的项不计入（各产品 2～5 项，多为探针本身待完善）。往返的原样导出与局部编辑导出各计一次；桌面软件（LibreOffice、WordCraft、Euro-Office）只做了原样导出。
 
 ## 三、典型差异
 
@@ -100,8 +100,8 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 - **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。 [![WordCraft 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)
 - **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。 [![GenOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)
 - **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。 [![ONLYOFFICE / Euro-Office 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)
-- **docx-editor**：显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。 [![docx-editor 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)
-- **OfficeCLI**：没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.3）。命令行修改与导出稳定，往返全部保留。 [![OfficeCLI 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)
+- **docx-editor**：显示常用 81.4 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。 [![docx-editor 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-docx-editor.webp)
+- **OfficeCLI**：没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.0）。命令行修改与导出稳定，往返全部保留。 [![OfficeCLI 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-officecli.webp)
 - **Univer**：图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。 [![Univer 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-univer.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-univer.webp)
 - **JitWord**：Word 视图是一整张不分页的连续纸，页面、分节、页眉页脚、图表、脚注都不显示；导出重新生成文件，图表与脚注全部丢失，公式文档因 `&` 未转义 Word 无法打开。 [![JitWord 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-jitword.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-jitword.webp)
 
@@ -111,7 +111,7 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 
 | 产品 | 内核 | 显示 | 编辑 | 往返 |
 | --- | --- | --- | --- | --- |
-| Euro-Office 9.3.8 | ONLYOFFICE 分支（界面与行为同 ONLYOFFICE Desktop Editors） | 全量测评，66.7 分，与 ONLYOFFICE 67.8 分接近，常用缺口相同 | 抽样 9 项，全部与 ONLYOFFICE 一致 | 全量测评，88.6 分 |
+| Euro-Office 9.3.8 | ONLYOFFICE 分支（界面与行为同 ONLYOFFICE Desktop Editors） | 全量测评，66.4 分，与 ONLYOFFICE 68.0 分接近，常用缺口相同 | 抽样 9 项，全部与 ONLYOFFICE 一致 | 全量测评，88.6 分 |
 | ElyDoc（ElyOffice 0.1.18） | LibreOfficeKit 26.2.6.3（厂商自编，经 `ely-lok-worker` 调用），界面为自制 Rust/GPUI | 抽样 10 项，8 项与 LibreOffice 26.8 一致 | 抽样 8 项，4 项一致 | 抽样 5 项，4 项一致 |
 
 ElyDoc 与 LibreOffice 的差别：

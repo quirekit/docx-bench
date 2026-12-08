@@ -19,9 +19,9 @@ C03 样式 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
-| [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
+| [LibreOffice](#libreoffice) | 偏差 | — | 保留 | — |
+| [WordCraft](#wordcraft) | 偏差 | — | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | — | 保留 | 保留 |
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
 - ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C03/p05.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-本探针未测。
-
-*LibreOffice 显示 (p05)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -96,11 +85,22 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C03/p04.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：标题行、汇总行、镶边行列、首列与末列着色和倾斜正确，但标题行、首列与汇总行中文未加粗（数字加粗正常）
+
+*LibreOffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：标题行、汇总行、首列、镶边行、镶边列、末列均正确
+**显示与往返**：标题行、汇总行、首列、镶边行列、末列着色与倾斜正确，但标题行、首列与汇总行中文未加粗（数字加粗正常）；汇总行上方双线画成单线
 
 *WordCraft 显示 (p05)*
 

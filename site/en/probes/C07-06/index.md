@@ -19,8 +19,8 @@ C07 Table · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p10)*
+*WPS Office (desktop) display (p09)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,31 +85,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-06-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
-
-**Display and round trip**: In "Rotate 90 degrees", Chinese characters stack upright instead of lying on their side; after the round trip, "vertical text" becomes a whole rotation
-
-**Editing** (UI verdict: Editable): Table → Properties: on the Borders page the cell padding is changed to 0.5 cm; on the Text Flow page, vertical centering is set and the text direction is changed to vertical (top to bottom)
-
-**Export check** (Preserved): Cells changed: margins 6, vertical alignment 1, text direction 2.
-
-*LibreOffice display (p09)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p09.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p09.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -130,11 +105,36 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-06-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
+
+**Display and round trip**: “旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒；往返后“竖排文字”变为整体旋转
+
+**Editing** (UI verdict: Editable): Table → Properties: on the Borders page the cell padding is changed to 0.5 cm; on the Text Flow page, vertical centering is set and the text direction is changed to vertical (top to bottom)
+
+**Export check** (Preserved): Cells changed: margins 6, vertical alignment 1, text direction 2.
+
+*LibreOffice display (p09)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p09.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p09.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Cell margins and vertical alignment are correct, and in "Rotate 90 degrees" the digits "90" are shown upside down as "06"
+**Display and round trip**: 单元格边距与垂直对齐正确，“旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒显示为“06”
 
 **Editing** (UI verdict: Editable): Table layout: alignment changed to vertically centered, text direction changed to vertical, cell margin left changed to 0.5 cm (applies to the whole table)
 

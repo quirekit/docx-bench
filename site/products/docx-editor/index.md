@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) | **72.8** | 77.2 | 47.3 | 100.0 | 81.6 | 67.5 | 33.3 | 2.43.0 |
+| 1 | [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) | **72.6** | 76.9 | 47.3 | 100.0 | 81.4 | 67.4 | 33.3 | 2.43.0 |
 
-显示常用 81.6 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。
+显示常用 81.4 分，排在前列；但 117 个探针里 47 个只能保留、没有修改入口，编辑 47.3 分。拼音不显示，公式线性分式丢斜线。
 
 结果只代表测试时的版本。docx-editor 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（35 项未得满分，76 项满分）
+## 显示扣分项（37 项未得满分，79 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -38,10 +38,12 @@
 | [C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md#docx-editor) | 常用 | 偏差 | 簇状柱形图纵轴刻度为 0~200、间隔 50（Word 为 0~180、间隔 20），其余正确；往返与原文件一致，【已编辑】只在首段 |
 | [C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/probes/C09-02/index.md#docx-editor) | 常用 | 偏差 | 组合图左轴刻度为 0~200、间隔 50（Word 为 0~180、间隔 20），其余正确 |
 | [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#docx-editor) | 常用 | 偏差 | 饼图“产品丁：14%”标签放到扇区外上方（Word 在扇区内），其余正确 |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#docx-editor) | 常用 | 偏差 | 界面：新格式（加粗、红色斜体、取消下划线、居中缩进）正确显示，但没有任何格式修订标示与修订竖线 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#docx-editor) | 常用 | 偏差 | 显示公式中的分式整体缩成脚本字号（x+1/x−1 很小），三个公式行距压紧 |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#docx-editor) | 一般 | 缺失 | 阴影、空心、阴文、阳文均未显示（往返中仍保留） |
 | [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md#docx-editor) | 一般 | 缺失 | 行号未显示 |
 | [C05-10 页面背景色](https://quirekit.github.io/docx-bench/probes/C05-10/index.md#docx-editor) | 一般 | 缺失 | 页面未显示浅黄背景；导出保留 w:background FFF2CC |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#docx-editor) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#docx-editor) | 一般 | 错误 | 渐变、轮廓、阴影均未显示，拱形与波形变形未生效，显示为普通彩色粗体字 |
 | [C10-08 索引](https://quirekit.github.io/docx-bench/probes/C10-08/index.md#docx-editor) | 一般 | 错误 | 首个索引条目被拆开：“表格”被推到右端、页码“2, 6”另起一行，其余条目正确 |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#docx-editor) | 一般 | 缺失 | 带圈字符整体未显示 |
@@ -144,6 +146,11 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
 - ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p03.webp)
 
+*C12-02 格式修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C12/p02.webp)
+
 *C13-03 分式、根式、上下标 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
@@ -163,6 +170,11 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
 - ![docx-editor p17](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p17.webp)
+
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p09.webp)
 
 *C08-10 艺术字 · 显示 错误*
 
@@ -769,7 +781,7 @@
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-docx-editor/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-docx-editor/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-docx-editor/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-docx-editor/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-docx-editor/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-docx-editor/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-docx-editor/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-docx-editor/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-docx-editor/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-docx-editor/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-docx-editor/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-docx-editor/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-docx-editor/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-docx-editor/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-docx-editor/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-docx-editor/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-jitword/index.md)
 
 ---
 

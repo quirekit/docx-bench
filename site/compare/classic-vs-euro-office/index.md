@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
-| 2 | [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) | **75.1*** | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 | 9.3.8 |
+| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.6** | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 | main 0402ffd43f |
+| 2 | [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) | **75.0*** | 66.4 | 80.1* | 88.6 | 68.1 | 62.8 | 50.0 | 9.3.8 |
 
-下表只列两者判定不同的探针（56 个），按维度标出各自的等级；相同的维度标“同”。加权计，QuireKit Classic 领先 143 分权重，Euro-Office 领先 35 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（59 个），按维度标出各自的等级；相同的维度标“同”。加权计，QuireKit Classic 领先 146 分权重，Euro-Office 领先 40 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | [C03-04 表格样式与条件格式](https://quirekit.github.io/docx-bench/probes/C03-04/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md) | 常用 | 正确 | 错误 | 同 |  | 同 |  |
 | [C04-02 中文编号](https://quirekit.github.io/docx-bench/probes/C04-02/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
+| [C04-03 标题编号与标题样式关联](https://quirekit.github.io/docx-bench/probes/C04-03/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md) | 常用 | 正确 | 错误 | 同 |  | 保留 | 部分 |
 | [C05-03 分节符类型](https://quirekit.github.io/docx-bench/probes/C05-03/index.md) | 常用 | 正确 | 错误 | 同 |  | 同 |  |
 | [C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
@@ -45,6 +46,7 @@
 | [C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md) | 常用 | 正确 | 错误 | 同 |  | 同 |  |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md) | 一般 | 缺失 | 正确 | 同 |  | 同 |  |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md) | 一般 | 错误 | 偏差 | 同 |  | 同 |  |
 | [C08-11 绘图画布](https://quirekit.github.io/docx-bench/probes/C08-11/index.md) | 冷门 | 正确 | 偏差 | 同 |  | 保留 | 部分 |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md) | 常用 | 缺失 | 偏差 | 同 |  | 保留 | 部分 |
@@ -55,6 +57,7 @@
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) | 一般 | 偏差 | 正确 | 同 |  | 部分 | 保留 |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md) | 常用 | 同 |  | 同 |  | 保留 | 部分 |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 同 |  | 保留 | 部分 |
@@ -184,6 +187,12 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p02.webp)
 - ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C04/p02.webp)
 - ![Euro-Office p02](https://quirekit.github.io/docx-bench/img/euro-office/C04/p02.webp)
+
+*C04-03 标题编号与标题样式关联：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C04/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C04/p03.webp)
 
 *C04-06 项目符号：显示*
 
@@ -319,6 +328,12 @@
 - ![QuireKit Classic p08](https://quirekit.github.io/docx-bench/img/classic/C08/p08.webp)
 - ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C08/p08.webp)
 
+*C08-09 SmartArt：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C08/p09.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C08/p09.webp)
+
 *C08-10 艺术字：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -393,6 +408,12 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C11/p07.webp)
 - ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C11/p09.webp)
+
+*C12-02 格式修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![QuireKit Classic p02](https://quirekit.github.io/docx-bench/img/classic/C12/p02.webp)
+- ![Euro-Office p02](https://quirekit.github.io/docx-bench/img/euro-office/C12/p02.webp)
 
 *C12-03 移动修订：显示*
 

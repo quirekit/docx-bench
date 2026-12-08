@@ -4,10 +4,10 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
-| 2 | [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) | **72.8** | 77.2 | 47.3 | 100.0 | 81.6 | 67.5 | 33.3 | 2.43.0 |
+| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **78.8** | 70.4 | 78.8 | 100.0 | 74.6 | 59.3 | 83.3 | 0.1.10 |
+| 2 | [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) | **72.6** | 76.9 | 47.3 | 100.0 | 81.4 | 67.4 | 33.3 | 2.43.0 |
 
-The table lists only the 72 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, MROffice leads by 161 weight points and docx-editor by 94. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 73 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, MROffice leads by 161 weight points and docx-editor by 96. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,6 +70,7 @@ The table lists only the 72 probes where their verdicts differ, with each side's
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md) | Common | Wrong | Correct | same |  | same |  |
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md) | Common | Wrong | Correct | Partial | Editable | same |  |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md) | Ordinary | Wrong | Correct | same |  | same |  |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md) | Ordinary | Deviation | Correct | same |  | same |  |
 | [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md) | Common | same |  | Partial | Editable | same |  |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md) | Common | Deviation | Wrong | Editable | Preserved only | same |  |
 | [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md) | Common | same |  | Editable | Partial | same |  |
@@ -639,6 +640,12 @@ The table lists only the 72 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C11/p07.webp)
 - ![docx-editor p07](https://quirekit.github.io/docx-bench/img/docx-editor/C11/p07.webp)
+
+*C12-03 Moved tracked change: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
+- ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C12/p03.webp)
 
 *C12-06 Multiple authors: display, Word's reference on the left*
 

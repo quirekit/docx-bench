@@ -132,6 +132,9 @@ def pages(value: str) -> list[str]:
 def word_pages(category_dir: Path) -> dict[str, list[str]]:
     """Map each probe to the pages of Word's rendering that hold it.
 
+    Only the PDF's text is read, to find the probe titles; the images shown are Word's editor screenshots in ui/,
+    which paginate the same (ui/status.json records the page count Word reported).
+
     @param category_dir Word result folder of one category document.
     @returns Page names by probe id; a probe runs from its title page to the page before the next title.
     """

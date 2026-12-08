@@ -19,8 +19,8 @@ C16 Internationalization · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | — | Partial | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | — | Partial | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Partial | — |
@@ -74,6 +74,17 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
 - ![WPS Office (web) p02](https://quirekit.github.io/docx-bench/img/kdocs/C16/p02.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Mixed CJK, Latin and Arabic text and automatic Chinese-English spacing / turning it off both match Word (font substitution)
+
+*MROffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C16/p02.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -89,17 +100,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C16/reopen/export/p02.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Mixed CJK, Latin and Arabic text and automatic Chinese-English spacing / turning it off both match Word (font substitution)
-
-*MROffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C16/p02.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

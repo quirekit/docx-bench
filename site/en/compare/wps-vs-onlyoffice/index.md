@@ -4,10 +4,10 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
-| 2 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) | **74.6** | 67.8 | 80.1 | 83.1 | 69.4 | 64.3 | 50.0 | Docs Community / Desktop 10.0.0 |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.8** | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 | 12.1.29182 |
+| 2 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) | **74.7** | 68.0 | 80.1 | 83.1 | 69.4 | 65.1 | 50.0 | Docs Community / Desktop 10.0.0 |
 
-The table lists only the 64 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 244 weight points and ONLYOFFICE by 22. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 63 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 244 weight points and ONLYOFFICE by 21. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -74,7 +74,6 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 | [C15-03 Legacy form fields](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md) | Ordinary | Correct | Missing | same |  | Preserved | Partial |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md) | Rare | Correct | Wrong | same |  | Preserved | Partial |
 | [C16-02 Mixed CJK, Latin and Arabic text](https://quirekit.github.io/docx-bench/en/probes/C16-02/index.md) | Ordinary | Correct | Deviation | same |  | Preserved | Partial |
-| [C16-03 Complex scripts](https://quirekit.github.io/docx-bench/en/probes/C16-03/index.md) | Rare | Deviation | Correct | same |  | same |  |
 | [C17-02 Compatibility mode](https://quirekit.github.io/docx-bench/en/probes/C17-02/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 
 ## Screenshots, probe by probe
@@ -82,7 +81,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C01-03 Underline type: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C01/p03.webp)
 - ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p03.webp)
 
 *C01-03 Underline type: after editing*
@@ -98,7 +97,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C01-06 Character spacing and scale: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
 - ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p06.webp)
 
 *C01-06 Character spacing and scale: after editing*
@@ -114,7 +113,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C01-07 Highlight and character shading: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 - ![ONLYOFFICE p07](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p07.webp)
 
 *C01-07 Highlight and character shading: after editing*
@@ -124,7 +123,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C01-08 Character border: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
 - ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p08.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -136,7 +135,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C01-09 Emphasis mark: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
 - ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p09.webp)
 
 *C01-09 Emphasis mark: after editing*
@@ -152,13 +151,13 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C01-10 Hidden text: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C01/p11.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
 - ![ONLYOFFICE p10](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p10.webp)
 
 *C01-12 Text effects: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C01/p12.webp)
 - ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p12.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -170,7 +169,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C01-13 Theme fonts and theme colors: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C01/p14.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
 - ![ONLYOFFICE p13](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C01/p13.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -284,7 +283,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C05-05 Document grid: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
 - ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p09.webp)
 
 *C05-05 Document grid: after editing*
@@ -300,7 +299,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C05-06 Page border: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
-- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C05/p10.webp)
 - ![ONLYOFFICE p10](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p10.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -312,7 +311,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C05-07 Line numbers: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
 - ![ONLYOFFICE p11](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p11.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -324,7 +323,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C05-08 Page vertical alignment: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
 - ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p12.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -336,7 +335,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C05-09 Text watermark and picture watermark: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![WPS Office (desktop) p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
 - ![ONLYOFFICE p14](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C05/p14.webp)
 
 *C05-09 Text watermark and picture watermark: after editing*
@@ -368,7 +367,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C07-05 Diagonal header: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
 - ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p08.webp)
 
 *C07-05 Diagonal header: after editing*
@@ -384,13 +383,13 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C07-06 Cell margins, vertical alignment and text direction: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
 - ![ONLYOFFICE p09](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p09.webp)
 
 *C07-09 Border conflicts and cell shading: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
 - ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p12.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -402,7 +401,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C07-10 Table alignment and indent: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
 - ![ONLYOFFICE p13](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p13.webp)
 
 *C07-10 Table alignment and indent: after editing*
@@ -412,7 +411,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C07-11 Irregular table: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
-- ![WPS Office (desktop) p15](https://quirekit.github.io/docx-bench/img/wps/C07/p15.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
 - ![ONLYOFFICE p14](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C07/p14.webp)
 
 *C07-11 Irregular table: after editing*
@@ -428,31 +427,31 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C08-03 Positioning base: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 - ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p03.webp)
 
 *C08-05 Preset shapes with fill and line: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C08/p05.webp)
 - ![ONLYOFFICE p05](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p05.webp)
 
 *C08-06 Freeform curve and arrow: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C08/p06.webp)
 - ![ONLYOFFICE p06](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p06.webp)
 
 *C08-07 Group object: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C08/p09.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
 - ![ONLYOFFICE p07](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p07.webp)
 
 *C08-08 Text box and linked text boxes: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
 - ![ONLYOFFICE p08](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p08.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -464,7 +463,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C08-11 Drawing canvas: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C08/p13.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C08/p11.webp)
 - ![ONLYOFFICE p11](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p11.webp)
 
 *Round trip: ONLYOFFICE's saved file reopened in Word, the original on the left*
@@ -476,7 +475,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C08-12 VML legacy shapes: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C08/p14.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
 - ![ONLYOFFICE p12](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C08/p12.webp)
 
 *C09-02 Line chart and combo chart: display, Word's reference on the left*
@@ -530,7 +529,7 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 *C11-03 Endnote position: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 - ![ONLYOFFICE p07](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C11/p07.webp)
 
 *C12-01 Insertion and deletion tracked changes: display, Word's reference on the left*
@@ -714,12 +713,6 @@ The table lists only the 64 probes where their verdicts differ, with each side's
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
 - ![Word opening ONLYOFFICE's as-opened export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/reopen/export/p02.webp)
 - ![Word opening ONLYOFFICE's edited export](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/reopen/export-edited/p02.webp)
-
-*C16-03 Complex scripts: display, Word's reference on the left*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
-- ![ONLYOFFICE p03](https://quirekit.github.io/docx-bench/img/onlyoffice-web/C16/p03.webp)
 
 *C17-02 Compatibility mode: display, Word's reference on the left*
 

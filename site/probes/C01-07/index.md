@@ -18,9 +18,9 @@ C01 字符格式 · 常用
 | --- | --- | --- | --- | --- |
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
-| [WPS 网页版](#kdocs) | 偏差 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
+| [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 部分 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -36,14 +36,14 @@ C01 字符格式 · 常用
 
 显示: 偏差 · 编辑: 可编辑（约定） · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：pct25 图案底纹画成蓝色网点，Word 显示为浅蓝色实底；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
+**显示与往返**：pct25 图案底纹画成稀疏的深蓝粗网点，Word 界面为浅蓝细密网点；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p08)*
+*WPS 桌面版 显示 (p07)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -65,9 +65,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) 2026-12
 
-显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：pct25 图案底纹画成蓝色网点，Word 显示为浅蓝色实底；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
+**显示与往返**：pct25 图案底纹显示为浅蓝细网点，与 Word 界面一致；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
 
 **编辑操作**（界面判定 部分）：开始 → 突出显示下拉把黄色改为绿色成功；开始、页面选项卡与右侧文本/段落面板都没有字符底纹入口，无法加字符底纹
 
@@ -82,24 +82,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-07-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-07-after.webp)
-
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**编辑操作**（界面判定 可编辑）：工具栏突出显示颜色把黄色改为绿色；Format → Character → Background 给“突出”二字加字符底纹；注意 Background 页与突出显示是两个属性，不熟悉时易混
-
-**导出核对**（保留）：黄色行示例已变绿色；新增字符底纹的文字：突出
-
-*LibreOffice 显示 (p07)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p07.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-after.webp)
 
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
@@ -118,6 +100,24 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-07-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-07-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**编辑操作**（界面判定 可编辑）：工具栏突出显示颜色把黄色改为绿色；Format → Character → Background 给“突出”二字加字符底纹；注意 Background 页与突出显示是两个属性，不熟悉时易混
+
+**导出核对**（保留）：黄色行示例已变绿色；新增字符底纹的文字：突出
+
+*LibreOffice 显示 (p07)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p07.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

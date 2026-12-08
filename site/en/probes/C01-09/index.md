@@ -19,8 +19,8 @@ C01 Character formatting · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Wrong | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Preserved only | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p10)*
+*WPS Office (desktop) display (p09)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,26 +85,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-09-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Dot-type emphasis marks are drawn above the characters (Word: below)
-
-**Editing** (UI verdict: Editable): Format → Character → Font Effects → Emphasis mark: choosing Dot, placed above or below the text; exported as w:em dot
-
-**Export check** (Preserved): Added emphasis marks on 4 characters, type dot
-
-*LibreOffice display (p09)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p09.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-09-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-09-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-09-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Dot-type emphasis marks are drawn above the characters (Word: below)
+
+**Editing** (UI verdict: Editable): Format → Character → Font Effects → Emphasis mark: choosing Dot, placed above or below the text; exported as w:em dot
+
+**Export check** (Preserved): Added emphasis marks on 4 characters, type dot
+
+*LibreOffice display (p09)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p09.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-09-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

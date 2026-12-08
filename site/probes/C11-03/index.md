@@ -19,8 +19,8 @@ C11 脚注与尾注 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 错误 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -40,13 +40,10 @@ C11 脚注与尾注 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p07-p10)*
+*WPS 桌面版 显示 (p06)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C11/p09.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C11/p10.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -89,6 +86,27 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 错误 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：节末尾注 i、ii 未出现在本节末尾（p06 无尾注），与 iii 一起排到全文末尾
+
+**编辑操作**（界面判定 部分）：引用 → 插入尾注能在正文插入新的尾注引用，但光标不进入尾注区，随后输入的文字落在正文里，导出的新尾注内容为空；脚注和尾注设置对话框可把尾注位置在“节的结尾/文档结尾”之间切换，改为文档结尾后导出 endnotePr pos 为 docEnd
+
+**导出核对**（部分）：尾注引用 2→3（有空尾注）；位置 sectEnd→docEnd；位置不是节末；新尾注为空
+
+*MROffice 显示 (p06, p09)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C11/p06.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C11/p09.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -116,27 +134,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 错误 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：节末尾注 i、ii 未出现在本节末尾（p06 无尾注），与 iii 一起排到全文末尾
-
-**编辑操作**（界面判定 部分）：引用 → 插入尾注能在正文插入新的尾注引用，但光标不进入尾注区，随后输入的文字落在正文里，导出的新尾注内容为空；脚注和尾注设置对话框可把尾注位置在“节的结尾/文档结尾”之间切换，改为文档结尾后导出 endnotePr pos 为 docEnd
-
-**导出核对**（部分）：尾注引用 2→3（有空尾注）；位置 sectEnd→docEnd；位置不是节末；新尾注为空
-
-*MROffice 显示 (p06, p09)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
-- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C11/p06.webp)
-- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C11/p09.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

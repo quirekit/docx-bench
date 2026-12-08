@@ -19,8 +19,8 @@ C07 Table · Common
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Damaged | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Deviation · Editing: Editable (by convention) · Round trip · as open
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p13)*
+*WPS Office (desktop) display (p12)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,26 +85,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-09-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Border conflicts are correct, and the horizontal stripe shading is shown as solid color
-
-**Editing** (UI verdict: Editable): After Table → Select → Cell, Table → Properties → Borders set a red 1.5 pt outer border and a light yellow background; without selecting a cell first the border applies to the whole table
-
-**Export check** (Preserved): Cells with changed borders: 12, changed shading: 1; table-level border changed
-
-*LibreOffice display (p12)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p12.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-09-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-09-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-09-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Border conflicts are correct, and the horizontal stripe shading is shown as solid color
+
+**Editing** (UI verdict: Editable): After Table → Select → Cell, Table → Properties → Borders set a red 1.5 pt outer border and a light yellow background; without selecting a cell first the border applies to the whole table
+
+**Export check** (Preserved): Cells with changed borders: 12, changed shading: 1; table-level border changed
+
+*LibreOffice display (p12)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p12.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-09-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
@@ -149,7 +149,7 @@ Display: Deviation · Editing: Damaged · Round trip · as opened: Preserved · 
 
 Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The red border at the A2/A3 conflict is correct but shown as a thin single line (Word shows a thick red double line); the 1.5 pt outer border is too thin; horizontal-stripe shading is shown as solid; round trip: an unmodified document is not rewritten on save, and the as-opened export is byte-for-byte identical to the original; a local edit changes only the target paragraph, and Word opens it normally
+**Display and round trip**: A2/A3 冲突取红色边框正确，但显示为单线（Word 为红色双线）；横条纹底纹显示为纯色；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
 
 **Editing** (UI verdict: Partial): Table Design → Shading, Pen weight, Pen color and Borders can add light green shading and a 3 pt red outer border to a cell (first use Table Layout → Select → Select Cell, otherwise the outer border is added to the whole table); after undoing one whole-table outer border, the original 1.5 pt table outer border becomes thinner
 

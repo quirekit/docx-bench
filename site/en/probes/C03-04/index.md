@@ -19,9 +19,9 @@ C03 Styles · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
-| [WordCraft](#wordcraft) | Correct | — | Preserved | — |
+| [LibreOffice](#libreoffice) | Deviation | — | Preserved | — |
+| [WordCraft](#wordcraft) | Deviation | — | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | — | Preserved | Preserved |
@@ -74,17 +74,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
 - ![WPS Office (web) p05](https://quirekit.github.io/docx-bench/img/kdocs/C03/p05.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-Not tested on this probe.
-
-*LibreOffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -96,11 +85,22 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C03/p04.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 标题行、汇总行、镶边行列、首列与末列着色和倾斜正确，但标题行、首列与汇总行中文未加粗（数字加粗正常）
+
+*LibreOffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Header row, total row, first column, banded rows, banded columns and last column are all correct
+**Display and round trip**: 标题行、汇总行、首列、镶边行列、末列着色与倾斜正确，但标题行、首列与汇总行中文未加粗（数字加粗正常）；汇总行上方双线画成单线
 
 *WordCraft display (p05)*
 

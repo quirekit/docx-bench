@@ -19,9 +19,9 @@ C01 字符格式 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
-| [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
+| [WordCraft](#wordcraft) | 偏差 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | 可编辑 | 保留 | 保留 |
@@ -40,10 +40,10 @@ C01 字符格式 · 一般
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p05)*
+*WPS 桌面版 显示 (p04)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
-- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -79,17 +79,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-04-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-本探针未测。
-
-*LibreOffice 显示 (p04)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p04.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -106,11 +95,22 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-04-after.webp)
 
-### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
 本探针未测。
+
+*LibreOffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p04.webp)
+
+### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：双删除线显示为单删除线
 
 *WordCraft 显示 (p04)*
 

@@ -19,16 +19,16 @@ C12 审阅 · 一般
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 不可用 | 部分 | 部分 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | — | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | — | 保留 | 保留 |
-| [docx-editor](#docx-editor) | 待复核 | 可编辑 | 保留 | 保留 |
+| [docx-editor](#docx-editor) | 正确 | 可编辑 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | — | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | — | 丢失 | 丢失 |
-| [JitWord](#jitword) | 待复核 | — | 丢失 | 丢失 |
+| [Univer](#univer) | 缺失 | — | 丢失 | 丢失 |
+| [JitWord](#jitword) | 错误 | — | 丢失 | 丢失 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
 
@@ -80,17 +80,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C12/p03.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：依据界面与带页边批注的 PDF（pages-markup）：移动修订以绿色双删除线/双下划线标示
-
-*LibreOffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p03.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -102,11 +91,22 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：界面：移动修订以绿色双删除线/双下划线标示
+
+*LibreOffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p03.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据带页边批注的 PDF（pages-markup）：移动修订以绿色双下划线/双删除线标示
+**显示与往返**：编辑器渲染：移动修订以绿色双下划线/双删除线标示，带修订竖线
 
 *WordCraft 显示 (p03)*
 
@@ -128,7 +128,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据转换器 PDF：移动以双下划线/双删除线标示（蓝色，Word 为绿色）
+**显示与往返**：界面：移动以双下划线/双删除线标示（蓝色，Word 为绿色）
 
 *Euro-Office 显示 (p03)*
 
@@ -148,9 +148,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
 
-显示: 待复核 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：导出保留 w:moveFrom/w:moveTo 与移动范围标记
+**显示与往返**：界面：移动的丙段新位置绿色双下划线、原位置绿色双删除线，与 Word 移动样式一致；无修订竖线
 
 **编辑操作**（界面判定 可编辑）：在 Changes 面板对“Moved here”点 ✓ 接受（待处理 18 → 16）（→ 16），之后本页“丙段”出现 1 次
 
@@ -177,9 +177,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 缺失 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：导出中 w:moveFrom/w:moveTo 丢失，移动被直接接受，只剩移动后的丙段
+**显示与往返**：界面：丙段只在新位置以普通文字出现，原位置与移动标记都不显示，修订被直接接受
 
 *Univer 显示 (p03)*
 
@@ -194,9 +194,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
-显示: 待复核 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 错误 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：显示待在界面中查看；导出中 w:moveFrom/w:moveTo 与移动范围丢失，丙段文字在新旧两处都变成未标记的普通文字（只剩段落标记的插入/删除），接受修订后丙段会重复
+**显示与往返**：界面：丙段在新旧两处都按普通文字显示、没有任何移动标记，读者看到的是重复段落；两处丙段字号也大于正文
 
 *JitWord 显示 (p01)*
 

@@ -19,15 +19,15 @@ C05 Pages and sections · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | — | Partial | — |
 | [MROffice](#mroffice) | Missing | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | — | Partial | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | — | Partial | Partial |
 | [docx-editor](#docx-editor) | Missing | Unavailable | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | — | Preserved | Preserved |
-| [Univer](#univer) | Pending review | — | Lost | Lost |
+| [Univer](#univer) | Missing | — | Lost | Lost |
 | [JitWord](#jitword) | Missing | — | Partial | Partial |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -40,10 +40,11 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p13)*
+*WPS Office (desktop) display (p11-p12)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -74,6 +75,17 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![WPS Office (web) p13](https://quirekit.github.io/docx-bench/img/kdocs/C05/p13.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Line numbers are not displayed
+
+*MROffice display (p11)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C05/p11.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -89,17 +101,6 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C05/reopen/export/p12.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Line numbers are not displayed
-
-*MROffice display (p11)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
-- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C05/p11.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
@@ -182,9 +183,9 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: The product page screenshot captures only the lower half of the page, so line numbers cannot be checked; after export the line numbers are lost in Word
+**Display and round trip**: 行号未显示；导出后 Word 中行号丢失
 
 *Univer display (p36)*
 

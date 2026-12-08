@@ -19,11 +19,11 @@ C12 Review · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Partial | Partial |
 | [QuireKit Classic](#classic) | Pending review | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Partial | Partial |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Pending review | Editable | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Editable | Preserved | Preserved |
-| [Euro-Office](#euro-office) | Pending review | — | Partial | — |
+| [Euro-Office](#euro-office) | Deviation | — | Partial | — |
 | [ONLYOFFICE](#onlyoffice) | Deviation | Editable | Preserved | Preserved |
 | [docx-editor](#docx-editor) | Pending review | Editable | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | Editable | Preserved | Preserved |
@@ -75,7 +75,7 @@ Display: Pending review · Editing: Editable · Round trip · as opened: Preserv
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: Partial
 
-**Display and round trip**: The two comments and the reply are shown in the comment pane, but a resolved thread looks the same as an unresolved one (Word dims it); round trip: the comment author initials are lost, and [甲1] becomes [1]
+**Display and round trip**: 两条批注与回复在批注栏显示，但已解决的线程与未解决的外观相同（Word 界面已解决批注折叠为带勾图标）；往返：批注作者缩写丢失，[甲1] 变成 [1]
 
 **Editing** (UI verdict: Editable): Type a reply in the comment card input and send it, then click the check mark on the card to mark it resolved; in export the reply hangs under the original comment (paraIdParent) and done=1.
 
@@ -97,26 +97,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: According to the UI and the PDF with margin comments (pages-markup): comments, replies and the resolved mark are shown in the margin comment pane
-
-**Editing** (UI verdict: Partial): Comment right-click → Reply to Comment and resolved conversations work, and in export the replies hang under the first comment with the whole thread done=1; but the reply text is automatically given the quote "Reply to 审阅者丁 (2026/03/06, 16:30): …", and neither the author nor the content is that of the comment replied to.
-
-**Export check** (Preserved): New replies 1; comments newly marked resolved 2
-
-*LibreOffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p05.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Pending review · Editing: Editable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -137,11 +117,31 @@ Display: Pending review · Editing: Editable · Round trip · as opened: Pending
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-05-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 界面：批注、回复与已解决（Resolved）标记显示在页边批注栏，回复为相邻独立批注框
+
+**Editing** (UI verdict: Partial): Comment right-click → Reply to Comment and resolved conversations work, and in export the replies hang under the first comment with the whole thread done=1; but the reply text is automatically given the quote "Reply to 审阅者丁 (2026/03/06, 16:30): …", and neither the author nor the content is that of the comment replied to.
+
+**Export check** (Preserved): New replies 1; comments newly marked resolved 2
+
+*LibreOffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p05.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the PDF with margin comments (pages-markup): comments and replies are shown as a thread, but resolved comments are not grayed out, and the comment range highlight starts from the paragraph start (it should cover only the commented text)
+**Display and round trip**: 编辑器渲染：批注范围高亮从段首开始（应只覆盖被批注文字）；渲染不画批注框，回复与已解决状态待在界面复核
 
 **Editing** (UI verdict: Editable): Comment card → Reply, type a reply and Post, then click Resolve to mark the first comment as resolved; export contains the new reply and the first comment has done=1. The resolved state on the card is shown only by the button becoming "Reopen"; the card is not grayed out.
 
@@ -161,7 +161,7 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: Interface: the first comment and its reply are shown as a thread in the comments sidebar; the second comment, which is resolved (including its reply), is hidden entirely, while Word shows it faded; round trip: an unmodified document is not rewritten on save, so the as-opened export is byte-identical to the original file; a local edit changes only the target paragraph, and Word opens it normally
+**Display and round trip**: 界面：第一条批注与回复在批注栏成串显示；已解决的第二条批注（含回复）整条隐藏，Word 界面以已解决图标标示
 
 **Editing** (UI verdict: Editable): Right-click → Reply to Comment replies inside the comment card; right-click → Resolve Comment marks the comment and its reply as resolved (the comment is hidden from the sidebar).
 
@@ -179,9 +179,9 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) 9.3.8
 
-Display: Pending review · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
+Display: Deviation · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: The converter PDF contains no tracked changes or comments, and they were not viewed in the interface; round trip: comment content and author are preserved, but reply relationships and resolved status are lost (all commentsExtended paraId values are written as 00000001), so replies become standalone comments and resolved comments are no longer grayed out
+**Display and round trip**: 界面：批注范围高亮/括号标示，但页面不显示批注框，内容、回复与已解决状态不可见（与 OnlyOffice 一致）
 
 *Euro-Office display (p05)*
 

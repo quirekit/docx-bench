@@ -19,8 +19,8 @@ C07 Table · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,26 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Horizontal and vertical merges match Word
-
-**Editing** (UI verdict: Editable): Table → Split Cells splits the 2×2 merged cell vertically into two columns; after selecting A5 and B5, Table → Merge Cells merges them
-
-**Export check** (Preserved): Horizontal merges 4→3, vertically merged cells 5→7; split 2, new merges [(4, 0, 2)]
-
-*LibreOffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p01.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Horizontal and vertical merges match Word
+
+**Editing** (UI verdict: Editable): Table → Split Cells splits the 2×2 merged cell vertically into two columns; after selecting A5 and B5, Table → Merge Cells merges them
+
+**Export check** (Preserved): Horizontal merges 4→3, vertically merged cells 5→7; split 2, new merges [(4, 0, 2)]
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

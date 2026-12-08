@@ -11,20 +11,20 @@ Peer · ranked #6 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **78.4** | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 | 0.20.1 |
+| 1 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **77.6** | 71.3 | 77.4 | 93.8 | 74.3 | 64.0 | 66.7 | 0.20.1 |
 
 many deviations, few errors on display; the main errors are decimal tab stops, punctuation compression, picture bullets, combo charts, and a text watermark spreading across the whole document.
 
 Results reflect only the version tested. Later updates to WordCraft are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (49 below full marks, 68 full marks)
+## Display deductions (53 below full marks, 65 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
-| [C02-05 Tab stops](https://quirekit.github.io/docx-bench/en/probes/C02-05/index.md#wordcraft) | Common | Wrong | Left, center and right tab stops and the four leaders are correct, but the decimal-aligned tab stop is laid out right-aligned, with the decimal points of the numbers not lined up. |
+| [C02-05 Tab stops](https://quirekit.github.io/docx-bench/en/probes/C02-05/index.md#wordcraft) | Common | Wrong | 左、中、右制表位与四种前导符正确，但界面中小数点对齐制表位仍按右对齐排，各数字小数点未对齐 |
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#wordcraft) | Common | Wrong | Punctuation compression does not take effect (consecutive punctuation is not compressed to half width), and in the default paragraph the full stop does not hang outside the line end but carries the previous character to the next line; the paragraphs with overflow off, first/last control off and auto space between Asian and Latin text are correct; round trip: Word opens it with the same display, but the export changes characterSpacingControl from compressPunctuation to doNotCompress |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#wordcraft) | Common | Wrong | Symbol-font bullets are correct, but picture bullets are shown as an ordinary dot •, and the level-5 SimSun ● becomes smaller; round trip: the export loses the picture bullets (lvlPicBulletId and the image), and they become dots in Word |
-| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#wordcraft) | Common | Wrong | The text watermark and washout picture watermark are themselves correct, but the text watermark spreads to every page of the document (including the picture watermark page and the C05-10 section whose header is empty); after the round trip the text watermark in Word is only two very faint diagonal lines and appears on every page of the document, and the picture watermark is preserved |
+| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#wordcraft) | Common | Wrong | 文字水印与冲蚀图片水印本身正确，但文字水印扩散到全文每一页（含图片水印页和 C05-10 节）；往返后文字水印在 Word 中只剩两条极淡斜线并出现在全文每页，图片水印保留 |
 | [C07-05 Diagonal header](https://quirekit.github.io/docx-bench/en/probes/C07-05/index.md#wordcraft) | Common | Missing | Neither diagonal line of the top-left and backslash cells is shown; export loses tl2br/tr2bl, and the diagonal lines also disappear in Word. |
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#wordcraft) | Common | Wrong | The ellipse's diagonal-hatch pattern fill displays as solid red, the cloud displays as an ellipse, and the star's double-line border displays as a thick single line; after the round trip these three are likewise lost |
 | [C09-02 Line chart and combo chart](https://quirekit.github.io/docx-bench/en/probes/C09-02/index.md#wordcraft) | Common | Wrong | The combo chart lacks the year-over-year growth line and the secondary axis on the right and shows only columns; the dashed registrations line in the line chart is drawn solid (should be dashed), and the legend marker is a square |
@@ -37,31 +37,35 @@ Results reflect only the version tested. Later updates to WordCraft are not cove
 | [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#wordcraft) | Common | Deviation | Two columns, unequal three columns and column break are correct, but an extra line between is drawn before the empty third column |
 | [C05-05 Document grid](https://quirekit.github.io/docx-bench/en/probes/C05-05/index.md#wordcraft) | Common | Deviation | Chinese characters are laid out on the 28-characters / 22-lines grid, but Latin text and digits do not fall into the character grid (the title "C05-05", "28字" and "22行" are squeezed together) |
 | [C06-06 Pictures, tables and floating objects in headers](https://quirekit.github.io/docx-bench/en/probes/C06-06/index.md#wordcraft) | Common | Deviation | Header in-line picture and floating picture are positioned correctly, but the row height of the header 2×2 table is too small and the text touches the top border line |
-| [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#wordcraft) | Common | Deviation | Cell margins and vertical alignment are correct, and in "Rotate 90 degrees" the digits "90" are shown upside down as "06" |
+| [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#wordcraft) | Common | Deviation | 单元格边距与垂直对齐正确，“旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒显示为“06” |
 | [C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#wordcraft) | Common | Deviation | The A2/A3 border conflict is shown as a blue line (Word shows a red double line), the 25% pattern shading is missing and shown as a white background, and horizontal-stripe shading is shown as solid |
 | [C07-11 Irregular table](https://quirekit.github.io/docx-bench/en/probes/C07-11/index.md#wordcraft) | Common | Deviation | Column counts of each row and gridBefore/gridAfter are structurally correct, but the 6 columns are not evenly divided (first and last columns too wide, middle columns too narrow). |
+| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md#wordcraft) | Common | Deviation | 浮动文本框与链接文本框续排正确，但浮动文本框内第一段“浮动文本框”未加粗 |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#wordcraft) | Common | Deviation | VML rectangle, gradient ellipse and triangle are correct; the floating rounded rectangle is shifted right and down with its shadow missing, and body text also wraps on its right side; the purple dashed arrow is shown as a solid line; the same changes after the round trip |
 | [C09-01 Column chart and bar chart](https://quirekit.github.io/docx-bench/en/probes/C09-01/index.md#wordcraft) | Common | Deviation | The data and colors of the two charts are correct, but the axis scales differ: the column chart's vertical axis maximum is 175 with step 25 (Word 180, step 20), and the bar chart's horizontal axis goes to 500 with step 100 (Word 450, step 50) |
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#wordcraft) | Common | Deviation | Pie and doughnut slices are correct, but the “category: percentage” data labels are all not displayed |
 | [C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#wordcraft) | Common | Deviation | Circled numbering and per-page restart are correct, but the numbers in the body and footnote area are not superscript and are shown at body font size. |
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md#wordcraft) | Common | Deviation | Continuation across pages and “(continued on next page)” are correct, but the numbers are shown as circled ①② (should be Arabic numerals 1, 2) and are not superscript, and the continuation separator spans the full width (a short line in Word) |
-| [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#wordcraft) | Common | Deviation | According to the PDF with margin comments (pages-markup): comments and replies are shown as a thread, but resolved comments are not grayed out, and the comment range highlight starts from the paragraph start (it should cover only the commented text) |
-| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#wordcraft) | Common | Deviation | According to the PDF with margin comments (pages-markup): tracked changes are colored by author, but the two comments by C and D are merged into one box in the same color, and the comment range highlight starts from the paragraph start |
+| [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#wordcraft) | Common | Deviation | 编辑器渲染：批注范围高亮从段首开始（应只覆盖被批注文字）；渲染不画批注框，回复与已解决状态待在界面复核 |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#wordcraft) | Common | Deviation | 编辑器渲染：修订按作者区分颜色，但批注范围高亮从段首开始；渲染不画批注框，批注内容待在界面复核 |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#wordcraft) | Common | Deviation | The skewed fraction 3/8 is shrunk to small superscript and subscript glyphs, clearly smaller than Word's full-size skewed fraction; the other inline equations match |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#wordcraft) | Common | Deviation | The line spacing between the three equations is compressed so they almost touch, and the nested fraction 1/2 has too small a font size |
 | [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#wordcraft) | Common | Deviation | The integral sign, double-integral sign and summation sign are drawn at inline size and look small, the integral limits sit right against the integral sign, and equation line spacing is squeezed |
-| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#wordcraft) | Ordinary | Wrong | The drop cap “春” and the in-margin “夏” are drawn as giant characters far taller than three lines, covering the heading, and “夏” extends past the left edge of the page; round trip: the horizontal anchor of the in-margin first letter changes from page to text, so in Word “夏” is no longer in the left margin and becomes an ordinary drop cap |
+| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#wordcraft) | Ordinary | Wrong | 首字下沉“春”与悬挂“夏”在编辑器画布中同样被画成远超三行高度的巨字，压住标题且“夏”伸出页面左缘（截取未识别标题，按 C02-07 裁图末尾核对）；往返：悬挂首字的水平锚点由 page 变为 text，Word 中“夏”不再位于左页边距而成为普通下沉 |
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#wordcraft) | Ordinary | Wrong | The text box centered relative to the column does not land at the top of the right column but overlaps the text box positioned relative to the paragraph; the second line of text in several text boxes is cut off; the position and wrapping of the character-positioned box differ |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md#wordcraft) | Ordinary | Wrong | The warped Bezier curve becomes a polyline, the dot at the start of the straight line becomes an arrow, the left-right arrow becomes a right arrow, and the curved arrow becomes a gray rectangle; after the round trip the curve warp, left-right arrow and curved arrow are likewise lost |
-| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#wordcraft) | Ordinary | Wrong | The gradient is missing and shows as dark gray, the arch text and wave text are both not warped into straight text, and the wave text color is wrong; after the round trip the gradient and arch are restored, but the wave text is enlarged and flattened |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#wordcraft) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
+| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#wordcraft) | Ordinary | Wrong | 界面：第一行渐变与轮廓生效；拱形字有弧度但字形严重拉伸变形、笔画互相挤叠；波形字明显放大；往返后渐变与拱形恢复，但波形字被放大变平 |
 | [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md#wordcraft) | Ordinary | Wrong | Chinese characters in the field results are missing: the date is shown as "2026 12 6" without the year/month/day characters, the subject property is only "DOCX", and the Chinese in the file name is lost. |
 | [C10-07 Mail merge field](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md#wordcraft) | Ordinary | Wrong | Chinese characters in merge field names are missing; «收件人» and the like are shown as garbled text or blank. After the round trip, the salutation "先生" becomes "女". |
 | [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#wordcraft) | Ordinary | Missing | Horizontal in vertical does not take effect; “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text; round trip: horizontal in vertical is preserved |
 | [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#wordcraft) | Ordinary | Missing | Combine characters (two lines in one) does not take effect: shown as ordinary single-line text and the brackets are lost. Round trip: combine characters and the brackets are kept. |
 | [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#wordcraft) | Ordinary | Missing | The content of the combined characters is not shown at all; only the punctuation before and after remains. Round trip: the eq field is kept, but the 5 pt font size inside the field is lost, and the two lines of text overlap at body font size. |
+| [C01-04 Strikethrough and double strikethrough](https://quirekit.github.io/docx-bench/en/probes/C01-04/index.md#wordcraft) | Ordinary | Deviation | 双删除线显示为单删除线 |
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md#wordcraft) | Ordinary | Deviation | The red double-line character border is drawn as a single thick line, and the spacing between its line and the previous line is too small |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#wordcraft) | Ordinary | Deviation | Shadow and outline match the Word reference; engrave and emboss are not displayed and are drawn as ordinary text |
-| [C05-06 Page border](https://quirekit.github.io/docx-bench/en/probes/C05-06/index.md#wordcraft) | Ordinary | Deviation | The page border is drawn as a 3 pt thick single line, losing the thick-outside/thin-inside or thin-outside/thick-inside double line; after the round trip the double line is preserved, but the measurement base changes from the page edge to the text, and the border moves inward |
+| [C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md#wordcraft) | Ordinary | Deviation | 标题行、汇总行、首列、镶边行列、末列着色与倾斜正确，但标题行、首列与汇总行中文未加粗（数字加粗正常）；汇总行上方双线画成单线 |
+| [C05-06 Page border](https://quirekit.github.io/docx-bench/en/probes/C05-06/index.md#wordcraft) | Ordinary | Deviation | 页面边框画成粗单线，丢失外粗内细/外细内粗的双线（新材料裁掉了页面边框，按界面整页截图 p11 核对）；往返后双线保留，但度量基准由页面边缘改为正文，边框向内收缩 |
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#wordcraft) | Ordinary | Deviation | Crop, rotation and flip directions are correct, but the table rows are stretched by the rotated bounding box, so the layout differs from Word |
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md#wordcraft) | Ordinary | Deviation | The group and nested group contents are correct, but the floating copy sits too high, and the anchor paragraph is split above and below the group |
 | [C09-04 Scatter chart](https://quirekit.github.io/docx-bench/en/probes/C09-04/index.md#wordcraft) | Ordinary | Deviation | Maximum of the vertical axis is 10 (Word: 12), the horizontal axis starts at 1 (Word: 0), and the points and trendline are correct |
@@ -169,6 +173,11 @@ Results reflect only the version tested. Later updates to WordCraft are not cove
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
 - ![WordCraft p14](https://quirekit.github.io/docx-bench/img/wordcraft/C07/p14.webp)
 
+*C08-08 Text box and linked text boxes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![WordCraft p08](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p08.webp)
+
 *C08-12 VML legacy shapes · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
@@ -237,6 +246,11 @@ Results reflect only the version tested. Later updates to WordCraft are not cove
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
 - ![WordCraft p06](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p06.webp)
 
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![WordCraft p09](https://quirekit.github.io/docx-bench/img/wordcraft/C08/p09.webp)
+
 *C08-10 WordArt · Display Wrong*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -267,6 +281,11 @@ Results reflect only the version tested. Later updates to WordCraft are not cove
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p05.webp)
 - ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C14/p05.webp)
 
+*C01-04 Strikethrough and double strikethrough · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
+- ![WordCraft p04](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p04.webp)
+
 *C01-08 Character border · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
@@ -276,6 +295,11 @@ Results reflect only the version tested. Later updates to WordCraft are not cove
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![WordCraft p12](https://quirekit.github.io/docx-bench/img/wordcraft/C01/p12.webp)
+
+*C03-04 Table styles and conditional formatting · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![WordCraft p05](https://quirekit.github.io/docx-bench/img/wordcraft/C03/p05.webp)
 
 *C05-06 Page border · Display Deviation*
 
@@ -487,14 +511,14 @@ Results reflect only the version tested. Later updates to WordCraft are not cove
 | [C07-05 Diagonal header](https://quirekit.github.io/docx-bench/en/probes/C07-05/index.md#wordcraft) | Common | Lost | Neither diagonal line of the top-left and backslash cells is shown; export loses tl2br/tr2bl, and the diagonal lines also disappear in Word. |
 | [C01-07 Highlight and character shading](https://quirekit.github.io/docx-bench/en/probes/C01-07/index.md#wordcraft) | Common | Partial | Yellow and green highlight and gray shading are correct, and pct25 pattern shading is not shown; round trip: pattern shading is exported as a solid white fill and lost in Word |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#wordcraft) | Common | Partial | Symbol-font bullets are correct, but picture bullets are shown as an ordinary dot •, and the level-5 SimSun ● becomes smaller; round trip: the export loses the picture bullets (lvlPicBulletId and the image), and they become dots in Word |
-| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#wordcraft) | Common | Partial | The text watermark and washout picture watermark are themselves correct, but the text watermark spreads to every page of the document (including the picture watermark page and the C05-10 section whose header is empty); after the round trip the text watermark in Word is only two very faint diagonal lines and appears on every page of the document, and the picture watermark is preserved |
+| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#wordcraft) | Common | Partial | 文字水印与冲蚀图片水印本身正确，但文字水印扩散到全文每一页（含图片水印页和 C05-10 节）；往返后文字水印在 Word 中只剩两条极淡斜线并出现在全文每页，图片水印保留 |
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#wordcraft) | Common | Partial | The ellipse's diagonal-hatch pattern fill displays as solid red, the cloud displays as an ellipse, and the star's double-line border displays as a thick single line; after the round trip these three are likewise lost |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#wordcraft) | Common | Partial | VML rectangle, gradient ellipse and triangle are correct; the floating rounded rectangle is shifted right and down with its shadow missing, and body text also wraps on its right side; the purple dashed arrow is shown as a solid line; the same changes after the round trip |
-| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#wordcraft) | Ordinary | Partial | The drop cap “春” and the in-margin “夏” are drawn as giant characters far taller than three lines, covering the heading, and “夏” extends past the left edge of the page; round trip: the horizontal anchor of the in-margin first letter changes from page to text, so in Word “夏” is no longer in the left margin and becomes an ordinary drop cap |
-| [C05-06 Page border](https://quirekit.github.io/docx-bench/en/probes/C05-06/index.md#wordcraft) | Ordinary | Partial | The page border is drawn as a 3 pt thick single line, losing the thick-outside/thin-inside or thin-outside/thick-inside double line; after the round trip the double line is preserved, but the measurement base changes from the page edge to the text, and the border moves inward |
+| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#wordcraft) | Ordinary | Partial | 首字下沉“春”与悬挂“夏”在编辑器画布中同样被画成远超三行高度的巨字，压住标题且“夏”伸出页面左缘（截取未识别标题，按 C02-07 裁图末尾核对）；往返：悬挂首字的水平锚点由 page 变为 text，Word 中“夏”不再位于左页边距而成为普通下沉 |
+| [C05-06 Page border](https://quirekit.github.io/docx-bench/en/probes/C05-06/index.md#wordcraft) | Ordinary | Partial | 页面边框画成粗单线，丢失外粗内细/外细内粗的双线（新材料裁掉了页面边框，按界面整页截图 p11 核对）；往返后双线保留，但度量基准由页面边缘改为正文，边框向内收缩 |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md#wordcraft) | Ordinary | Partial | The warped Bezier curve becomes a polyline, the dot at the start of the straight line becomes an arrow, the left-right arrow becomes a right arrow, and the curved arrow becomes a gray rectangle; after the round trip the curve warp, left-right arrow and curved arrow are likewise lost |
-| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#wordcraft) | Ordinary | Partial | The gradient is missing and shows as dark gray, the arch text and wave text are both not warped into straight text, and the wave text color is wrong; after the round trip the gradient and arch are restored, but the wave text is enlarged and flattened |
-| [C10-06 Calculation fields and IF fields](https://quirekit.github.io/docx-bench/en/probes/C10-06/index.md#wordcraft) | Ordinary | Partial | After the round trip, the nested IF field result "条件成立" becomes "3". |
+| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#wordcraft) | Ordinary | Partial | 界面：第一行渐变与轮廓生效；拱形字有弧度但字形严重拉伸变形、笔画互相挤叠；波形字明显放大；往返后渐变与拱形恢复，但波形字被放大变平 |
+| [C10-06 Calculation fields and IF fields](https://quirekit.github.io/docx-bench/en/probes/C10-06/index.md#wordcraft) | Ordinary | Partial | 计算结果与 IF 域正确；表头加粗未显示（非检查点）；往返后嵌套 IF 域结果“条件成立”变为“3” |
 | [C10-07 Mail merge field](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md#wordcraft) | Ordinary | Partial | Chinese characters in merge field names are missing; «收件人» and the like are shown as garbled text or blank. After the round trip, the salutation "先生" becomes "女". |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#wordcraft) | Ordinary | Partial | The enclosures are drawn about 30% larger than in Word, and adjacent enclosures touch. Round trip: the enclosed structure is kept, but the font size settings of the enclosure and character are lost, so the enclosure shrinks and the characters overflow it. |
 | [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#wordcraft) | Ordinary | Partial | The content of the combined characters is not shown at all; only the punctuation before and after remains. Round trip: the eq field is kept, but the 5 pt font size inside the field is lost, and the two lines of text overlap at body font size. |
@@ -579,7 +603,7 @@ Results reflect only the version tested. Later updates to WordCraft are not cove
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-wordcraft/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-wordcraft/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-wordcraft/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-wordcraft/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-wordcraft/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-wordcraft/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-wordcraft/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-wordcraft/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-wordcraft/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-wordcraft/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-wordcraft/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-wordcraft/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-jitword/index.md)
 
 ---
 

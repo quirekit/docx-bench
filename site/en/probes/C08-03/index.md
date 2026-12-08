@@ -19,8 +19,8 @@ C08 Pictures and drawing · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Damaged | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Wrong | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | — | Partial | — |
 | [MROffice](#mroffice) | Wrong | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | — | Partial | — |
 | [WordCraft](#wordcraft) | Wrong | — | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
@@ -40,11 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p04-p05)*
+*WPS Office (desktop) display (p03)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
-- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C08/p05.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -76,6 +75,17 @@ Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round tr
 - ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C08/p03.webp)
 - ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C08/p04.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Positioning relative to page, margin and paragraph is correct, but the two text boxes relative to column and relative to character do not make way for the body text and sit directly on the text (Word: square wrapping)
+
+*MROffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C08/p03.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -91,17 +101,6 @@ Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p03.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Positioning relative to page, margin and paragraph is correct, but the two text boxes relative to column and relative to character do not make way for the body text and sit directly on the text (Word: square wrapping)
-
-*MROffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C08/p03.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

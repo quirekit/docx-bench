@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
-| 2 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
+| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.8** | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 | 12.1.29182 |
+| 2 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.5** | 85.6 | 67.1 | 97.7 | 88.2 | 79.1 | 83.3 | 2026-12 |
 
-下表只列两者判定不同的探针（56 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 桌面版 领先 152 分权重，WPS 网页版 领先 8 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（57 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 桌面版 领先 153 分权重，WPS 网页版 领先 11 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | [C01-03 下划线类型](https://quirekit.github.io/docx-bench/probes/C01-03/index.md) | 常用 | 正确 | 错误 | 同 |  | 同 |  |
 | [C01-05 上标与下标、位置提升降低](https://quirekit.github.io/docx-bench/probes/C01-05/index.md) | 常用 | 同 |  | 可编辑（约定） | 部分 | 同 |  |
 | [C01-06 字符间距与缩放](https://quirekit.github.io/docx-bench/probes/C01-06/index.md) | 常用 | 同 |  | 可编辑（约定） | 部分 | 同 |  |
-| [C01-07 突出显示与字符底纹](https://quirekit.github.io/docx-bench/probes/C01-07/index.md) | 常用 | 同 |  | 可编辑（约定） | 部分 | 同 |  |
+| [C01-07 突出显示与字符底纹](https://quirekit.github.io/docx-bench/probes/C01-07/index.md) | 常用 | 偏差 | 正确 | 可编辑（约定） | 部分 | 同 |  |
 | [C01-09 着重号](https://quirekit.github.io/docx-bench/probes/C01-09/index.md) | 常用 | 同 |  | 可编辑（约定） | 部分 | 同 |  |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md) | 一般 | 正确 | 错误 | 同 |  | 同 |  |
 | [C02-05 制表位](https://quirekit.github.io/docx-bench/probes/C02-05/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
@@ -66,6 +66,7 @@
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C15-03 旧式窗体域](https://quirekit.github.io/docx-bench/probes/C15-03/index.md) | 一般 | 正确 | 缺失 | 同 |  | 同 |  |
+| [C16-03 复杂文字](https://quirekit.github.io/docx-bench/probes/C16-03/index.md) | 冷门 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C17-02 兼容模式](https://quirekit.github.io/docx-bench/probes/C17-02/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 
@@ -74,13 +75,13 @@
 *C01-03 下划线类型：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C01/p03.webp)
 - ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C01/p03.webp)
 
 *C01-05 上标与下标、位置提升降低：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
-- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
 - ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C01/p05.webp)
 
 *C01-05 上标与下标、位置提升降低：编辑后*
@@ -90,7 +91,7 @@
 *C01-06 字符间距与缩放：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
 - ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C01/p06.webp)
 
 *C01-06 字符间距与缩放：编辑后*
@@ -100,7 +101,7 @@
 *C01-07 突出显示与字符底纹：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 - ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
 
 *C01-07 突出显示与字符底纹：编辑后*
@@ -110,7 +111,7 @@
 *C01-09 着重号：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
 - ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C01/p09.webp)
 
 *C01-09 着重号：编辑后*
@@ -120,7 +121,7 @@
 *C01-12 文字效果：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C01/p12.webp)
 - ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
 
 *C02-05 制表位：显示*
@@ -228,13 +229,13 @@
 *C05-04 分栏：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C05/p08.webp)
 - ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C05/p09.webp)
 
 *C05-05 文档网格：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
 - ![WPS 网页版 p11](https://quirekit.github.io/docx-bench/img/kdocs/C05/p11.webp)
 
 *C05-05 文档网格：编辑后*
@@ -244,7 +245,7 @@
 *C05-08 页面垂直对齐：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
 - ![WPS 网页版 p14](https://quirekit.github.io/docx-bench/img/kdocs/C05/p14.webp)
 
 *C06-01 首页不同：显示*
@@ -300,7 +301,7 @@
 *C07-05 斜线表头：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
 - ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C07/p08.webp)
 
 *C07-05 斜线表头：编辑后*
@@ -310,7 +311,7 @@
 *C07-06 单元格边距、垂直对齐与文字方向：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
 - ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C07/p09.webp)
 
 *C07-06 单元格边距、垂直对齐与文字方向：编辑后*
@@ -320,7 +321,7 @@
 *C07-07 固定列宽与根据内容调整：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
-- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
+- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
 - ![WPS 网页版 p10](https://quirekit.github.io/docx-bench/img/kdocs/C07/p10.webp)
 
 *C07-07 固定列宽与根据内容调整：编辑后*
@@ -330,7 +331,7 @@
 *C07-10 表格对齐与缩进：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
+- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
 - ![WPS 网页版 p13](https://quirekit.github.io/docx-bench/img/kdocs/C07/p13.webp)
 
 *C07-10 表格对齐与缩进：编辑后*
@@ -340,7 +341,7 @@
 *C07-11 不规则表格：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
-- ![WPS 桌面版 p15](https://quirekit.github.io/docx-bench/img/wps/C07/p15.webp)
+- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
 - ![WPS 网页版 p14](https://quirekit.github.io/docx-bench/img/kdocs/C07/p14.webp)
 
 *C07-11 不规则表格：编辑后*
@@ -360,13 +361,13 @@
 *C08-03 定位基准：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 - ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C08/p03.webp)
 
 *C08-08 文本框与链接文本框：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
 - ![WPS 网页版 p09](https://quirekit.github.io/docx-bench/img/kdocs/C08/p09.webp)
 
 *C09-01 柱形图与条形图：显示*
@@ -441,7 +442,7 @@
 *C11-03 尾注位置：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 - ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C11/p05.webp)
 
 *C11-03 尾注位置：编辑后*
@@ -451,7 +452,7 @@
 *C11-04 脚注分隔线与续接分隔线：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
 - ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C11/p06.webp)
 
 *往返：WPS 网页版 保存的文件在 Word 里重新打开，左为原文件*
@@ -535,6 +536,12 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
 - ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C15/p03.webp)
 - ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
+
+*C16-03 复杂文字：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
+- ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C16/p03.webp)
 
 *C17-02 兼容模式：显示*
 

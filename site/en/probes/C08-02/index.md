@@ -19,8 +19,8 @@ C08 Pictures and drawing · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -40,11 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p02-p03)*
+*WPS Office (desktop) display (p02)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
 - ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C08/p02.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -86,26 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The six wrapping types match Word
-
-**Editing** (UI verdict: Editable): Right-click → Wrap → None (top and bottom): the body text moves below the picture; click once to select, then drag to move the picture, and the body text reflows accordingly.
-
-**Export check** (Preserved): The first picture wraps as wrapTopAndBottom; pictures with changed position/size: [1] (only XML offsets are compared, so the reflow effect cannot be judged)
-
-*LibreOffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p02.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -125,6 +104,26 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · 
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-02-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The six wrapping types match Word
+
+**Editing** (UI verdict: Editable): Right-click → Wrap → None (top and bottom): the body text moves below the picture; click once to select, then drag to move the picture, and the body text reflows accordingly.
+
+**Export check** (Preserved): The first picture wraps as wrapTopAndBottom; pictures with changed position/size: [1] (only XML offsets are compared, so the reflow effect cannot be judged)
+
+*LibreOffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p02.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

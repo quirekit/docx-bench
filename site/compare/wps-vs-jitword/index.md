@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
-| 2 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.5** | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 | 4.4 |
+| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.8** | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 | 12.1.29182 |
+| 2 | [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) | **38.9** | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 | 4.4 |
 
-下表只列两者判定不同的探针（105 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 桌面版 领先 574 分权重，JitWord 领先 4 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（106 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 桌面版 领先 584 分权重，JitWord 领先 8 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -74,6 +74,7 @@
 | [C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md) | 一般 | 正确 | 错误 | 同 |  | 保留 | 丢失 |
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md) | 一般 | 正确 | 偏差 | 同 |  | 保留 | 部分 |
 | [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md) | 常用 | 正确 | 错误 | 可编辑（约定） | 部分 | 保留 | 部分 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md) | 一般 | 正确 | 缺失 | 同 |  | 同 |  |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md) | 一般 | 偏差 | 错误 | 同 |  | 保留 | 丢失 |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md) | 常用 | 正确 | 缺失 | 可编辑（约定） | 不可用 | 保留 | 丢失 |
 | [C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md) | 常用 | 正确 | 缺失 | 可编辑（约定） | 不可用 | 保留 | 丢失 |
@@ -92,11 +93,12 @@
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md) | 常用 | 偏差 | 缺失 | 可编辑（约定） | 不可用 | 保留 | 丢失 |
 | [C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md) | 常用 | 正确 | 缺失 | 可编辑（约定） | 不可用 | 保留 | 丢失 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md) | 一般 | 偏差 | 缺失 | 同 |  | 保留 | 丢失 |
-| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md) | 常用 | 同 |  | 可编辑（约定） | 不可用 | 保留 | 丢失 |
-| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) | 一般 | 同 |  | 同 |  | 保留 | 丢失 |
-| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md) | 一般 | 同 |  | 同 |  | 保留 | 部分 |
+| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md) | 常用 | 正确 | 偏差 | 可编辑（约定） | 不可用 | 保留 | 丢失 |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) | 一般 | 偏差 | 错误 | 同 |  | 保留 | 丢失 |
+| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md) | 一般 | 偏差 | 正确 | 同 |  | 保留 | 部分 |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md) | 常用 | 同 |  | 可编辑（约定） | 不可用 | 部分 | 丢失 |
-| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 可编辑（约定） | 部分 | 同 |  |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 正确 | 偏差 | 可编辑（约定） | 部分 | 同 |  |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md) | 常用 | 正确 | 偏差 | 可编辑（约定） | 部分 | 保留 | 损坏 |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md) | 常用 | 正确 | 偏差 | 可编辑（约定） | 部分 | 保留 | 损坏 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md) | 常用 | 正确 | 偏差 | 可编辑（约定） | 部分 | 保留 | 损坏 |
@@ -115,7 +117,6 @@
 | [C15-04 嵌入 Excel 对象](https://quirekit.github.io/docx-bench/probes/C15-04/index.md) | 一般 | 同 |  | 同 |  | 保留 | 丢失 |
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md) | 冷门 | 正确 | 错误 | 同 |  | 保留 | 丢失 |
 | [C16-02 中日韩与拉丁、阿拉伯混排](https://quirekit.github.io/docx-bench/probes/C16-02/index.md) | 一般 | 正确 | 偏差 | 同 |  | 保留 | 部分 |
-| [C16-03 复杂文字](https://quirekit.github.io/docx-bench/probes/C16-03/index.md) | 冷门 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C17-01 限制编辑与只读推荐](https://quirekit.github.io/docx-bench/probes/C17-01/index.md) | 一般 | 正确 | 缺失 | 同 |  | 同 |  |
 
 ## 逐项截图
@@ -123,7 +124,7 @@
 *C01-03 下划线类型：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C01/p03.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
 *C01-03 下划线类型：编辑后*
@@ -139,7 +140,7 @@
 *C01-04 删除线与双删除线：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p04.webp)
-- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
 *C01-04 删除线与双删除线：编辑后*
@@ -155,7 +156,7 @@
 *C01-05 上标与下标、位置提升降低：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
-- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
 *C01-05 上标与下标、位置提升降低：编辑后*
@@ -171,7 +172,7 @@
 *C01-06 字符间距与缩放：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
 *C01-06 字符间距与缩放：编辑后*
@@ -181,7 +182,7 @@
 *C01-07 突出显示与字符底纹：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
 *C01-07 突出显示与字符底纹：编辑后*
@@ -191,7 +192,7 @@
 *C01-08 字符边框：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -203,7 +204,7 @@
 *C01-09 着重号：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C01/p02.webp)
 
 *C01-09 着重号：编辑后*
@@ -219,7 +220,7 @@
 *C01-10 隐藏文字：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
-- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C01/p11.webp)
+- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -231,7 +232,7 @@
 *C01-12 文字效果：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C01/p12.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C01/p03.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -493,7 +494,7 @@
 *C05-04 分栏：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C05/p08.webp)
 - ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
 
 *C05-04 分栏：编辑后*
@@ -503,7 +504,7 @@
 *C05-05 文档网格：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
-- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
 
 *C05-05 文档网格：编辑后*
@@ -513,13 +514,13 @@
 *C05-06 页面边框：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
-- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
+- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C05/p10.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
 
 *C05-07 行号：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
+- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C05/p11.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -531,13 +532,13 @@
 *C05-08 页面垂直对齐：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
 
 *C05-09 文字水印与图片水印：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![WPS 桌面版 p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
+- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
 
 *C05-09 文字水印与图片水印：编辑后*
@@ -547,7 +548,7 @@
 *C05-10 页面背景色：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
-- ![WPS 桌面版 p18](https://quirekit.github.io/docx-bench/img/wps/C05/p18.webp)
+- ![WPS 桌面版 p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C05/p04.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -653,7 +654,7 @@
 *C07-03 行跨页断开与禁止断开：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
-- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C07/p05.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C07/p04.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C07/p02.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -665,13 +666,13 @@
 *C07-04 嵌套表格：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C07/p07.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C07/p03.webp)
 
 *C07-05 斜线表头：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -683,7 +684,7 @@
 *C07-06 单元格边距、垂直对齐与文字方向：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
 
 *C07-06 单元格边距、垂直对齐与文字方向：编辑后*
@@ -699,7 +700,7 @@
 *C07-07 固定列宽与根据内容调整：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
-- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
+- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
 
 *C07-07 固定列宽与根据内容调整：编辑后*
@@ -709,13 +710,13 @@
 *C07-08 浮动表格与文字环绕：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
-- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
+- ![WPS 桌面版 p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C07/p04.webp)
 
 *C07-09 边框冲突与单元格底纹：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
 - ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C07/p05.webp)
 
 *C07-09 边框冲突与单元格底纹：编辑后*
@@ -731,7 +732,7 @@
 *C07-10 表格对齐与缩进：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
+- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
 - ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C07/p05.webp)
 
 *C07-10 表格对齐与缩进：编辑后*
@@ -741,7 +742,7 @@
 *C07-11 不规则表格：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
-- ![WPS 桌面版 p15](https://quirekit.github.io/docx-bench/img/wps/C07/p15.webp)
+- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
 - ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C07/p05.webp)
 
 *C07-11 不规则表格：编辑后*
@@ -767,7 +768,7 @@
 *C08-03 定位基准：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C08/p02.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -779,7 +780,7 @@
 *C08-04 裁剪、旋转与翻转：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
-- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C08/p06.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C08/p02.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -791,7 +792,7 @@
 *C08-05 预设形状与填充线条：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C08/p05.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
 
 *C08-05 预设形状与填充线条：编辑后*
@@ -807,7 +808,7 @@
 *C08-06 自由曲线与箭头：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C08/p06.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -819,7 +820,7 @@
 *C08-07 组合对象：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C08/p09.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -831,7 +832,7 @@
 *C08-08 文本框与链接文本框：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
 
 *C08-08 文本框与链接文本框：编辑后*
@@ -844,10 +845,16 @@
 - ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export/p05.webp)
 - ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C08/reopen/export-edited/p05.webp)
 
+*C08-09 SmartArt：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C08/p09.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C08/p05.webp)
+
 *C08-10 艺术字：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
 - ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C08/p05.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -859,7 +866,7 @@
 *C08-12 VML 旧式形状：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C08/p14.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
 - ![JitWord p06](https://quirekit.github.io/docx-bench/img/jitword/C08/p06.webp)
 
 *C08-12 VML 旧式形状：编辑后*
@@ -1079,7 +1086,7 @@
 *C11-03 尾注位置：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
+- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
 
 *C11-03 尾注位置：编辑后*
@@ -1095,7 +1102,7 @@
 *C11-04 脚注分隔线与续接分隔线：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
 
 *往返：JitWord 保存的文件在 Word 里重新打开，左为原文件*
@@ -1103,6 +1110,12 @@
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export/p03.webp)
 - ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C11/reopen/export-edited/p03.webp)
+
+*C12-01 插入与删除修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
 
 *C12-02 格式修订：显示*
 
@@ -1386,12 +1399,6 @@
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
 - ![Word 打开JitWord原样导出](https://quirekit.github.io/docx-bench/img/jitword/C16/reopen/export/p01.webp)
 - ![Word 打开JitWord编辑后导出](https://quirekit.github.io/docx-bench/img/jitword/C16/reopen/export-edited/p01.webp)
-
-*C16-03 复杂文字：显示*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
-- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
-- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C16/p01.webp)
 
 *C17-01 限制编辑与只读推荐：显示*
 

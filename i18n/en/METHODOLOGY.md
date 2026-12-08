@@ -28,7 +28,7 @@ There are three tiers. The **public set** goes into this repository and is open 
 
 ### 2.1 Feature probes (public)
 
-Each Word feature has one probe. Probes are grouped by category into probe documents: one document covers one category of features, and each probe takes its own page, with the probe id and the verdict points at the top of the page, so a screenshot can be attributed to a specific feature. Probe documents are made and saved with Microsoft Word, which guarantees the XML is how Word really writes it; the PDF exported by Word is also saved as the reference answer.
+Each Word feature has one probe. Probes are grouped by category into probe documents: one document covers one category of features, and each probe takes its own page, with the probe id and the verdict points at the top of the page, so a screenshot can be attributed to a specific feature. Probe documents are made and saved with Microsoft Word, which guarantees the XML is how Word really writes it; page-by-page screenshots of Word's Print Layout are saved as the reference answer for display, and the PDF exported by Word as the reference for round trip and PDF export.
 The feature list is in `documents/probes/catalog.yaml`.
 
 ### 2.2 Real-scenario composite documents (public)
@@ -76,7 +76,7 @@ Each probe is judged on three items for each product, and composite documents ge
 
 ### 3.1 Display
 
-Compared with the PDF exported by Word.
+Compared with screenshots of Word's editing interface (Print Layout).
 
 | Grade | Meaning |
 | --- | --- |
@@ -137,11 +137,14 @@ The user's experience after importing a document goes in this order: did the app
 
 Other metrics such as open time, performance and PDF export are listed separately and do not count toward the total score.
 
-**Capture basis for display**: display is judged on the product's editing interface, which is what the user sees when opening the document. Web products and ONLYOFFICE (the local Docs web editor) are captured directly from the editing interface;
-for WPS Office (desktop), the editing interface is captured page by page: the PDF it exports often differs from the interface (enlarged line spacing, complex script not formed, font fallback, lost shading) and cannot stand in for the interface. For LibreOffice the layout is taken from the PDF it exports itself, and content that printing does not output (hidden text, page background, tracked changes and comments, form controls) is checked item by item in the interface.
+**Capture basis for display**: display is judged on editing-interface screenshots only, which is what the user sees when opening the document; the Word reference is likewise a screenshot of Print Layout.
+No product's display is judged from a PDF or printout: an exported PDF often differs from the interface (enlarged line spacing, complex script not formed, font fallback, lost shading),
+and tracked changes, comments, hidden text and page backgrounds are not output. Web products and ONLYOFFICE (the local Docs web editor) are captured from the web editing interface;
+the desktop editors Word, WPS, LibreOffice, Euro-Office and WordCraft are captured page by page in Print Layout, with spelling squiggles off and review markup as each product shows it by default.
+OfficeCLI has no editing interface; its display is taken from its built-in HTML preview, which is not fully comparable with the other products' interfaces.
 
 **PDF export**: each product outputs with its own "Export PDF" function, compared with the PDF exported by Word, and we also check whether the text can be extracted, whether fonts are embedded, and whether hyperlinks and bookmarks are preserved.
-This dimension is published separately and does not count toward the total score.
+PDF is used only for this metric, which is published separately and does not count toward the total score.
 
 Within each dimension, probes are weighted by the catalog's `weight` (3 Common, 2 Ordinary, 1 Rare). The weight is the highest tier given by three bases (details in `documents/probes/weights-draft.zh-CN.md`, script `tools/weights/draft.py`):
 sampling: the occurrence rate in real Chinese-language source documents (public institution websites, gov.cn/edu.cn/org.cn from Common Crawl, real official documents; test suites and export artifacts excluded), 10% or more counts as 3, 2% or more as 2; standard: features reachable with one click on the Word and WPS ribbons count as at least 2; scenario: features needed by the scenarios of theses, official documents, contracts, reports, résumés, exam papers and forms count as 3, secondary uses count as 2.
@@ -168,12 +171,12 @@ Besides the total score, the dimension scores and the three tier scores are publ
 
 Evidence for each product and each file is kept in `results/<date>/<product>/<file>/`:
 
-- `pages/`: page-by-page screenshots;
+- `ui/`: page-by-page screenshots of the editing interface, the basis for display (web products keep them in `pages/`; for desktop products `pages/` is the rendering of the exported PDF, used only for PDF export);
 - `export.docx`, `export-edited.docx`: the exported files;
-- `word-reopen/`: screenshots of the exported files in Word;
+- `word-reopen/`: page-by-page renderings of the exported files reopened in Word, through the same path as Word's PDF reference, used only for round trip;
 - `verdict.json`: per-probe verdicts and remarks.
 
-Scripts are in `tools/`: producing PDFs locally from Word, WPS and LibreOffice, screenshot alignment and diff images, XML semantic comparison, and summary report generation.
+Scripts are in `tools/`: page-by-page interface capture of the desktop editors (`tools/ui/`), producing PDFs locally from Word, WPS and LibreOffice, screenshot alignment and diff images, XML semantic comparison, and summary report generation.
 
 ## 6. Improvement loop
 

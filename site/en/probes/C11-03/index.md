@@ -19,8 +19,8 @@ C11 Footnotes and endnotes · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [MROffice](#mroffice) | Wrong | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -40,13 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p07-p10)*
+*WPS Office (desktop) display (p06)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C11/p09.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C11/p10.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -89,6 +86,27 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Section-end endnotes i, ii do not appear at the end of this section (p06 has no endnotes) and are placed at the end of the whole text together with iii
+
+**Editing** (UI verdict: Partial): References → Insert Endnote inserts a new endnote reference in the body, but the cursor does not enter the endnote area, text typed afterwards lands in the body, and the new endnote content in export is empty; the Footnote and Endnote settings dialog can switch the endnote position between "end of section / end of document", and after changing to end of document, export endnotePr pos is docEnd.
+
+**Export check** (Partial): Endnote references 2→3 (with an empty endnote); position sectEnd→docEnd; the position is not end of section; the new endnote is empty.
+
+*MROffice display (p06, p09)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C11/p06.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C11/p09.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -116,27 +134,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Section-end endnotes i, ii do not appear at the end of this section (p06 has no endnotes) and are placed at the end of the whole text together with iii
-
-**Editing** (UI verdict: Partial): References → Insert Endnote inserts a new endnote reference in the body, but the cursor does not enter the endnote area, text typed afterwards lands in the body, and the new endnote content in export is empty; the Footnote and Endnote settings dialog can switch the endnote position between "end of section / end of document", and after changing to end of document, export endnotePr pos is docEnd.
-
-**Export check** (Partial): Endnote references 2→3 (with an empty endnote); position sectEnd→docEnd; the position is not end of section; the new endnote is empty.
-
-*MROffice display (p06, p09)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p06.webp)
-- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C11/p06.webp)
-- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C11/p09.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

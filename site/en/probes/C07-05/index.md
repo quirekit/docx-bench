@@ -19,8 +19,8 @@ C07 Table · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Missing | Unavailable | Lost | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Missing | Unavailable | Lost | — |
 | [WordCraft](#wordcraft) | Missing | Unavailable | Lost | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p09)*
+*WPS Office (desktop) display (p08)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,6 +85,26 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-05-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: The top-left diagonal line and the backslash diagonal line in the last row are both shown, with consistent text positions.
+
+**Editing** (UI verdict: Partial): The text in the diagonal-header cell can be edited directly; the "Diagonal Down Border" in the table border menu and the Borders and Shading dialog only draws the diagonal line again (exported tl2br becomes 1.5 pt), and there is no separate entry to remove it; the only way is to apply "No Border" to the cell and then "Outside Borders", which gives tl2br nil in the export, but the line weight of the four borders changes to 1.5 pt
+
+**Export check** (Preserved): The text of the first cell was changed; the upper-left diagonal line was deleted and the upper-right diagonal line is still there
+
+*MROffice display (p08)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C07/p08.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Rou
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: The top-left diagonal line and the backslash diagonal line in the last row are both shown, with consistent text positions.
-
-**Editing** (UI verdict: Partial): The text in the diagonal-header cell can be edited directly; the "Diagonal Down Border" in the table border menu and the Borders and Shading dialog only draws the diagonal line again (exported tl2br becomes 1.5 pt), and there is no separate entry to remove it; the only way is to apply "No Border" to the cell and then "Outside Borders", which gives tl2br nil in the export, but the line weight of the four borders changes to 1.5 pt
-
-**Export check** (Preserved): The text of the first cell was changed; the upper-left diagonal line was deleted and the upper-right diagonal line is still there
-
-*MROffice display (p08)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C07/p08.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -83,24 +83,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-04-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Editing** (UI verdict: Editable): Format → Paragraph → Spacing: after entering 12 pt and 6 pt, the dialog converts them to lines (0.77/0.38 lines); exported as before=240, after=119, values correct
-
-**Export check** (Preserved): Spacing before before=240 beforeLines=None (240 expected, no line unit); spacing after after=119 afterLines=None (original 156/50)
-
-*LibreOffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p04.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-04-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-04-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -118,6 +100,24 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-04-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Editing** (UI verdict: Editable): Format → Paragraph → Spacing: after entering 12 pt and 6 pt, the dialog converts them to lines (0.77/0.38 lines); exported as before=240, after=119, values correct
+
+**Export check** (Preserved): Spacing before before=240 beforeLines=None (240 expected, no line unit); spacing after after=119 afterLines=None (original 156/50)
+
+*LibreOffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p04.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

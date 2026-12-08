@@ -19,8 +19,8 @@ C07 表格 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 缺失 | 不可用 | 丢失 | — |
 | [MROffice](#mroffice) | 正确 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 缺失 | 不可用 | 丢失 | — |
 | [WordCraft](#wordcraft) | 缺失 | 不可用 | 丢失 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 丢失 | — |
@@ -40,10 +40,10 @@ C07 表格 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p09)*
+*WPS 桌面版 显示 (p08)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-05-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：左上斜线与最后一行反斜线均显示，文字位置一致
+
+**编辑操作**（界面判定 部分）：斜线表头单元格的文字可直接修改；表格边框菜单和边框/底纹对话框里的“斜下框线”只会再画一次斜线（导出 tl2br 变为 1.5 磅），没有单独去掉斜线的入口，只能对该格先“无框线”再“外侧框线”，导出 tl2br 为 nil，但四边框线粗细随之改为 1.5 磅
+
+**导出核对**（保留）：首格文字已改；左上斜线已删，右上斜线仍在
+
+*MROffice 显示 (p08)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C07/p08.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 缺失 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-05-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：左上斜线与最后一行反斜线均显示，文字位置一致
-
-**编辑操作**（界面判定 部分）：斜线表头单元格的文字可直接修改；表格边框菜单和边框/底纹对话框里的“斜下框线”只会再画一次斜线（导出 tl2br 变为 1.5 磅），没有单独去掉斜线的入口，只能对该格先“无框线”再“外侧框线”，导出 tl2br 为 nil，但四边框线粗细随之改为 1.5 磅
-
-**导出核对**（保留）：首格文字已改；左上斜线已删，右上斜线仍在
-
-*MROffice 显示 (p08)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C07/p08.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C03 样式 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -86,27 +86,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：继承与覆盖基本正确，但层级 3 的中文未显示倾斜；字体替换
-
-**编辑操作**（界面判定 可编辑）：Styles → Edit Style 把“标题 1”中文字体改为苹方，基于它的派生标题随之变化
-
-**导出核对**（保留）：“一级标题”的样式字体改为 Times New Roman+PingFang SC，派生的“派生标题”随之变化
-
-*LibreOffice 显示 (p01-p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p02.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -126,6 +105,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：继承与覆盖正确：层级 2 楷体加粗与 1.5 倍行距、层级 3 不加粗倾斜红色并左缩进均生效；字体替换
+
+**编辑操作**（界面判定 可编辑）：Styles → Edit Style 把“标题 1”中文字体改为苹方，基于它的派生标题随之变化
+
+**导出核对**（保留）：“一级标题”的样式字体改为 Times New Roman+PingFang SC，派生的“派生标题”随之变化
+
+*LibreOffice 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

@@ -4,10 +4,10 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | **75.1*** | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 | 9.3.8 |
-| 2 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md) | **77.2** | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 | 0.14.96 |
+| 1 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | **75.0*** | 66.4 | 80.1* | 88.6 | 68.1 | 62.8 | 50.0 | 9.3.8 |
+| 2 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md) | **76.9** | 68.7 | 75.3 | 100.0 | 71.5 | 61.6 | 66.7 | 0.14.96 |
 
-The table lists only the 53 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, Euro-Office leads by 63 weight points and GenOffice by 110. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 53 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, Euro-Office leads by 62 weight points and GenOffice by 113. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,6 @@ The table lists only the 53 probes where their verdicts differ, with each side's
 | [C03-03 Character styles and linked styles](https://quirekit.github.io/docx-bench/en/probes/C03-03/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md) | Ordinary | Correct | Wrong | same |  | same |  |
 | [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md) | Common | Wrong | Correct | same |  | same |  |
-| [C04-03 Heading numbering linked to heading styles](https://quirekit.github.io/docx-bench/en/probes/C04-03/index.md) | Common | Correct | Deviation | same |  | same |  |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md) | Common | Wrong | Deviation | same |  | Partial | Preserved |
 | [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md) | Common | Wrong | Correct | same |  | same |  |
 | [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md) | Common | Correct | Wrong | same |  | same |  |
@@ -44,6 +43,7 @@ The table lists only the 53 probes where their verdicts differ, with each side's
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md) | Common | Deviation | Wrong | same |  | same |  |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md) | Ordinary | Deviation | Wrong | same |  | same |  |
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md) | Ordinary | Deviation | Wrong | same |  | same |  |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md) | Ordinary | Correct | Missing | same |  | same |  |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md) | Ordinary | Deviation | Wrong | same |  | same |  |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md) | Rare | Deviation | Wrong | same |  | Partial | Preserved |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md) | Common | Deviation | Wrong | same |  | Partial | Preserved |
@@ -53,7 +53,7 @@ The table lists only the 53 probes where their verdicts differ, with each side's
 | [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md) | Ordinary | same |  | same |  | Partial | Preserved |
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md) | Common | Deviation | Wrong | same |  | same |  |
 | [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md) | Common | same |  | same |  | Partial | Preserved |
-| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md) | Common | same |  | same |  | Partial | Preserved |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md) | Common | Deviation | Correct | same |  | Partial | Preserved |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md) | Common | Correct | Wrong | same |  | same |  |
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md) | Common | Correct | Wrong | same |  | same |  |
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md) | Common | Missing | Correct | same |  | Lost | Preserved |
@@ -169,12 +169,6 @@ The table lists only the 53 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
 - ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C03/p05.webp)
 - ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C03/p05.webp)
-
-*C04-03 Heading numbering linked to heading styles: display, Word's reference on the left*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
-- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C04/p03.webp)
-- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C04/p03.webp)
 
 *C04-06 Bullets: display, Word's reference on the left*
 
@@ -309,6 +303,12 @@ The table lists only the 53 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
 - ![Euro-Office p07](https://quirekit.github.io/docx-bench/img/euro-office/C08/p07.webp)
 - ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C08/p07.webp)
+
+*C08-09 SmartArt: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C08/p09.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C08/p09.webp)
 
 *C08-10 WordArt: display, Word's reference on the left*
 

@@ -19,8 +19,8 @@ C17 文档级设置 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 待复核 | 待复核 |
 | [QuireKit Classic](#classic) | 正确 | — | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 待复核 |
-| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
 | [MROffice](#mroffice) | 正确 | — | 保留 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -67,6 +67,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
 - ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C17/p02.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
+
+**显示与往返**：行尾空格下划线、手动换行不拉伸与表格行高与 Word 一致；导出保留 compatibilityMode 11 与兼容选项；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
+
+*MROffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C17/p02.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
@@ -82,17 +93,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p02.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
-
-**显示与往返**：行尾空格下划线、手动换行不拉伸与表格行高与 Word 一致；导出保留 compatibilityMode 11 与兼容选项；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
-
-*MROffice 显示 (p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C17/p02.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

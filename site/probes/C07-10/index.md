@@ -19,8 +19,8 @@ C07 表格 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -40,10 +40,10 @@ C07 表格 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p14)*
+*WPS 桌面版 显示 (p13)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
+- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-10-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-10-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：左缩进、居中、右对齐与负缩进均正确
+
+**编辑操作**（界面判定 可编辑）：表格属性 → 表格把居中表格改为右对齐、左缩进表格的缩进由 1.48 改为 2 厘米，导出 jc right、tblInd 1140
+
+**导出核对**（保留）：居中表格 jc center→right（行级 无）；左缩进 840→1140
+
+*MROffice 显示 (p13)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
+- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C07/p13.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-10-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-10-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-10-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-10-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：左缩进、居中、右对齐与负缩进均正确
-
-**编辑操作**（界面判定 可编辑）：表格属性 → 表格把居中表格改为右对齐、左缩进表格的缩进由 1.48 改为 2 厘米，导出 jc right、tblInd 1140
-
-**导出核对**（保留）：居中表格 jc center→right（行级 无）；左缩进 840→1140
-
-*MROffice 显示 (p13)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
-- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C07/p13.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-10-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-10-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

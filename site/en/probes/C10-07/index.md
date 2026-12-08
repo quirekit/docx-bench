@@ -19,8 +19,8 @@ C10 Fields and references · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Preserved only | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [WordCraft](#wordcraft) | Wrong | — | Partial | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -69,22 +69,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 **Display and round trip**: MERGEFIELD is shown as the field name in guillemets; the bold "域代码示例：" is not shown (not a checkpoint); the export lowers compatibility mode to 14 (Word 2010), and after reopening in Word, the last line of justified text, the spacing and line breaking between Asian and Latin text, and the table left margin change slightly, and the C08-03 text box is misplaced as it reflows with the columns; these changes are not counted in individual probes
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
-
-**Display and round trip**: After the round trip, the salutation changes from "先生" to "女".
-
-*LibreOffice display (p07)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p07.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p07.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -95,6 +79,22 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
 - ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C10/p07.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
+
+**Display and round trip**: 合并域显示正确；“域代码示例：”加粗未显示（非检查点）；往返后称呼由“先生”变为“女”
+
+*LibreOffice display (p07)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p07.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p07.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p07.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

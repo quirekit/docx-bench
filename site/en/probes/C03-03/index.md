@@ -19,8 +19,8 @@ C03 Styles · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -74,17 +74,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
 - ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C03/p04.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-Not tested on this probe.
-
-*LibreOffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -95,6 +84,17 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C03/p03.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: “强调字符样式”与“基于强调字符再加下划线”中文未显示加粗，颜色与下划线正确；链接样式“标题 2”加粗与字号正确
+
+*LibreOffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p03.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

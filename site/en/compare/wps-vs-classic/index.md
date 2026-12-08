@@ -4,10 +4,10 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
-| 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.8** | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 | 12.1.29182 |
+| 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.6** | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 | main 0402ffd43f |
 
-The table lists only the 74 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 200 weight points and QuireKit Classic by 34. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 73 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, WPS Office (desktop) leads by 202 weight points and QuireKit Classic by 33. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md) | Common | Correct | Wrong | same |  | same |  |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md) | Ordinary | same |  | Editable (by convention) | Partial | same |  |
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md) | Ordinary | same |  | Editable (by convention) | Preserved only | same |  |
-| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md) | Ordinary | same |  | Editable (by convention) | Preserved only | same |  |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md) | Ordinary | Correct | Missing | Editable (by convention) | Preserved only | same |  |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md) | Ordinary | Deviation | Wrong | Editable (by convention) | Partial | same |  |
 | [C08-11 Drawing canvas](https://quirekit.github.io/docx-bench/en/probes/C08-11/index.md) | Rare | same |  | Editable (by convention) | Preserved only | same |  |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md) | Common | Correct | Missing | Editable (by convention) | Partial | same |  |
@@ -85,7 +85,6 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 | [C15-03 Legacy form fields](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md) | Ordinary | same |  | Editable (by convention) | Preserved only | same |  |
 | [C15-04 Embedded Excel object](https://quirekit.github.io/docx-bench/en/probes/C15-04/index.md) | Ordinary | same |  | Editable (by convention) | Partial | same |  |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md) | Rare | Correct | Wrong | same |  | same |  |
-| [C16-03 Complex scripts](https://quirekit.github.io/docx-bench/en/probes/C16-03/index.md) | Rare | Deviation | Correct | same |  | same |  |
 
 ## Screenshots, probe by probe
 
@@ -103,7 +102,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C01-05 Superscript and subscript, raised and lowered position: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p05.webp)
-- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C01/p05.webp)
 - ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C01/p05.webp)
 
 *C01-05 Superscript and subscript, raised and lowered position: after editing*
@@ -113,7 +112,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C01-06 Character spacing and scale: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p06.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C01/p06.webp)
 - ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C01/p06.webp)
 
 *C01-06 Character spacing and scale: after editing*
@@ -123,13 +122,13 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C01-07 Highlight and character shading: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 - ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C01/p07.webp)
 
 *C01-08 Character border: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p08.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
 - ![QuireKit Classic p08](https://quirekit.github.io/docx-bench/img/classic/C01/p08.webp)
 
 *C01-08 Character border: after editing*
@@ -139,7 +138,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C01-09 Emphasis mark: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C01/p09.webp)
 - ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C01/p09.webp)
 
 *C01-09 Emphasis mark: after editing*
@@ -149,13 +148,13 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C01-12 Text effects: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C01/p12.webp)
 - ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C01/p12.webp)
 
 *C01-13 Theme fonts and theme colors: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C01/p14.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
 - ![QuireKit Classic p13](https://quirekit.github.io/docx-bench/img/classic/C01/p13.webp)
 
 *C01-13 Theme fonts and theme colors: after editing*
@@ -297,13 +296,13 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C05-04 Columns: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C05/p08.webp)
 - ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C05/p09.webp)
 
 *C05-09 Text watermark and picture watermark: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![WPS Office (desktop) p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
 - ![QuireKit Classic p15](https://quirekit.github.io/docx-bench/img/classic/C05/p15.webp)
 
 *C05-09 Text watermark and picture watermark: after editing*
@@ -353,7 +352,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C07-05 Diagonal header: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C07/p08.webp)
 - ![QuireKit Classic p08](https://quirekit.github.io/docx-bench/img/classic/C07/p08.webp)
 
 *C07-05 Diagonal header: after editing*
@@ -363,7 +362,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C07-07 Fixed column width and autofit to contents.: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
 - ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C07/p10.webp)
 
 *C07-07 Fixed column width and autofit to contents.: after editing*
@@ -373,7 +372,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C07-08 Floating tables and text wrapping: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
-- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
 - ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
 
 *C07-08 Floating tables and text wrapping: after editing*
@@ -383,7 +382,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C07-10 Table alignment and indent: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p13.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
 - ![QuireKit Classic p13](https://quirekit.github.io/docx-bench/img/classic/C07/p13.webp)
 
 *C07-10 Table alignment and indent: after editing*
@@ -393,7 +392,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C07-11 Irregular table: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p14.webp)
-- ![WPS Office (desktop) p15](https://quirekit.github.io/docx-bench/img/wps/C07/p15.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C07/p14.webp)
 - ![QuireKit Classic p14](https://quirekit.github.io/docx-bench/img/classic/C07/p14.webp)
 
 *C07-11 Irregular table: after editing*
@@ -413,7 +412,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C08-03 Positioning base: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
+- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 - ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C08/p03.webp)
 
 *C08-03 Positioning base: after editing*
@@ -423,19 +422,19 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C08-04 Crop, rotate and flip: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
-- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C08/p06.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C08/p04.webp)
 - ![QuireKit Classic p04](https://quirekit.github.io/docx-bench/img/classic/C08/p04.webp)
 
 *C08-05 Preset shapes with fill and line: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
+- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C08/p05.webp)
 - ![QuireKit Classic p05](https://quirekit.github.io/docx-bench/img/classic/C08/p05.webp)
 
 *C08-06 Freeform curve and arrow: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
+- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C08/p06.webp)
 - ![QuireKit Classic p06](https://quirekit.github.io/docx-bench/img/classic/C08/p06.webp)
 
 *C08-06 Freeform curve and arrow: after editing*
@@ -445,7 +444,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C08-07 Group object: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C08/p09.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
 - ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C08/p07.webp)
 
 *C08-07 Group object: after editing*
@@ -455,7 +454,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C08-09 SmartArt: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C08/p11.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C08/p09.webp)
 - ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C08/p09.webp)
 
 *C08-09 SmartArt: after editing*
@@ -465,7 +464,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C08-10 WordArt: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
 - ![QuireKit Classic p10](https://quirekit.github.io/docx-bench/img/classic/C08/p10.webp)
 
 *C08-10 WordArt: after editing*
@@ -475,7 +474,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C08-11 Drawing canvas: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p11.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C08/p13.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C08/p11.webp)
 - ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C08/p11.webp)
 
 *C08-11 Drawing canvas: after editing*
@@ -485,7 +484,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C08-12 VML legacy shapes: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C08/p14.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
 - ![QuireKit Classic p12](https://quirekit.github.io/docx-bench/img/classic/C08/p12.webp)
 
 *C08-12 VML legacy shapes: after editing*
@@ -561,7 +560,7 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 *C11-04 Footnote separator and continuation separator: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
 - ![QuireKit Classic p07](https://quirekit.github.io/docx-bench/img/classic/C11/p07.webp)
 
 *C12-01 Insertion and deletion tracked changes: display, Word's reference on the left*
@@ -767,12 +766,6 @@ The table lists only the 74 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
 - ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C16/p01.webp)
 - ![QuireKit Classic p01](https://quirekit.github.io/docx-bench/img/classic/C16/p01.webp)
-
-*C16-03 Complex scripts: display, Word's reference on the left*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
-- ![QuireKit Classic p03](https://quirekit.github.io/docx-bench/img/classic/C16/p03.webp)
 
 [All deductions of WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md)[All deductions of QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md)[Pick another pair](https://quirekit.github.io/docx-bench/en/compare/index.md)
 

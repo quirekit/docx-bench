@@ -18,9 +18,9 @@ C01 Character formatting · Common
 | --- | --- | --- | --- | --- |
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
-| [WPS Office (web)](#kdocs) | Deviation | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
+| [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Partial | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -36,14 +36,14 @@ The editing column applies the export check: a change made in the UI but missing
 
 Display: Deviation · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: pct25 pattern shading is drawn as blue dots, while Word shows a solid light blue; round trip: after WPS saves, Word opens it page for page identical, and a local edit changes only the target paragraph
+**Display and round trip**: pct25 图案底纹画成稀疏的深蓝粗网点，Word 界面为浅蓝细密网点；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p08)*
+*WPS Office (desktop) display (p07)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -65,9 +65,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 ### [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/index.md) 2026-12
 
-Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: pct25 pattern shading is drawn as blue dots, while Word shows a solid light blue; the export lowers compatibility mode to 14 (Word 2010), and after reopening in Word, the last line of justified text, the spacing and line breaking between Asian and Latin text, and the table left margin change slightly, and the C08-03 text box is misplaced as it reflows with the columns; these changes are not counted in individual probes
+**Display and round trip**: pct25 图案底纹显示为浅蓝细网点，与 Word 界面一致；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
 
 **Editing** (UI verdict: Partial): Home → Highlight drop-down changes yellow to green: succeeded; neither the Home or Page tabs nor the text/paragraph panels on the right have a character shading entry, so character shading cannot be added.
 
@@ -82,24 +82,6 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · 
 
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-07-after.webp)
-
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Editing** (UI verdict: Editable): The toolbar highlight color changes yellow to green; Format → Character → Background adds character shading to the words "突出". Note that the Background page and highlight are two different properties and are easy to confuse when unfamiliar.
-
-**Export check** (Preserved): The yellow line sample became green; text newly given character shading: 突出
-
-*LibreOffice display (p07)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p07.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-after.webp)
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
@@ -118,6 +100,24 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-07-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Editing** (UI verdict: Editable): The toolbar highlight color changes yellow to green; Format → Character → Background adds character shading to the words "突出". Note that the Background page and highlight are two different properties and are easy to confuse when unfamiliar.
+
+**Export check** (Preserved): The yellow line sample became green; text newly given character shading: 突出
+
+*LibreOffice display (p07)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p07.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-07-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

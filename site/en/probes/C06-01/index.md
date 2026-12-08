@@ -19,8 +19,8 @@ C06 Headers, footers and page numbers · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Correct | Damaged | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -88,27 +88,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: First-page and non-first-page headers are correct
-
-**Editing** (UI verdict: Editable): Click the first-page header and append text; Format → Page Style → Header: unticking Same content on first page turns off different first page, and the first page shows the ordinary header
-
-**Export check** (Partial): The first-page header text was not changed; Different first page was turned off (after turning off Different first page, the first-page header is the same as the ordinary header, and the change was not kept)
-
-*LibreOffice display (p01-p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p02.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Damaged · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -129,6 +108,27 @@ Display: Correct · Editing: Damaged · Round trip · as opened: Preserved · Ro
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: First-page and non-first-page headers are correct
+
+**Editing** (UI verdict: Editable): Click the first-page header and append text; Format → Page Style → Header: unticking Same content on first page turns off different first page, and the first page shows the ordinary header
+
+**Export check** (Partial): The first-page header text was not changed; Different first page was turned off (after turning off Different first page, the first-page header is the same as the ordinary header, and the change was not kept)
+
+*LibreOffice display (p01-p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p01.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p02.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

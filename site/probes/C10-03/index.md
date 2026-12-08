@@ -19,8 +19,8 @@ C10 域与引用 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 仅保留 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 可编辑 | 丢失 | — |
 | [MROffice](#mroffice) | 正确 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | 可编辑 | 丢失 | — |
 | [WordCraft](#wordcraft) | 正确 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -80,6 +80,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：标题编号、标题文字、页码与题注引用均正确
+
+**编辑操作**（界面判定 部分）：引用 → 插入交叉引用可插入“标题文字”引用，导出为 REF 书签 \h；把被引标题改为“范围调整”后，新引用在页面上随之更新，但导出时结果仍是旧文字“范围”，原有 REF 域全选后按 F9 也没有更新
+
+**导出核对**（保留）：引用域 7→8 个；标题被改的书签 3 个，其文字型引用已更新 2 个、仍是旧结果 0 个
+
+*MROffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C10/p03.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: 可编辑 · 往返·原样: 丢失 · 往返·编辑后: —
@@ -104,26 +124,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：标题编号、标题文字、页码与题注引用均正确
-
-**编辑操作**（界面判定 部分）：引用 → 插入交叉引用可插入“标题文字”引用，导出为 REF 书签 \h；把被引标题改为“范围调整”后，新引用在页面上随之更新，但导出时结果仍是旧文字“范围”，原有 REF 域全选后按 F9 也没有更新
-
-**导出核对**（保留）：引用域 7→8 个；标题被改的书签 3 个，其文字型引用已更新 2 个、仍是旧结果 0 个
-
-*MROffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C10/p03.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

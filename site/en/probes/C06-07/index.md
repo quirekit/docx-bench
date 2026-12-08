@@ -19,8 +19,8 @@ C06 Headers, footers and page numbers · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -85,26 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-07-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The header double-line bottom border, footer single-line top border and distance from the edge match
-
-**Editing** (UI verdict: Editable): Format → Page Style → Page: top margin (header to boundary) changed from 1 cm to 1.5 cm; in the header paragraph, Format → Paragraph → Border changes the double bottom border to red
-
-**Export check** (Preserved): Header border changed ([('bottom', 'double', '6', '1f3864')]→[('bottom', 'double', '6', '1f3864'), ('bottom', 'double', '6', 'ff4000')]); header distance from edge 567→850
-
-*LibreOffice display (p14)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
-- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p14.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-07-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-07-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-07-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The header double-line bottom border, footer single-line top border and distance from the edge match
+
+**Editing** (UI verdict: Editable): Format → Page Style → Page: top margin (header to boundary) changed from 1 cm to 1.5 cm; in the header paragraph, Format → Paragraph → Border changes the double bottom border to red
+
+**Export check** (Preserved): Header border changed ([('bottom', 'double', '6', '1f3864')]→[('bottom', 'double', '6', '1f3864'), ('bottom', 'double', '6', 'ff4000')]); header distance from edge 567→850
+
+*LibreOffice display (p14)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p14.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p14.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-07-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

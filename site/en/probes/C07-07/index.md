@@ -19,8 +19,8 @@ C07 Table · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p11)*
+*WPS Office (desktop) display (p10)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,26 +85,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-07-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Matches Word
-
-**Editing** (UI verdict: Partial): Table → Properties → Column: changing the width of column 1 works, dragging the column border does not take effect; Table → Size → AutoFit to contents widens columns once based on content, there is no persistent “adjust to contents” switch, and the export is still tblLayout fixed
-
-**Export check** (Partial): Column widths [1200, 3000, 4826]→[3059, 2068, 3899]; layout fixed→fixed; reflected: changed column width; missing: changed to autofit to contents
-
-*LibreOffice display (p10)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
-- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p10.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-07-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-07-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-07-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-07-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Matches Word
+
+**Editing** (UI verdict: Partial): Table → Properties → Column: changing the width of column 1 works, dragging the column border does not take effect; Table → Size → AutoFit to contents widens columns once based on content, there is no persistent “adjust to contents” switch, and the export is still tblLayout fixed
+
+**Export check** (Partial): Column widths [1200, 3000, 4826]→[3059, 2068, 3899]; layout fixed→fixed; reflected: changed column width; missing: changed to autofit to contents
+
+*LibreOffice display (p10)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p10.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p10.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-07-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-07-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

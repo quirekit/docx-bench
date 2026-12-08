@@ -19,8 +19,8 @@ C13 Equation · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Unavailable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Deviation | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -85,6 +85,26 @@ Display: Correct · Editing: Unavailable · Round trip · as opened: Preserved �
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Structure is correct, but the nested fraction 1/2 in the numerator shrinks to script size (close to body size in Word)
+
+**Editing** (UI verdict: Partial): The numerator x+1 can be changed directly to x+2; a degree cannot be added to the radical in place, and the only way is to replace it with the Equation → Structure → Radical → degree radical template and re-enter 3 and x+y; the exported m:deg is 3
+
+**Export check** (Preserved): New numerators appear ['x+2']; radicals with a degree 1→2
+
+*MROffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C13/p03.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Structure is correct, but the nested fraction 1/2 in the numerator shrinks to script size (close to body size in Word)
-
-**Editing** (UI verdict: Partial): The numerator x+1 can be changed directly to x+2; a degree cannot be added to the radical in place, and the only way is to replace it with the Equation → Structure → Radical → degree radical template and re-enter 3 and x+y; the exported m:deg is 3
-
-**Export check** (Preserved): New numerators appear ['x+2']; radicals with a degree 1→2
-
-*MROffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C13/p03.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

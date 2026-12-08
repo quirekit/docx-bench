@@ -19,8 +19,8 @@ C14 中文特殊排版 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 缺失 | 不可用 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
 | [MROffice](#mroffice) | 错误 | — | 保留 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
 | [WordCraft](#wordcraft) | 缺失 | — | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 丢失 | — |
@@ -74,6 +74,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C14/p04.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
+
+**显示与往返**：双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
+
+*MROffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C14/p04.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
@@ -89,17 +100,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p04.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
-
-**显示与往返**：双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
-
-*MROffice 显示 (p04)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p04.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C14/p04.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

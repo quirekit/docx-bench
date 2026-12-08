@@ -19,8 +19,8 @@ C06 Headers, footers and page numbers · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Preserved only | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Damaged | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Damaged | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -94,29 +94,6 @@ Display: Correct · Editing: Damaged · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-04-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Page number format and restart are correct; after the round trip the body of front-matter page 2 is distributed-aligned, and the page numbers are unchanged
-
-**Editing** (UI verdict: Editable): Format → Page Style → Page changes the page number format from I, II, III to 1, 2, 3; Format → Paragraph → Text Flow changes the start page number of the section's first paragraph to 3, and the footer shows 3
-
-**Export check** (Preserved): Front matter section format upperRoman→decimal, start page number [1, 1]→[3, 1]
-
-*LibreOffice display (p07-p10)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p07.webp)
-- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p08.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p09.webp)
-- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p10.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-04-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-04-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Damaged · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -139,6 +116,29 @@ Display: Correct · Editing: Damaged · Round trip · as opened: Preserved · Ro
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-04-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Page number format and restart are correct; after the round trip the body of front-matter page 2 is distributed-aligned, and the page numbers are unchanged
+
+**Editing** (UI verdict: Editable): Format → Page Style → Page changes the page number format from I, II, III to 1, 2, 3; Format → Paragraph → Text Flow changes the start page number of the section's first paragraph to 3, and the footer shows 3
+
+**Export check** (Preserved): Front matter section format upperRoman→decimal, start page number [1, 1]→[3, 1]
+
+*LibreOffice display (p07-p10)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p07.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p07.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p08.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p09.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p10.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

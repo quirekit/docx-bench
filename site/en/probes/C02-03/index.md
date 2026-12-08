@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -85,6 +85,24 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Editing** (UI verdict: Editable): Paragraph dialog changes line spacing to exactly 20 pt (export line 400 exact) and another paragraph to double line spacing (line 480 auto)
+
+**Export check** (Preserved): The original 1.5 lines paragraph is exact 400 (expected exact 400), and the original at least paragraph is auto 480 (expected auto 480)
+
+*MROffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C02/p03.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -104,24 +122,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Editing** (UI verdict: Editable): Paragraph dialog changes line spacing to exactly 20 pt (export line 400 exact) and another paragraph to double line spacing (line 480 auto)
-
-**Export check** (Preserved): The original 1.5 lines paragraph is exact 400 (expected exact 400), and the original at least paragraph is auto 480 (expected auto 480)
-
-*MROffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C02/p03.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,16 +19,16 @@ C12 Review · Ordinary
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Unavailable | Partial | Partial |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | — | Preserved | Preserved |
-| [docx-editor](#docx-editor) | Pending review | Editable | Preserved | Preserved |
+| [docx-editor](#docx-editor) | Correct | Editable | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | — | Preserved | Preserved |
-| [Univer](#univer) | Pending review | — | Lost | Lost |
-| [JitWord](#jitword) | Pending review | — | Lost | Lost |
+| [Univer](#univer) | Missing | — | Lost | Lost |
+| [JitWord](#jitword) | Wrong | — | Lost | Lost |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
 
@@ -80,17 +80,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C12/p03.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: According to the UI and the PDF with margin comments (pages-markup): the move change is marked with green double strikethrough/double underline
-
-*LibreOffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p03.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -102,11 +91,22 @@ Display: Deviation · Editing: — · Round trip · as opened: Pending review ·
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 界面：移动修订以绿色双删除线/双下划线标示
+
+*LibreOffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p03.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the PDF with margin comments (pages-markup): the move change is marked with green double underline/double strikethrough
+**Display and round trip**: 编辑器渲染：移动修订以绿色双下划线/双删除线标示，带修订竖线
 
 *WordCraft display (p03)*
 
@@ -128,7 +128,7 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the converter PDF: the move is marked with double underline/double strikethrough (blue, green in Word)
+**Display and round trip**: 界面：移动以双下划线/双删除线标示（蓝色，Word 为绿色）
 
 *Euro-Office display (p03)*
 
@@ -148,9 +148,9 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
-Display: Pending review · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: Export keeps w:moveFrom/w:moveTo and the move range marks.
+**Display and round trip**: 界面：移动的丙段新位置绿色双下划线、原位置绿色双删除线，与 Word 移动样式一致；无修订竖线
 
 **Editing** (UI verdict: Editable): In the Changes panel, click ✓ to accept "Moved here" (pending 18 → 16) (→ 16); afterwards "丙段" appears once on this page.
 
@@ -177,9 +177,9 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: In export, w:moveFrom/w:moveTo are lost; the move is accepted directly, leaving only the moved "丙段".
+**Display and round trip**: 界面：丙段只在新位置以普通文字出现，原位置与移动标记都不显示，修订被直接接受
 
 *Univer display (p03)*
 
@@ -194,9 +194,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Lost · Roun
 
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
-Display: Pending review · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: Display to be checked in the interface; in the export w:moveFrom/w:moveTo and the move ranges are lost, and the text of paragraph 丙 becomes unmarked ordinary text in both the old and new places (only the paragraph mark insertion/deletion remains), so paragraph 丙 would be duplicated after accepting the changes
+**Display and round trip**: 界面：丙段在新旧两处都按普通文字显示、没有任何移动标记，读者看到的是重复段落；两处丙段字号也大于正文
 
 *JitWord display (p01)*
 

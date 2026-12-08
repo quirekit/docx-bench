@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -83,6 +83,24 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Editing** (UI verdict: Editable): In the Home → Paragraph group dialog, choose hanging 2 characters for Special and left indent 2 characters; export ind is left 420, hanging 420.
+
+**Export check** (Preserved): The first-line indent paragraph was changed to hanging; sample paragraphs with changed left indent: [1]
+
+*MROffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C02/p02.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -102,24 +120,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Editing** (UI verdict: Editable): In the Home → Paragraph group dialog, choose hanging 2 characters for Special and left indent 2 characters; export ind is left 420, hanging 420.
-
-**Export check** (Preserved): The first-line indent paragraph was changed to hanging; sample paragraphs with changed left indent: [1]
-
-*MROffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C02/p02.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

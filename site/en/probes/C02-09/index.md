@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Partial | Partial | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | Partial | Partial | — |
 | [WordCraft](#wordcraft) | Wrong | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Partial | — |
@@ -85,6 +85,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-09-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Punctuation compression, line-breaking rules (kinsoku) and auto space between Asian and Latin text are correct; the two paragraphs with "Allow punctuation to overflow the margin" off and "Control first and last characters per Chinese convention" off are still laid out by default, with the full stop left at the end of the first line
+
+**Editing** (UI verdict: Editable): On the "Asian Typography" page of the paragraph dialog, tick allow line-start punctuation compression and untick auto adjustment of spacing between Chinese and Western text/numbers; the exported topLinePunct and autoSpaceDE/DN are 0; the ribbon "Asian Typography" button is grayed out, and there is no document-level "compress punctuation only" setting
+
+**Export check** (Preserved): Punctuation compression changed (characterSpacingControl compressPunctuation→compressPunctuation, paragraph topLinePunct added 1); auto space between Asian and Latin text toggled in 2 places (off→on, counted only when the attribute is written explicitly)
+
+*MROffice display (p13)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C02/p13.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-09-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Punctuation compression, line-breaking rules (kinsoku) and auto space between Asian and Latin text are correct; the two paragraphs with "Allow punctuation to overflow the margin" off and "Control first and last characters per Chinese convention" off are still laid out by default, with the full stop left at the end of the first line
-
-**Editing** (UI verdict: Editable): On the "Asian Typography" page of the paragraph dialog, tick allow line-start punctuation compression and untick auto adjustment of spacing between Chinese and Western text/numbers; the exported topLinePunct and autoSpaceDE/DN are 0; the ribbon "Asian Typography" button is grayed out, and there is no document-level "compress punctuation only" setting
-
-**Export check** (Preserved): Punctuation compression changed (characterSpacingControl compressPunctuation→compressPunctuation, paragraph topLinePunct added 1); auto space between Asian and Latin text toggled in 2 places (off→on, counted only when the attribute is written explicitly)
-
-*MROffice display (p13)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
-- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C02/p13.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

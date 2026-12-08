@@ -19,8 +19,8 @@ C01 字符格式 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 错误 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | — | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | — | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 丢失 | — |
@@ -40,10 +40,10 @@ C01 字符格式 · 一般
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p13)*
+*WPS 桌面版 显示 (p12)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C01/p12.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：阴影与空心正确；阴文、阳文画成浅灰浮雕，与 Word 深色错位效果不同
-
-*LibreOffice 显示 (p12)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p12.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -95,6 +84,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C01/p12.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：阴影与空心正确；阴文、阳文画成浅灰浮雕，与 Word 深色错位效果不同
+
+*LibreOffice 显示 (p12)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p12.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C07 Table · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
@@ -40,12 +40,12 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p05-p07)*
+*WPS Office (desktop) display (p04-p06)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C07/p04.webp)
 - ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C07/p05.webp)
 - ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C07/p06.webp)
-- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C07/p07.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -80,19 +80,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![WPS Office (web) p05](https://quirekit.github.io/docx-bench/img/kdocs/C07/p05.webp)
 - ![WPS Office (web) p06](https://quirekit.github.io/docx-bench/img/kdocs/C07/p06.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Matches Word; after the round trip only the line break positions inside cells change
-
-*LibreOffice display (p04-p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p04.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p06.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -105,6 +92,19 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C07/p04.webp)
 - ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C07/p05.webp)
 - ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C07/p06.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Matches Word; after the round trip only the line break positions inside cells change
+
+*LibreOffice display (p04-p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p04.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p06.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

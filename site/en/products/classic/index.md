@@ -11,7 +11,7 @@ Peer · ranked #2 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
+| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.6** | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 | main 0402ffd43f |
 
 88.7 on common display probes; round trip preserves almost everything. The problems are the comma-style emphasis mark, unequal-width columns, gradient and pattern fills on shapes, legacy VML shapes, and tracked changes coloured by type instead of by author. On editing, 10 common items, including header/footer page-number settings, gutter and section-break type, are not yet "Editable"; they are in the backlog and being fixed.
 
@@ -19,7 +19,7 @@ Progress on fixing these deductions is public item by item on [Classic progress]
 
 Results reflect only the version tested. Later updates to QuireKit Classic are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (28 below full marks, 88 full marks)
+## Display deductions (29 below full marks, 88 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@ Results reflect only the version tested. Later updates to QuireKit Classic are n
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#classic) | Common | Deviation | Structure is correct, but the nested fraction 1/2 in the numerator shrinks to script size (close to body size in Word), and the spacing between the first and second equations is tight |
 | [C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md#classic) | Common | Deviation | The content of all five controls is there, and the check box is shown as ☒/☐ as in Word; but "可含加粗" is not shown as bold; the bold mark is there, but the synthetic bold stroke is too thin (0.44px) and looks regular; the same in the old version, not a regression |
 | [C07-08 Floating tables and text wrapping](https://quirekit.github.io/docx-bench/en/probes/C07-08/index.md#classic) | Ordinary | Wrong | Both floating tables are shown as ordinary tables on their own lines, the first is not on the right, and the body text does not wrap |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#classic) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#classic) | Ordinary | Wrong | Gradient, outline and shadow are all not displayed, and the arch and wave warps do not take effect, so it displays as ordinary bold text |
 | [C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#classic) | Ordinary | Wrong | The first index entry is split: “表格” is pushed to the right end and the page numbers “2, 6” start a new line, and the other entries are correct |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#classic) | Ordinary | Missing | The enclosed characters are not shown at all (empty after "缩小文字型/增大圈号型"). |
@@ -123,6 +124,11 @@ Results reflect only the version tested. Later updates to QuireKit Classic are n
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
 - ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
+
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C08/p09.webp)
 
 *C08-10 WordArt · Display Wrong*
 
@@ -541,7 +547,7 @@ Results reflect only the version tested. Later updates to QuireKit Classic are n
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-classic/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-classic/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/classic-vs-libreoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/classic-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/classic-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/classic-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/classic-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/classic-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/classic-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/classic-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/classic-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/classic-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-classic/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-classic/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/classic-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/classic-vs-libreoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/classic-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/classic-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/classic-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/classic-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/classic-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/classic-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/classic-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/classic-vs-jitword/index.md)
 
 ---
 

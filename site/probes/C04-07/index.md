@@ -19,8 +19,8 @@ C04 编号与列表 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
 - ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C04/p08.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：四种分隔方式一致；往返后正文折行位置略变（标点压缩），制表与缩进位置不变
-
-*LibreOffice 显示 (p07)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p07.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -95,6 +84,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
 - ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C04/p07.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：四种分隔方式一致；往返后正文折行位置略变（标点压缩），制表与缩进位置不变
+
+*LibreOffice 显示 (p07)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p07.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p07.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

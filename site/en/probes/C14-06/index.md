@@ -19,8 +19,8 @@ C14 Special Chinese typography · Ordinary
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Missing | Unavailable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [MROffice](#mroffice) | Wrong | — | Preserved | Pending review |
+| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Partial | — |
@@ -75,6 +75,18 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![WPS Office (web) p06](https://quirekit.github.io/docx-bench/img/kdocs/C14/p06.webp)
 - ![WPS Office (web) p07](https://quirekit.github.io/docx-bench/img/kdocs/C14/p07.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
+
+**Display and round trip**: 文本框竖排生效但文字列贴在框左侧（Word 靠右）；整节竖排（p07）按横排显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
+
+*MROffice display (p06-p07)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C14/p06.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C14/p07.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -90,18 +102,6 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C14/reopen/export/p03.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
-
-**Display and round trip**: 文本框竖排生效但文字列贴在框左侧（Word 靠右）；整节竖排（p07）按横排显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
-
-*MROffice display (p06-p07)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
-- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C14/p06.webp)
-- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C14/p07.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

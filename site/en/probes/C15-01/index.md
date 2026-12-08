@@ -19,8 +19,8 @@ C15 Controls and objects · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,26 +85,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C15/edit/C15-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C15/edit/C15-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Matches Word
-
-**Editing** (UI verdict: Editable): Type in the plain text control, choose "选项三" in the drop-down list, choose 20 March in the date picker, and click to check the check box; export keeps all of them.
-
-**Export check** (Preserved): Reflected 4/4: text, drop-down item, date, check box.
-
-*LibreOffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p01.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -125,11 +105,31 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C15/edit/C15-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C15/edit/C15-01-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 五种控件内容都在，复选框 ☒/☐ 正确（字符略小）；但格式文本中的“可含加粗”在界面中未显示加粗；控件灰色底纹为编辑器字段标记，不计
+
+**Editing** (UI verdict: Editable): Type in the plain text control, choose "选项三" in the drop-down list, choose 20 March in the date picker, and click to check the check box; export keeps all of them.
+
+**Export check** (Preserved): Reflected 4/4: text, drop-down item, date, check box.
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Matches Word (check box character slightly smaller)
+**Display and round trip**: 与 Word 一致，“可含加粗”加粗显示（复选框字符略小）
 
 **Editing** (UI verdict: Editable): Typed xy in the plain-text control; opened the drop-down arrow and chose 选项三; the date control opened a calendar and 20 March was chosen; clicking the check box checked it; the export updates the sdt content, fullDate and checked
 

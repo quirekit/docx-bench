@@ -19,8 +19,8 @@ C07 表格 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 保留 | — |
@@ -40,10 +40,10 @@ C07 表格 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p10)*
+*WPS 桌面版 显示 (p09)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C07/p10.webp)
+- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C07/p09.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -85,31 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C07/edit/C07-06-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
-
-**显示与往返**：“旋转 90 度”中文字符直立堆叠而非侧躺；往返后“竖排文字”变为整体旋转
-
-**编辑操作**（界面判定 可编辑）：Table → Properties：Borders 页把单元格内边距改为 0.5 cm，Text Flow 页设垂直居中、文字方向改为竖排（从上到下）
-
-**导出核对**（保留）：变化的单元格数：边距 6，垂直对齐 1，文字方向 2
-
-*LibreOffice 显示 (p09)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p09.webp)
-
-*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
-
-- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
-- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p09.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -130,11 +105,36 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C07/edit/C07-06-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
+
+**显示与往返**：“旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒；往返后“竖排文字”变为整体旋转
+
+**编辑操作**（界面判定 可编辑）：Table → Properties：Borders 页把单元格内边距改为 0.5 cm，Text Flow 页设垂直居中、文字方向改为竖排（从上到下）
+
+**导出核对**（保留）：变化的单元格数：边距 6，垂直对齐 1，文字方向 2
+
+*LibreOffice 显示 (p09)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p09.webp)
+
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p09.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C07/edit/C07-06-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：单元格边距与垂直对齐正确，“旋转 90 度”中数字“90”方向颠倒显示为“06”
+**显示与往返**：单元格边距与垂直对齐正确，“旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒显示为“06”
 
 **编辑操作**（界面判定 可编辑）：表布局：对齐方式改为垂直居中、文字方向改为竖排、单元格边距左边距改为 0.5 cm（作用于整表）
 

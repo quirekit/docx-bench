@@ -19,8 +19,8 @@ C08 图片与绘图 · 一般
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 错误 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | — | 部分 | — |
 | [MROffice](#mroffice) | 错误 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | — | 部分 | — |
 | [WordCraft](#wordcraft) | 错误 | — | 部分 | — |
 | [GenOffice](#genoffice) | 错误 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -40,10 +40,10 @@ C08 图片与绘图 · 一般
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p12)*
+*WPS 桌面版 显示 (p10)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -74,22 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![WPS 网页版 p11](https://quirekit.github.io/docx-bench/img/kdocs/C08/p11.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 错误 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
-
-**显示与往返**：渐变缺失为纯红，拱形字与第一行重叠，波形字被放大；往返后拱形与波形形状改变
-
-*LibreOffice 显示 (p10)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p10.webp)
-
-*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
-
-- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p09.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -101,11 +85,27 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C08/p10.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 错误 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
+
+**显示与往返**：界面：第一行渐变缺失为纯红；拱形字弧度很小并紧贴第一行；波形字被放大、几乎无波形；往返后拱形与波形形状改变
+
+*LibreOffice 显示 (p10)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p10.webp)
+
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p09.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 错误 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
 
-**显示与往返**：渐变缺失为深灰，拱形字与波形字均未变形为平直文字，波形字颜色错误；往返后渐变与拱形恢复，但波形字被放大变平
+**显示与往返**：界面：第一行渐变与轮廓生效；拱形字有弧度但字形严重拉伸变形、笔画互相挤叠；波形字明显放大；往返后渐变与拱形恢复，但波形字被放大变平
 
 *WordCraft 显示 (p10)*
 

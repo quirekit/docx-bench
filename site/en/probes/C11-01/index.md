@@ -19,8 +19,8 @@ C11 Footnotes and endnotes · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Partial | Partial | — |
 | [MROffice](#mroffice) | Wrong | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | Partial | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
@@ -88,6 +88,27 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Restart every page takes effect, but footnote numbers are shown as Arabic numerals 1, 2, 3 instead of circled digits, and the footnote text size is larger than in Word; the as-opened export is byte-identical to the original file, "【已编辑】" appears only at the end of the first line's heading, and nothing else is changed
+
+**Editing** (UI verdict: Partial): After dragging to select to "第二处引用" and using References → Insert Footnote, the new footnote on the page is numbered 2 and later ones shift; Footnote and Endnote settings change the number format to a, b, c and keep restart every page, and the exported numFmt lowerLetter is correct; but in the export the new footnote's reference points to an empty footnote (id 13), the text lands in id 14 which has no reference, and the format list lacks the original's circled digits
+
+**Export check** (Partial): Footnote references 5→6 (with an empty footnote); number format decimalEnclosedCircleChinese→lowerLetter; the new footnote is empty
+
+*MROffice display (p01-p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round trip · after editing: —
@@ -113,27 +134,6 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round 
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Restart every page takes effect, but footnote numbers are shown as Arabic numerals 1, 2, 3 instead of circled digits, and the footnote text size is larger than in Word; the as-opened export is byte-identical to the original file, "【已编辑】" appears only at the end of the first line's heading, and nothing else is changed
-
-**Editing** (UI verdict: Partial): After dragging to select to "第二处引用" and using References → Insert Footnote, the new footnote on the page is numbered 2 and later ones shift; Footnote and Endnote settings change the number format to a, b, c and keep restart every page, and the exported numFmt lowerLetter is correct; but in the export the new footnote's reference points to an empty footnote (id 13), the text lands in id 14 which has no reference, and the format list lacks the original's circled digits
-
-**Export check** (Partial): Footnote references 5→6 (with an empty footnote); number format decimalEnclosedCircleChinese→lowerLetter; the new footnote is empty
-
-*MROffice display (p01-p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

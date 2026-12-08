@@ -4,10 +4,10 @@
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) | **54.0** | 55.7 | 38.4 | 73.1 | 58.1 | 51.4 | 16.7 | 1.6.3 |
-| 2 | [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) | **38.5** | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 | 4.4 |
+| 1 | [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) | **53.0** | 53.7 | 38.4 | 73.1 | 57.1 | 46.5 | 16.7 | 1.6.3 |
+| 2 | [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) | **38.9** | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 | 4.4 |
 
-The table lists only the 90 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, Univer leads by 267 weight points and JitWord by 126. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 92 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, Univer leads by 281 weight points and JitWord by 134. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -37,10 +37,12 @@ The table lists only the 90 probes where their verdicts differ, with each side's
 | [C04-05 Legal-style numbering](https://quirekit.github.io/docx-bench/en/probes/C04-05/index.md) | Common | Correct | Deviation | same |  | Preserved | Partial |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md) | Common | same |  | same |  | Preserved | Partial |
 | [C04-07 Tab and space after the number](https://quirekit.github.io/docx-bench/en/probes/C04-07/index.md) | Ordinary | Correct | Wrong | same |  | Preserved | Partial |
-| [C05-01 Mixed paper sizes and orientations](https://quirekit.github.io/docx-bench/en/probes/C05-01/index.md) | Common | same |  | Editable | Unavailable | same |  |
-| [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md) | Common | same |  | Partial | Unavailable | same |  |
-| [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md) | Common | same |  | Partial | Unavailable | Partial | Preserved |
+| [C05-01 Mixed paper sizes and orientations](https://quirekit.github.io/docx-bench/en/probes/C05-01/index.md) | Common | Correct | Missing | Editable | Unavailable | same |  |
+| [C05-02 Margins and gutter](https://quirekit.github.io/docx-bench/en/probes/C05-02/index.md) | Common | Correct | Missing | same |  | same |  |
+| [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md) | Common | Correct | Missing | Partial | Unavailable | same |  |
+| [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md) | Common | Deviation | Missing | Partial | Unavailable | Partial | Preserved |
 | [C05-05 Document grid](https://quirekit.github.io/docx-bench/en/probes/C05-05/index.md) | Common | Wrong | Deviation | same |  | same |  |
+| [C05-06 Page border](https://quirekit.github.io/docx-bench/en/probes/C05-06/index.md) | Ordinary | Correct | Missing | same |  | same |  |
 | [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md) | Ordinary | same |  | same |  | Lost | Partial |
 | [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md) | Ordinary | same |  | same |  | Lost | Preserved |
 | [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md) | Common | same |  | same |  | Partial | Preserved |
@@ -83,9 +85,9 @@ The table lists only the 90 probes where their verdicts differ, with each side's
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md) | Common | Correct | Missing | Editable | Unavailable | Preserved | Lost |
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md) | Common | Correct | Missing | same |  | Preserved | Lost |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md) | Ordinary | Correct | Missing | same |  | Preserved | Lost |
-| [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md) | Common | same |  | Unavailable | Editable | Lost | Preserved |
-| [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md) | Ordinary | same |  | same |  | Lost | Partial |
-| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md) | Common | same |  | Unavailable | Partial | Lost | Partial |
+| [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md) | Common | Missing | Correct | Unavailable | Editable | Lost | Preserved |
+| [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md) | Ordinary | Wrong | Correct | same |  | Lost | Partial |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md) | Common | Missing | Deviation | Unavailable | Partial | Lost | Partial |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md) | Common | same |  | Editable | Partial | Partial | Corrupted |
 | [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md) | Common | same |  | Editable | Partial | Preserved | Corrupted |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md) | Common | same |  | Editable | Partial | Preserved | Corrupted |
@@ -399,6 +401,12 @@ The table lists only the 90 probes where their verdicts differ, with each side's
 - ![Univer after editing](https://quirekit.github.io/docx-bench/img/univer/C05/edit/C05-01-after.webp)
 - ![JitWord after editing](https://quirekit.github.io/docx-bench/img/jitword/C05/edit/C05-01-after.webp)
 
+*C05-02 Margins and gutter: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C05/p04.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C05/p01.webp)
+
 *C05-03 Section break types: display, Word's reference on the left*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
@@ -432,6 +440,12 @@ The table lists only the 90 probes where their verdicts differ, with each side's
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p10.webp)
 - ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C05/p10.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C05/p02.webp)
+
+*C05-06 Page border: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p11.webp)
+- ![Univer p34](https://quirekit.github.io/docx-bench/img/univer/C05/p34.webp)
+- ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C05/p03.webp)
 
 *C05-07 Line numbers: display, Word's reference on the left*
 

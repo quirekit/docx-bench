@@ -19,8 +19,8 @@ C09 Charts · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Preserved only | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Wrong | Preserved only | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Preserved only | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,24 +85,6 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Editing** (UI verdict: Editable): In chart edit mode, select the "访问量" series with the element drop-down → Format Selection: change the line to red and the marker to a square of 0.35 cm.
-
-**Export check** (Preserved): Lines with changed color ['访问量'], lines with changed markers ['访问量']
-
-*LibreOffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p02.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -122,6 +104,24 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-02-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Editing** (UI verdict: Editable): In chart edit mode, select the "访问量" series with the element drop-down → Format Selection: change the line to red and the marker to a square of 0.35 cm.
+
+**Export check** (Preserved): Lines with changed color ['访问量'], lines with changed markers ['访问量']
+
+*LibreOffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p02.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -23,3 +23,9 @@ __pycache__/
 !/results/*/blind/
 /results/*/blind/*
 !/results/*/blind/*.csv
+!/results/*/rejudge/
+/results/*/rejudge/*
+!/results/*/rejudge/*.csv
+!/results/*/rejudge/*.md
+!/results/*/rejudge/*.txt
+!/results/*/rejudge/answers/

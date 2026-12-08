@@ -19,8 +19,8 @@ C10 域与引用 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -80,6 +80,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：目录多级缩进、点状前导符与右对齐页码与 Word 一致；原样导出与原文件逐字节相同；编辑导出“【已编辑】”只出现在首段标题末尾，其余部件未变
+
+**编辑操作**（界面判定 可编辑）：在本页末尾回车输入“新增小节”，从样式窗格“在文档中”套用 heading 2，再用引用 → 更新目录选“更新整个目录”，目录出现新的二级条目，导出 TOC2 条目与 pStyle 正确；新标题没有自动带上章节编号
+
+**导出核对**（保留）：全文标题 6→7 个，新标题 ['范围调整', '新增小节']；目录中出现 ['新增小节']
+
+*MROffice 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C10/p01.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -104,26 +124,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：目录多级缩进、点状前导符与右对齐页码与 Word 一致；原样导出与原文件逐字节相同；编辑导出“【已编辑】”只出现在首段标题末尾，其余部件未变
-
-**编辑操作**（界面判定 可编辑）：在本页末尾回车输入“新增小节”，从样式窗格“在文档中”套用 heading 2，再用引用 → 更新目录选“更新整个目录”，目录出现新的二级条目，导出 TOC2 条目与 pStyle 正确；新标题没有自动带上章节编号
-
-**导出核对**（保留）：全文标题 6→7 个，新标题 ['范围调整', '新增小节']；目录中出现 ['新增小节']
-
-*MROffice 显示 (p01)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C10/p01.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

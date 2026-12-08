@@ -19,8 +19,8 @@ C08 Pictures and drawing · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Missing | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Partial | — |
 | [GenOffice](#genoffice) | Wrong | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Partial | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p14)*
+*WPS Office (desktop) display (p12)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C08/p14.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,6 +85,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-12-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-12-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: All VML shapes are shown, but the rectangular text box is placed below the ellipse and triangle on a new line, and the floating rounded rectangle is shown with square corners
+
+**Editing** (UI verdict: Editable): The VML ellipse can be selected with a single click; Shape Format → Shape Fill changed to green, exported as 00B050; on export this ellipse is rewritten from VML to a DrawingML shape
+
+**Export check** (Preserved): Shapes 5→5; new fill colors: ['00b050']; VML position styles changed: none (XML comparison only).
+
+*MROffice display (p12)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C08/p12.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-12-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-12-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: All VML shapes are shown, but the rectangular text box is placed below the ellipse and triangle on a new line, and the floating rounded rectangle is shown with square corners
-
-**Editing** (UI verdict: Editable): The VML ellipse can be selected with a single click; Shape Format → Shape Fill changed to green, exported as 00B050; on export this ellipse is rewritten from VML to a DrawingML shape
-
-**Export check** (Preserved): Shapes 5→5; new fill colors: ['00b050']; VML position styles changed: none (XML comparison only).
-
-*MROffice display (p12)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C08/p12.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

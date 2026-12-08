@@ -19,8 +19,8 @@ C01 Character formatting · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Wrong | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | — | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | — | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p13)*
+*WPS Office (desktop) display (p12)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C01/p12.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -74,17 +74,6 @@ Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![WPS Office (web) p12](https://quirekit.github.io/docx-bench/img/kdocs/C01/p12.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Shadow and outline are correct; engrave and emboss are drawn as a light gray relief, unlike Word’s dark offset effect
-
-*LibreOffice display (p12)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p12.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -95,6 +84,17 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C01/p12.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Shadow and outline are correct; engrave and emboss are drawn as a light gray relief, unlike Word’s dark offset effect
+
+*LibreOffice display (p12)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p12.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

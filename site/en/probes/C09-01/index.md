@@ -19,8 +19,8 @@ C09 Charts · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Preserved only | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Preserved only | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,24 +85,6 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Editing** (UI verdict: Editable): Double-clicking the chart enters editing; View → Data table changes 华东 Q1 to 60, and the columns update accordingly; double-clicking the title appends "（已改）"
-
-**Export check** (Preserved): Charts with changed data [1], charts with changed title [1] (cached values only; the embedded workbook was not checked)
-
-*LibreOffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p01.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -122,6 +104,24 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Editing** (UI verdict: Editable): Double-clicking the chart enters editing; View → Data table changes 华东 Q1 to 60, and the columns update accordingly; double-clicking the title appends "（已改）"
+
+**Export check** (Preserved): Charts with changed data [1], charts with changed title [1] (cached values only; the embedded workbook was not checked)
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

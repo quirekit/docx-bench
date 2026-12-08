@@ -16,11 +16,11 @@ C16 Internationalization · Rare
 
 | Editor | Display | Editing | Round trip · as opened | Round trip · after editing |
 | --- | --- | --- | --- | --- |
-| [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
+| [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -34,9 +34,9 @@ The editing column applies the export check: a change made in the UI but missing
 
 ### [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) 12.1.29182
 
-Display: Deviation · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: In the interface, Devanagari and Thai glyph combinations are correct (letter-by-letter scattering appears only in the PDF), and the long Thai sentence wraps in the middle of the word "ภาษา"; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph
+**Display and round trip**: 界面中天城文与泰文字形组合正确（逐字分散只出现在 PDF），泰文在“ภา|ษา”处折行与 Word 相同；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
@@ -74,17 +74,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
 - ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C16/p03.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Glyphs are correct, and Thai breaks lines at word boundaries.
-
-*LibreOffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C16/p03.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -95,6 +84,17 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C16/p03.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Glyphs are correct, and Thai breaks lines at word boundaries.
+
+*LibreOffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C16/p03.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

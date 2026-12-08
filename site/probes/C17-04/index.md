@@ -19,8 +19,8 @@ C17 文档级设置 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 待复核 | 待复核 |
 | [QuireKit Classic](#classic) | 正确 | — | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 待复核 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | — | 保留 | 待复核 |
+| [LibreOffice](#libreoffice) | 偏差 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -67,17 +67,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
 - ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C17/p04.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：主题色与主题字体正确（中文楷体为字体替换）；往返后首段字距略有变化
-
-*LibreOffice 显示 (p04)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p04.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
@@ -88,6 +77,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C17/p04.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：主题色与 Georgia/Verdana、中文黑体/楷体主题字体正确，但强调色行中文未加粗；往返后首段字距略有变化
+
+*LibreOffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p04.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

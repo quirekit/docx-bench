@@ -19,8 +19,8 @@ C10 Fields and references · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -80,6 +80,26 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: The table of contents multilevel indents, dotted leaders and right-aligned page numbers match Word; the as-opened export is byte-identical to the original file; in the edited export, "【已编辑】" appears only at the end of the first paragraph's heading, and other parts are unchanged
+
+**Editing** (UI verdict: Editable): Press Enter at the end of this page and type "新增小节"; apply heading 2 from the In Document list of the styles pane, then References → Update Table, choosing "Update entire table"; a new level-2 entry appears in the table of contents, and export has the TOC2 entry and pStyle correct; the new heading does not automatically get a chapter number.
+
+**Export check** (Preserved): Headings in the whole text 6→7; new headings ['范围调整', '新增小节']; appearing in the table of contents ['新增小节']
+
+*MROffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C10/p01.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -104,26 +124,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: The table of contents multilevel indents, dotted leaders and right-aligned page numbers match Word; the as-opened export is byte-identical to the original file; in the edited export, "【已编辑】" appears only at the end of the first paragraph's heading, and other parts are unchanged
-
-**Editing** (UI verdict: Editable): Press Enter at the end of this page and type "新增小节"; apply heading 2 from the In Document list of the styles pane, then References → Update Table, choosing "Update entire table"; a new level-2 entry appears in the table of contents, and export has the TOC2 entry and pStyle correct; the new heading does not automatically get a chapter number.
-
-**Export check** (Preserved): Headings in the whole text 6→7; new headings ['范围调整', '新增小节']; appearing in the table of contents ['新增小节']
-
-*MROffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C10/p01.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

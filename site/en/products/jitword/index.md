@@ -11,13 +11,13 @@ Peer · ranked #13 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) | **38.5** | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 | 4.4 |
+| 1 | [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) | **38.9** | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 | 4.4 |
 
 the Word view is one continuous unpaginated sheet, and pages, sections, headers and footers, charts and footnotes are not shown; export regenerates the file, losing every chart and footnote, and equation documents cannot be opened in Word because & is not escaped.
 
 Results reflect only the version tested. Later updates to JitWord are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (84 below full marks, 29 full marks)
+## Display deductions (88 below full marks, 31 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -69,6 +69,8 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 | [C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#jitword) | Common | Deviation | The A2/A3 conflict is shown as a blue single line instead of a red double line, and horizontal-stripe shading is shown as solid; in the export the red double line at the conflict is kept, but the 25% pattern shading and the horizontal stripes are lost and become solid |
 | [C10-01 Table of contents](https://quirekit.github.io/docx-bench/en/probes/C10-01/index.md#jitword) | Common | Deviation | The Word view is one continuous unpaginated sheet (not a downgrade); the table of contents shows multilevel indents, dotted leaders and page numbers, but the leaders end before the page numbers, page numbers are not right-aligned to the text area edge, entry line spacing is too large, and the text uses font substitution; after the round trip the TOC field is kept, but the indents of level 2 and 3 entries become smaller and the font size of level 1 entries becomes larger; in the edited export, "【已编辑】" appears only at the end of the first heading paragraph, and the rest matches the as-opened export |
 | [C10-04 Hyperlinks and bookmarks](https://quirekit.github.io/docx-bench/en/probes/C10-04/index.md#jitword) | Common | Deviation | The hyperlink text is shown in bold with a bold underline; after the round trip the external link is preserved, but the screen tip is lost, the bookmarks “示例书签” and “插入点书签” are lost, and the internal link target of the bookmark becomes a nonexistent “____” |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#jitword) | Common | Deviation | 界面：新格式正确显示，但没有任何格式修订标示与修订竖线 |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#jitword) | Common | Deviation | 界面：修订按类型（插入绿、删除红）而非按作者着色，“实施日期另行通知”加粗显示但无格式修订标示；批注只有范围高亮 |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#jitword) | Common | Deviation | The Word view is one continuous unpaginated sheet (not a downgrade); inline fractions, radicals and subscripts are correct, but the linear fraction 1/4 and the skewed fraction 3/8 are both shown as stacked fractions; in word/document.xml of the exported DOCX the "&" in the equation text is not escaped, so the XML is invalid, and both the as-opened export and the edited export report errors and cannot be opened in Word |
 | [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md#jitword) | Common | Deviation | Unnumbered display equations are centered correctly, but the two numbered equations are not centered, the number follows the equation instead of being right-aligned, and the fraction in equation (2) shrinks to inline size; the export cannot be opened because "&" is not escaped |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#jitword) | Common | Deviation | Structure is correct, but the nested fraction 1/2 in the numerator shrinks to script size and the line spacing of the three equations is squeezed; the export cannot be opened because “&” is not escaped |
@@ -86,11 +88,13 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#jitword) | Ordinary | Wrong | None of the five text boxes is positioned by its reference: the box relative to the margin lands on the C08-02 body text, the four boxes relative to page, column, paragraph and character press on the later part of this probe and the content of C08-06 and C08-07, and the two-column section is shown as a single column; after export, the box relative to the bottom right of the margin moves to the top left corner of the page |
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#jitword) | Ordinary | Wrong | Crop is correct, but the three pictures with horizontal flip, vertical flip and rotate 90° plus horizontal flip are not flipped, and the picture rotated 30° extends out of its cell and presses on the one above; after export the three flips are lost |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md#jitword) | Ordinary | Wrong | The polyline polygon, straight arrow, elbow connector and green dashed curve display, but the red Bezier curve, orange left-right arrow and gray arc arrow are missing; these three objects are lost after export |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#jitword) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示，也未保留占位高度 |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#jitword) | Ordinary | Wrong | Gradient, outline and shadow are all not displayed, and the arch and wave warps do not take effect, so it displays as ordinary colored bold text; the WordArt effects are lost after export |
 | [C09-04 Scatter chart](https://quirekit.github.io/docx-bench/en/probes/C09-04/index.md#jitword) | Ordinary | Missing | The scatter chart is not displayed; only the description text remains; the export contains no chart, and the chart is lost in Word |
 | [C10-06 Calculation fields and IF fields](https://quirekit.github.io/docx-bench/en/probes/C10-06/index.md#jitword) | Ordinary | Wrong | The nested IF field takes the inner field code as the result and shows "4 > 3 "条件成立" "条件不成立" 条件成立" (the code leaks into the result); the formula and the table sum results are correct. After the round trip the field code leaks in the same way, and the formula, SUM and AVERAGE fields are flattened into static text. |
 | [C10-07 Mail merge field](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md#jitword) | Ordinary | Wrong | The IF field code in the salutation line leaks as “«收件人»«性别» = “女” “女士” “先生” 先生：” (Word shows “«收件人»先生：”); it leaks the same way after the round trip, and MERGEFIELD is frozen into static text |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#jitword) | Ordinary | Missing | The four footnotes, short separator and continuation separator are not shown; all footnotes are lost in export. |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#jitword) | Ordinary | Wrong | 界面：丙段在新旧两处都按普通文字显示、没有任何移动标记，读者看到的是重复段落；两处丙段字号也大于正文 |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#jitword) | Ordinary | Missing | The enclosed characters are not shown at all (empty after "缩小文字型/增大圈号型"); the enclosed characters are lost after the round trip. |
 | [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#jitword) | Ordinary | Missing | The horizontal-in-vertical “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text; the export contains no eastAsianLayout, and horizontal in vertical is lost after the round trip |
 | [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#jitword) | Ordinary | Missing | Combine characters (two lines in one) does not take effect: the text is shown on a single line and the brackets are not shown. After the round trip, combine characters is lost and becomes ordinary text. |
@@ -362,6 +366,17 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C10/p02.webp)
 
+*C12-02 Tracked formatting changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+
+*C12-06 Multiple authors · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
+- ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C12/p02.webp)
+
 *C13-01 Inline equation · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
@@ -454,6 +469,11 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C08/p03.webp)
 - ![JitWord p04](https://quirekit.github.io/docx-bench/img/jitword/C08/p04.webp)
 
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![JitWord p05](https://quirekit.github.io/docx-bench/img/jitword/C08/p05.webp)
+
 *C08-10 WordArt · Display Wrong*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -479,6 +499,11 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![JitWord p02](https://quirekit.github.io/docx-bench/img/jitword/C11/p02.webp)
 - ![JitWord p03](https://quirekit.github.io/docx-bench/img/jitword/C11/p03.webp)
+
+*C12-03 Moved tracked change · Display Wrong*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![JitWord p01](https://quirekit.github.io/docx-bench/img/jitword/C12/p01.webp)
 
 *C14-02 Enclosed characters · Display Missing*
 
@@ -954,7 +979,7 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 | [C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#jitword) | Common | Lost | The Word view is one continuous unpaginated sheet (not a downgrade); footnote reference marks in the body and footnotes at the page bottom are all not shown; in the export, footnote references and footnote content are all lost (footnotes.xml keeps only the separators); in the edited export, "【已编辑】" appears only at the end of the first heading paragraph, and the rest matches the as-opened export |
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md#jitword) | Common | Lost | The long footnote and its reference mark are not displayed, so continuation and “(continued on next page)” cannot be shown; all footnotes are lost in the export |
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md#jitword) | Common | Lost | Section-end endnotes i, ii and the document-end endnote iii and their reference marks are all not displayed; the export contains no endnotes.xml, and all endnotes are lost |
-| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#jitword) | Common | Lost | Display to be checked in the interface; in the export the 3 w:rPrChange and 1 w:pPrChange are all lost, and the formatting changes are directly accepted |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#jitword) | Common | Lost | 界面：新格式正确显示，但没有任何格式修订标示与修订竖线 |
 | [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#jitword) | Common | Lost | Display to be checked in the interface; the exported comments.xml is empty, and the 4 comment ranges and references, reply relations and resolved status (commentsExtended.xml) are all lost |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#jitword) | Common | Corrupted | The Word view is one continuous unpaginated sheet (not a downgrade); inline fractions, radicals and subscripts are correct, but the linear fraction 1/4 and the skewed fraction 3/8 are both shown as stacked fractions; in word/document.xml of the exported DOCX the "&" in the equation text is not escaped, so the XML is invalid, and both the as-opened export and the edited export report errors and cannot be opened in Word |
 | [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md#jitword) | Common | Corrupted | Unnumbered display equations are centered correctly, but the two numbered equations are not centered, the number follows the equation instead of being right-aligned, and the fraction in equation (2) shrinks to inline size; the export cannot be opened because "&" is not escaped |
@@ -981,7 +1006,7 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 | [C10-02 Caption](https://quirekit.github.io/docx-bench/en/probes/C10-02/index.md#jitword) | Common | Partial | Figure 1-1 and Tables 2-1 to 2-3 are numbered correctly. After the round trip it looks the same in Word, but the STYLEREF/SEQ caption fields are flattened into static text. |
 | [C10-03 Cross-reference](https://quirekit.github.io/docx-bench/en/probes/C10-03/index.md#jitword) | Common | Partial | The referenced heading numbers, text, page numbers and captions are all correct (page numbers are the original cached values); after the round trip the display is consistent, but REF/PAGEREF fields are flattened into static text and the _Ref bookmarks are lost. |
 | [C10-04 Hyperlinks and bookmarks](https://quirekit.github.io/docx-bench/en/probes/C10-04/index.md#jitword) | Common | Partial | The hyperlink text is shown in bold with a bold underline; after the round trip the external link is preserved, but the screen tip is lost, the bookmarks “示例书签” and “插入点书签” are lost, and the internal link target of the bookmark becomes a nonexistent “____” |
-| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#jitword) | Common | Partial | Display to be checked in the interface; the insertions/deletions and authors of 甲, 乙 and 丙 are preserved, while reviewer 丁's formatting change (w:rPrChange) and two comments are lost |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#jitword) | Common | Partial | 界面：修订按类型（插入绿、删除红）而非按作者着色，“实施日期另行通知”加粗显示但无格式修订标示；批注只有范围高亮 |
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md#jitword) | Ordinary | Lost | Neither the single-line black box nor the red double-line box is shown; the export contains no character border |
 | [C01-10 Hidden text](https://quirekit.github.io/docx-bench/en/probes/C01-10/index.md#jitword) | Ordinary | Lost | Display is correct; on export the hidden text content is deleted directly, so the appearance in Word is unchanged but the hidden text no longer exists |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#jitword) | Ordinary | Lost | Shadow, outline, engrave and emboss are all shown as ordinary text; the export contains none of these four effects |
@@ -994,7 +1019,7 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 | [C10-06 Calculation fields and IF fields](https://quirekit.github.io/docx-bench/en/probes/C10-06/index.md#jitword) | Ordinary | Lost | The nested IF field takes the inner field code as the result and shows "4 > 3 "条件成立" "条件不成立" 条件成立" (the code leaks into the result); the formula and the table sum results are correct. After the round trip the field code leaks in the same way, and the formula, SUM and AVERAGE fields are flattened into static text. |
 | [C10-07 Mail merge field](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md#jitword) | Ordinary | Lost | The IF field code in the salutation line leaks as “«收件人»«性别» = “女” “女士” “先生” 先生：” (Word shows “«收件人»先生：”); it leaks the same way after the round trip, and MERGEFIELD is frozen into static text |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#jitword) | Ordinary | Lost | The four footnotes, short separator and continuation separator are not shown; all footnotes are lost in export. |
-| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#jitword) | Ordinary | Lost | Display to be checked in the interface; in the export w:moveFrom/w:moveTo and the move ranges are lost, and the text of paragraph 丙 becomes unmarked ordinary text in both the old and new places (only the paragraph mark insertion/deletion remains), so paragraph 丙 would be duplicated after accepting the changes |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#jitword) | Ordinary | Lost | 界面：丙段在新旧两处都按普通文字显示、没有任何移动标记，读者看到的是重复段落；两处丙段字号也大于正文 |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#jitword) | Ordinary | Lost | The enclosed characters are not shown at all (empty after "缩小文字型/增大圈号型"); the enclosed characters are lost after the round trip. |
 | [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#jitword) | Ordinary | Lost | The horizontal-in-vertical “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text; the export contains no eastAsianLayout, and horizontal in vertical is lost after the round trip |
 | [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#jitword) | Ordinary | Lost | Combine characters (two lines in one) does not take effect: the text is shown on a single line and the brackets are not shown. After the round trip, combine characters is lost and becomes ordinary text. |
@@ -1013,7 +1038,7 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md#jitword) | Ordinary | Partial | The in-line group is correct, but the floating copy is left-aligned rather than horizontally centered, and the arrow tip presses into the body text below; after export the floating copy is still left-aligned. |
 | [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md#jitword) | Ordinary | Partial | Date, time format and property field results are correct; after the round trip the display is the same, but all fields are frozen into static text, and the time field no longer refreshes (stays at 21:45) |
 | [C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#jitword) | Ordinary | Partial | Index entries, sorting and level-2 entries are correct, but there are no dot leaders and the page numbers follow the entries instead of being right-aligned; after the round trip the leaders and right alignment are restored in Word, but INDEX/XE fields are frozen into static text |
-| [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md#jitword) | Ordinary | Partial | Display to be checked in the interface; in the export the row-level insertion/deletion marks (w:ins/w:del inside w:trPr) are lost, the insertion/deletion changes of cell text are preserved, and the appearance in Word is the same |
+| [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md#jitword) | Ordinary | Partial | 界面：插入行绿色下划线、删除行红色删除线；无整行底色与修订竖线 |
 | [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#jitword) | Ordinary | Partial | Text box vertical text and whole-section vertical text are both displayed as horizontal; after the round trip the whole-section vertical text (tbRl) is preserved, and the text box vertical text (eaVert) is lost and becomes horizontal |
 | [C16-02 Mixed CJK, Latin and Arabic text](https://quirekit.github.io/docx-bench/en/probes/C16-02/index.md#jitword) | Ordinary | Partial | Automatic spacing between Chinese and English does not take effect ("Word测试2026年版本v1.2"); the export loses the autoSpaceDE/DN off setting, and after the round trip the "turn off automatic spacing" line is also spaced |
 | [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#jitword) | Ordinary | Partial | Theme colors, Georgia/Verdana and bold accent color are correct; the Chinese HeiTi/KaiTi are font substitution; the exported theme part is the same, but the theme font and theme color references in the body are changed to direct font and color values |
@@ -1460,7 +1485,7 @@ Results reflect only the version tested. Later updates to JitWord are not covere
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-jitword/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-jitword/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-jitword/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-jitword/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-jitword/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-jitword/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-jitword/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-jitword/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-jitword/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-jitword/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-jitword/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/univer-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-jitword/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-jitword/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-jitword/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-jitword/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-jitword/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-jitword/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-jitword/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-jitword/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-jitword/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-jitword/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/officecli-vs-jitword/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/univer-vs-jitword/index.md)
 
 ---
 

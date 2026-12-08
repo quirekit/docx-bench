@@ -19,8 +19,8 @@ C11 Footnotes and endnotes · Common
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Partial | Partial |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Wrong | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -40,13 +40,12 @@ Display: Deviation · Editing: Editable (by convention) · Round trip · as open
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p03-p06)*
+*WPS Office (desktop) display (p03-p05)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
 - ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
 - ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C11/p04.webp)
 - ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C11/p05.webp)
-- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -97,6 +96,28 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Footnote continuation across pages takes effect, but the last body line “长脚注的引用位于本段¹，其后强制分页” is covered by the footnote area and only its upper half shows; the “(continued on next page)” is missing, and the continuation separator is a full-width long line (a short line in Word)
+
+**Editing** (UI verdict: Editable): Click the text of the long footnote that spans pages in the footnote area at the bottom of the page to edit it directly; in the exported footnotes.xml this footnote reads "这是一条很长的（已改）脚注…".
+
+**Export check** (Preserved): Long footnote 763→767 characters, similarity 1.00
+
+*MROffice display (p03-p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -123,28 +144,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Footnote continuation across pages takes effect, but the last body line “长脚注的引用位于本段¹，其后强制分页” is covered by the footnote area and only its upper half shows; the “(continued on next page)” is missing, and the continuation separator is a full-width long line (a short line in Word)
-
-**Editing** (UI verdict: Editable): Click the text of the long footnote that spans pages in the footnote area at the bottom of the page to edit it directly; in the exported footnotes.xml this footnote reads "这是一条很长的（已改）脚注…".
-
-**Export check** (Preserved): Long footnote 763→767 characters, similarity 1.00
-
-*MROffice display (p03-p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -11,7 +11,7 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
+| 1 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.6** | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 | main 0402ffd43f |
 
 显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。
 
@@ -19,7 +19,7 @@
 
 结果只代表测试时的版本。QuireKit Classic 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（28 项未得满分，88 项满分）
+## 显示扣分项（29 项未得满分，88 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#classic) | 常用 | 偏差 | 结构正确，但分子中的嵌套分式 1/2 缩成脚本字号（Word 接近正文字号），第一、二个公式间距偏紧 |
 | [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md#classic) | 常用 | 偏差 | 五种控件内容都在，复选框显示为 ☒/☐ 与 Word 一致；但“可含加粗”未显示为粗体；加粗标记在，合成加粗描边过细（0.44px），看起来像常规；旧版同样，非回归 |
 | [C07-08 浮动表格与文字环绕](https://quirekit.github.io/docx-bench/probes/C07-08/index.md#classic) | 一般 | 错误 | 两个浮动表格都按普通表格独占一行显示，第一个未靠右、正文不环绕 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#classic) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#classic) | 一般 | 错误 | 渐变、轮廓、阴影均未显示，拱形与波形变形未生效，显示为普通粗体字 |
 | [C10-08 索引](https://quirekit.github.io/docx-bench/probes/C10-08/index.md#classic) | 一般 | 错误 | 首个索引条目被拆开：“表格”被推到右端、页码“2, 6”另起一行，其余条目正确 |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#classic) | 一般 | 缺失 | 带圈字符整体未显示（“缩小文字型/增大圈号型”后为空） |
@@ -123,6 +124,11 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
 - ![QuireKit Classic p11](https://quirekit.github.io/docx-bench/img/classic/C07/p11.webp)
+
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![QuireKit Classic p09](https://quirekit.github.io/docx-bench/img/classic/C08/p09.webp)
 
 *C08-10 艺术字 · 显示 错误*
 
@@ -541,7 +547,7 @@
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-classic/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-classic/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/classic-vs-libreoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/classic-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/classic-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/classic-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/classic-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/classic-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/classic-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/classic-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/classic-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/classic-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-classic/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-classic/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/classic-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/classic-vs-libreoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/classic-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/classic-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/classic-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/classic-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/classic-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/classic-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/classic-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/classic-vs-jitword/index.md)
 
 ---
 

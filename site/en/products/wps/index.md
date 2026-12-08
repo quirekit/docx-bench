@@ -11,17 +11,17 @@ Benchmark · ranked #1 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.8** | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 | 12.1.29182 |
 
 only 8 deviations among common probes, with no wrong or missing items. The deviations concentrate on table border conflicts, pie-chart labels moved outside, deletions not shown inline, and continued long footnotes.
 
 Results reflect only the version tested. Later updates to WPS Office (desktop) are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (15 below full marks, 102 full marks)
+## Display deductions (14 below full marks, 104 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
-| [C01-07 Highlight and character shading](https://quirekit.github.io/docx-bench/en/probes/C01-07/index.md#wps) | Common | Deviation | pct25 pattern shading is drawn as blue dots, while Word shows a solid light blue; round trip: after WPS saves, Word opens it page for page identical, and a local edit changes only the target paragraph |
+| [C01-07 Highlight and character shading](https://quirekit.github.io/docx-bench/en/probes/C01-07/index.md#wps) | Common | Deviation | pct25 图案底纹画成稀疏的深蓝粗网点，Word 界面为浅蓝细密网点；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C02-01 Alignment](https://quirekit.github.io/docx-bench/en/probes/C02-01/index.md#wps) | Common | Deviation | All alignments take effect; distributed alignment breaks English into letters on the last line to stretch it (line spacing is normal in the interface; the enlarged line spacing appears only in the PDF export). Round trip: after WPS saves, Word opens it page-for-page identical, and a local edit changes only the target paragraph. |
 | [C02-05 Tab stops](https://quirekit.github.io/docx-bench/en/probes/C02-05/index.md#wps) | Common | Deviation | Alignment is correct; dash leaders are drawn on the baseline and middle-dot leaders are drawn as periods. Round trip: after WPS saves, Word opens it page-for-page identical, and a local edit changes only the target paragraph. |
 | [C04-03 Heading numbering linked to heading styles](https://quirekit.github.io/docx-bench/en/probes/C04-03/index.md#wps) | Common | Deviation | Heading numbering takes effect, but there is an extra gap between "第" and the digit in "第 1 章"; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
@@ -35,14 +35,13 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 | [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#wps) | Ordinary | Deviation | Judged in the interface: a move is shown as a plain insertion, the deletion at the original position is only listed in the comment box, and there is no move mark; after the round trip the author color order of the move changes |
 | [C12-04 Table row insert and delete tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-04/index.md#wps) | Ordinary | Deviation | Judged in the interface: inserted rows are marked correctly, and deleted rows are not shown in the table and are only listed in the comment box; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
 | [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#wps) | Ordinary | Deviation | Vertical text takes effect and the column spacing in the interface is normal (the large column spacing appears only in the PDF); colons and some other punctuation are not switched to vertical glyphs; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
-| [C16-03 Complex scripts](https://quirekit.github.io/docx-bench/en/probes/C16-03/index.md#wps) | Rare | Deviation | In the interface, Devanagari and Thai glyph combinations are correct (letter-by-letter scattering appears only in the PDF), and the long Thai sentence wraps in the middle of the word "ภาษา"; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
 
 ### Screenshots of display deductions
 
 *C01-07 Highlight and character shading · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 
 *C02-01 Alignment · Display Deviation*
 
@@ -62,7 +61,7 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 *C07-09 Border conflicts and cell shading · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
-- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
 
 *C09-03 Pie and doughnut charts · Display Deviation*
 
@@ -75,7 +74,6 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 - ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
 - ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C11/p04.webp)
 - ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C11/p05.webp)
-- ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 
 *C12-01 Insertion and deletion tracked changes · Display Deviation*
 
@@ -85,7 +83,7 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 *C08-10 WordArt · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
 
 *C09-04 Scatter chart · Display Deviation*
 
@@ -95,6 +93,7 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 *C11-04 Footnote separator and continuation separator · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
 - ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
 - ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C11/p09.webp)
 
@@ -112,11 +111,6 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
 - ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C14/p06.webp)
-
-*C16-03 Complex scripts · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
 
 ## Editing deductions (0 below full marks, 0 full marks)
 
@@ -152,7 +146,7 @@ No deductions.
 
 ## Compare with another editor
 
-[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/wps-vs-classic/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-kdocs/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/wps-vs-libreoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/wps-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wps-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/wps-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/wps-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/wps-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/wps-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/wps-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/wps-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/wps-vs-jitword/index.md)
+[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/wps-vs-classic/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-kdocs/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/wps-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/wps-vs-libreoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wps-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/wps-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/wps-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/wps-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/wps-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/wps-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/wps-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/wps-vs-jitword/index.md)
 
 ---
 

@@ -19,8 +19,8 @@ C03 Styles · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,31 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
-
-**Display and round trip**: Display is correct; after the round trip the character spacing and line breaks of the "paragraph with no base style" become those of ordinary body text
-
-**Editing** (UI verdict: Editable): Styles → Edit Style changes the body style (Default Paragraph Style) font size to 12 pt and spacing after to 10 pt, and the body paragraphs change accordingly
-
-**Export check** (Preserved): Normal style font size 21→24, spacing after none→200; the sample paragraph's actual font size is 24, spacing after 200
-
-*LibreOffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p03.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C03/reopen/export/p02.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -127,6 +102,31 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-02-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
+
+**Display and round trip**: Display is correct; after the round trip the character spacing and line breaks of the "paragraph with no base style" become those of ordinary body text
+
+**Editing** (UI verdict: Editable): Styles → Edit Style changes the body style (Default Paragraph Style) font size to 12 pt and spacing after to 10 pt, and the body paragraphs change accordingly
+
+**Export check** (Preserved): Normal style font size 21→24, spacing after none→200; the sample paragraph's actual font size is 24, spacing after 200
+
+*LibreOffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p02.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C03/reopen/export/p02.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

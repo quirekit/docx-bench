@@ -19,8 +19,8 @@ C14 中文特殊排版 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 缺失 | 不可用 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 缺失 | — | 保留 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 缺失 | — | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 丢失 | — |
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
 - ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C14/p03.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：与 Word 一致
-
-*LibreOffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C14/p03.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
@@ -95,6 +84,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C14/p03.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：与 Word 一致
+
+*LibreOffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C14/p03.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

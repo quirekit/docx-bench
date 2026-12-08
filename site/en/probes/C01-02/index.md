@@ -19,8 +19,8 @@ C01 Character formatting · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -40,11 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p02-p03)*
+*WPS Office (desktop) display (p02)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p02.webp)
 - ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C01/p02.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C01/p03.webp)
 
 *WPS Office (desktop) before / after editing*
 
@@ -91,6 +90,24 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Editing** (UI verdict: Partial): Neither the font size box nor the font size list in the font dialog has Chinese size names such as "小四" (Small 4); typing "小四" has no effect and only 12 can be typed; then typing 20 takes effect, and export is 20 pt.
+
+**Export check** (Preserved): The "五号字号" line has a font size of 20 pt (sz=40)
+
+*MROffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C01/p02.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -110,24 +127,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Editing** (UI verdict: Partial): Neither the font size box nor the font size list in the font dialog has Chinese size names such as "小四" (Small 4); typing "小四" has no effect and only 12 can be typed; then typing 20 takes effect, and export is 20 pt.
-
-**Export check** (Preserved): The "五号字号" line has a font size of 20 pt (sz=40)
-
-*MROffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C01/p02.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

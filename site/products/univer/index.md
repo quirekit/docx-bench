@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) | **54.0** | 55.7 | 38.4 | 73.1 | 58.1 | 51.4 | 16.7 | 1.6.3 |
+| 1 | [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) | **53.0** | 53.7 | 38.4 | 73.1 | 57.1 | 46.5 | 16.7 | 1.6.3 |
 
 图表、公式、项目符号、文档网格（一行一字、1 页扩成约 24 页）问题多；往返丢失 39 项。
 
 结果只代表测试时的版本。Univer 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（57 项未得满分，45 项满分）
+## 显示扣分项（67 项未得满分，49 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -33,22 +33,27 @@
 | [C04-02 中文编号](https://quirekit.github.io/docx-bench/probes/C04-02/index.md#univer) | 常用 | 错误 | 第五级 ①② 显示为普通数字 1、2；第一级“一、”后多出制表间隔 |
 | [C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md#univer) | 常用 | 错误 | Symbol 字体圆点与两个图片项目符号显示为方框；第五级宋体●变成小圆点；Wingdings 箭头、方块、对勾正确 |
 | [C05-05 文档网格](https://quirekit.github.io/docx-bench/probes/C05-05/index.md#univer) | 常用 | 错误 | 文档网格按每行一字排版，标题与正文竖成一列，网格页从 1 页扩成约 24 页 |
+| [C05-09 文字水印与图片水印](https://quirekit.github.io/docx-bench/probes/C05-09/index.md#univer) | 常用 | 错误 | 文字水印“内部资料”变成标题旁不旋转的大字压住标题，图片水印移到页面左上角、未冲蚀并压住正文 |
 | [C07-05 斜线表头](https://quirekit.github.io/docx-bench/probes/C07-05/index.md#univer) | 常用 | 缺失 | 左上斜线与末行反斜线都未显示；导出后斜线丢失 |
 | [C08-05 预设形状与填充线条](https://quirekit.github.io/docx-bench/probes/C08-05/index.md#univer) | 常用 | 错误 | 斜线图案填充显示为深青纯色，三角形虚线显示为实线，星形双线显示为粗单线，箭头阴影缺失；导出后图案、虚线与阴影丢失 |
 | [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md#univer) | 常用 | 错误 | 浮动文本框越出版心到页面右缘，链接文本框不续排、文字溢出左框，无边框文本框压在正文上；导出后浮动文本框越出版心 |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md#univer) | 常用 | 错误 | 只显示椭圆，矩形文本框与三角形缺失，矩形框文字压在标题上，圆角矩形无填充边框，虚线箭头缺失；导出后这些形状丢失 |
 | [C11-01 脚注编号格式与每页重新编号](https://quirekit.github.io/docx-bench/probes/C11-01/index.md#univer) | 常用 | 错误 | 脚注编号显示为阿拉伯数字 1、2、3（应为带圈数字①②③），每页重新编号正确；共 7 页（Word 9 页）；往返与原文件一致，【已编辑】只在首段 |
+| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md#univer) | 常用 | 缺失 | 界面不显示任何修订标记：删除内容消失、插入内容成为普通文字，整段删除段落不见，相当于修订被直接接受 |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#univer) | 常用 | 缺失 | 界面：多作者修订全部不标示（删除内容消失、插入成普通文字），只剩批注范围下划线 |
 | [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md#univer) | 常用 | 错误 | 矩阵正确；分段函数退化为纯文本“fx=x, &x≥0−x, &x<0”，对齐符 & 作为字面字符显示；往返后分段函数同样变成纯文本 |
 | [C13-05 积分、求和与极限](https://quirekit.github.io/docx-bench/probes/C13-05/index.md#univer) | 常用 | 错误 | 定积分与二重积分退化为纯文本“01x2dx=13”“Dfx, ydxdy”，lim 的下限放在右下角；往返后积分同样变成纯文本 |
 | [C14-01 拼音指南](https://quirekit.github.io/docx-bench/probes/C14-01/index.md#univer) | 常用 | 错误 | 拼音没有排在字上方，而是与基础文字一起缩成小字号排成一行（如“pīn 拼 yīn 音”）；往返后同样展开成行内小字，拼音指南丢失；编辑导出“【已编辑】”只出现在首段标题末尾 |
 | [C02-04 段前段后](https://quirekit.github.io/docx-bench/probes/C02-04/index.md#univer) | 常用 | 偏差 | 以磅为单位的段间距与合并正确；以行为单位的段前 1 行、段后 0.5 行比 Word 小约 3～4 磅 |
 | [C02-10 大纲级别](https://quirekit.github.io/docx-bench/probes/C02-10/index.md#univer) | 常用 | 偏差 | 大纲级别段落缩进正确，但段落中文未显示加粗（仅数字加粗）；导航窗格层级无法从页面核对 |
 | [C03-01 样式继承链](https://quirekit.github.io/docx-bench/probes/C03-01/index.md#univer) | 常用 | 偏差 | 继承与覆盖基本正确（层级 2 楷体加粗显示正确）；但“一级标题（标题 1）”与派生标题中文未显示加粗（与同页、同字号常规字粗细相当，仅数字加粗）；字体替换：楷体回退为黑体类；派生标题行距比 Word 大；编辑导出“【已编辑】”只出现在本探针标题末尾 |
+| [C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md#univer) | 常用 | 偏差 | 两栏、不等宽三栏栏宽与栏中分栏符正确，但两组分栏的栏间分隔线均未显示 |
 | [C07-06 单元格边距、垂直对齐与文字方向](https://quirekit.github.io/docx-bench/probes/C07-06/index.md#univer) | 常用 | 偏差 | 边距与垂直对齐正确、竖排文字正确，但旋转 90°、270° 两格按横排显示 |
 | [C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#univer) | 常用 | 偏差 | A2/A3 冲突处红色双线显示为细单线，25% 图案底纹未显示，横条纹显示为纯色；导出后冲突处变为蓝线、图案底纹与条纹丢失 |
 | [C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md#univer) | 常用 | 偏差 | 柱形图与条形图数据、颜色、坐标轴均正确，但两张图都没有图表外框，图例字号偏大；往返与原文件一致，【已编辑】只在首段 |
 | [C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/probes/C09-02/index.md#univer) | 常用 | 偏差 | 注册量虚线显示为实线，组合图左轴刻度间隔变为 10、标签挤成一团，无图表外框；往返后注册量虚线变实线、组合图坐标轴标题与刻度重叠 |
 | [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#univer) | 常用 | 偏差 | 数据标签变为“产品甲：(42%)”带括号的彩色文字并全部放到扇区外，无图表外框；往返后标签变为两行“类别/百分比”并移到扇区外、字号变大 |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#univer) | 常用 | 偏差 | 界面：红色斜体、居中缩进显示，但“这几个字改为加粗”未加粗，且没有任何格式修订标示与修订竖线 |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#univer) | 常用 | 偏差 | 行内分式未缩小、撑大行距，线性分式 1/4 与斜分式 3/8 都显示成上下分式；往返后两者同样变成上下分式；编辑导出“【已编辑】”只出现在首段标题末尾 |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md#univer) | 常用 | 偏差 | 公式 (2) 的分式按显示尺寸放大，比 Word 高出一截 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#univer) | 常用 | 偏差 | 分子中的嵌套分式 1/2 缩成脚本字号，三个公式行距压紧 |
@@ -56,10 +61,15 @@
 | [C01-08 字符边框](https://quirekit.github.io/docx-bench/probes/C01-08/index.md#univer) | 一般 | 错误 | 字符边框画成逐字小框且错位，红色双线框大部分画成黑色单线；往返后两处字符边框都丢失 |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#univer) | 一般 | 缺失 | 阴影、空心、阴文、阳文均未显示；往返后四种效果都丢失 |
 | [C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md#univer) | 一般 | 错误 | 首字下沉与悬挂都显示成单独一行的大字，正文排在其下；往返后下沉字略小、位置偏上 |
+| [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md#univer) | 一般 | 缺失 | 行号未显示；导出后 Word 中行号丢失 |
+| [C05-08 页面垂直对齐](https://quirekit.github.io/docx-bench/probes/C05-08/index.md#univer) | 一般 | 缺失 | 垂直居中页与底端对齐页的内容都停在页面顶部；导出后 Word 中两页都变成顶端对齐 |
 | [C05-10 页面背景色](https://quirekit.github.io/docx-bench/probes/C05-10/index.md#univer) | 一般 | 缺失 | 可见的页面区域均为白色，未显示浅黄背景；导出保留 w:background FFF2CC |
 | [C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#univer) | 一般 | 错误 | 相对页边距的框跑到页面右上角，栏与字符定位的框不按锚点位置放置、字符框掉到段后，两栏排版也未按栏放置；导出后各框位置偏移 |
 | [C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md#univer) | 一般 | 错误 | 所有箭头头部缺失，绿色虚线曲线显示为实线且方向不同；导出后箭头与虚线丢失 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#univer) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#univer) | 一般 | 错误 | 渐变、轮廓、阴影均未显示，拱形与波形变形未生效，显示为普通彩色粗体字；导出后艺术字效果丢失 |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#univer) | 一般 | 缺失 | 界面：丙段只在新位置以普通文字出现，原位置与移动标记都不显示，修订被直接接受 |
+| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md#univer) | 一般 | 错误 | 界面：插入行按普通文字显示，删除行内容消失只剩一条空行，修订标记全无 |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#univer) | 一般 | 缺失 | 带圈字符整体未显示；往返后圈号仍在，但“优”“急”“秘”与圈号的相对位置略有下移 |
 | [C14-03 纵横混排](https://quirekit.github.io/docx-bench/probes/C14-03/index.md#univer) | 一般 | 缺失 | 纵横混排的“12”“05”“AB”“2026”按普通横排显示；往返后纵横混排丢失 |
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#univer) | 一般 | 缺失 | 双行合一未生效，文字按单行显示、括号也未显示；往返后双行合一丢失，变成普通文字 |
@@ -144,6 +154,12 @@
 - ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C05/p12.webp)
 - ![Univer p13](https://quirekit.github.io/docx-bench/img/univer/C05/p13.webp)
 
+*C05-09 文字水印与图片水印 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![Univer p37](https://quirekit.github.io/docx-bench/img/univer/C05/p37.webp)
+- ![Univer p38](https://quirekit.github.io/docx-bench/img/univer/C05/p38.webp)
+
 *C07-05 斜线表头 · 显示 缺失*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p08.webp)
@@ -169,6 +185,16 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
 - ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C11/p01.webp)
 - ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C11/p02.webp)
+
+*C12-01 插入与删除修订 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C12/p01.webp)
+
+*C12-06 多作者 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Univer p06](https://quirekit.github.io/docx-bench/img/univer/C12/p06.webp)
 
 *C13-04 矩阵与分段函数 · 显示 错误*
 
@@ -200,6 +226,11 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
 - ![Univer p01](https://quirekit.github.io/docx-bench/img/univer/C03/p01.webp)
 
+*C05-04 分栏 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![Univer p09](https://quirekit.github.io/docx-bench/img/univer/C05/p09.webp)
+
 *C07-06 单元格边距、垂直对齐与文字方向 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p09.webp)
@@ -224,6 +255,11 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
 - ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C09/p03.webp)
+
+*C12-02 格式修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![Univer p02](https://quirekit.github.io/docx-bench/img/univer/C12/p02.webp)
 
 *C13-01 行内公式 · 显示 偏差*
 
@@ -260,6 +296,17 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
 - ![Univer p12](https://quirekit.github.io/docx-bench/img/univer/C02/p12.webp)
 
+*C05-07 行号 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p12.webp)
+- ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
+
+*C05-08 页面垂直对齐 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![Univer p36](https://quirekit.github.io/docx-bench/img/univer/C05/p36.webp)
+- ![Univer p37](https://quirekit.github.io/docx-bench/img/univer/C05/p37.webp)
+
 *C05-10 页面背景色 · 显示 缺失*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
@@ -279,10 +326,25 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p06.webp)
 - ![Univer p07](https://quirekit.github.io/docx-bench/img/univer/C08/p07.webp)
 
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![Univer p10](https://quirekit.github.io/docx-bench/img/univer/C08/p10.webp)
+
 *C08-10 艺术字 · 显示 错误*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![Univer p11](https://quirekit.github.io/docx-bench/img/univer/C08/p11.webp)
+
+*C12-03 移动修订 · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![Univer p03](https://quirekit.github.io/docx-bench/img/univer/C12/p03.webp)
+
+*C12-04 表格行插入删除修订 · 显示 错误*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![Univer p04](https://quirekit.github.io/docx-bench/img/univer/C12/p04.webp)
 
 *C14-02 带圈字符 · 显示 缺失*
 
@@ -748,10 +810,10 @@
 | [C01-09 着重号](https://quirekit.github.io/docx-bench/probes/C01-09/index.md#univer) | 常用 | 丢失 | 两种着重号均未显示；往返后着重号丢失 |
 | [C07-05 斜线表头](https://quirekit.github.io/docx-bench/probes/C07-05/index.md#univer) | 常用 | 丢失 | 左上斜线与末行反斜线都未显示；导出后斜线丢失 |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md#univer) | 常用 | 丢失 | 只显示椭圆，矩形文本框与三角形缺失，矩形框文字压在标题上，圆角矩形无填充边框，虚线箭头缺失；导出后这些形状丢失 |
-| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md#univer) | 常用 | 丢失 | 显示待在界面中查看；导出 DOCX 中 w:ins/w:del 全部消失，修订被直接接受（删除内容丢掉、插入内容变为普通文字），批注部件也被删除；【已编辑】只在首段 |
-| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#univer) | 常用 | 丢失 | 导出中 w:rPrChange/w:pPrChange 全部丢失，格式修订被直接接受 |
+| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md#univer) | 常用 | 丢失 | 界面不显示任何修订标记：删除内容消失、插入内容成为普通文字，整段删除段落不见，相当于修订被直接接受 |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#univer) | 常用 | 丢失 | 界面：红色斜体、居中缩进显示，但“这几个字改为加粗”未加粗，且没有任何格式修订标示与修订竖线 |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#univer) | 常用 | 丢失 | 导出中 comments.xml、commentsExtended.xml 等批注部件与批注范围全部丢失 |
-| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#univer) | 常用 | 丢失 | 导出中多作者修订与批注全部丢失，修订被直接接受 |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#univer) | 常用 | 丢失 | 界面：多作者修订全部不标示（删除内容消失、插入成普通文字），只剩批注范围下划线 |
 | [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md#univer) | 常用 | 丢失 | 矩阵正确；分段函数退化为纯文本“fx=x, &x≥0−x, &x<0”，对齐符 & 作为字面字符显示；往返后分段函数同样变成纯文本 |
 | [C13-05 积分、求和与极限](https://quirekit.github.io/docx-bench/probes/C13-05/index.md#univer) | 常用 | 丢失 | 定积分与二重积分退化为纯文本“01x2dx=13”“Dfx, ydxdy”，lim 的下限放在右下角；往返后积分同样变成纯文本 |
 | [C14-01 拼音指南](https://quirekit.github.io/docx-bench/probes/C14-01/index.md#univer) | 常用 | 丢失 | 拼音没有排在字上方，而是与基础文字一起缩成小字号排成一行（如“pīn 拼 yīn 音”）；往返后同样展开成行内小字，拼音指南丢失；编辑导出“【已编辑】”只出现在首段标题末尾 |
@@ -761,8 +823,8 @@
 | [C02-05 制表位](https://quirekit.github.io/docx-bench/probes/C02-05/index.md#univer) | 常用 | 部分 | 左/居中/右对齐与前导符正确，小数点对齐制表位未生效，数字按左对齐排；往返后小数点对齐变为左对齐 |
 | [C02-09 中文版式](https://quirekit.github.io/docx-bench/probes/C02-09/index.md#univer) | 常用 | 部分 | 标点挤压与句号悬挂正确；关闭标点溢出、关闭禁则两段仍按默认排，左括号留在行尾，关闭自动调整的段仍加空；往返后标点挤压、关闭禁则与关闭自动加空三处设置丢失 |
 | [C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md#univer) | 常用 | 部分 | “切换属性示例”显示为加粗，Word 按切换属性取消加粗；“保留样式格式”与“标题 1 + 直接格式”中文未显示加粗；往返后 Word 中该处也变为加粗 |
-| [C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md#univer) | 常用 | 部分 | 产品页截图被截断，只见一栏宽约一字的窄栏，无法判定；导出后分栏宽度保留但两处栏间分隔线丢失 |
-| [C05-09 文字水印与图片水印](https://quirekit.github.io/docx-bench/probes/C05-09/index.md#univer) | 常用 | 部分 | 产品页截图被截断，无法核对水印；导出后文字水印变成标题旁不旋转的大字，图片水印移到页面左上角压住正文 |
+| [C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md#univer) | 常用 | 部分 | 两栏、不等宽三栏栏宽与栏中分栏符正确，但两组分栏的栏间分隔线均未显示 |
+| [C05-09 文字水印与图片水印](https://quirekit.github.io/docx-bench/probes/C05-09/index.md#univer) | 常用 | 部分 | 文字水印“内部资料”变成标题旁不旋转的大字压住标题，图片水印移到页面左上角、未冲蚀并压住正文 |
 | [C07-01 横向与纵向合并](https://quirekit.github.io/docx-bench/probes/C07-01/index.md#univer) | 常用 | 部分 | 横纵合并与 Word 一致；编辑导出“【已编辑】”只出现在首段标题末尾，但表格中“2 × 2”的“×”字体被改变 |
 | [C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#univer) | 常用 | 部分 | A2/A3 冲突处红色双线显示为细单线，25% 图案底纹未显示，横条纹显示为纯色；导出后冲突处变为蓝线、图案底纹与条纹丢失 |
 | [C08-02 环绕方式](https://quirekit.github.io/docx-bench/probes/C08-02/index.md#univer) | 常用 | 部分 | 产品页截图只截到放大的局部，无法判定；导出后四周型、紧密型、穿越型对象移到页边，衬于文字下方与浮于文字上方的图片位置偏移 |
@@ -773,11 +835,11 @@
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#univer) | 常用 | 部分 | 行内分式未缩小、撑大行距，线性分式 1/4 与斜分式 3/8 都显示成上下分式；往返后两者同样变成上下分式；编辑导出“【已编辑】”只出现在首段标题末尾 |
 | [C01-08 字符边框](https://quirekit.github.io/docx-bench/probes/C01-08/index.md#univer) | 一般 | 丢失 | 字符边框画成逐字小框且错位，红色双线框大部分画成黑色单线；往返后两处字符边框都丢失 |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#univer) | 一般 | 丢失 | 阴影、空心、阴文、阳文均未显示；往返后四种效果都丢失 |
-| [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md#univer) | 一般 | 丢失 | 产品页截图只截到页面下半部，无法核对行号；导出后 Word 中行号丢失 |
-| [C05-08 页面垂直对齐](https://quirekit.github.io/docx-bench/probes/C05-08/index.md#univer) | 一般 | 丢失 | 产品页截图只截到页面下半部，无法核对；导出后 Word 中两页都变成顶端对齐 |
+| [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md#univer) | 一般 | 丢失 | 行号未显示；导出后 Word 中行号丢失 |
+| [C05-08 页面垂直对齐](https://quirekit.github.io/docx-bench/probes/C05-08/index.md#univer) | 一般 | 丢失 | 垂直居中页与底端对齐页的内容都停在页面顶部；导出后 Word 中两页都变成顶端对齐 |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#univer) | 一般 | 丢失 | 渐变、轮廓、阴影均未显示，拱形与波形变形未生效，显示为普通彩色粗体字；导出后艺术字效果丢失 |
-| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#univer) | 一般 | 丢失 | 导出中 w:moveFrom/w:moveTo 丢失，移动被直接接受，只剩移动后的丙段 |
-| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md#univer) | 一般 | 丢失 | 导出中表格行 w:ins/w:del 丢失，插入行保留、删除行被直接删掉 |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#univer) | 一般 | 丢失 | 界面：丙段只在新位置以普通文字出现，原位置与移动标记都不显示，修订被直接接受 |
+| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md#univer) | 一般 | 丢失 | 界面：插入行按普通文字显示，删除行内容消失只剩一条空行，修订标记全无 |
 | [C14-03 纵横混排](https://quirekit.github.io/docx-bench/probes/C14-03/index.md#univer) | 一般 | 丢失 | 纵横混排的“12”“05”“AB”“2026”按普通横排显示；往返后纵横混排丢失 |
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#univer) | 一般 | 丢失 | 双行合一未生效，文字按单行显示、括号也未显示；往返后双行合一丢失，变成普通文字 |
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md#univer) | 一般 | 丢失 | 文本框竖排与整节竖排（p07）均按横排显示；往返后两处竖排都变成横排 |
@@ -1081,7 +1143,7 @@
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-univer/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-univer/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-univer/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-univer/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-univer/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-univer/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-univer/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-univer/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-univer/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-univer/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/univer-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-univer/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-univer/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-univer/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-univer/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-univer/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-univer/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-univer/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-univer/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-univer/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-univer/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/univer-vs-jitword/index.md)
 
 ---
 

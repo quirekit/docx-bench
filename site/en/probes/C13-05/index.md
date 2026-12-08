@@ -19,8 +19,8 @@ C13 Equation · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Damaged | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -85,6 +85,26 @@ Display: Correct · Editing: Damaged · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-05-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Integral, summation, limit and double-integral limits match Word (font substitution)
+
+**Editing** (UI verdict: Editable): In the equation editor, the integral limits are changed to 1 and 2, and the exported OMML is correct
+
+**Export check** (Preserved): n-ary operators 3→3; new upper and lower limits [('1', '2')]
+
+*MROffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C13/p05.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-05-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-05-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Integral, summation, limit and double-integral limits match Word (font substitution)
-
-**Editing** (UI verdict: Editable): In the equation editor, the integral limits are changed to 1 and 2, and the exported OMML is correct
-
-**Export check** (Preserved): n-ary operators 3→3; new upper and lower limits [('1', '2')]
-
-*MROffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C13/p05.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

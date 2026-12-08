@@ -19,15 +19,15 @@ C05 Pages and sections · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Wrong | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Wrong | Partial | Partial | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Partial | — |
 | [ONLYOFFICE](#onlyoffice) | Deviation | Partial | Partial | Partial |
 | [docx-editor](#docx-editor) | Correct | Damaged | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Wrong | Partial | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Unavailable | Partial | Partial |
+| [Univer](#univer) | Wrong | Unavailable | Partial | Partial |
 | [JitWord](#jitword) | Missing | Unavailable | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -40,11 +40,11 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p16-p17)*
+*WPS Office (desktop) display (p14-p15)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![WPS Office (desktop) p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
-- ![WPS Office (desktop) p17](https://quirekit.github.io/docx-bench/img/wps/C05/p17.webp)
+- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
+- ![WPS Office (desktop) p15](https://quirekit.github.io/docx-bench/img/wps/C05/p15.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -88,27 +88,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-09-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The text watermark and washout picture watermark match
-
-**Editing** (UI verdict: Partial): Format → Watermark does not recognize the Word watermark (the text is empty; only a new watermark can be added); instead, select the watermark shape in the header through Drawing objects in the Navigation pane, double-click and change the text to "严禁外传"; a picture watermark is likewise selected and then deleted
-
-**Export check** (Preserved): Text watermark ['内部资料']→['严禁外传']; the picture page has no picture watermark
-
-*LibreOffice display (p14-p15)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p14.webp)
-- ![LibreOffice p15](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p15.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -130,11 +109,32 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Roun
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-09-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-09-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The text watermark and washout picture watermark match
+
+**Editing** (UI verdict: Partial): Format → Watermark does not recognize the Word watermark (the text is empty; only a new watermark can be added); instead, select the watermark shape in the header through Drawing objects in the Navigation pane, double-click and change the text to "严禁外传"; a picture watermark is likewise selected and then deleted
+
+**Export check** (Preserved): Text watermark ['内部资料']→['严禁外传']; the picture page has no picture watermark
+
+*LibreOffice display (p14-p15)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p14.webp)
+- ![LibreOffice p15](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p15.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Wrong · Editing: Partial · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: The text watermark and washout picture watermark are themselves correct, but the text watermark spreads to every page of the document (including the picture watermark page and the C05-10 section whose header is empty); after the round trip the text watermark in Word is only two very faint diagonal lines and appears on every page of the document, and the picture watermark is preserved
+**Display and round trip**: 文字水印与冲蚀图片水印本身正确，但文字水印扩散到全文每一页（含图片水印页和 C05-10 节）；往返后文字水印在 Word 中只剩两条极淡斜线并出现在全文每页，图片水印保留
 
 **Editing** (UI verdict: Editable): Design → Watermark → Custom Watermark changed the text to “仅供评测”; double-clicked the header to select the picture watermark and deleted it with the Delete key
 
@@ -181,7 +181,7 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 Display: Deviation · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: The text watermark is correct; the picture watermark is not washed out, shows in the original dark colors, and gains a black border; round trip: the text watermark is preserved, the picture watermark's washout effect is lost and it shows in the original dark colors
+**Display and round trip**: 文字水印正确；图片水印未做冲蚀，按原图深色显示；往返：文字水印保留，图片水印的冲蚀效果丢失，按原图深色显示
 
 *Euro-Office display (p14-p15)*
 
@@ -267,9 +267,9 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Roun
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Unavailable · Round trip · as opened: Partial · Round trip · after editing: Partial
+Display: Wrong · Editing: Unavailable · Round trip · as opened: Partial · Round trip · after editing: Partial
 
-**Display and round trip**: The product page screenshot is cut off, so the watermark cannot be checked; after export the text watermark becomes large unrotated text beside the heading, and the picture watermark moves to the top left corner of the page and covers the body text
+**Display and round trip**: 文字水印“内部资料”变成标题旁不旋转的大字压住标题，图片水印移到页面左上角、未冲蚀并压住正文
 
 **Editing** (UI verdict: Unavailable): After double-clicking the header, the text watermark can only be selected as a picture, and the floating toolbar has no entry for editing its text. The picture watermark is still there after selecting it and pressing Delete, and is still there on export. Export lost the text watermark.
 

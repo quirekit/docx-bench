@@ -18,7 +18,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 from tools.site.data import PRODUCTS, Probe, Round, load, pages
-from tools.site.images import WHOLE_PAGE, find, trim
+from tools.site.images import WHOLE_PAGE, display_page, trim
 
 FONT = "/System/Library/Fonts/Hiragino Sans GB.ttc"
 COLUMNS, TILE, GAP, LABEL = 5, 520, 16, 46
@@ -66,17 +66,13 @@ def first_page(rnd: Round, probe: Probe, product_id: str | None) -> Path | None:
     if cat is None:
         return None
     if product_id is None:
-        return find(cat / "pages", probe.word_pages[0]) if probe.word_pages else None
+        return display_page(cat, probe.word_pages[0]) if probe.word_pages else None
     product = next(p for p in PRODUCTS if p.id == product_id)
     row = probe.display.get(product_id)
     names = pages(row["页码"]) if row else []
     if not names:
         return None
-    # Some web editors were judged from screenshots of their own UI where their PDF export paginates differently.
-    folder = rnd.results / (product.folder or product.id) / cat.name
-    if product_id == "wps" and probe.category == "C13":
-        return find(folder / "ui", names[0]) or find(folder / "pages", names[0])
-    return find(folder / "pages", names[0]) or find(folder / "ui", names[0])
+    return display_page(rnd.results / (product.folder or product.id) / cat.name, names[0])
 
 
 def tile(src: Path | None, crop: bool, height: int) -> Image.Image:

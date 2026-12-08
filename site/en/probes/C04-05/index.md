@@ -19,8 +19,8 @@ C04 Numbering and lists · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Preserved only | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Preserved only | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,6 +85,24 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-05-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Preserved only · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Editing** (UI verdict: Preserved only): The Define New Multilevel List dialog (checked level by level, levels 1-3), the list style dialog and the right-click menu have no "Legal style numbering" option; as-opened export has isLgl.
+
+**Export check** (Not reflected): Level 2 is still in legal form (isLgl)
+
+*MROffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C04/p05.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-05-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -104,24 +122,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-05-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Preserved only · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Editing** (UI verdict: Preserved only): The Define New Multilevel List dialog (checked level by level, levels 1-3), the list style dialog and the right-click menu have no "Legal style numbering" option; as-opened export has isLgl.
-
-**Export check** (Not reflected): Level 2 is still in legal form (isLgl)
-
-*MROffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p05.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C04/p05.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -6,19 +6,19 @@ QuireKit builds document editors (QuireKit Classic is one of the tested products
 
 ## Total scores (out of 100; display : editing : round trip = 5 : 3 : 2)
 
-1. WPS Office (desktop) 12.1.29182: total 96.7, display 93.9, editing 100.0, round trip 98.5
-2. QuireKit Classic main 0402ffd43f: total 84.9, display 84.3, editing 76.0, round trip 99.7
-3. WPS Office (web) 2026-12: total 82.2, display 85.0, editing 67.1, round trip 97.7
-4. LibreOffice 26.8.3: total 80.1, display 76.9, editing 86.3, round trip 78.7
-5. MROffice 0.1.10: total 79.0, display 70.8, editing 78.8, round trip 100.0
-6. WordCraft 0.20.1: total 78.4, display 72.9, editing 77.4, round trip 93.8
-7. GenOffice 0.14.96: total 77.2, display 69.1, editing 75.3, round trip 100.0
-8. Euro-Office 9.3.8: total 75.1, display 66.7, editing 80.1, round trip 88.6
-9. ONLYOFFICE Docs 社区版 / Desktop 10.0.0: total 74.6, display 67.8, editing 80.1, round trip 83.1
-10. docx-editor 2.43.0: total 72.8, display 77.2, editing 47.3, round trip 100.0
-11. OfficeCLI 1.0.163: total 68.7, display 47.3, editing 83.6, round trip 100.0
-12. Univer 1.6.3: total 54.0, display 55.7, editing 38.4, round trip 73.1
-13. JitWord 4.4: total 38.5, display 36.3, editing 34.2, round trip 50.5
+1. WPS Office (desktop) 12.1.29182: total 96.8, display 94.1, editing 100.0, round trip 98.5
+2. QuireKit Classic main 0402ffd43f: total 84.6, display 83.8, editing 76.0, round trip 99.7
+3. WPS Office (web) 2026-12: total 82.5, display 85.6, editing 67.1, round trip 97.7
+4. MROffice 0.1.10: total 78.8, display 70.4, editing 78.8, round trip 100.0
+5. LibreOffice 26.8.3: total 78.6, display 73.9, editing 86.3, round trip 78.7
+6. WordCraft 0.20.1: total 77.6, display 71.3, editing 77.4, round trip 93.8
+7. GenOffice 0.14.96: total 76.9, display 68.7, editing 75.3, round trip 100.0
+8. Euro-Office 9.3.8: total 75.0, display 66.4, editing 80.1, round trip 88.6
+9. ONLYOFFICE Docs 社区版 / Desktop 10.0.0: total 74.7, display 68.0, editing 80.1, round trip 83.1
+10. docx-editor 2.43.0: total 72.6, display 76.9, editing 47.3, round trip 100.0
+11. OfficeCLI 1.0.163: total 68.6, display 47.0, editing 83.6, round trip 100.0
+12. Univer 1.6.3: total 53.0, display 53.7, editing 38.4, round trip 73.1
+13. JitWord 4.4: total 38.9, display 37.1, editing 34.2, round trip 50.5
 
 Euro-Office (an ONLYOFFICE fork) inherits ONLYOFFICE's sampled editing score; WPS Office (desktop) is credited full editing by convention.
 
@@ -40,8 +40,8 @@ Euro-Office (an ONLYOFFICE fork) inherits ONLYOFFICE's sampled editing score; WP
 - [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md)
 - [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md)
 - [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/index.md)
-- [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md)
 - [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md)
+- [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md)
 - [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md)
 - [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md)
 - [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md)

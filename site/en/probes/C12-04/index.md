@@ -19,16 +19,16 @@ C12 Review · Ordinary
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Correct | — | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | — | Preserved | Preserved |
-| [docx-editor](#docx-editor) | Pending review | Editable | Preserved | Preserved |
+| [docx-editor](#docx-editor) | Correct | Editable | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Correct | — | Preserved | Preserved |
-| [Univer](#univer) | Pending review | — | Lost | Lost |
-| [JitWord](#jitword) | Pending review | — | Partial | Partial |
+| [Univer](#univer) | Wrong | — | Lost | Lost |
+| [JitWord](#jitword) | Correct | — | Partial | Partial |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
 
@@ -74,17 +74,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C12/p04.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: According to the UI and the PDF with margin comments (pages-markup): inserted and deleted lines are colored as whole lines with underline/strikethrough
-
-*LibreOffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p04.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -96,11 +85,22 @@ Display: Correct · Editing: — · Round trip · as opened: Pending review · R
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C12/p04.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 界面：插入行与删除行整行着色并带下划线/删除线
+
+*LibreOffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p04.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the PDF with margin comments (pages-markup): inserted and deleted lines are marked with underline/strikethrough
+**Display and round trip**: 编辑器渲染：插入行与删除行以下划线/删除线标示并带修订竖线（无整行底色）
 
 *WordCraft display (p04)*
 
@@ -122,7 +122,7 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the converter PDF: inserted and deleted lines are colored as whole lines with underline/strikethrough
+**Display and round trip**: 界面：插入行与删除行整行着色并带下划线/删除线
 
 *Euro-Office display (p04)*
 
@@ -142,9 +142,9 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
-Display: Pending review · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: Export keeps the two table row insertion/deletion tracked changes.
+**Display and round trip**: 界面：插入行浅蓝底带下划线、删除行粉底带删除线，与 Word 一致；无修订竖线
 
 **Editing** (UI verdict: Editable): In the Changes panel, click × to reject "Inserted table row 新增项目"; pending goes 16 → 15 and the inserted row is removed.
 
@@ -171,9 +171,9 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: In export, the table row w:ins/w:del are lost: the inserted row is kept and the deleted row is simply removed.
+**Display and round trip**: 界面：插入行按普通文字显示，删除行内容消失只剩一条空行，修订标记全无
 
 *Univer display (p04)*
 
@@ -188,9 +188,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Lost · Roun
 
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
-Display: Pending review · Editing: — · Round trip · as opened: Partial · Round trip · after editing: Partial
+Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: Partial
 
-**Display and round trip**: Display to be checked in the interface; in the export the row-level insertion/deletion marks (w:ins/w:del inside w:trPr) are lost, the insertion/deletion changes of cell text are preserved, and the appearance in Word is the same
+**Display and round trip**: 界面：插入行绿色下划线、删除行红色删除线；无整行底色与修订竖线
 
 *JitWord display (p01)*
 

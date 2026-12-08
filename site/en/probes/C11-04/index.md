@@ -19,8 +19,8 @@ C11 Footnotes and endnotes · Ordinary
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Partial | Partial |
-| [LibreOffice](#libreoffice) | Deviation | — | Partial | — |
 | [MROffice](#mroffice) | Wrong | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | — | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | — | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -40,9 +40,10 @@ Display: Deviation · Editing: Editable (by convention) · Round trip · as open
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p08-p09)*
+*WPS Office (desktop) display (p07-p09)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
 - ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
 - ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C11/p09.webp)
 
@@ -83,6 +84,18 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 - ![Word opening WPS Office (web)'s as-opened export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export/p07.webp)
 - ![Word opening WPS Office (web)'s edited export](https://quirekit.github.io/docx-bench/img/kdocs/C11/reopen/export-edited/p07.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Footnote 4 continues across pages, but the last body line “较长脚注的引用⁴，其后强制分页” is covered by the footnote area and only its upper half shows; the “(continued on next page)” notice is missing, and the continuation separator is a full-width long line (a short line in Word)
+
+*MROffice display (p07-p08)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C11/p07.webp)
+- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C11/p08.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -99,18 +112,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C11/reopen/export/p07.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Footnote 4 continues across pages, but the last body line “较长脚注的引用⁴，其后强制分页” is covered by the footnote area and only its upper half shows; the “(continued on next page)” notice is missing, and the continuation separator is a full-width long line (a short line in Word)
-
-*MROffice display (p07-p08)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
-- ![MROffice p07](https://quirekit.github.io/docx-bench/img/mroffice/C11/p07.webp)
-- ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C11/p08.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

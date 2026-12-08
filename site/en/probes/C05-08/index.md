@@ -19,15 +19,15 @@ C05 Pages and sections · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Wrong | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Missing | — | Preserved | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Missing | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
 | [ONLYOFFICE](#onlyoffice) | Missing | — | Lost | Lost |
 | [docx-editor](#docx-editor) | Correct | Preserved only | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Correct | — | Preserved | Preserved |
-| [Univer](#univer) | Pending review | — | Lost | Lost |
+| [Univer](#univer) | Missing | — | Lost | Lost |
 | [JitWord](#jitword) | Missing | — | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -40,11 +40,11 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p14-p15)*
+*WPS Office (desktop) display (p12-p13)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
-- ![WPS Office (desktop) p15](https://quirekit.github.io/docx-bench/img/wps/C05/p15.webp)
+- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -77,18 +77,6 @@ Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round tr
 - ![WPS Office (web) p14](https://quirekit.github.io/docx-bench/img/kdocs/C05/p14.webp)
 - ![WPS Office (web) p15](https://quirekit.github.io/docx-bench/img/kdocs/C05/p15.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The content of both pages is top-aligned and the vertical alignment does not take effect; after the round trip, centering and bottom alignment are restored in Word
-
-*LibreOffice display (p12-p13)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p12.webp)
-- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p13.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -100,6 +88,18 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
 - ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C05/p12.webp)
 - ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C05/p13.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The content of both pages is top-aligned and the vertical alignment does not take effect; after the round trip, centering and bottom alignment are restored in Word
+
+*LibreOffice display (p12-p13)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p12.webp)
+- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p13.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
@@ -129,7 +129,7 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: —
 
-**Display and round trip**: The content of both pages is top-aligned, and page vertical centering and bottom alignment do not take effect; round trip: page vertical centering and bottom alignment are lost, and the content of both pages is top-aligned
+**Display and round trip**: 两页内容都顶端对齐，页面垂直居中与底端对齐未生效（按界面整页截图核对）；往返：页面垂直居中与底端对齐丢失，两页内容都顶端对齐
 
 *Euro-Office display (p12-p13)*
 
@@ -193,9 +193,9 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: The product page screenshot captures only the lower half of the page, so it cannot be checked; after export both pages become top-aligned in Word
+**Display and round trip**: 垂直居中页与底端对齐页的内容都停在页面顶部；导出后 Word 中两页都变成顶端对齐
 
 *Univer display (p36-p37)*
 

@@ -19,15 +19,15 @@ C05 Pages and sections · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Wrong | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Partial | Preserved | — |
 | [MROffice](#mroffice) | Wrong | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Wrong | Partial | Preserved | Preserved |
 | [docx-editor](#docx-editor) | Correct | Preserved only | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Wrong | Editable | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Partial | Preserved | Preserved |
+| [Univer](#univer) | Correct | Partial | Preserved | Preserved |
 | [JitWord](#jitword) | Missing | Unavailable | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -40,19 +40,18 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p05-p08)*
+*WPS Office (desktop) display (p05-p07)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
 - ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C05/p05.webp)
 - ![WPS Office (desktop) p06](https://quirekit.github.io/docx-bench/img/wps/C05/p06.webp)
 - ![WPS Office (desktop) p07](https://quirekit.github.io/docx-bench/img/wps/C05/p07.webp)
-- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C05/p08.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The continuous section stays on the same page, a blank page 6 is inserted before the odd-page section, section 3 is on page 7 and section 4 on page 8
+**Display and round trip**: 连续节同页，奇数页节前插入空白页，第 3、4 节位置正确（Word 界面不显示该空白页，属分页显示差异，不计）
 
 **Editing** (UI verdict: Partial): Insert → Section Break can newly insert an odd-page section break; the type of an existing section break (next page to continuous) has no entry to change in the section break menu, the right-click menu or Page Setup
 
@@ -94,28 +93,6 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Roun
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-03-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: No blank page is inserted: section 3 lands on even page 6 and section 4 on odd page 7; after the round trip Word re-lays out the blank pages, but the last line of a paragraph becomes distributed and the whole document gets line numbers
-
-**Editing** (UI verdict: Partial): There is no "Section break type" entry: removing a paragraph's Text Flow page break can only merge it into the previous section (this section's page setup is lost), and an odd-page section break is achieved through Insert → More Breaks → Manual Break with the Right Page page style
-
-**Export check** (Undecidable): Check error: NameError: name '_stype' is not defined
-
-*LibreOffice display (p05-p07)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p06.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p07.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -138,11 +115,33 @@ Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Rou
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-03-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 奇数页、偶数页分节符未按奇偶页处理：第 3 节落在偶数页、第 4 节落在奇数页（界面与 Word 界面同为三页，Word 界面隐藏空白页，判定依据为节所在页的奇偶）；往返后由 Word 重新排出空白页，但段末行被分散对齐、全文带行号
+
+**Editing** (UI verdict: Partial): There is no "Section break type" entry: removing a paragraph's Text Flow page break can only merge it into the previous section (this section's page setup is lost), and an odd-page section break is achieved through Insert → More Breaks → Manual Break with the Right Page page style
+
+**Export check** (Undecidable): Check error: NameError: name '_stype' is not defined
+
+*LibreOffice display (p05-p07)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p06.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p07.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Next page, continuous, odd page and even page section breaks are correct, and a blank even page is added before the odd page
+**Display and round trip**: 下一页、连续、奇数页、偶数页分节正确，奇数页前补出空白偶数页（Word 界面不显示该空白页，不计）
 
 **Editing** (UI verdict: Partial): Layout → Breaks → Odd Page inserts an odd-page section break at the end of section 2, and the following text moves to the next odd page (total pages 17→19); Page Setup has no "Section start", so an existing section break cannot be changed from next page to continuous.
 
@@ -188,7 +187,7 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Odd-page and even-page section breaks are treated as next page: no blank page is inserted, section 3 lands on even page 6 and section 4 on odd page 7.
+**Display and round trip**: 奇数页、偶数页分节符按下一页处理：第 3 节落在偶数第 6 页、第 4 节落在奇数第 7 页（界面中无空白页；Word 界面同样隐藏空白页，判定依据为节所在页的奇偶）
 
 *Euro-Office display (p05-p07)*
 
@@ -223,7 +222,7 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Roun
 
 Display: Correct · Editing: Preserved only · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The continuous section stays on the same page, a blank page 6 is inserted before the odd-page section, section 3 is on page 7 and section 4 on page 8
+**Display and round trip**: 连续节同页，奇数页节前插入空白页，第 3、4 节位置正确（Word 界面不显示该空白页，属分页显示差异，不计）
 
 **Editing** (UI verdict: Preserved only): Section break types cannot be changed (page setup has no section type), and "Insert → Break" has only Page break, Section break (next page) and Section break (continuous), with no odd page section break
 
@@ -267,9 +266,9 @@ Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Rou
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The product page screenshot captures only the lower half of the page, so sections and blank pages cannot be confirmed; the product reports 39 pages in total
+**Display and round trip**: 连续节与第 1 节同页，奇数页节前补出空白页，第 3、4 节各占一页
 
 **Editing** (UI verdict: Partial): Section start in right-click Section Settings can change the section break type to Continuous, but neither the Insert menu nor the right-click menu has an entry for inserting a section break.
 

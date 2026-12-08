@@ -11,17 +11,17 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
+| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.8** | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 | 12.1.29182 |
 
 常用探针只有 8 项偏差，没有错误或缺失。偏差集中在表格边框冲突、饼图标签外移、删除修订不在行内显示和跨页长脚注。
 
 结果只代表测试时的版本。WPS 桌面版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（15 项未得满分，102 项满分）
+## 显示扣分项（14 项未得满分，104 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
-| [C01-07 突出显示与字符底纹](https://quirekit.github.io/docx-bench/probes/C01-07/index.md#wps) | 常用 | 偏差 | pct25 图案底纹画成蓝色网点，Word 显示为浅蓝色实底；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
+| [C01-07 突出显示与字符底纹](https://quirekit.github.io/docx-bench/probes/C01-07/index.md#wps) | 常用 | 偏差 | pct25 图案底纹画成稀疏的深蓝粗网点，Word 界面为浅蓝细密网点；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C02-01 对齐方式](https://quirekit.github.io/docx-bench/probes/C02-01/index.md#wps) | 常用 | 偏差 | 对齐均生效；分散对齐末行把英文拆成字母撑开（界面行距正常，PDF 行距放大只出现在导出）；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C02-05 制表位](https://quirekit.github.io/docx-bench/probes/C02-05/index.md#wps) | 常用 | 偏差 | 对齐正确；短横线前导符画在基线、中点前导符画成句点；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C04-03 标题编号与标题样式关联](https://quirekit.github.io/docx-bench/probes/C04-03/index.md#wps) | 常用 | 偏差 | 标题编号生效，但“第 1 章”中“第”与数字之间多出空隙；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
@@ -35,14 +35,13 @@
 | [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#wps) | 一般 | 偏差 | 界面判定：移动显示为普通插入，原位置删除只在批注框列出，无移动标记；往返后移动修订作者色次序不同 |
 | [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md#wps) | 一般 | 偏差 | 界面判定：插入行正确标出，删除行不在表内显示，只在批注框列出；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md#wps) | 一般 | 偏差 | 竖排生效、界面列距正常（列距偏大只出现在 PDF），冒号等部分标点未换竖排字形；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
-| [C16-03 复杂文字](https://quirekit.github.io/docx-bench/probes/C16-03/index.md#wps) | 冷门 | 偏差 | 界面中天城文与泰文字形组合正确（逐字分散只出现在 PDF），泰文长句在“ภาษา”一词中间折行；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 
 ### 显示扣分项截图
 
 *C01-07 突出显示与字符底纹 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C01/p08.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C01/p07.webp)
 
 *C02-01 对齐方式 · 显示 偏差*
 
@@ -62,7 +61,7 @@
 *C07-09 边框冲突与单元格底纹 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p12.webp)
-- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C07/p13.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
 
 *C09-03 饼图与圆环图 · 显示 偏差*
 
@@ -75,7 +74,6 @@
 - ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
 - ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C11/p04.webp)
 - ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C11/p05.webp)
-- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 
 *C12-01 插入与删除修订 · 显示 偏差*
 
@@ -85,7 +83,7 @@
 *C08-10 艺术字 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
 
 *C09-04 散点图 · 显示 偏差*
 
@@ -95,6 +93,7 @@
 *C11-04 脚注分隔线与续接分隔线 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p07.webp)
+- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C11/p07.webp)
 - ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C11/p08.webp)
 - ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C11/p09.webp)
 
@@ -112,11 +111,6 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p06.webp)
 - ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C14/p06.webp)
-
-*C16-03 复杂文字 · 显示 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p03.webp)
-- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C16/p03.webp)
 
 ## 编辑扣分项（0 项未得满分，0 项满分）
 
@@ -152,7 +146,7 @@
 
 ## 与其他产品逐项对比
 
-[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/wps-vs-classic/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/wps-vs-kdocs/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/wps-vs-libreoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/wps-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wps-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/wps-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/wps-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/wps-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/wps-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/wps-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/wps-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/wps-vs-jitword/index.md)
+[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/wps-vs-classic/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/wps-vs-kdocs/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/wps-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/wps-vs-libreoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wps-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/wps-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/wps-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/wps-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/wps-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/wps-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/wps-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/wps-vs-jitword/index.md)
 
 ---
 

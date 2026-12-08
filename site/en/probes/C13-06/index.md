@@ -19,8 +19,8 @@ C13 Equation · Common
 | [WPS Office (desktop)](#wps) | Pending review | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Pending review | Partial | Pending review | Pending review |
 | [WPS Office (web)](#kdocs) | Pending review | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Pending review | Partial | Pending review | — |
 | [MROffice](#mroffice) | Pending review | Editable | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Pending review | Partial | Pending review | — |
 | [WordCraft](#wordcraft) | Pending review | Editable | Pending review | — |
 | [GenOffice](#genoffice) | Pending review | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Pending review | — | Pending review | — |
@@ -85,26 +85,6 @@ Display: Pending review · Editing: Editable · Round trip · as opened: Preserv
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-06-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Pending review · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: —
-
-**Display and round trip**: The probe does not yet contain a real OLE object made by hand in Word; the current preview image is shown by all products
-
-**Editing** (UI verdict: Partial): The legacy equation object can be selected, and cut and paste can move it to the end of the line (dragging changes only the vertical offset); the object has only a preview image, and the equation content cannot be changed
-
-**Export check** (Preserved): The object's position in the paragraph changed (preceding text 7→26 characters); the preview image is still there and the content is unchanged (the sample is expected to be non-editable).
-
-*LibreOffice display (p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p06.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Pending review · Editing: Editable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -124,6 +104,26 @@ Display: Pending review · Editing: Editable · Round trip · as opened: Pending
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-06-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Pending review · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: —
+
+**Display and round trip**: The probe does not yet contain a real OLE object made by hand in Word; the current preview image is shown by all products
+
+**Editing** (UI verdict: Partial): The legacy equation object can be selected, and cut and paste can move it to the end of the line (dragging changes only the vertical offset); the object has only a preview image, and the equation content cannot be changed
+
+**Export check** (Preserved): The object's position in the paragraph changed (preceding text 7→26 characters); the preview image is still there and the content is unchanged (the sample is expected to be non-editable).
+
+*LibreOffice display (p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p06.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p06.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-06-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

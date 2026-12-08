@@ -19,8 +19,8 @@ C04 Numbering and lists · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,26 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Numbering and indents match
-
-**Editing** (UI verdict: Editable): Press Enter after 1.1 to insert a new item, and Tab demotes it to 1.1.1; the original 1.1.1/1.1.2 shift to 1.1.2/1.1.3.
-
-**Export check** (Preserved): Added "新增条款" at level 2, previous item at level 1; list of the original items ['1']
-
-*LibreOffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p01.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Numbering and indents match
+
+**Editing** (UI verdict: Editable): Press Enter after 1.1 to insert a new item, and Tab demotes it to 1.1.1; the original 1.1.1/1.1.2 shift to 1.1.2/1.1.3.
+
+**Export check** (Preserved): Added "新增条款" at level 2, previous item at level 1; list of the original items ['1']
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

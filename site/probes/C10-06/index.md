@@ -19,8 +19,8 @@ C10 域与引用 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 丢失 | — |
 | [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 丢失 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 部分 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -69,22 +69,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 **显示与往返**：算式、SUM/AVERAGE 与嵌套 IF 结果正确；表头与“域代码示例：”加粗未显示（非检查点）；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: —
-
-**显示与往返**：往返后嵌套 IF 域结果变为“3”和“FORMULA”
-
-*LibreOffice 显示 (p06)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p06.webp)
-
-*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
-
-- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
-- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p06.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -96,11 +80,27 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
 - ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C10/p06.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: —
+
+**显示与往返**：计算结果与 IF 域正确；表头与“域代码示例：”加粗未显示（非检查点）；往返后嵌套 IF 域结果变为“3”和“FORMULA”
+
+*LibreOffice 显示 (p06)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p06.webp)
+
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C10/p06.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p06.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
 
-**显示与往返**：往返后嵌套 IF 域结果“条件成立”变为“3”
+**显示与往返**：计算结果与 IF 域正确；表头加粗未显示（非检查点）；往返后嵌套 IF 域结果“条件成立”变为“3”
 
 *WordCraft 显示 (p06)*
 

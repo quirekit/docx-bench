@@ -19,8 +19,8 @@ C10 Fields and references · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Editable | Lost | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | Editable | Lost | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -80,6 +80,26 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Heading numbers, heading text, page numbers and caption references are all correct
+
+**Editing** (UI verdict: Partial): References → Insert Cross-reference can insert a "heading text" reference, exported as REF bookmark \h; after the referenced heading is changed to "范围调整", the new reference updates on the page, but in export the result is still the old text "范围", and select-all F9 does not update the existing REF fields either.
+
+**Export check** (Preserved): Reference fields 7→8; bookmarks whose heading was changed: 3, of which text-type references updated: 2, still the old result: 0.
+
+*MROffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C10/p03.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: Editable · Round trip · as opened: Lost · Round trip · after editing: —
@@ -104,26 +124,6 @@ Display: Wrong · Editing: Editable · Round trip · as opened: Lost · Round tr
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Heading numbers, heading text, page numbers and caption references are all correct
-
-**Editing** (UI verdict: Partial): References → Insert Cross-reference can insert a "heading text" reference, exported as REF bookmark \h; after the referenced heading is changed to "范围调整", the new reference updates on the page, but in export the result is still the old text "范围", and select-all F9 does not update the existing REF fields either.
-
-**Export check** (Preserved): Reference fields 7→8; bookmarks whose heading was changed: 3, of which text-type references updated: 2, still the old result: 0.
-
-*MROffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C10/p03.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

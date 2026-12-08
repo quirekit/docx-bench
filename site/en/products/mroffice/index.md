@@ -2,7 +2,7 @@
 
 > HTML: https://quirekit.github.io/docx-bench/en/products/mroffice/ · zh-CN: https://quirekit.github.io/docx-bench/products/mroffice/index.md · en: https://quirekit.github.io/docx-bench/en/products/mroffice/index.md
 
-Peer · ranked #5 by total score
+Peer · ranked #4 by total score
 
 - **Version tested**: 0.1.10 (tested 2026-12-05 to 2026-12-06)
 - **Tested via**: mroffice.ai
@@ -11,13 +11,13 @@ Peer · ranked #5 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
+| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **78.8** | 70.4 | 78.8 | 100.0 | 74.6 | 59.3 | 83.3 | 0.1.10 |
 
 every judged round-trip item is preserved (unchanged parts stay byte for byte); the review file failed to export and the edited exports of the Chinese typography and document settings files lack the edit, so those items are pending review. On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.
 
 Results reflect only the version tested. Later updates to MROffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (51 below full marks, 65 full marks)
+## Display deductions (52 below full marks, 65 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -51,6 +51,7 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 | [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md#mroffice) | Ordinary | Missing | Line numbers are not displayed |
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#mroffice) | Ordinary | Wrong | Positioning relative to page, margin and paragraph is correct, but the two text boxes relative to column and relative to character do not make way for the body text and sit directly on the text (Word: square wrapping) |
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#mroffice) | Ordinary | Wrong | Crop and horizontal and vertical flip are correct, but “rotate 90° and flip horizontally” is handled as rotate first then flip, so the corner colors differ from Word; the picture rotated 30° stretches its cell to the bounding box |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#mroffice) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#mroffice) | Ordinary | Wrong | Gradient fill is not displayed (the first line is dark gray); the arch and wave warps take effect but with a blurry unwarped ghost layered on top, and all three lines are left-aligned instead of centered |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#mroffice) | Ordinary | Wrong | Footnote 4 continues across pages, but the last body line “较长脚注的引用⁴，其后强制分页” is covered by the footnote area and only its upper half shows; the “(continued on next page)” notice is missing, and the continuation separator is a full-width long line (a short line in Word) |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#mroffice) | Ordinary | Wrong | 带圈字符组合错误：“①②㊊”合并成一个大圈“12甲”，“③㊝”合并为“3优”，圈号尺寸与位置均与 Word 不同；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
@@ -232,6 +233,11 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C08/p04.webp)
+
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C08/p09.webp)
 
 *C08-10 WordArt · Display Wrong*
 

@@ -19,16 +19,16 @@ C12 审阅 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 部分 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 偏差 | 部分 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
-| [Euro-Office](#euro-office) | 待复核 | — | 保留 | — |
+| [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | 可编辑 | 部分 | 部分 |
-| [docx-editor](#docx-editor) | 待复核 | 可编辑 | 保留 | 保留 |
+| [docx-editor](#docx-editor) | 偏差 | 可编辑 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | 可编辑 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 不可用 | 丢失 | 丢失 |
-| [JitWord](#jitword) | 待复核 | 不可用 | 丢失 | 丢失 |
+| [Univer](#univer) | 偏差 | 不可用 | 丢失 | 丢失 |
+| [JitWord](#jitword) | 偏差 | 不可用 | 丢失 | 丢失 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
 
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：依据界面与带页边批注的 PDF（pages-markup）：格式修订用蓝色加粗标示，原有红色斜体外观被覆盖
-
-**编辑操作**（界面判定 可编辑）：右键 → 接受修订接受“改为加粗”的格式修订，文字保留加粗、修订标记消失
-
-**导出核对**（部分）：字符格式修订剩余 0 处；{'这几个字改为加粗': '已接受', '这几个字改为红色斜体': '已接受'}；其余字符格式修订也已消失（被一并接受或导出丢失）
-
-*LibreOffice 显示 (p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p02.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -125,11 +105,31 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-02-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：界面：格式修订以绿色加粗标示整段，原有红色斜体外观被覆盖
+
+**编辑操作**（界面判定 可编辑）：右键 → 接受修订接受“改为加粗”的格式修订，文字保留加粗、修订标记消失
+
+**导出核对**（部分）：字符格式修订剩余 0 处；{'这几个字改为加粗': '已接受', '这几个字改为红色斜体': '已接受'}；其余字符格式修订也已消失（被一并接受或导出丢失）
+
+*LibreOffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p02.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据带页边批注的 PDF（pages-markup）：新格式正确显示并带修订竖线
+**显示与往返**：编辑器渲染：新格式正确显示并带修订竖线
 
 **编辑操作**（界面判定 可编辑）：审阅 → 接受：光标置于加粗格式修订后接受，加粗保留、修订气泡消失，其余格式修订不受影响
 
@@ -167,9 +167,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) 9.3.8
 
-显示: 待复核 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：转换器 PDF 不含修订与批注，未在界面查看（页面只显示新格式，无格式修订标示）
+**显示与往返**：界面：格式修订以彩色框标示，新格式（加粗、红色斜体、取消下划线）正确显示，段落格式修订段带修订竖线；与 OnlyOffice 一致
 
 *Euro-Office 显示 (p02)*
 
@@ -204,9 +204,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
 
-显示: 待复核 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：导出保留 4 处 w:rPrChange 与 w:pPrChange
+**显示与往返**：界面：新格式（加粗、红色斜体、取消下划线、居中缩进）正确显示，但没有任何格式修订标示与修订竖线
 
 **编辑操作**（界面判定 可编辑）：在 Changes 面板对第一处格式修订（加粗）点 ✓ 接受，待处理修订 19 → 18，文字仍为加粗（font-weight 700）
 
@@ -244,9 +244,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 偏差 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：导出中 w:rPrChange/w:pPrChange 全部丢失，格式修订被直接接受
+**显示与往返**：界面：红色斜体、居中缩进显示，但“这几个字改为加粗”未加粗，且没有任何格式修订标示与修订竖线
 
 **编辑操作**（界面判定 不可用）：格式修订被直接接受，不显示修订标记，界面也无审阅选项卡
 
@@ -270,9 +270,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
-显示: 待复核 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 偏差 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：显示待在界面中查看；导出中 3 处 w:rPrChange 与 1 处 w:pPrChange 全部丢失，格式变化被直接接受
+**显示与往返**：界面：新格式正确显示，但没有任何格式修订标示与修订竖线
 
 **编辑操作**（界面判定 不可用）：格式修订直接按修改后的格式显示，没有修订标记，点击也不弹出接受/拒绝小窗，无法接受某一处格式修订
 

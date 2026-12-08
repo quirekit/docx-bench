@@ -19,8 +19,8 @@ C10 域与引用 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 仅保留 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 部分 | 丢失 | — |
 | [MROffice](#mroffice) | 正确 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | 部分 | 丢失 | — |
 | [WordCraft](#wordcraft) | 正确 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -80,6 +80,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：图 1-1、表 2-1～2-3 按章节编号正确
+
+**编辑操作**（界面判定 部分）：引用 → 插入题注可在表格上方插入“表”题注，后面的题注随之顺延（原表 2-3 变为表 2-4）；但对话框里“包含章节号”不可勾选（提示先启用标题编号），新题注只能是“表 3 新增表”，导出为 SEQ 表 \* Arabic，不带章节号
+
+**导出核对**（保留）：“表”题注 3→4 个，序号 [1, 2, 3, 4]
+
+*MROffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C10/p02.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: 部分 · 往返·原样: 丢失 · 往返·编辑后: —
@@ -104,26 +124,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：图 1-1、表 2-1～2-3 按章节编号正确
-
-**编辑操作**（界面判定 部分）：引用 → 插入题注可在表格上方插入“表”题注，后面的题注随之顺延（原表 2-3 变为表 2-4）；但对话框里“包含章节号”不可勾选（提示先启用标题编号），新题注只能是“表 3 新增表”，导出为 SEQ 表 \* Arabic，不带章节号
-
-**导出核对**（保留）：“表”题注 3→4 个，序号 [1, 2, 3, 4]
-
-*MROffice 显示 (p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C10/p02.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

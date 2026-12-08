@@ -19,8 +19,8 @@ C01 Character formatting · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p11)*
+*WPS Office (desktop) display (p10)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C01/p11.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C01/p10.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -72,17 +72,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
 - ![WPS Office (web) p10](https://quirekit.github.io/docx-bench/img/kdocs/C01/p10.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-Not tested on this probe.
-
-*LibreOffice display (p10)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
-- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p10.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -93,6 +82,17 @@ Not tested on this probe.
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
 - ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C01/p10.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+Not tested on this probe.
+
+*LibreOffice display (p10)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p10.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p10.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C10 Fields and references · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [WordCraft](#wordcraft) | Wrong | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Partial | — |
@@ -69,22 +69,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 **Display and round trip**: Field results and formatting are correct; the bold of the Chinese header is not shown and the field code column does not use a monospaced font (not checkpoints). Export lowers compatibility mode to 14 (Word 2010); after reopening in Word, there are slight changes to the justified last line, spacing and line breaking between Asian and Latin text, and the table left margin, and the C08-03 text box is misplaced after reflowing with the columns. These changes are not counted against a single probe.
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
-
-**Display and round trip**: After the round trip, the separator of the keywords property changes from ";" to ",".
-
-*LibreOffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p05.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p05.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -95,6 +79,22 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
 - ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C10/p05.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
+
+**Display and round trip**: 域结果与格式正确；文件名域显示截图时打开的副本名“benchui-C10-350000.docx”（测试环境所致，不计）；关键词分隔符显示为“,”（Word 为“;”）；往返后关键词属性分隔符由“;”变为“,”
+
+*LibreOffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C10/p05.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C10/p05.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C10/reopen/export/p05.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C01 Character formatting · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p14)*
+*WPS Office (desktop) display (p13)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
-- ![WPS Office (desktop) p14](https://quirekit.github.io/docx-bench/img/wps/C01/p14.webp)
+- ![WPS Office (desktop) p13](https://quirekit.github.io/docx-bench/img/wps/C01/p13.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -74,17 +74,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
 - ![WPS Office (web) p13](https://quirekit.github.io/docx-bench/img/kdocs/C01/p13.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Theme colors are correct; font substitution
-
-*LibreOffice display (p13)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
-- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p13.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -95,6 +84,17 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
 - ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C01/p13.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 主题颜色正确；字体替换：界面中主题字体中文为宋体类、英文为衬线字形
+
+*LibreOffice display (p13)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p13.webp)
+- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p13.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C01 字符格式 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 错误 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 部分 | — |
@@ -40,10 +40,10 @@ C01 字符格式 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p04)*
+*WPS 桌面版 显示 (p03)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C01/p04.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C01/p03.webp)
 
 *WPS 桌面版 编辑前 / 编辑后*
 
@@ -89,6 +89,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：七种线型、仅字下划线与红色下划线均正确
+
+**编辑操作**（界面判定 可编辑）：开始 → 下划线下拉“下划线样式和颜色”选波浪线并选红色，导出为 wave 下划线、颜色 DC2626
+
+**导出核对**（保留）：下划线为 wave，颜色 DC2626
+
+*MROffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C01/p03.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -113,26 +133,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：七种线型、仅字下划线与红色下划线均正确
-
-**编辑操作**（界面判定 可编辑）：开始 → 下划线下拉“下划线样式和颜色”选波浪线并选红色，导出为 wave 下划线、颜色 DC2626
-
-**导出核对**（保留）：下划线为 wave，颜色 DC2626
-
-*MROffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C01/p03.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

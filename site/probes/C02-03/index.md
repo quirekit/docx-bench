@@ -19,8 +19,8 @@ C02 段落 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 部分 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 部分 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -85,6 +85,24 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-03-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**编辑操作**（界面判定 可编辑）：段落对话框把行距改为固定值 20 磅（导出 line 400 exact），另一段改为双倍行距（line 480 auto）
+
+**导出核对**（保留）：原1.5倍行 exact 400（要 exact 400），原最小值行 auto 480（要 auto 480）
+
+*MROffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C02/p03.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
@@ -104,24 +122,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-03-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**编辑操作**（界面判定 可编辑）：段落对话框把行距改为固定值 20 磅（导出 line 400 exact），另一段改为双倍行距（line 480 auto）
-
-**导出核对**（保留）：原1.5倍行 exact 400（要 exact 400），原最小值行 auto 480（要 auto 480）
-
-*MROffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C02/p03.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C02 Paragraph · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | — | Lost | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | — | Lost | — |
 | [WordCraft](#wordcraft) | Wrong | — | Partial | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -74,22 +74,6 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
 - ![WPS Office (web) p12](https://quirekit.github.io/docx-bench/img/kdocs/C02/p12.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip · after editing: —
-
-**Display and round trip**: The in-margin first letter is shown as dropped inside the body (does not extend into the left page margin); after the round trip the drop cap and in margin both become a large letter at the start of the paragraph
-
-*LibreOffice display (p12)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p12.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p12.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -101,11 +85,27 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
 - ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C02/p12.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Wrong · Editing: — · Round trip · as opened: Lost · Round trip · after editing: —
+
+**Display and round trip**: 界面中首字悬挂仍显示成正文内下沉（未伸入左页边距，首字带灰色域底纹属界面标记）；往返后首字下沉与悬挂都变成段首大字
+
+*LibreOffice display (p12)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p12.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p12.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: The drop cap “春” and the in-margin “夏” are drawn as giant characters far taller than three lines, covering the heading, and “夏” extends past the left edge of the page; round trip: the horizontal anchor of the in-margin first letter changes from page to text, so in Word “夏” is no longer in the left margin and becomes an ordinary drop cap
+**Display and round trip**: 首字下沉“春”与悬挂“夏”在编辑器画布中同样被画成远超三行高度的巨字，压住标题且“夏”伸出页面左缘（截取未识别标题，按 C02-07 裁图末尾核对）；往返：悬挂首字的水平锚点由 page 变为 text，Word 中“夏”不再位于左页边距而成为普通下沉
 
 *WordCraft display (p12)*
 

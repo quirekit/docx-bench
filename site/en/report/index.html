@@ -37,9 +37,9 @@ The method, scoring and fairness conventions are in <a href="https://github.com/
 Every screenshot, exported file and verdict is in this round's folder, so the whole process can be repeated.</p>
 <h2 id="1-conclusions">1. Conclusions</h2>
 <ul>
-<li><strong>WPS Office (desktop) is the only product close to Word</strong>: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).</li>
-<li><strong>Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip</strong>: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.</li>
-<li><strong>The new wave of open-source and AI editors varies widely</strong>: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.</li>
+<li><strong>WPS Office (desktop) is the only product close to Word</strong>: display 94.1, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.6, but offers noticeably fewer editing entry points than the desktop version (67.1).</li>
+<li><strong>Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip</strong>: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 68.0 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.</li>
+<li><strong>The new wave of open-source and AI editors varies widely</strong>: QuireKit Classic, WordCraft, MROffice and GenOffice score 68–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 76.9 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.</li>
 <li><strong>Round trip is generally better than display</strong>: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).</li>
 <li><strong>Products that reuse an engine mostly match it</strong>: all 9 sampled edits in Euro-Office matched ONLYOFFICE. Most display and round-trip samples of ElyDoc matched LibreOffice; its editing has fewer entry points because of its own interface.</li>
 </ul>
@@ -63,139 +63,140 @@ A probe judged "Editable" in the interface counts as "Partial" if the DOCX expor
 <tbody>
 <tr>
 <td>WPS Office (desktop)</td>
-<td>96.7</td>
-<td>93.9</td>
+<td>96.8</td>
+<td>94.1</td>
 <td>100.0</td>
 <td>98.5</td>
 <td>94.4</td>
-<td>92.9</td>
-<td>83.3</td>
+<td>93.0</td>
+<td>100.0</td>
 </tr>
 <tr>
 <td>QuireKit Classic</td>
-<td>84.9</td>
-<td>84.3</td>
+<td>84.6</td>
+<td>83.8</td>
 <td>76.0</td>
 <td>99.7</td>
 <td>88.7</td>
-<td>73.8</td>
+<td>72.1</td>
 <td>66.7</td>
 </tr>
 <tr>
 <td>WPS Office (web)</td>
-<td>82.2</td>
-<td>85.0</td>
+<td>82.5</td>
+<td>85.6</td>
 <td>67.1</td>
 <td>97.7</td>
-<td>87.5</td>
-<td>78.6</td>
+<td>88.2</td>
+<td>79.1</td>
+<td>83.3</td>
+</tr>
+<tr>
+<td>MROffice</td>
+<td>78.8</td>
+<td>70.4</td>
+<td>78.8</td>
+<td>100.0</td>
+<td>74.6</td>
+<td>59.3</td>
 <td>83.3</td>
 </tr>
 <tr>
 <td>LibreOffice</td>
-<td>80.1</td>
-<td>76.9</td>
+<td>78.6</td>
+<td>73.9</td>
 <td>86.3</td>
 <td>78.7</td>
-<td>76.4</td>
-<td>77.4</td>
-<td>100.0</td>
-</tr>
-<tr>
-<td>MROffice</td>
-<td>79.0</td>
-<td>70.8</td>
-<td>78.8</td>
-<td>100.0</td>
-<td>74.6</td>
-<td>60.7</td>
+<td>75.0</td>
+<td>70.9</td>
 <td>83.3</td>
 </tr>
 <tr>
 <td>WordCraft</td>
-<td>78.4</td>
-<td>72.9</td>
+<td>77.6</td>
+<td>71.3</td>
 <td>77.4</td>
 <td>93.8</td>
-<td>75.0</td>
-<td>67.9</td>
+<td>74.3</td>
+<td>64.0</td>
 <td>66.7</td>
 </tr>
 <tr>
 <td>GenOffice</td>
-<td>77.2</td>
-<td>69.1</td>
+<td>76.9</td>
+<td>68.7</td>
 <td>75.3</td>
 <td>100.0</td>
 <td>71.5</td>
-<td>63.1</td>
+<td>61.6</td>
 <td>66.7</td>
 </tr>
 <tr>
 <td>Euro-Office</td>
-<td>75.1*</td>
-<td>66.7</td>
+<td>75.0*</td>
+<td>66.4</td>
 <td>80.1*</td>
 <td>88.6</td>
-<td>68.8</td>
-<td>61.9</td>
+<td>68.1</td>
+<td>62.8</td>
 <td>50.0</td>
 </tr>
 <tr>
 <td>ONLYOFFICE</td>
-<td>74.6</td>
-<td>67.8</td>
+<td>74.7</td>
+<td>68.0</td>
 <td>80.1</td>
 <td>83.1</td>
 <td>69.4</td>
-<td>64.3</td>
+<td>65.1</td>
 <td>50.0</td>
 </tr>
 <tr>
 <td>docx-editor</td>
-<td>72.8</td>
-<td>77.2</td>
+<td>72.6</td>
+<td>76.9</td>
 <td>47.3</td>
 <td>100.0</td>
-<td>81.6</td>
-<td>67.5</td>
+<td>81.4</td>
+<td>67.4</td>
 <td>33.3</td>
 </tr>
 <tr>
 <td>OfficeCLI</td>
-<td>68.7</td>
-<td>47.3</td>
+<td>68.6</td>
+<td>47.0</td>
 <td>83.6</td>
 <td>100.0</td>
 <td>47.9</td>
-<td>46.4</td>
+<td>45.3</td>
 <td>33.3</td>
 </tr>
 <tr>
 <td>Univer</td>
-<td>54.0</td>
-<td>55.7</td>
+<td>53.0</td>
+<td>53.7</td>
 <td>38.4</td>
 <td>73.1</td>
-<td>58.1</td>
-<td>51.4</td>
+<td>57.1</td>
+<td>46.5</td>
 <td>16.7</td>
 </tr>
 <tr>
 <td>JitWord</td>
-<td>38.5</td>
-<td>36.3</td>
+<td>38.9</td>
+<td>37.1</td>
 <td>34.2</td>
 <td>50.5</td>
-<td>39.1</td>
-<td>28.0</td>
+<td>40.3</td>
+<td>28.4</td>
 <td>66.7</td>
 </tr>
 </tbody>
 </table>
 <p>* Euro-Office's editing was only sampled under the engine-lineage rule; all 9 samples matched ONLYOFFICE, so it inherits ONLYOFFICE's editing score.</p>
 <p>QuireKit Classic is developed by the authors of this benchmark. It used the same test files and grading rules as every other product, and its failures are equally public (see <a href="https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md">classic-backlog.zh-CN.md</a>, Chinese).
-OfficeCLI has no editing interface; its editing score comes from its command-line <code>set</code> operations and is not fully comparable with the interface operations of other products.</p>
+OfficeCLI has no editing interface; its editing score comes from its command-line <code>set</code> operations and is not fully comparable with the interface operations of other products.
+Display is judged on the editing interface only: the Word reference and every product are page-view screenshots of the interface, WordCraft is its editor canvas's page rendering, and OfficeCLI, which has no editing interface, is its HTML preview. PDF is used only for the separate "PDF export" check, which does not count toward the total. Display was re-judged on this basis on 2026-12-09; the changes are in <a href="https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/rejudge/diff.csv">rejudge/diff.csv</a>.</p>
 <h3 id="raw-counts-unweighted">Raw counts (unweighted)</h3>
 <p>The editing column shows the interface verdicts, before the export-check downgrade.</p>
 <table>
@@ -210,85 +211,85 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <tbody>
 <tr>
 <td>WPS Office (desktop)</td>
-<td>102 / 15 / 0 / 0</td>
+<td>104 / 14 / 0 / 0</td>
 <td>full credit by convention</td>
 <td>228 / 6 / 0 / 0</td>
 </tr>
 <tr>
 <td>WPS Office (web)</td>
-<td>86 / 25 / 5 / 1</td>
+<td>88 / 24 / 5 / 1</td>
 <td>42 / 17 / 11 / 3 / 1</td>
 <td>228 / 10 / 0 / 0</td>
 </tr>
 <tr>
 <td>QuireKit Classic</td>
-<td>88 / 16 / 6 / 6</td>
+<td>88 / 16 / 6 / 7</td>
 <td>68 / 29 / 12 / 1 / 7 (117 probes)</td>
 <td>232 / 2 / 0 / 0</td>
 </tr>
 <tr>
 <td>LibreOffice</td>
-<td>80 / 21 / 12 / 4</td>
+<td>72 / 30 / 11 / 5</td>
 <td>61 / 11 / 0 / 0 / 1</td>
 <td>75 / 33 / 9 / 0</td>
 </tr>
 <tr>
 <td>ONLYOFFICE</td>
-<td>67 / 23 / 15 / 12</td>
+<td>68 / 23 / 15 / 12</td>
 <td>55 / 11 / 1 / 0 / 7</td>
 <td>169 / 39 / 22 / 0</td>
 </tr>
 <tr>
 <td>Euro-Office</td>
-<td>64 / 22 / 16 / 12</td>
+<td>65 / 25 / 16 / 12</td>
 <td>9 sampled</td>
 <td>97 / 12 / 8 / 0</td>
 </tr>
 <tr>
 <td>MROffice</td>
-<td>65 / 32 / 16 / 3</td>
+<td>65 / 32 / 16 / 4</td>
 <td>50 / 19 / 1 / 4 / 0</td>
 <td>214 / 0 / 0 / 0</td>
 </tr>
 <tr>
 <td>WordCraft</td>
-<td>68 / 33 / 12 / 4</td>
+<td>65 / 36 / 12 / 5</td>
 <td>50 / 15 / 6 / 1 / 1</td>
 <td>103 / 14 / 1 / 0</td>
 </tr>
 <tr>
 <td>GenOffice</td>
-<td>66 / 28 / 20 / 3</td>
+<td>66 / 28 / 20 / 4</td>
 <td>44 / 26 / 3 / 1 / 0</td>
 <td>242 / 0 / 0 / 0</td>
 </tr>
 <tr>
 <td>docx-editor</td>
-<td>76 / 15 / 10 / 10</td>
+<td>79 / 16 / 10 / 11</td>
 <td>33 / 24 / 47 / 2 / 11 (117 probes)</td>
 <td>234 / 0 / 0 / 0</td>
 </tr>
 <tr>
 <td>OfficeCLI</td>
-<td>33 / 43 / 32 / 8</td>
+<td>33 / 43 / 32 / 9</td>
 <td>55 / 15 / 0 / 2 / 2</td>
 <td>234 / 0 / 0 / 0</td>
 </tr>
 <tr>
 <td>Univer</td>
-<td>45 / 21 / 25 / 11</td>
+<td>49 / 23 / 27 / 17</td>
 <td>17 / 26 / 16 / 1 / 14</td>
 <td>142 / 52 / 39 / 0</td>
 </tr>
 <tr>
 <td>JitWord</td>
-<td>29 / 23 / 22 / 39</td>
+<td>31 / 25 / 23 / 40</td>
 <td>11 / 29 / 8 / 0 / 26</td>
 <td>85 / 62 / 79 / 12</td>
 </tr>
 </tbody>
 </table>
-<p>Display has 121 probes; items "Pending review" are not counted (4–19 per product, mostly because the probe itself still needs work). Round trip counts the as-opened export and the after-edit export once each; desktop apps (LibreOffice, WordCraft, Euro-Office) were only exported as opened.</p>
+<p>Display has 121 probes; items "Pending review" are not counted (2–5 per product, mostly because the probe itself still needs work). Round trip counts the as-opened export and the after-edit export once each; desktop apps (LibreOffice, WordCraft, Euro-Office) were only exported as opened.</p>
 <h2 id="3-typical-differences">3. Typical differences</h2>
 <p>In each figure Word is at the top left and the other products follow in total-score order, with each product's display verdict beside its title.</p>
 <p><strong>Diagonal header (C07-05, common)</strong>: WPS, Classic, MROffice, GenOffice, docx-editor and OfficeCLI draw both diagonal lines; LibreOffice, the ONLYOFFICE family, WordCraft, Univer and JitWord draw none.</p>
@@ -340,11 +341,11 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <p><a href="/docx-bench/img/overview/en/evidence-onlyoffice.webp" class="zoom"><img alt="Typical display problems of ONLYOFFICE / Euro-Office: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-onlyoffice.webp" /></a></p>
 </li>
 <li>
-<p><strong>docx-editor</strong>: 81.6 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash.</p>
+<p><strong>docx-editor</strong>: 81.4 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash.</p>
 <p><a href="/docx-bench/img/overview/en/evidence-docx-editor.webp" class="zoom"><img alt="Typical display problems of docx-editor: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-docx-editor.webp" /></a></p>
 </li>
 <li>
-<p><strong>OfficeCLI</strong>: no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.3). Command-line edits and export are stable, and round trip preserves everything.</p>
+<p><strong>OfficeCLI</strong>: no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.0). Command-line edits and export are stable, and round trip preserves everything.</p>
 <p><a href="/docx-bench/img/overview/en/evidence-officecli.webp" class="zoom"><img alt="Typical display problems of OfficeCLI: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-officecli.webp" /></a></p>
 </li>
 <li>
@@ -372,7 +373,7 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <tr>
 <td>Euro-Office 9.3.8</td>
 <td>ONLYOFFICE fork (interface and behaviour same as ONLYOFFICE Desktop Editors)</td>
-<td>Fully tested, 66.7, close to ONLYOFFICE's 67.8 with the same common gaps</td>
+<td>Fully tested, 66.4, close to ONLYOFFICE's 68.0 with the same common gaps</td>
 <td>9 sampled, all match ONLYOFFICE</td>
 <td>Fully tested, 88.6</td>
 </tr>

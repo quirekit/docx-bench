@@ -19,15 +19,15 @@ C05 页面与分节 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 错误 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 缺失 | — | 保留 | — |
 | [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 缺失 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 丢失 | — |
 | [ONLYOFFICE](#onlyoffice) | 缺失 | — | 丢失 | 丢失 |
 | [docx-editor](#docx-editor) | 正确 | 仅保留 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 正确 | — | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | — | 丢失 | 丢失 |
+| [Univer](#univer) | 缺失 | — | 丢失 | 丢失 |
 | [JitWord](#jitword) | 缺失 | — | 保留 | 保留 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
@@ -40,11 +40,11 @@ C05 页面与分节 · 一般
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p14-p15)*
+*WPS 桌面版 显示 (p12-p13)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
-- ![WPS 桌面版 p15](https://quirekit.github.io/docx-bench/img/wps/C05/p15.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C05/p12.webp)
+- ![WPS 桌面版 p13](https://quirekit.github.io/docx-bench/img/wps/C05/p13.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -77,18 +77,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![WPS 网页版 p14](https://quirekit.github.io/docx-bench/img/kdocs/C05/p14.webp)
 - ![WPS 网页版 p15](https://quirekit.github.io/docx-bench/img/kdocs/C05/p15.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：两页内容都顶端对齐，垂直对齐未生效；往返后 Word 中恢复居中与底端
-
-*LibreOffice 显示 (p12-p13)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p12.webp)
-- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p13.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -100,6 +88,18 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
 - ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C05/p12.webp)
 - ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C05/p13.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：两页内容都顶端对齐，垂直对齐未生效；往返后 Word 中恢复居中与底端
+
+*LibreOffice 显示 (p12-p13)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p13.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p12.webp)
+- ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p13.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
@@ -129,7 +129,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 缺失 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: —
 
-**显示与往返**：两页内容都顶端对齐，页面垂直居中与底端对齐未生效；往返：页面垂直居中与底端对齐丢失，两页内容都顶端对齐
+**显示与往返**：两页内容都顶端对齐，页面垂直居中与底端对齐未生效（按界面整页截图核对）；往返：页面垂直居中与底端对齐丢失，两页内容都顶端对齐
 
 *Euro-Office 显示 (p12-p13)*
 
@@ -193,9 +193,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 缺失 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：产品页截图只截到页面下半部，无法核对；导出后 Word 中两页都变成顶端对齐
+**显示与往返**：垂直居中页与底端对齐页的内容都停在页面顶部；导出后 Word 中两页都变成顶端对齐
 
 *Univer 显示 (p36-p37)*
 

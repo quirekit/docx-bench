@@ -19,8 +19,8 @@ C07 Table · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Wrong | Unavailable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Partial | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p12)*
+*WPS Office (desktop) display (p11)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
-- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C07/p12.webp)
+- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C07/p11.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -74,6 +74,17 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
 - ![WPS Office (web) p11](https://quirekit.github.io/docx-bench/img/kdocs/C07/p11.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: The position and body text wrapping of the two floating tables match Word
+
+*MROffice display (p11)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
+- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C07/p11.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -89,17 +100,6 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C07/reopen/export/p11.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: The position and body text wrapping of the two floating tables match Word
-
-*MROffice display (p11)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C07/p11.webp)
-- ![MROffice p11](https://quirekit.github.io/docx-bench/img/mroffice/C07/p11.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

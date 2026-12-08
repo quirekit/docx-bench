@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -83,6 +83,26 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-06-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: The red and blue boxes touch with no gap
+
+**Editing** (UI verdict: Editable): Home → Borders/Shading drop-down: choose double line for "Style" and #00b050 for "Color", and yellow for paragraph shading; exported border is double, 00B050, shading FFFF00.
+
+**Export check** (Preserved): Border line style changed, color changed, shading color changed
+
+*MROffice display (p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C02/p06.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -107,26 +127,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-06-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: The red and blue boxes touch with no gap
-
-**Editing** (UI verdict: Editable): Home → Borders/Shading drop-down: choose double line for "Style" and #00b050 for "Color", and yellow for paragraph shading; exported border is double, 00B050, shading FFFF00.
-
-**Export check** (Preserved): Border line style changed, color changed, shading color changed
-
-*MROffice display (p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
-- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C02/p06.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

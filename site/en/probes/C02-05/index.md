@@ -19,8 +19,8 @@ C02 Paragraph · Common
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Wrong | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Wrong | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
@@ -85,24 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Editing** (UI verdict: Editable): Format → Paragraph → Tabs: the 1.48 cm tab stop deleted, and a new 12 cm decimal tab stop added with a dotted leader
-
-**Export check** (Preserved): Added tab stops [('decimal', 6803, 'dot')]; deleted tab stops [('left', 840, 'none')]
-
-*LibreOffice display (p05)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p05.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -123,11 +105,29 @@ Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Rou
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-05-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Editing** (UI verdict: Editable): Format → Paragraph → Tabs: the 1.48 cm tab stop deleted, and a new 12 cm decimal tab stop added with a dotted leader
+
+**Export check** (Preserved): Added tab stops [('decimal', 6803, 'dot')]; deleted tab stops [('left', 840, 'none')]
+
+*LibreOffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p05.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Left, center and right tab stops and the four leaders are correct, but the decimal-aligned tab stop is laid out right-aligned, with the decimal points of the numbers not lined up.
+**Display and round trip**: 左、中、右制表位与四种前导符正确，但界面中小数点对齐制表位仍按右对齐排，各数字小数点未对齐
 
 **Editing** (UI verdict: Editable): Paragraph dialog → Tab stops: add a 12 cm decimal-aligned tab stop with a dotted leader and clear the 7.96 cm centered tab stop; the layout changes accordingly
 

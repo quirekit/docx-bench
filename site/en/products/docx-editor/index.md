@@ -11,13 +11,13 @@ Peer · ranked #10 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) | **72.8** | 77.2 | 47.3 | 100.0 | 81.6 | 67.5 | 33.3 | 2.43.0 |
+| 1 | [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) | **72.6** | 76.9 | 47.3 | 100.0 | 81.4 | 67.4 | 33.3 | 2.43.0 |
 
-81.6 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash.
+81.4 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash.
 
 Results reflect only the version tested. Later updates to docx-editor are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (35 below full marks, 76 full marks)
+## Display deductions (37 below full marks, 79 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -38,10 +38,12 @@ Results reflect only the version tested. Later updates to docx-editor are not co
 | [C09-01 Column chart and bar chart](https://quirekit.github.io/docx-bench/en/probes/C09-01/index.md#docx-editor) | Common | Deviation | The value axis of the clustered column chart is 0–200 with an interval of 50 (Word: 0–180, interval 20), the rest is correct; round trip matches the original file, and 【已编辑】 appears only in the first paragraph |
 | [C09-02 Line chart and combo chart](https://quirekit.github.io/docx-bench/en/probes/C09-02/index.md#docx-editor) | Common | Deviation | The left axis of the combo chart is 0–200 with an interval of 50 (Word: 0–180, interval 20), the rest is correct |
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#docx-editor) | Common | Deviation | The pie chart label “产品丁：14%” is placed above and outside the slice (inside the slice in Word), the rest is correct |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#docx-editor) | Common | Deviation | 界面：新格式（加粗、红色斜体、取消下划线、居中缩进）正确显示，但没有任何格式修订标示与修订竖线 |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#docx-editor) | Common | Deviation | The fractions in display equations shrink to script size as a whole (x+1/x−1 is very small), and the line spacing of the three equations is tight |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#docx-editor) | Ordinary | Missing | Shadow, outline, engrave and emboss are all not displayed (still preserved in the round trip) |
 | [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md#docx-editor) | Ordinary | Missing | Line numbers are not displayed |
 | [C05-10 Page background color](https://quirekit.github.io/docx-bench/en/probes/C05-10/index.md#docx-editor) | Ordinary | Missing | The light yellow page background is not shown; the export keeps w:background FFF2CC |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#docx-editor) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#docx-editor) | Ordinary | Wrong | Gradient, outline and shadow are all not displayed, and the arch and wave warps do not take effect, so it displays as ordinary colored bold text |
 | [C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#docx-editor) | Ordinary | Wrong | The first index entry is split: “表格” is pushed to the right end and the page numbers “2, 6” start a new line, and the other entries are correct |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#docx-editor) | Ordinary | Missing | The enclosed characters are not shown at all. |
@@ -144,6 +146,11 @@ Results reflect only the version tested. Later updates to docx-editor are not co
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
 - ![docx-editor p03](https://quirekit.github.io/docx-bench/img/docx-editor/C09/p03.webp)
 
+*C12-02 Tracked formatting changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![docx-editor p02](https://quirekit.github.io/docx-bench/img/docx-editor/C12/p02.webp)
+
 *C13-03 Fraction, radical, superscript/subscript · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
@@ -163,6 +170,11 @@ Results reflect only the version tested. Later updates to docx-editor are not co
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p17.webp)
 - ![docx-editor p17](https://quirekit.github.io/docx-bench/img/docx-editor/C05/p17.webp)
+
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![docx-editor p09](https://quirekit.github.io/docx-bench/img/docx-editor/C08/p09.webp)
 
 *C08-10 WordArt · Display Wrong*
 
@@ -769,7 +781,7 @@ No deductions.
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-docx-editor/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-docx-editor/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-docx-editor/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-docx-editor/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-docx-editor/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-docx-editor/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-docx-editor/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-docx-editor/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-docx-editor/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-docx-editor/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-docx-editor/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/mroffice-vs-docx-editor/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-docx-editor/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/wordcraft-vs-docx-editor/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/genoffice-vs-docx-editor/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-docx-editor/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/docx-editor-vs-jitword/index.md)
 
 ---
 

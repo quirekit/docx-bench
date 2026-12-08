@@ -19,7 +19,7 @@ QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是�
 3. **每一格判定都有证据。**每个探针页都放了 Word 参考截图、各产品的截图、编辑前后截图和文字原因。逐项数据、测试文件和全部脚本都在 [GitHub](https://github.com/quirekit/docx-bench) 上，任何人都能复测。
 4. **盲评复核。**显示判定做过一轮盲评：截图打乱、产品名换成字母，由两名独立判卷人重判，分歧再交第三方裁定。结果是没有发现偏袒 Classic，Classic 原判比盲评还低 0.3 分；原判对多数竞品偏严而不是偏宽，按盲评重算后排名不变。完整过程见[盲评试判记录](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/blind-pilot.zh-CN.md)。
 5. **编辑导出由程序核对。**界面里改成了还不够，我们用 73 条 XML 断言检查导出的 DOCX 里改动是否真的存在。这一步对所有产品一视同仁，Classic 因此被扣的分（编辑 79.5 → 76.0）是各产品里最多的之一。
-6. **Classic 不豁免。**Classic 的每个扣分项与其他产品一样公开在[产品页](https://quirekit.github.io/docx-bench/products/classic/index.md)，问题另记入[待改进清单](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md)。Classic 总分 84.9，排在 WPS 桌面版（96.7）之后，显示分低于 WPS 网页版。
+6. **Classic 不豁免。**Classic 的每个扣分项与其他产品一样公开在[产品页](https://quirekit.github.io/docx-bench/products/classic/index.md)，问题另记入[待改进清单](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md)。Classic 总分 84.6，排在 WPS 桌面版（96.8）之后，显示分低于 WPS 网页版。
 7. **不因格式差异扣分。**页数不同、分页前后移动、字体缺失造成的字形替换只记录不扣分，避免因测试机字体环境吃亏。
 8. **复用内核的产品单独处理。**Euro-Office、ElyDoc 这类复用成熟内核的产品，只抽样核对是否与原内核一致，结论写成“与某内核一致 / 不一致”，不重复计分。
 9. **口径可替换。**权重和 5:3:2 是我们自定的口径，所以同时公开不加权的原始计数和逐项数据，读者可以用自己的口径重算。
@@ -42,6 +42,7 @@ QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是�
 
 - 2026-12-07，MROffice：审阅类 6 个探针的显示原先缺截图未计分，补测后按新截图判定（2 正确、3 偏差、1 待复核）。中文特殊排版与文档级设置两份文件的编辑导出没有包含改动（前者页面视图下无法输入，后者文件本身为只读保护），往返的编辑一半由“保留”改为“待复核”。审阅类导出在已登录状态下仍跳转到登录页，无法判断原因，往返暂记待复核；若按无法导出计，MROffice 总分约 78.0，排名不变。更正后总分 79.1 → 79.0。
 - 2026-12-09，WPS 桌面版：C13 公式 5 项探针（C13-01 至 C13-05）原因测试机缺数学字体回退被判“偏差”，且网站与总图误取了存在导出乱码的 PDF 渲染图而非编辑界面截图。按“字体缺失造成的字形替换只记录不扣分”规则并与 WPS 网页版保持一致，这 5 项改判为“正确”，网站与总图切换为对应的界面截图。更正后显示分 91.4 → 93.9，总分 95.4 → 96.7，排名不变。
+- 2026-12-09，全部产品的显示：显示改为一律按编辑界面判定。Word 参考由导出 PDF 改为页面视图的界面截图；LibreOffice、Euro-Office 由各自导出 PDF 的渲染改为界面截图，WordCraft 改为编辑器画布的页面渲染；OfficeCLI 没有编辑界面，仍用 HTML 预览。PDF 只用于单列的“PDF 导出”核对，不计入总分。按新口径对全部产品逐项重判显示，55 项改判，主要原因是 LibreOffice 界面不显示中文加粗（其 PDF 中有）、原先 Word PDF 参考缺失的 SmartArt 与审阅类探针得以判定。显示分与总分变化：WPS 桌面版 93.9 → 94.1、96.7 → 96.8；QuireKit Classic 84.3 → 83.8、84.9 → 84.6；WPS 网页版 85.0 → 85.6、82.2 → 82.5；MROffice 70.8 → 70.4、79.0 → 78.8；LibreOffice 76.9 → 73.9、80.1 → 78.6；WordCraft 72.9 → 71.3、78.4 → 77.6；GenOffice 69.1 → 68.7、77.2 → 76.9；Euro-Office 66.7 → 66.4、75.1 → 75.0；ONLYOFFICE 67.8 → 68.0、74.6 → 74.7；docx-editor 77.2 → 76.9、72.8 → 72.6；OfficeCLI 47.3 → 47.0、68.7 → 68.6；Univer 55.7 → 53.7、54.0 → 53.0；JitWord 36.3 → 37.1、38.5 → 38.9。MROffice 升至第四，LibreOffice 降至第五，其余排名不变。逐项改动见 [rejudge/diff.csv](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/rejudge/diff.csv)。
 
 ## 未覆盖的产品
 

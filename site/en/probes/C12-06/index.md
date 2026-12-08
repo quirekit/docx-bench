@@ -19,16 +19,16 @@ C12 Review · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Partial | Partial |
 | [QuireKit Classic](#classic) | Deviation | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Partial | Partial |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Partial | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
-| [Euro-Office](#euro-office) | Pending review | — | Partial | — |
+| [Euro-Office](#euro-office) | Deviation | — | Partial | — |
 | [ONLYOFFICE](#onlyoffice) | Deviation | Partial | Preserved | Preserved |
 | [docx-editor](#docx-editor) | Pending review | Editable | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | Editable | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Unavailable | Lost | Lost |
-| [JitWord](#jitword) | Pending review | Partial | Partial | Partial |
+| [Univer](#univer) | Missing | Unavailable | Lost | Lost |
+| [JitWord](#jitword) | Deviation | Partial | Partial | Partial |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
 
@@ -97,26 +97,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-06-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: According to the UI and the PDF with margin comments (pages-markup): tracked changes are colored by author, and the two comments are colored by author; after the round trip the spacing between Chinese and digits changes slightly
-
-**Editing** (UI verdict: Editable): Edit → Track Changes → Manage, on the filter page, after filtering by author “审阅者乙” and accepting all, only 乙’s deletion of “初步” is accepted and the other authors’ changes are kept
-
-**Export check** (Preserved): Tracked change authors {'审阅者甲': 1, '审阅者乙': 1, '审阅者丙': 1, '审阅者丁': 1} → {'审阅者甲': 1, '审阅者丙': 1, '审阅者丁': 1}; cleared ['审阅者乙'], partly reduced: none, untouched ['审阅者甲', '审阅者丙', '审阅者丁']
-
-*LibreOffice display (p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p06.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -137,11 +117,31 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Pending revie
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-06-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 界面：修订按作者区分颜色，两条批注按作者着色显示在页边；往返后中文与数字间距略有变化
+
+**Editing** (UI verdict: Editable): Edit → Track Changes → Manage, on the filter page, after filtering by author “审阅者乙” and accepting all, only 乙’s deletion of “初步” is accepted and the other authors’ changes are kept
+
+**Export check** (Preserved): Tracked change authors {'审阅者甲': 1, '审阅者乙': 1, '审阅者丙': 1, '审阅者丁': 1} → {'审阅者甲': 1, '审阅者丙': 1, '审阅者丁': 1}; cleared ['审阅者乙'], partly reduced: none, untouched ['审阅者甲', '审阅者丙', '审阅者丁']
+
+*LibreOffice display (p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p06.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the PDF with margin comments (pages-markup): tracked changes are colored by author, but the two comments by C and D are merged into one box in the same color, and the comment range highlight starts from the paragraph start
+**Display and round trip**: 编辑器渲染：修订按作者区分颜色，但批注范围高亮从段首开始；渲染不画批注框，批注内容待在界面复核
 
 **Editing** (UI verdict: Partial): Review → Show Markup has only "All Markup / No Markup", and the Accept menu has neither filtering by reviewer nor "Accept All Changes Shown"; the only way is to place the cursor in each of Reviewer 甲's insertions and Accept; export keeps the changes of the other three authors.
 
@@ -179,9 +179,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) 9.3.8
 
-Display: Pending review · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
+Display: Deviation · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: The converter PDF contains no comments, and they were not viewed in the interface (tracked changes are colored by author in the PDF); round trip: each author’s tracked changes and comments are preserved, but 丁’s reply to 丙’s comment is lost and becomes a standalone comment
+**Display and round trip**: 界面：修订按作者区分颜色，格式修订以框标示；批注只显示范围高亮，页面无批注框（与 OnlyOffice 一致）
 
 **Engine sample · edit**: Same as ONLYOFFICE: Collaboration → Accept offers only "Accept current change/Accept all changes", and the display mode has no filtering by reviewer, so one author's changes can only be accepted one by one
 
@@ -261,9 +261,9 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: In export, the tracked changes and comments of multiple authors are all lost; the changes are accepted directly.
+**Display and round trip**: 界面：多作者修订全部不标示（删除内容消失、插入成普通文字），只剩批注范围下划线
 
 **Editing** (UI verdict: Unavailable): Tracked changes by multiple authors are not shown, with no distinction between authors and no entry for accepting or rejecting by author.
 
@@ -287,9 +287,9 @@ Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost
 
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
-Display: Pending review · Editing: Partial · Round trip · as opened: Partial · Round trip · after editing: Partial
+Display: Deviation · Editing: Partial · Round trip · as opened: Partial · Round trip · after editing: Partial
 
-**Display and round trip**: Display to be checked in the interface; the insertions/deletions and authors of 甲, 乙 and 丙 are preserved, while reviewer 丁's formatting change (w:rPrChange) and two comments are lost
+**Display and round trip**: 界面：修订按类型（插入绿、删除红）而非按作者着色，“实施日期另行通知”加粗显示但无格式修订标示；批注只有范围高亮
 
 **Editing** (UI verdict: Partial): Tracked changes are not colored by author, the popup does not show the author, and Review has only accept all/reject all; the only way is to click through the change popups one by one, and after accepting reviewer A's insertion, reviewer B's and C's changes are still there in the export
 

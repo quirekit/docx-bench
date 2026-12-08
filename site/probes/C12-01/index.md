@@ -19,16 +19,16 @@ C12 审阅 · 常用
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 部分 | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | 可编辑 | 保留 | 保留 |
-| [docx-editor](#docx-editor) | 待复核 | 部分 | 保留 | 保留 |
+| [docx-editor](#docx-editor) | 正确 | 部分 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | 可编辑 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 不可用 | 丢失 | 丢失 |
-| [JitWord](#jitword) | 待复核 | 可编辑 | 保留 | 保留 |
+| [Univer](#univer) | 缺失 | 不可用 | 丢失 | 丢失 |
+| [JitWord](#jitword) | 正确 | 可编辑 | 保留 | 保留 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
 
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：依据界面与带页边批注的 PDF（pages-markup）：插入删除标记与左侧修订竖线与 Word 一致；往返后中文与数字间距略有变化
-
-**编辑操作**（界面判定 可编辑）：右键 → 接受修订接受整段插入；右键 → 拒绝修订把删除的“两天”恢复为正文
-
-**导出核对**（保留）：已接受的插入 ['这是整段插入的新段落']，已拒绝（恢复）的删除 ['两天']；剩余修订 4 处
-
-*LibreOffice 显示 (p01)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p01.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: 部分 · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -125,11 +105,31 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：界面：插入删除标记与左侧修订竖线与 Word 一致；往返后中文与数字间距略有变化
+
+**编辑操作**（界面判定 可编辑）：右键 → 接受修订接受整段插入；右键 → 拒绝修订把删除的“两天”恢复为正文
+
+**导出核对**（保留）：已接受的插入 ['这是整段插入的新段落']，已拒绝（恢复）的删除 ['两天']；剩余修订 4 处
+
+*LibreOffice 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p01.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据带页边批注的 PDF（pages-markup）：插入删除标记与修订竖线与 Word 一致；往返后修订作者色不同
+**显示与往返**：编辑器渲染：插入删除标记与修订竖线与 Word 一致；往返后修订作者色不同
 
 **编辑操作**（界面判定 可编辑）：审阅 → 接受 接受了插入“请各部门提前十分钟到场”，审阅 → 拒绝 拒绝删除后“周二”恢复为正文，其余修订保持不变
 
@@ -169,7 +169,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据转换器 PDF：插入下划线、删除删除线均显示，整段插入删除含段落标记；页边无修订竖线
+**显示与往返**：界面：插入下划线、删除删除线均显示，整段插入删除含段落标记；页边无修订竖线
 
 *Euro-Office 显示 (p01)*
 
@@ -198,9 +198,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
 
-显示: 待复核 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：显示待在界面中查看；导出保留全部 w:ins/w:del 与四位作者，Word 中与原文件一致，【已编辑】只在首段
+**显示与往返**：界面：插入下划线、删除删除线、整段插入与整段删除均显示（单作者同色）；无修订竖线
 
 **编辑操作**（界面判定 可编辑）：在右侧 Changes 面板对插入“请各部门提前十分钟到场”点 ✓ 接受、对删除“两天”点 × 拒绝，待处理修订 21 → 19，“两天”恢复为正文
 
@@ -238,9 +238,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 缺失 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：显示待在界面中查看；导出 DOCX 中 w:ins/w:del 全部消失，修订被直接接受（删除内容丢掉、插入内容变为普通文字），批注部件也被删除；【已编辑】只在首段
+**显示与往返**：界面不显示任何修订标记：删除内容消失、插入内容成为普通文字，整段删除段落不见，相当于修订被直接接受
 
 **编辑操作**（界面判定 不可用）：修订内容不显示修订标记，界面无审阅选项卡、无接受或拒绝修订入口
 
@@ -264,9 +264,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
-显示: 待复核 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：显示待在界面中查看；导出保留 4 处 w:ins、4 处 w:del 与作者，Word 中与原文件一致；编辑导出“【已编辑】”只出现在首段标题末尾，其余与原样导出一致
+**显示与往返**：界面：插入绿色下划线、删除红色删除线、整段插入与整段删除均显示；无修订竖线
 
 **编辑操作**（界面判定 可编辑）：点击修订弹出“插入/删除 接受 拒绝”小窗，可逐处接受插入“周四”、拒绝删除“周二”；导出两处均变为普通文字，其余修订仍保留
 

@@ -16,40 +16,40 @@ C08 Pictures and drawing · Ordinary
 
 | Editor | Display | Editing | Round trip · as opened | Round trip · after editing |
 | --- | --- | --- | --- | --- |
-| [WPS Office (desktop)](#wps) | Pending review | Editable (by convention) | Preserved | Preserved |
-| [QuireKit Classic](#classic) | Pending review | Preserved only | Pending review | Pending review |
-| [WPS Office (web)](#kdocs) | Pending review | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Pending review | — | Pending review | — |
-| [MROffice](#mroffice) | Pending review | — | Preserved | Preserved |
-| [WordCraft](#wordcraft) | Pending review | — | Preserved | — |
-| [GenOffice](#genoffice) | Pending review | — | Preserved | Preserved |
-| [Euro-Office](#euro-office) | Pending review | — | Pending review | — |
-| [ONLYOFFICE](#onlyoffice) | Pending review | — | Pending review | Pending review |
-| [docx-editor](#docx-editor) | Pending review | Unavailable | Pending review | Pending review |
-| [OfficeCLI](#officecli) | Pending review | — | Pending review | Pending review |
-| [Univer](#univer) | Pending review | — | Pending review | Pending review |
-| [JitWord](#jitword) | Pending review | — | Pending review | Pending review |
+| [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
+| [QuireKit Classic](#classic) | Missing | Preserved only | Pending review | Pending review |
+| [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Missing | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Missing | — | Pending review | — |
+| [WordCraft](#wordcraft) | Missing | — | Preserved | — |
+| [GenOffice](#genoffice) | Missing | — | Preserved | Preserved |
+| [Euro-Office](#euro-office) | Correct | — | Pending review | — |
+| [ONLYOFFICE](#onlyoffice) | Correct | — | Pending review | Pending review |
+| [docx-editor](#docx-editor) | Missing | Unavailable | Pending review | Pending review |
+| [OfficeCLI](#officecli) | Missing | — | Pending review | Pending review |
+| [Univer](#univer) | Missing | — | Pending review | Pending review |
+| [JitWord](#jitword) | Missing | — | Pending review | Pending review |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
 
 ### [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) 12.1.29182
 
-Display: Pending review · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; round trip: after WPS saves, Word opens it page for page identical, and a local edit changes only the target paragraph
+**Display and round trip**: 三个等宽色块“需求、设计、实现”白字居中，与 Word 界面一致
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p11)*
+*WPS Office (desktop) display (p09)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
-- ![WPS Office (desktop) p11](https://quirekit.github.io/docx-bench/img/wps/C08/p11.webp)
+- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C08/p09.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
-Display: Pending review · Editing: Preserved only · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Missing · Editing: Preserved only · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度）
 
 **Editing** (UI verdict: Preserved only): SmartArt can only be selected as a whole; there is no operation toolbar, and double-clicking does not enter text editing or add nodes.
 
@@ -65,42 +65,42 @@ Display: Pending review · Editing: Preserved only · Round trip · as opened: P
 
 ### [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/index.md) 2026-12
 
-Display: Pending review · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; kdocs shows three blue blocks; the export lowers compatibility mode to 14 (Word 2010), and after reopening in Word, the last line of justified text, the spacing and line breaking between Asian and Latin text, and the table left margin change slightly, and the C08-03 text box is misplaced as it reflows with the columns; these changes are not counted in individual probes
+**Display and round trip**: 三个等宽色块“需求、设计、实现”白字居中，与 Word 界面一致
 
 *WPS Office (web) display (p10)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
 - ![WPS Office (web) p10](https://quirekit.github.io/docx-bench/img/kdocs/C08/p10.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: —
-
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable
-
-*LibreOffice display (p09)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
-- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p09.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Pending review · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; the product is also blank
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度）
 
 *MROffice display (p09)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
 - ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C08/p09.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Missing · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: —
+
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度）
+
+*LibreOffice display (p09)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p09.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
-Display: Pending review · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; the export keeps the diagrams parts, and the page reopened in Word matches the reference page
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度）
 
 *WordCraft display (p09)*
 
@@ -109,9 +109,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Preserved ·
 
 ### [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md) 0.14.96
 
-Display: Pending review · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; round trip: an unmodified document is not rewritten on save, and the as-opened export is byte-for-byte identical to the original; a local edit changes only the target paragraph, and Word opens it normally
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度）
 
 *GenOffice display (p09)*
 
@@ -120,9 +120,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Preserved ·
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) 9.3.8
 
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: —
+Display: Correct · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: —
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; the product shows three blue blocks; round trip: the SmartArt area on the Word reference page is empty, so it cannot be compared; after export, Word shows three color blocks
+**Display and round trip**: 三个等宽色块“需求、设计、实现”白字居中，与 Word 界面一致（块色略偏青）
 
 *Euro-Office display (p09)*
 
@@ -131,9 +131,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Pending revi
 
 ### [ONLYOFFICE](https://quirekit.github.io/docx-bench/en/products/onlyoffice/index.md) Docs Community / Desktop 10.0.0
 
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Correct · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; round trip: the SmartArt area on the Word reference page is empty, so it cannot be compared
+**Display and round trip**: 三个等宽色块“需求、设计、实现”白字居中，与 Word 界面一致（块色略偏青）
 
 *ONLYOFFICE display (p09)*
 
@@ -142,9 +142,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Pending revi
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
-Display: Pending review · Editing: Unavailable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Missing · Editing: Unavailable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度）
 
 **Editing** (UI verdict: Unavailable): The SmartArt area has only an empty placeholder box; neither nodes nor text are shown, and node text cannot be changed or nodes added (the SmartArt in the probe has not yet been made in Word, and the Word reference page is also empty; see Display, "Pending review")
 
@@ -160,9 +160,9 @@ Display: Pending review · Editing: Unavailable · Round trip · as opened: Pend
 
 ### [OfficeCLI](https://quirekit.github.io/docx-bench/en/products/officecli/index.md) 1.0.163
 
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Missing · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; the product does not keep the blank height of this area
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示，也未保留占位高度
 
 *OfficeCLI display (p09)*
 
@@ -171,9 +171,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Pending revi
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Missing · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; after univer export, three shapes "需求、设计、实现" appear in Word
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度）
 
 *Univer display (p10)*
 
@@ -182,9 +182,9 @@ Display: Pending review · Editing: — · Round trip · as opened: Pending revi
 
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Missing · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: The SmartArt area on the Word reference page is empty (the probe has not yet been made in Word); undecidable; jitword is also empty in display and export
+**Display and round trip**: 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示，也未保留占位高度
 
 *JitWord display (p05)*
 

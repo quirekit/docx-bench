@@ -19,8 +19,8 @@ C13 公式 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：公式 (2) 的分式按显示尺寸放大，编号与公式行高变化
-
-**编辑操作**（界面判定 可编辑）：双击显示公式在命令窗口把 c 改成 d；公式编号是普通文字，直接改为 (3)
-
-**导出核对**（保留）：公式内容改动 [('a^{2}+b^{2}=c^{2}', 'a^{2}+b^{2}=d^{2}')]；编号 ['1', '2']→['3', '2']
-
-*LibreOffice 显示 (p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p02.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -124,6 +104,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-02-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：公式 (2) 的分式按显示尺寸放大，编号与公式行高变化
+
+**编辑操作**（界面判定 可编辑）：双击显示公式在命令窗口把 c 改成 d；公式编号是普通文字，直接改为 (3)
+
+**导出核对**（保留）：公式内容改动 [('a^{2}+b^{2}=c^{2}', 'a^{2}+b^{2}=d^{2}')]；编号 ['1', '2']→['3', '2']
+
+*LibreOffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p02.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

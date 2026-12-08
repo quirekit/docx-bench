@@ -2,7 +2,7 @@
 
 > HTML: https://quirekit.github.io/docx-bench/products/mroffice/ · zh-CN: https://quirekit.github.io/docx-bench/products/mroffice/index.md · en: https://quirekit.github.io/docx-bench/en/products/mroffice/index.md
 
-同类 · 总分第 5 名
+同类 · 总分第 4 名
 
 - **测试版本**: 0.1.10（2026-12-05 至 2026-12-06 测试）
 - **测试入口**: mroffice.ai
@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
+| 1 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **78.8** | 70.4 | 78.8 | 100.0 | 74.6 | 59.3 | 83.3 | 0.1.10 |
 
 往返已判定的项目全部保留（未改动的部分逐字节不变）；审阅类导出失败、中文特殊排版与文档级设置的编辑导出未含改动，这些项记待复核。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。
 
 结果只代表测试时的版本。MROffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（51 项未得满分，65 项满分）
+## 显示扣分项（52 项未得满分，65 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -51,6 +51,7 @@
 | [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md#mroffice) | 一般 | 缺失 | 行号未显示 |
 | [C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#mroffice) | 一般 | 错误 | 相对页面、页边距、段落定位正确，但相对栏与相对字符的两个文本框不让开正文，直接压在文字上（Word 为四周环绕） |
 | [C08-04 裁剪、旋转与翻转](https://quirekit.github.io/docx-bench/probes/C08-04/index.md#mroffice) | 一般 | 错误 | 裁剪、水平与垂直翻转正确，但“旋转 90° 并水平翻转”按先旋转后翻转处理，四角颜色与 Word 不同；旋转 30° 的图片按外接框撑高单元格 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#mroffice) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#mroffice) | 一般 | 错误 | 渐变填充未显示（第一行为深灰色），拱形与波形变形生效但叠有一层模糊的未变形重影，三行均靠左而非居中 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#mroffice) | 一般 | 错误 | 第 4 条脚注跨页续排生效，但正文末行“较长脚注的引用⁴，其后强制分页”被脚注区压住只露上半截；缺“（转下页）”，续接分隔线为通栏长线（Word 为短线） |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#mroffice) | 一般 | 错误 | 带圈字符组合错误：“①②㊊”合并成一个大圈“12甲”，“③㊝”合并为“3优”，圈号尺寸与位置均与 Word 不同；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
@@ -232,6 +233,11 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C08/p04.webp)
+
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![MROffice p09](https://quirekit.github.io/docx-bench/img/mroffice/C08/p09.webp)
 
 *C08-10 艺术字 · 显示 错误*
 

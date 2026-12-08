@@ -19,8 +19,8 @@ C15 Controls and objects · Ordinary
 | [WPS Office (desktop)](#wps) | Pending review | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Pending review | Partial | Pending review | Pending review |
 | [WPS Office (web)](#kdocs) | Pending review | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Pending review | — | Pending review | — |
 | [MROffice](#mroffice) | Pending review | — | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Pending review | — | Pending review | — |
 | [WordCraft](#wordcraft) | Pending review | — | Pending review | — |
 | [GenOffice](#genoffice) | Pending review | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Pending review | — | Pending review | — |
@@ -74,17 +74,6 @@ Display: Pending review · Editing: — · Round trip · as opened: Preserved ·
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
 - ![WPS Office (web) p04](https://quirekit.github.io/docx-bench/img/kdocs/C15/p04.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: —
-
-**Display and round trip**: The probe does not yet contain a real embedded workbook made by hand in Word; the current preview image is shown by all products
-
-*LibreOffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p04.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -95,6 +84,17 @@ Display: Pending review · Editing: — · Round trip · as opened: Pending revi
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C15/p04.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: —
+
+**Display and round trip**: The probe does not yet contain a real embedded workbook made by hand in Word; the current preview image is shown by all products
+
+*LibreOffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p04.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

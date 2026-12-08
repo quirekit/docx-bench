@@ -19,8 +19,8 @@ C03 Styles · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Damaged | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
@@ -85,26 +85,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: "切换属性示例" is shown as bold, while Word cancels the bold because of the toggle property; font substitution
-
-**Editing** (UI verdict: Editable): Format → Clear Direct Formatting: the red Small 4 direct formatting is cleared, and the paragraph keeps the "Heading 1" style and returns to the style's formatting
-
-**Export check** (Preserved): The direct formatting of "标题1+直接格式" is cleared (3 paragraphs in total)
-
-*LibreOffice display (p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Damaged · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Deviation · Editing: Damaged · Round trip · as opened: Preserved · 
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-05-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: “切换属性示例”按切换属性显示为不加粗，与 Word 一致；但“标题 1＋直接格式”与“保留样式格式”中文未显示加粗；字体替换
+
+**Editing** (UI verdict: Editable): Format → Clear Direct Formatting: the red Small 4 direct formatting is cleared, and the paragraph keeps the "Heading 1" style and returns to the style's formatting
+
+**Export check** (Preserved): The direct formatting of "标题1+直接格式" is cleared (3 paragraphs in total)
+
+*LibreOffice display (p05)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

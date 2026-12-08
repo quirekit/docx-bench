@@ -19,8 +19,8 @@ C13 Equation · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,6 +85,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Inline fraction, radical, subscript and baseline alignment are correct; the skewed fraction 3/8 is clearly smaller than in Word; the as-opened export is byte-identical to the original file, and 【已编辑】 appears only at the end of the first-line heading
+
+**Editing** (UI verdict: Editable): Double-clicking the equation opens the equation editor; after m is changed to M and clicking outside the page to commit, the exported OMML is E=Mc²
+
+**Export check** (Preserved): Equations 6→6; changes [('E=mc^{2}', 'E=Mc^{2}')]
+
+*MROffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C13/p01.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Inline fraction, radical, subscript and baseline alignment are correct; the skewed fraction 3/8 is clearly smaller than in Word; the as-opened export is byte-identical to the original file, and 【已编辑】 appears only at the end of the first-line heading
-
-**Editing** (UI verdict: Editable): Double-clicking the equation opens the equation editor; after m is changed to M and clicking outside the page to commit, the exported OMML is E=Mc²
-
-**Export check** (Preserved): Equations 6→6; changes [('E=mc^{2}', 'E=Mc^{2}')]
-
-*MROffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C13/p01.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

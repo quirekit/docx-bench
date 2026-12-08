@@ -19,8 +19,8 @@ C03 Styles · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -86,27 +86,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Inheritance and overrides are basically correct, but the Chinese in level 3 is not shown italic; font substitution
-
-**Editing** (UI verdict: Editable): Styles → Edit Style changes the Chinese font of "Heading 1" to PingFang, and headings derived from it change accordingly
-
-**Export check** (Preserved): The style font of "一级标题" is changed to Times New Roman + PingFang SC, and the derived "派生标题" changes accordingly
-
-*LibreOffice display (p01-p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p02.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -126,6 +105,26 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · 
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 继承与覆盖正确：层级 2 楷体加粗与 1.5 倍行距、层级 3 不加粗倾斜红色并左缩进均生效；字体替换
+
+**Editing** (UI verdict: Editable): Styles → Edit Style changes the Chinese font of "Heading 1" to PingFang, and headings derived from it change accordingly
+
+**Export check** (Preserved): The style font of "一级标题" is changed to Times New Roman + PingFang SC, and the derived "派生标题" changes accordingly
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

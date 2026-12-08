@@ -19,8 +19,8 @@ C14 Special Chinese typography · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Partial | Lost | — |
 | [MROffice](#mroffice) | Correct | Partial | Preserved | Pending review |
+| [LibreOffice](#libreoffice) | Wrong | Partial | Lost | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -85,6 +85,26 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C14/edit/C14-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C14/edit/C14-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Pending review
+
+**Display and round trip**: 拼音标注位置与内容与 Word 一致；点击正文后焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样导出相同；原样导出与原文件逐字节相同；pages 下 p08-p33 为旧轮次残留截图，判定只依据 p01-p07；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
+
+**Editing** (UI verdict: Partial): In Print Layout this file stays in “Draft preview” and cannot be edited, so it has to be switched to Web Layout; after switching, clicked the pinyin of “长” → Home → Phonetic Guide, changed the pinyin to cháng and the size from 5 to 8 pt, and the interface updates immediately; the export has w:rt cháng and hps=16, and the other pinyin is unchanged
+
+**Export check** (Preserved): Phonetic guides 11→11; new phonetic text ['cháng']; new phonetic font size (half-points) ['16']
+
+*MROffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C14/p01.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: Partial · Round trip · as opened: Lost · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Lost · Round tri
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C14/edit/C14-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C14/edit/C14-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Pending review
-
-**Display and round trip**: 拼音标注位置与内容与 Word 一致；点击正文后焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样导出相同；原样导出与原文件逐字节相同；pages 下 p08-p33 为旧轮次残留截图，判定只依据 p01-p07；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
-
-**Editing** (UI verdict: Partial): In Print Layout this file stays in “Draft preview” and cannot be edited, so it has to be switched to Web Layout; after switching, clicked the pinyin of “长” → Home → Phonetic Guide, changed the pinyin to cháng and the size from 5 to 8 pt, and the interface updates immediately; the export has w:rt cháng and hps=16, and the other pinyin is unchanged
-
-**Export check** (Preserved): Phonetic guides 11→11; new phonetic text ['cháng']; new phonetic font size (half-points) ['16']
-
-*MROffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C14/p01.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

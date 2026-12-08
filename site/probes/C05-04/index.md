@@ -19,15 +19,15 @@ C05 页面与分节 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 部分 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 部分 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [docx-editor](#docx-editor) | 正确 | 仅保留 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 错误 | 可编辑 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 部分 | 部分 | 部分 |
+| [Univer](#univer) | 偏差 | 部分 | 部分 | 部分 |
 | [JitWord](#jitword) | 缺失 | 不可用 | 保留 | 保留 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
@@ -40,11 +40,10 @@ C05 页面与分节 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p09-p10)*
+*WPS 桌面版 显示 (p08)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![WPS 桌面版 p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
-- ![WPS 桌面版 p10](https://quirekit.github.io/docx-bench/img/wps/C05/p10.webp)
+- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C05/p08.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -87,26 +86,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-04-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：栏宽与分栏符正确，但扩散的行号压在两栏栏间文字上，且空的第三栏前多画一条分隔线
-
-**编辑操作**（界面判定 可编辑）：Format → Columns 把两栏改为三栏并把分隔线设为实线；cmd+shift+Enter 插入分栏符，后文转入下一栏
-
-**导出核对**（部分）：栏数 2→3，分隔线 True→True，分栏符 1→2；已体现 三栏、分栏符
-
-*LibreOffice 显示 (p08)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p08.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -126,6 +105,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-04-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：栏宽与分栏符正确，但扩散的行号压在两栏栏间文字上，且空的第三栏前多画一条分隔线
+
+**编辑操作**（界面判定 可编辑）：Format → Columns 把两栏改为三栏并把分隔线设为实线；cmd+shift+Enter 插入分栏符，后文转入下一栏
+
+**导出核对**（部分）：栏数 2→3，分隔线 True→True，分栏符 1→2；已体现 三栏、分栏符
+
+*LibreOffice 显示 (p08)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p08.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
@@ -241,9 +240,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 部分 · 往返·原样: 部分 · 往返·编辑后: 部分
+显示: 偏差 · 编辑: 部分 · 往返·原样: 部分 · 往返·编辑后: 部分
 
-**显示与往返**：产品页截图被截断，只见一栏宽约一字的窄栏，无法判定；导出后分栏宽度保留但两处栏间分隔线丢失
+**显示与往返**：两栏、不等宽三栏栏宽与栏中分栏符正确，但两组分栏的栏间分隔线均未显示
 
 **编辑操作**（界面判定 部分）：右键 Section Settings 把两栏改 3 栏、Insert → Breaks → Column Break 插入分栏符，但导出仍是 2 栏且无新增分栏符；分隔线下拉无可选项，导出还丢了原有分隔线
 

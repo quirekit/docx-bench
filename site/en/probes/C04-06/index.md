@@ -19,8 +19,8 @@ C04 Numbering and lists · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Partial | Partial |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Partial | Partial |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [MROffice](#mroffice) | Wrong | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Wrong | Editable | Partial | — |
 | [GenOffice](#genoffice) | Deviation | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Partial | — |
@@ -97,6 +97,26 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-06-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: Symbol and Wingdings bullets are correct (the square is small and grayish); the level 5 宋体 ● is shown as a small dot; the two picture bullets are shown as ordinary dots •
+
+**Editing** (UI verdict: Editable): Home → Bullets drop-down library: choose ◆, and the level-1 symbol changes to a diamond; export is a new bullet definition.
+
+**Export check** (Preserved): The bullet of "Wingdi" changes from '\uf0d8' to '◆'
+
+*MROffice display (p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-06-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-06-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -121,26 +141,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Partial · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-06-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-06-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: Symbol and Wingdings bullets are correct (the square is small and grayish); the level 5 宋体 ● is shown as a small dot; the two picture bullets are shown as ordinary dots •
-
-**Editing** (UI verdict: Editable): Home → Bullets drop-down library: choose ◆, and the level-1 symbol changes to a diamond; export is a new bullet definition.
-
-**Export check** (Preserved): The bullet of "Wingdi" changes from '\uf0d8' to '◆'
-
-*MROffice display (p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p06.webp)
-- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C04/p06.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-06-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-06-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

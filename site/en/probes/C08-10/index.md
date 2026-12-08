@@ -19,8 +19,8 @@ C08 Pictures and drawing · Ordinary
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Wrong | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | — | Partial | — |
 | [MROffice](#mroffice) | Wrong | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | — | Partial | — |
 | [WordCraft](#wordcraft) | Wrong | — | Partial | — |
 | [GenOffice](#genoffice) | Wrong | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -40,10 +40,10 @@ Display: Deviation · Editing: Editable (by convention) · Round trip · as open
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p12)*
+*WPS Office (desktop) display (p10)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![WPS Office (desktop) p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
+- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -74,22 +74,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![WPS Office (web) p11](https://quirekit.github.io/docx-bench/img/kdocs/C08/p11.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
-
-**Display and round trip**: The gradient is missing and shows as solid red, the arch text overlaps the first line, and the wave text is enlarged; after the round trip the arch and wave shapes change
-
-*LibreOffice display (p10)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p10.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p09.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -101,11 +85,27 @@ Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round tr
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
 - ![MROffice p10](https://quirekit.github.io/docx-bench/img/mroffice/C08/p10.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
+
+**Display and round trip**: 界面：第一行渐变缺失为纯红；拱形字弧度很小并紧贴第一行；波形字被放大、几乎无波形；往返后拱形与波形形状改变
+
+*LibreOffice display (p10)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![LibreOffice p10](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p10.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p09.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Wrong · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
 
-**Display and round trip**: The gradient is missing and shows as dark gray, the arch text and wave text are both not warped into straight text, and the wave text color is wrong; after the round trip the gradient and arch are restored, but the wave text is enlarged and flattened
+**Display and round trip**: 界面：第一行渐变与轮廓生效；拱形字有弧度但字形严重拉伸变形、笔画互相挤叠；波形字明显放大；往返后渐变与拱形恢复，但波形字被放大变平
 
 *WordCraft display (p10)*
 

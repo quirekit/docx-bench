@@ -19,16 +19,16 @@ C12 Review · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Partial | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Editable | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Deviation | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
-| [Euro-Office](#euro-office) | Pending review | — | Preserved | — |
+| [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | Editable | Partial | Partial |
-| [docx-editor](#docx-editor) | Pending review | Editable | Preserved | Preserved |
+| [docx-editor](#docx-editor) | Deviation | Editable | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | Editable | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Unavailable | Lost | Lost |
-| [JitWord](#jitword) | Pending review | Unavailable | Lost | Lost |
+| [Univer](#univer) | Deviation | Unavailable | Lost | Lost |
+| [JitWord](#jitword) | Deviation | Unavailable | Lost | Lost |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
 
@@ -85,26 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: According to the UI and the PDF with margin comments (pages-markup): the formatting change is marked in bold blue, and the original red italic look is overridden
-
-**Editing** (UI verdict: Editable): Right-click → Accept Change accepts the formatting change "改为加粗"; the text stays bold and the tracked-change mark disappears.
-
-**Export check** (Partial): Character formatting changes remaining: 0; {'这几个字改为加粗': 'accepted', '这几个字改为红色斜体': 'accepted'}; the other character formatting changes have also disappeared (accepted together or lost on export).
-
-*LibreOffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p02.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -125,11 +105,31 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Pending revi
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-02-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 界面：格式修订以绿色加粗标示整段，原有红色斜体外观被覆盖
+
+**Editing** (UI verdict: Editable): Right-click → Accept Change accepts the formatting change "改为加粗"; the text stays bold and the tracked-change mark disappears.
+
+**Export check** (Partial): Character formatting changes remaining: 0; {'这几个字改为加粗': 'accepted', '这几个字改为红色斜体': 'accepted'}; the other character formatting changes have also disappeared (accepted together or lost on export).
+
+*LibreOffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p02.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the PDF with margin comments (pages-markup): the new formatting is shown correctly with a change bar
+**Display and round trip**: 编辑器渲染：新格式正确显示并带修订竖线
 
 **Editing** (UI verdict: Editable): Review → Accept: with the cursor on the bold formatting change, accepting keeps the bold and the change balloon disappears; the other formatting changes are unaffected.
 
@@ -167,9 +167,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) 9.3.8
 
-Display: Pending review · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: The converter PDF contains no tracked changes or comments, and they were not viewed in the interface (the page shows only the new formatting, with no formatting-change marks)
+**Display and round trip**: 界面：格式修订以彩色框标示，新格式（加粗、红色斜体、取消下划线）正确显示，段落格式修订段带修订竖线；与 OnlyOffice 一致
 
 *Euro-Office display (p02)*
 
@@ -204,9 +204,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
-Display: Pending review · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: Export keeps 4 w:rPrChange and w:pPrChange.
+**Display and round trip**: 界面：新格式（加粗、红色斜体、取消下划线、居中缩进）正确显示，但没有任何格式修订标示与修订竖线
 
 **Editing** (UI verdict: Editable): In the Changes panel, click ✓ to accept the first formatting change (bold); pending tracked changes go 19 → 18 and the text is still bold (font-weight 700).
 
@@ -244,9 +244,9 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Deviation · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: In export, w:rPrChange/w:pPrChange are all lost; the formatting changes are accepted directly.
+**Display and round trip**: 界面：红色斜体、居中缩进显示，但“这几个字改为加粗”未加粗，且没有任何格式修订标示与修订竖线
 
 **Editing** (UI verdict: Unavailable): Tracked formatting changes are directly accepted with no change mark shown, and the interface has no Review tab
 
@@ -270,9 +270,9 @@ Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost
 
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
-Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Deviation · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: Display to be checked in the interface; in the export the 3 w:rPrChange and 1 w:pPrChange are all lost, and the formatting changes are directly accepted
+**Display and round trip**: 界面：新格式正确显示，但没有任何格式修订标示与修订竖线
 
 **Editing** (UI verdict: Unavailable): Tracked formatting changes are displayed directly in the changed formatting, with no change mark, and clicking does not pop up an accept/reject mini window, so an individual formatting change cannot be accepted
 

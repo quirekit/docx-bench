@@ -19,8 +19,8 @@ C02 段落 · 常用
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 错误 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 错误 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 保留 | — |
@@ -85,24 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**编辑操作**（界面判定 可编辑）：Format → Paragraph → Tabs：删除 1.48 cm 制表位，新增 12 cm 小数点对齐制表位并设点状前导符
-
-**导出核对**（保留）：新增制表位 [('decimal', 6803, 'dot')]；删除制表位 [('left', 840, 'none')]
-
-*LibreOffice 显示 (p05)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p05.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 错误 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -123,11 +105,29 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-05-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**编辑操作**（界面判定 可编辑）：Format → Paragraph → Tabs：删除 1.48 cm 制表位，新增 12 cm 小数点对齐制表位并设点状前导符
+
+**导出核对**（保留）：新增制表位 [('decimal', 6803, 'dot')]；删除制表位 [('left', 840, 'none')]
+
+*LibreOffice 显示 (p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p05.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-05-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 错误 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：左、中、右制表位与四种前导符正确，但小数点对齐制表位按右对齐排，各数字小数点未对齐
+**显示与往返**：左、中、右制表位与四种前导符正确，但界面中小数点对齐制表位仍按右对齐排，各数字小数点未对齐
 
 **编辑操作**（界面判定 可编辑）：段落对话框 → 制表位：新增 12 cm 小数点对齐制表位并设点状前导符，清除 7.96 cm 居中制表位，排版随之变化
 

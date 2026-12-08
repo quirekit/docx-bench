@@ -19,8 +19,8 @@ C08 图片与绘图 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -40,11 +40,10 @@ C08 图片与绘图 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p02-p03)*
+*WPS 桌面版 显示 (p02)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
 - ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C08/p02.webp)
-- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C08/p03.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -86,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：六种环绕与 Word 一致
-
-**编辑操作**（界面判定 可编辑）：右键 → 环绕 → 无（上下型）后正文移到图片下方；先单击选中再拖动可移动图片，正文随之重排
-
-**导出核对**（保留）：第一张图环绕 wrapTopAndBottom；位置/尺寸变化的图片 [1]（仅比较 XML 偏移，重排效果无法判断）
-
-*LibreOffice 显示 (p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p02.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -125,6 +104,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-02-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：六种环绕与 Word 一致
+
+**编辑操作**（界面判定 可编辑）：右键 → 环绕 → 无（上下型）后正文移到图片下方；先单击选中再拖动可移动图片，正文随之重排
+
+**导出核对**（保留）：第一张图环绕 wrapTopAndBottom；位置/尺寸变化的图片 [1]（仅比较 XML 偏移，重排效果无法判断）
+
+*LibreOffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p02.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

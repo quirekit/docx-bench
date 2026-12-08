@@ -19,8 +19,8 @@ C07 表格 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 保留 | — |
@@ -40,12 +40,12 @@ C07 表格 · 一般
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p05-p07)*
+*WPS 桌面版 显示 (p04-p06)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C07/p04.webp)
 - ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C07/p05.webp)
 - ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C07/p06.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C07/p07.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -80,19 +80,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C07/p05.webp)
 - ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C07/p06.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：与 Word 一致；往返后仅单元格内换行位置变化
-
-*LibreOffice 显示 (p04-p06)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p04.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p06.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -105,6 +92,19 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C07/p04.webp)
 - ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C07/p05.webp)
 - ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C07/p06.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：与 Word 一致；往返后仅单元格内换行位置变化
+
+*LibreOffice 显示 (p04-p06)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C07/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p04.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C07/p06.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

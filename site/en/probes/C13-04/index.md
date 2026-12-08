@@ -19,8 +19,8 @@ C13 Equation · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Damaged | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Wrong | Editable | Partial | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Wrong | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Damaged | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,6 +85,26 @@ Display: Correct · Editing: Damaged · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-04-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: The bracket matrix is correct; a visible gap is inserted between the two columns of the piecewise function (Word sets "x,x ≥ 0" tight)
+
+**Editing** (UI verdict: Editable): Matrix element 2 is changed to 5; in the piecewise function, Ctrl+Enter on the second row adds a row, and after double-clicking again "0, x=0" is entered in the new row; the exported cases has three rows, correct
+
+**Export check** (Preserved): Matrix elements changed (9→9 cells); piecewise function rows 2→3 (eqArr or matrix notation both counted)
+
+*MROffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C13/p04.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Wrong · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -109,26 +129,6 @@ Display: Wrong · Editing: Editable · Round trip · as opened: Partial · Round
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-04-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: The bracket matrix is correct; a visible gap is inserted between the two columns of the piecewise function (Word sets "x,x ≥ 0" tight)
-
-**Editing** (UI verdict: Editable): Matrix element 2 is changed to 5; in the piecewise function, Ctrl+Enter on the second row adds a row, and after double-clicking again "0, x=0" is entered in the new row; the exported cases has three rows, correct
-
-**Export check** (Preserved): Matrix elements changed (9→9 cells); piecewise function rows 2→3 (eqArr or matrix notation both counted)
-
-*MROffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C13/p04.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

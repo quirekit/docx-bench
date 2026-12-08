@@ -19,8 +19,8 @@ C17 Document-level settings · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Pending review | Pending review |
 | [QuireKit Classic](#classic) | Correct | — | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Pending review |
-| [LibreOffice](#libreoffice) | Deviation | — | Partial | — |
 | [MROffice](#mroffice) | Correct | — | Preserved | Pending review |
+| [LibreOffice](#libreoffice) | Deviation | — | Partial | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -67,6 +67,17 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C17/p03.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
+
+**Display and round trip**: 域结果显示正确；导出保留 docProps/core.xml、app.xml（Company、Manager）与自定义属性；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
+
+*MROffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C17/p03.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Deviation · Editing: — · Round trip · as opened: Partial · Round trip · after editing: —
@@ -82,17 +93,6 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 
 - ![Word original](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p03.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
-
-**Display and round trip**: 域结果显示正确；导出保留 docProps/core.xml、app.xml（Company、Manager）与自定义属性；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
-
-*MROffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C17/p03.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

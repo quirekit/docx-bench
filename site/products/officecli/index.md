@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [OfficeCLI](https://quirekit.github.io/docx-bench/products/officecli/index.md) | **68.7** | 47.3 | 83.6 | 100.0 | 47.9 | 46.4 | 33.3 | 1.0.163 |
+| 1 | [OfficeCLI](https://quirekit.github.io/docx-bench/products/officecli/index.md) | **68.6** | 47.0 | 83.6 | 100.0 | 47.9 | 45.3 | 33.3 | 1.0.163 |
 
-没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.3）。命令行修改与导出稳定，往返全部保留。
+没有编辑界面，显示来自其 HTML 预览：分节、页码、脚注、分栏、图表标签错误多（显示 47.0）。命令行修改与导出稳定，往返全部保留。
 
 结果只代表测试时的版本。OfficeCLI 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（83 项未得满分，33 项满分）
+## 显示扣分项（84 项未得满分，33 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -79,6 +79,7 @@
 | [C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#officecli) | 一般 | 错误 | 相对页边距的框移到页面上部，相对栏与段落的框被排进左栏，相对页面的框跑到页面左缘外被裁 |
 | [C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md#officecli) | 一般 | 错误 | 自由曲线与连接线显示为矩形框，箭头缺失，形状纵向堆叠 |
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md#officecli) | 一般 | 错误 | 两处组合中的嵌套组合（箭头与五角星）缺失，浮动副本下方正文排版错乱 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#officecli) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示，也未保留占位高度 |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#officecli) | 一般 | 错误 | 第一行显示渐变，但拱形与波形变形未生效，后两行为普通粗体字 |
 | [C10-08 索引](https://quirekit.github.io/docx-bench/probes/C10-08/index.md#officecli) | 一般 | 错误 | 首个索引条目“表格 2, 6”被推到行右端、前面是一整行前导线；全部前导符显示为实线而非点线 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#officecli) | 一般 | 错误 | 脚注在预览中重复堆叠，第 4 条长脚注不续排，没有续接分隔线和“（转下页）” |
@@ -418,6 +419,11 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
 - ![OfficeCLI p07](https://quirekit.github.io/docx-bench/img/officecli/C08/p07.webp)
 
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![OfficeCLI p09](https://quirekit.github.io/docx-bench/img/officecli/C08/p09.webp)
+
 *C08-10 艺术字 · 显示 错误*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -682,7 +688,7 @@
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-officecli/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-officecli/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-officecli/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-officecli/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-officecli/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-officecli/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-officecli/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-officecli/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-officecli/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/officecli-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-officecli/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-officecli/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-officecli/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-officecli/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-officecli/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-officecli/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/genoffice-vs-officecli/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-officecli/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-officecli/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/docx-editor-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/officecli-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/officecli-vs-jitword/index.md)
 
 ---
 

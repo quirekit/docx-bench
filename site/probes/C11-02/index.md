@@ -19,8 +19,8 @@ C11 脚注与尾注 · 常用
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 部分 | 部分 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 错误 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -40,13 +40,12 @@ C11 脚注与尾注 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p03-p06)*
+*WPS 桌面版 显示 (p03-p05)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
 - ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C11/p03.webp)
 - ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C11/p04.webp)
 - ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C11/p05.webp)
-- ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C11/p06.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -97,6 +96,28 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-02-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 错误 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：长脚注跨页续排生效，但正文末行“长脚注的引用位于本段¹，其后强制分页”被脚注区压住、只露出上半截；缺“（转下页）”，续接分隔线为通栏长线（Word 为短线）
+
+**编辑操作**（界面判定 可编辑）：在页底脚注区单击跨页长脚注文字即可直接修改，导出 footnotes.xml 中该脚注为“这是一条很长的（已改）脚注…”
+
+**导出核对**（保留）：长脚注 763→767 字，相似度 1.00
+
+*MROffice 显示 (p03-p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -123,28 +144,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-02-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 错误 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：长脚注跨页续排生效，但正文末行“长脚注的引用位于本段¹，其后强制分页”被脚注区压住、只露出上半截；缺“（转下页）”，续接分隔线为通栏长线（Word 为短线）
-
-**编辑操作**（界面判定 可编辑）：在页底脚注区单击跨页长脚注文字即可直接修改，导出 footnotes.xml 中该脚注为“这是一条很长的（已改）脚注…”
-
-**导出核对**（保留）：长脚注 763→767 字，相似度 1.00
-
-*MROffice 显示 (p03-p05)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p03.webp)
-- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C11/p03.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C11/p04.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C11/p05.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

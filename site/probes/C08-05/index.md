@@ -19,8 +19,8 @@ C08 图片与绘图 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 错误 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 错误 | 部分 | 部分 | — |
 | [GenOffice](#genoffice) | 错误 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -40,10 +40,10 @@ C08 图片与绘图 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p07)*
+*WPS 桌面版 显示 (p05)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C08/p07.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C08/p05.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-05-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：八种形状的填充、线型与阴影一致；形状内文字显示为粗体无衬线字（原文件未设加粗，Word 为常规粗细，按字体替换记录），“无填充”三角形文字未被裁剪
+
+**编辑操作**（界面判定 可编辑）：选中矩形后形状格式 → 形状填充下拉选红色、形状轮廓 → 虚线选“短划线”，双击形状可在形状内输入文字，导出 solidFill FF0000、prstDash dash，形状文字为“纯色填充（新）”
+
+**导出核对**（保留）：形状 8→8 个；改变：填充、线型、文字
+
+*MROffice 显示 (p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
+- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C08/p05.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-05-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：八种形状的填充、线型与阴影一致；形状内文字显示为粗体无衬线字（原文件未设加粗，Word 为常规粗细，按字体替换记录），“无填充”三角形文字未被裁剪
-
-**编辑操作**（界面判定 可编辑）：选中矩形后形状格式 → 形状填充下拉选红色、形状轮廓 → 虚线选“短划线”，双击形状可在形状内输入文字，导出 solidFill FF0000、prstDash dash，形状文字为“纯色填充（新）”
-
-**导出核对**（保留）：形状 8→8 个；改变：填充、线型、文字
-
-*MROffice 显示 (p05)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
-- ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C08/p05.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

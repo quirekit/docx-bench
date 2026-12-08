@@ -19,11 +19,11 @@ C04 编号与列表 · 常用
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | 部分 | 保留 | 保留 |
-| [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
+| [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [docx-editor](#docx-editor) | 偏差 | 部分 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | 可编辑 | 保留 | 保留 |
@@ -86,26 +86,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-03-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：标题编号正确；二级标题按网格占两行，段间距大于 Word（文档网格）
-
-**编辑操作**（界面判定 可编辑）：Styles → Heading 2 把正文段改为标题 2，自动获得编号 1.3
-
-**导出核对**（保留）：该段标题级别 2，编号 “%1.%2”
-
-*LibreOffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p03.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -125,6 +105,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-03-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：标题编号正确；界面中标题间距与 Word 一致
+
+**编辑操作**（界面判定 可编辑）：Styles → Heading 2 把正文段改为标题 2，自动获得编号 1.3
+
+**导出核对**（保留）：该段标题级别 2，编号 “%1.%2”
+
+*LibreOffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p03.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
@@ -168,9 +168,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) 9.3.8
 
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：标题编号正确；字体替换
+**显示与往返**：标题编号正确，正文段不参与编号；但界面中标题 1“第1章 概述”中文为常规粗细，只有数字加粗（Word 黑体加粗）；标题 2 正常
 
 *Euro-Office 显示 (p03)*
 

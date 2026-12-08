@@ -19,11 +19,11 @@ C04 Numbering and lists · Common
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Partial | Preserved | Preserved |
-| [Euro-Office](#euro-office) | Correct | — | Preserved | — |
+| [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | Editable | Preserved | Preserved |
 | [docx-editor](#docx-editor) | Deviation | Partial | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | Editable | Preserved | Preserved |
@@ -86,26 +86,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-03-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Heading numbers are correct; level-2 headings take two lines per the grid, and spacing between paragraphs is larger than in Word (document grid)
-
-**Editing** (UI verdict: Editable): Styles → Heading 2 changes a body paragraph to Heading 2, and it automatically gets numbering 1.3
-
-**Export check** (Preserved): This paragraph has heading level 2 and numbering “%1.%2”
-
-*LibreOffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p03.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -125,6 +105,26 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-03-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 标题编号正确；界面中标题间距与 Word 一致
+
+**Editing** (UI verdict: Editable): Styles → Heading 2 changes a body paragraph to Heading 2, and it automatically gets numbering 1.3
+
+**Export check** (Preserved): This paragraph has heading level 2 and numbering “%1.%2”
+
+*LibreOffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C04/p03.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
@@ -168,9 +168,9 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · 
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) 9.3.8
 
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Heading numbers are correct; font substitution
+**Display and round trip**: 标题编号正确，正文段不参与编号；但界面中标题 1“第1章 概述”中文为常规粗细，只有数字加粗（Word 黑体加粗）；标题 2 正常
 
 *Euro-Office display (p03)*
 

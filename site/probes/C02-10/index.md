@@ -19,8 +19,8 @@ C02 段落 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -36,7 +36,7 @@ C02 段落 · 常用
 
 显示: 正确 · 编辑: 可编辑（约定） · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：导航窗格层级无法从打印页核对；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
+**显示与往返**：导航窗格层级无法从页面核对；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
@@ -49,7 +49,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：大纲级别段落缩进与加粗（中文描边加粗）正确；导航窗格层级无法从打印页核对
+**显示与往返**：大纲级别段落缩进与加粗（中文描边加粗）正确；导航窗格层级无法从页面核对
 
 **编辑操作**（界面判定 可编辑）：格式设置 → 段落 → 大纲级别把 2 级改为 1 级，左侧大纲随之更新
 
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-10-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-10-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：导航窗格层级无法从打印页核对
-
-**编辑操作**（界面判定 可编辑）：Format → Paragraph → Outline & List 把“实施步骤”段从 Level 2 改为 Level 1，导航窗格层级随之变化
-
-**导出核对**（保留）：“大纲2级：实施步”的大纲级别由 2 级变为 1 级（导航窗格实际显示需另看界面）
-
-*LibreOffice 显示 (p14)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
-- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p14.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -125,11 +105,31 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-10-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-10-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：缩进与层级正确；界面中大纲段落只有数字加粗，“大纲”“级：总体说明”等中文未加粗（Word 整行加粗）；导航窗格层级无法从界面截图核对
+
+**编辑操作**（界面判定 可编辑）：Format → Paragraph → Outline & List 把“实施步骤”段从 Level 2 改为 Level 1，导航窗格层级随之变化
+
+**导出核对**（保留）：“大纲2级：实施步”的大纲级别由 2 级变为 1 级（导航窗格实际显示需另看界面）
+
+*LibreOffice 显示 (p14)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p14.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-10-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：导航窗格层级无法从打印页核对
+**显示与往返**：导航窗格层级无法从界面截图核对
 
 **编辑操作**（界面判定 部分）：视图 → 大纲 → 级别下拉把“大纲 2 级”段改为 1 级，导航窗格层级随之更新；但段落被套成标题 1 样式、字号颜色都变了，段落对话框也没有大纲级别项
 
@@ -149,7 +149,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：导航窗格层级无法从打印页核对；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
+**显示与往返**：导航窗格层级无法从页面核对；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
 
 **编辑操作**（界面判定 可编辑）：右键 → 段落… → 大纲级别下拉把“大纲 2 级：适用范围”改为 1 级，视图 → 导航窗格中该条目升为一级，原下级随之归入其下，导出为 outlineLvl 0
 
@@ -169,7 +169,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：各级大纲段落的加粗与缩进与 Word 一致；导航窗格层级无法从打印页核对
+**显示与往返**：各级大纲段落的加粗与缩进与 Word 一致；导航窗格层级无法从界面截图核对
 
 *Euro-Office 显示 (p14)*
 

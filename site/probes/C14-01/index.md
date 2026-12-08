@@ -19,8 +19,8 @@ C14 中文特殊排版 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 仅保留 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 部分 | 丢失 | — |
 | [MROffice](#mroffice) | 正确 | 部分 | 保留 | 待复核 |
+| [LibreOffice](#libreoffice) | 错误 | 部分 | 丢失 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 丢失 | — |
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C14/edit/C14-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C14/edit/C14-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 待复核
+
+**显示与往返**：拼音标注位置与内容与 Word 一致；点击正文后焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样导出相同；原样导出与原文件逐字节相同；pages 下 p08-p33 为旧轮次残留截图，判定只依据 p01-p07；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
+
+**编辑操作**（界面判定 部分）：页面视图下该文件停在“草稿预览”无法编辑，要绕到 Web 版式；切过去后单击“长”的拼音 → 开始 → 拼音指南，把拼音改为 cháng、字号由 5 改为 8 磅，界面即时更新；导出 w:rt 为 cháng、hps=16，其余拼音不变
+
+**导出核对**（保留）：拼音 11→11 处；新的拼音文字 ['cháng']；新的拼音字号（半磅）['16']
+
+*MROffice 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C14/p01.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: 部分 · 往返·原样: 丢失 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C14/edit/C14-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C14/edit/C14-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 待复核
-
-**显示与往返**：拼音标注位置与内容与 Word 一致；点击正文后焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样导出相同；原样导出与原文件逐字节相同；pages 下 p08-p33 为旧轮次残留截图，判定只依据 p01-p07；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
-
-**编辑操作**（界面判定 部分）：页面视图下该文件停在“草稿预览”无法编辑，要绕到 Web 版式；切过去后单击“长”的拼音 → 开始 → 拼音指南，把拼音改为 cháng、字号由 5 改为 8 磅，界面即时更新；导出 w:rt 为 cháng、hps=16，其余拼音不变
-
-**导出核对**（保留）：拼音 11→11 处；新的拼音文字 ['cháng']；新的拼音字号（半磅）['16']
-
-*MROffice 显示 (p01)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C14/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C14/p01.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C14/edit/C14-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

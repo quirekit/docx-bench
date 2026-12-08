@@ -19,15 +19,15 @@ C05 Pages and sections · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Partial | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | Editable | Preserved | Preserved |
 | [docx-editor](#docx-editor) | Correct | Preserved only | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Wrong | Editable | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Partial | Partial | Partial |
+| [Univer](#univer) | Deviation | Partial | Partial | Partial |
 | [JitWord](#jitword) | Missing | Unavailable | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -40,11 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p09-p10)*
+*WPS Office (desktop) display (p08)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![WPS Office (desktop) p09](https://quirekit.github.io/docx-bench/img/wps/C05/p09.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C05/p10.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C05/p08.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -87,26 +86,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-04-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Column width and column break are correct, but the spread line numbers overlap the text between the two columns, and an extra line between is drawn before the empty third column
-
-**Editing** (UI verdict: Editable): Format → Columns changes two columns to three and sets the line between to a solid line; cmd+shift+Enter inserts a column break, and the following text moves to the next column
-
-**Export check** (Partial): Columns 2→3, line between True→True, column breaks 1→2; three columns and column break reflected
-
-*LibreOffice display (p08)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
-- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p08.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -126,6 +105,26 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-04-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Column width and column break are correct, but the spread line numbers overlap the text between the two columns, and an extra line between is drawn before the empty third column
+
+**Editing** (UI verdict: Editable): Format → Columns changes two columns to three and sets the line between to a solid line; cmd+shift+Enter inserts a column break, and the following text moves to the next column
+
+**Export check** (Partial): Columns 2→3, line between True→True, column breaks 1→2; three columns and column break reflected
+
+*LibreOffice display (p08)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p09.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p08.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
@@ -241,9 +240,9 @@ Display: Wrong · Editing: Editable · Round trip · as opened: Preserved · Rou
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Partial · Round trip · as opened: Partial · Round trip · after editing: Partial
+Display: Deviation · Editing: Partial · Round trip · as opened: Partial · Round trip · after editing: Partial
 
-**Display and round trip**: The product page screenshot is cut off and shows only a narrow column about one character wide, so it cannot be judged; after export the column widths are kept but the lines between at both places are lost
+**Display and round trip**: 两栏、不等宽三栏栏宽与栏中分栏符正确，但两组分栏的栏间分隔线均未显示
 
 **Editing** (UI verdict: Partial): Right-click Section Settings and change two columns to 3 columns, and insert a column break with Insert → Breaks → Column Break; export is still 2 columns with no added column break. The line-between drop-down has no options, and export also lost the original line between.
 

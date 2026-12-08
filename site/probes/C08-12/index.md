@@ -19,8 +19,8 @@ C08 图片与绘图 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 缺失 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 部分 | — |
 | [GenOffice](#genoffice) | 错误 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 部分 | — |
@@ -40,10 +40,10 @@ C08 图片与绘图 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p14)*
+*WPS 桌面版 显示 (p12)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C08/p14.webp)
+- ![WPS 桌面版 p12](https://quirekit.github.io/docx-bench/img/wps/C08/p12.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-12-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-12-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：VML 形状均显示，但矩形文本框被排到椭圆与三角形下方另起一行，浮动圆角矩形显示为直角
+
+**编辑操作**（界面判定 可编辑）：VML 椭圆可单击选中，形状格式 → 形状填充改为绿色，导出为 00B050；导出时该椭圆由 VML 改写为 DrawingML 形状
+
+**导出核对**（保留）：形状 5→5 个；新出现的填充色：['00b050']；VML 位置样式改变：无（只比较 XML）
+
+*MROffice 显示 (p12)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
+- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C08/p12.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-12-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-12-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：VML 形状均显示，但矩形文本框被排到椭圆与三角形下方另起一行，浮动圆角矩形显示为直角
-
-**编辑操作**（界面判定 可编辑）：VML 椭圆可单击选中，形状格式 → 形状填充改为绿色，导出为 00B050；导出时该椭圆由 VML 改写为 DrawingML 形状
-
-**导出核对**（保留）：形状 5→5 个；新出现的填充色：['00b050']；VML 位置样式改变：无（只比较 XML）
-
-*MROffice 显示 (p12)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
-- ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C08/p12.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-12-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

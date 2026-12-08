@@ -19,8 +19,8 @@ C06 Headers, footers and page numbers · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Preserved only | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -88,27 +88,6 @@ Display: Correct · Editing: Preserved only · Round trip · as opened: Preserve
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-03-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Linking and unlinking are both correct; after the round trip the last body line is distributed-aligned, and headers and footers are unchanged
-
-**Editing** (UI verdict: Partial): After import, each section is an independent page style; the section 2 header can be edited directly without affecting section 1; there is no "Link to Previous" switch, so the link cannot be restored.
-
-**Export check** (Partial): The header of section 2 differs from section 1 (unlinked and modified, but the link was not restored)
-
-*LibreOffice display (p05-p06)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p06.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-03-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -129,6 +108,27 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-03-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Linking and unlinking are both correct; after the round trip the last body line is distributed-aligned, and headers and footers are unchanged
+
+**Editing** (UI verdict: Partial): After import, each section is an independent page style; the section 2 header can be edited directly without affecting section 1; there is no "Link to Previous" switch, so the link cannot be restored.
+
+**Export check** (Partial): The header of section 2 differs from section 1 (unlinked and modified, but the link was not restored)
+
+*LibreOffice display (p05-p06)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p06.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

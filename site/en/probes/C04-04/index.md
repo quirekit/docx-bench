@@ -19,8 +19,8 @@ C04 Numbering and lists · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Partial | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,6 +85,24 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C04/edit/C04-04-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Editing** (UI verdict: Editable): Right-click numbering → Restart at 1; export is a new numId with startOverride 1.
+
+**Export check** (Preserved): This item has numId 18 (list A has 4), start value 1; the next item has numId 18
+
+*MROffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C04/p04.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-04-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
@@ -104,24 +122,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C04/edit/C04-04-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Editing** (UI verdict: Editable): Right-click numbering → Restart at 1; export is a new numId with startOverride 1.
-
-**Export check** (Preserved): This item has numId 18 (list A has 4), start value 1; the next item has numId 18
-
-*MROffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p04.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C04/p04.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-04-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C04/edit/C04-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C16 国际化 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 偏差 | — | 部分 | — |
 | [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | — | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 部分 | — |
@@ -74,6 +74,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
 - ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C16/p02.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：中日韩、拉丁、阿拉伯混排与中英自动加空/关闭加空均与 Word 一致（字体替换）
+
+*MROffice 显示 (p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C16/p02.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 偏差 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
@@ -89,17 +100,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C16/reopen/export/p02.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：中日韩、拉丁、阿拉伯混排与中英自动加空/关闭加空均与 Word 一致（字体替换）
-
-*MROffice 显示 (p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C16/p02.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

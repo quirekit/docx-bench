@@ -19,15 +19,15 @@ C05 页面与分节 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 错误 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 部分 | 保留 | — |
 | [MROffice](#mroffice) | 错误 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | 部分 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 错误 | 部分 | 保留 | 保留 |
 | [docx-editor](#docx-editor) | 正确 | 仅保留 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 错误 | 可编辑 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 部分 | 保留 | 保留 |
+| [Univer](#univer) | 正确 | 部分 | 保留 | 保留 |
 | [JitWord](#jitword) | 缺失 | 不可用 | 保留 | 保留 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
@@ -40,19 +40,18 @@ C05 页面与分节 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p05-p08)*
+*WPS 桌面版 显示 (p05-p07)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
 - ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C05/p05.webp)
 - ![WPS 桌面版 p06](https://quirekit.github.io/docx-bench/img/wps/C05/p06.webp)
 - ![WPS 桌面版 p07](https://quirekit.github.io/docx-bench/img/wps/C05/p07.webp)
-- ![WPS 桌面版 p08](https://quirekit.github.io/docx-bench/img/wps/C05/p08.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
 显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：连续节同页，奇数页节前插入空白第 6 页，第 3 节在第 7 页、第 4 节在第 8 页
+**显示与往返**：连续节同页，奇数页节前插入空白页，第 3、4 节位置正确（Word 界面不显示该空白页，属分页显示差异，不计）
 
 **编辑操作**（界面判定 部分）：插入 → 分节符能新插入奇数页分节符；已有分节符的类型（下一页改连续）在分节符菜单、右键菜单和页面设置里都没有修改入口
 
@@ -94,28 +93,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-03-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 错误 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：未插入空白页，第 3 节落在偶数第 6 页、第 4 节落在奇数第 7 页；往返后由 Word 重新排出空白页，但段末行被分散对齐、全文带行号
-
-**编辑操作**（界面判定 部分）：没有“分节符类型”入口：取消段落 Text Flow 的分页只能并入上一节（本节页面设置随之丢失），奇数页分节靠 Insert → More Breaks → Manual Break 选 Right Page 页面样式实现
-
-**导出核对**（无法判定）：核对出错：NameError: name '_stype' is not defined
-
-*LibreOffice 显示 (p05-p07)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p06.webp)
-- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p07.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 错误 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -138,11 +115,33 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-03-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-03-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 错误 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：奇数页、偶数页分节符未按奇偶页处理：第 3 节落在偶数页、第 4 节落在奇数页（界面与 Word 界面同为三页，Word 界面隐藏空白页，判定依据为节所在页的奇偶）；往返后由 Word 重新排出空白页，但段末行被分散对齐、全文带行号
+
+**编辑操作**（界面判定 部分）：没有“分节符类型”入口：取消段落 Text Flow 的分页只能并入上一节（本节页面设置随之丢失），奇数页分节靠 Insert → More Breaks → Manual Break 选 Right Page 页面样式实现
+
+**导出核对**（无法判定）：核对出错：NameError: name '_stype' is not defined
+
+*LibreOffice 显示 (p05-p07)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p05.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p06.webp)
+- ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p07.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-03-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：下一页、连续、奇数页、偶数页分节正确，奇数页前补出空白偶数页
+**显示与往返**：下一页、连续、奇数页、偶数页分节正确，奇数页前补出空白偶数页（Word 界面不显示该空白页，不计）
 
 **编辑操作**（界面判定 部分）：布局 → 分隔符 → 奇数页在第 2 节末插入奇数页分节符，后文移到下一奇数页（总页数 17→19）；页面设置没有“节的起始位置”，已有分节符无法从下一页改为连续
 
@@ -188,7 +187,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 错误 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：奇数页、偶数页分节符按下一页处理：未插入空白页，第 3 节落在偶数第 6 页、第 4 节落在奇数第 7 页
+**显示与往返**：奇数页、偶数页分节符按下一页处理：第 3 节落在偶数第 6 页、第 4 节落在奇数第 7 页（界面中无空白页；Word 界面同样隐藏空白页，判定依据为节所在页的奇偶）
 
 *Euro-Office 显示 (p05-p07)*
 
@@ -223,7 +222,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: 仅保留 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：连续节同页，奇数页节前插入空白第 6 页，第 3 节在第 7 页、第 4 节在第 8 页
+**显示与往返**：连续节同页，奇数页节前插入空白页，第 3、4 节位置正确（Word 界面不显示该空白页，属分页显示差异，不计）
 
 **编辑操作**（界面判定 仅保留）：分节符类型不能修改（页面设置没有节类型），“插入 → Break”只有Page break、Section break (next page)、Section break (continuous)，没有奇数页分节符
 
@@ -267,9 +266,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：产品页截图只截到页面下半部，无法确认分节与空白页；产品自报共 39 页
+**显示与往返**：连续节与第 1 节同页，奇数页节前补出空白页，第 3、4 节各占一页
 
 **编辑操作**（界面判定 部分）：右键 Section Settings 的 Section start 可把分节类型改为 Continuous，但插入菜单与右键均无插入分节符的入口
 

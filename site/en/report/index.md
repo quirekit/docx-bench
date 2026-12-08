@@ -6,9 +6,9 @@ The same Word documents were opened in 13 editors to check three things: does th
 
 ## 1. Conclusions
 
-- **WPS Office (desktop) is the only product close to Word**: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
-- **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
-- **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
+- **WPS Office (desktop) is the only product close to Word**: display 94.1, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.6, but offers noticeably fewer editing entry points than the desktop version (67.1).
+- **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 68.0 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
+- **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 68–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 76.9 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
 - **Round trip is generally better than display**: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).
 - **Products that reuse an engine mostly match it**: all 9 sampled edits in Euro-Office matched ONLYOFFICE. Most display and round-trip samples of ElyDoc matched LibreOffice; its editing has fewer entry points because of its own interface.
 
@@ -18,23 +18,23 @@ Total = display : editing : round trip = 5 : 3 : 2. Within each dimension, probe
 
 | Editor | Total | Display | Editing | Round trip | Display (common) | Display (ordinary) | Display (rare) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| WPS Office (desktop) | 96.7 | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 |
-| QuireKit Classic | 84.9 | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 |
-| WPS Office (web) | 82.2 | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 |
-| LibreOffice | 80.1 | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 |
-| MROffice | 79.0 | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 |
-| WordCraft | 78.4 | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 |
-| GenOffice | 77.2 | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 |
-| Euro-Office | 75.1* | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 |
-| ONLYOFFICE | 74.6 | 67.8 | 80.1 | 83.1 | 69.4 | 64.3 | 50.0 |
-| docx-editor | 72.8 | 77.2 | 47.3 | 100.0 | 81.6 | 67.5 | 33.3 |
-| OfficeCLI | 68.7 | 47.3 | 83.6 | 100.0 | 47.9 | 46.4 | 33.3 |
-| Univer | 54.0 | 55.7 | 38.4 | 73.1 | 58.1 | 51.4 | 16.7 |
-| JitWord | 38.5 | 36.3 | 34.2 | 50.5 | 39.1 | 28.0 | 66.7 |
+| WPS Office (desktop) | 96.8 | 94.1 | 100.0 | 98.5 | 94.4 | 93.0 | 100.0 |
+| QuireKit Classic | 84.6 | 83.8 | 76.0 | 99.7 | 88.7 | 72.1 | 66.7 |
+| WPS Office (web) | 82.5 | 85.6 | 67.1 | 97.7 | 88.2 | 79.1 | 83.3 |
+| MROffice | 78.8 | 70.4 | 78.8 | 100.0 | 74.6 | 59.3 | 83.3 |
+| LibreOffice | 78.6 | 73.9 | 86.3 | 78.7 | 75.0 | 70.9 | 83.3 |
+| WordCraft | 77.6 | 71.3 | 77.4 | 93.8 | 74.3 | 64.0 | 66.7 |
+| GenOffice | 76.9 | 68.7 | 75.3 | 100.0 | 71.5 | 61.6 | 66.7 |
+| Euro-Office | 75.0* | 66.4 | 80.1* | 88.6 | 68.1 | 62.8 | 50.0 |
+| ONLYOFFICE | 74.7 | 68.0 | 80.1 | 83.1 | 69.4 | 65.1 | 50.0 |
+| docx-editor | 72.6 | 76.9 | 47.3 | 100.0 | 81.4 | 67.4 | 33.3 |
+| OfficeCLI | 68.6 | 47.0 | 83.6 | 100.0 | 47.9 | 45.3 | 33.3 |
+| Univer | 53.0 | 53.7 | 38.4 | 73.1 | 57.1 | 46.5 | 16.7 |
+| JitWord | 38.9 | 37.1 | 34.2 | 50.5 | 40.3 | 28.4 | 66.7 |
 
 * Euro-Office's editing was only sampled under the engine-lineage rule; all 9 samples matched ONLYOFFICE, so it inherits ONLYOFFICE's editing score.
 
-QuireKit Classic is developed by the authors of this benchmark. It used the same test files and grading rules as every other product, and its failures are equally public (see [classic-backlog.zh-CN.md](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md), Chinese). OfficeCLI has no editing interface; its editing score comes from its command-line `set` operations and is not fully comparable with the interface operations of other products.
+QuireKit Classic is developed by the authors of this benchmark. It used the same test files and grading rules as every other product, and its failures are equally public (see [classic-backlog.zh-CN.md](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md), Chinese). OfficeCLI has no editing interface; its editing score comes from its command-line `set` operations and is not fully comparable with the interface operations of other products. Display is judged on the editing interface only: the Word reference and every product are page-view screenshots of the interface, WordCraft is its editor canvas's page rendering, and OfficeCLI, which has no editing interface, is its HTML preview. PDF is used only for the separate "PDF export" check, which does not count toward the total. Display was re-judged on this basis on 2026-12-09; the changes are in [rejudge/diff.csv](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/rejudge/diff.csv).
 
 ### Raw counts (unweighted)
 
@@ -42,21 +42,21 @@ The editing column shows the interface verdicts, before the export-check downgra
 
 | Editor | Display: Correct / Deviation / Wrong / Missing | Editing: Editable / Partial / Preserved only / Damaged / Unavailable | Round trip: Preserved / Partial / Lost / Corrupted |
 | --- | --- | --- | --- |
-| WPS Office (desktop) | 102 / 15 / 0 / 0 | full credit by convention | 228 / 6 / 0 / 0 |
-| WPS Office (web) | 86 / 25 / 5 / 1 | 42 / 17 / 11 / 3 / 1 | 228 / 10 / 0 / 0 |
-| QuireKit Classic | 88 / 16 / 6 / 6 | 68 / 29 / 12 / 1 / 7 (117 probes) | 232 / 2 / 0 / 0 |
-| LibreOffice | 80 / 21 / 12 / 4 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
-| ONLYOFFICE | 67 / 23 / 15 / 12 | 55 / 11 / 1 / 0 / 7 | 169 / 39 / 22 / 0 |
-| Euro-Office | 64 / 22 / 16 / 12 | 9 sampled | 97 / 12 / 8 / 0 |
-| MROffice | 65 / 32 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 214 / 0 / 0 / 0 |
-| WordCraft | 68 / 33 / 12 / 4 | 50 / 15 / 6 / 1 / 1 | 103 / 14 / 1 / 0 |
-| GenOffice | 66 / 28 / 20 / 3 | 44 / 26 / 3 / 1 / 0 | 242 / 0 / 0 / 0 |
-| docx-editor | 76 / 15 / 10 / 10 | 33 / 24 / 47 / 2 / 11 (117 probes) | 234 / 0 / 0 / 0 |
-| OfficeCLI | 33 / 43 / 32 / 8 | 55 / 15 / 0 / 2 / 2 | 234 / 0 / 0 / 0 |
-| Univer | 45 / 21 / 25 / 11 | 17 / 26 / 16 / 1 / 14 | 142 / 52 / 39 / 0 |
-| JitWord | 29 / 23 / 22 / 39 | 11 / 29 / 8 / 0 / 26 | 85 / 62 / 79 / 12 |
+| WPS Office (desktop) | 104 / 14 / 0 / 0 | full credit by convention | 228 / 6 / 0 / 0 |
+| WPS Office (web) | 88 / 24 / 5 / 1 | 42 / 17 / 11 / 3 / 1 | 228 / 10 / 0 / 0 |
+| QuireKit Classic | 88 / 16 / 6 / 7 | 68 / 29 / 12 / 1 / 7 (117 probes) | 232 / 2 / 0 / 0 |
+| LibreOffice | 72 / 30 / 11 / 5 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
+| ONLYOFFICE | 68 / 23 / 15 / 12 | 55 / 11 / 1 / 0 / 7 | 169 / 39 / 22 / 0 |
+| Euro-Office | 65 / 25 / 16 / 12 | 9 sampled | 97 / 12 / 8 / 0 |
+| MROffice | 65 / 32 / 16 / 4 | 50 / 19 / 1 / 4 / 0 | 214 / 0 / 0 / 0 |
+| WordCraft | 65 / 36 / 12 / 5 | 50 / 15 / 6 / 1 / 1 | 103 / 14 / 1 / 0 |
+| GenOffice | 66 / 28 / 20 / 4 | 44 / 26 / 3 / 1 / 0 | 242 / 0 / 0 / 0 |
+| docx-editor | 79 / 16 / 10 / 11 | 33 / 24 / 47 / 2 / 11 (117 probes) | 234 / 0 / 0 / 0 |
+| OfficeCLI | 33 / 43 / 32 / 9 | 55 / 15 / 0 / 2 / 2 | 234 / 0 / 0 / 0 |
+| Univer | 49 / 23 / 27 / 17 | 17 / 26 / 16 / 1 / 14 | 142 / 52 / 39 / 0 |
+| JitWord | 31 / 25 / 23 / 40 | 11 / 29 / 8 / 0 / 26 | 85 / 62 / 79 / 12 |
 
-Display has 121 probes; items "Pending review" are not counted (4–19 per product, mostly because the probe itself still needs work). Round trip counts the as-opened export and the after-edit export once each; desktop apps (LibreOffice, WordCraft, Euro-Office) were only exported as opened.
+Display has 121 probes; items "Pending review" are not counted (2–5 per product, mostly because the probe itself still needs work). Round trip counts the as-opened export and the after-edit export once each; desktop apps (LibreOffice, WordCraft, Euro-Office) were only exported as opened.
 
 ## 3. Typical differences
 
@@ -100,8 +100,8 @@ Only facts measured in this round, in total-score order. Each product has one fi
 - **WordCraft**: many deviations, few errors on display; the main errors are decimal tab stops, punctuation compression, picture bullets, combo charts, and a text watermark spreading across the whole document. [![Typical display problems of WordCraft: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wordcraft.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wordcraft.webp)
 - **GenOffice**: round trip preserves everything. On display, equations (skewed fractions, piecewise functions), combo charts, preset shape fills and linked text boxes are wrong; pagination often leaves a paragraph's first character "第" on the previous page. [![Typical display problems of GenOffice: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-genoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-genoffice.webp)
 - **ONLYOFFICE / Euro-Office**: the two display almost identically. Underline styles, distributed alignment, emphasis marks, phonetic guides, document grid, odd/even-page section breaks and picture bullets are the main gaps among common probes, and round trips mostly drop these settings too. [![Typical display problems of ONLYOFFICE / Euro-Office: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-onlyoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-onlyoffice.webp)
-- **docx-editor**: 81.6 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash. [![Typical display problems of docx-editor: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-docx-editor.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-docx-editor.webp)
-- **OfficeCLI**: no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.3). Command-line edits and export are stable, and round trip preserves everything. [![Typical display problems of OfficeCLI: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-officecli.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-officecli.webp)
+- **docx-editor**: 81.4 on common display probes, near the top; but 47 of 117 probes can only be preserved with no way to change them, for an editing score of 47.3. Phonetic guides are not shown, and linear fractions in equations lose the slash. [![Typical display problems of docx-editor: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-docx-editor.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-docx-editor.webp)
+- **OfficeCLI**: no editing interface; display comes from its HTML preview, with many errors in sections, page numbers, footnotes, columns and chart labels (display 47.0). Command-line edits and export are stable, and round trip preserves everything. [![Typical display problems of OfficeCLI: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-officecli.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-officecli.webp)
 - **Univer**: many problems with charts, equations, bullets and the document grid (one character per line, one page expanding to about 24); round trip loses 39 items. [![Typical display problems of Univer: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-univer.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-univer.webp)
 - **JitWord**: the Word view is one continuous unpaginated sheet, and pages, sections, headers and footers, charts and footnotes are not shown; export regenerates the file, losing every chart and footnote, and equation documents cannot be opened in Word because `&` is not escaped. [![Typical display problems of JitWord: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-jitword.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-jitword.webp)
 
@@ -111,7 +111,7 @@ Products that reuse a mature engine are only sampled, and the conclusion is stat
 
 | Product | Engine | Display | Editing | Round trip |
 | --- | --- | --- | --- | --- |
-| Euro-Office 9.3.8 | ONLYOFFICE fork (interface and behaviour same as ONLYOFFICE Desktop Editors) | Fully tested, 66.7, close to ONLYOFFICE's 67.8 with the same common gaps | 9 sampled, all match ONLYOFFICE | Fully tested, 88.6 |
+| Euro-Office 9.3.8 | ONLYOFFICE fork (interface and behaviour same as ONLYOFFICE Desktop Editors) | Fully tested, 66.4, close to ONLYOFFICE's 68.0 with the same common gaps | 9 sampled, all match ONLYOFFICE | Fully tested, 88.6 |
 | ElyDoc (ElyOffice 0.1.18) | LibreOfficeKit 26.2.6.3 (vendor build, called through `ely-lok-worker`), own Rust/GPUI interface | 10 sampled, 8 match LibreOffice 26.8 | 8 sampled, 4 match | 5 sampled, 4 match |
 
 How ElyDoc differs from LibreOffice:

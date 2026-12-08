@@ -11,13 +11,13 @@ Lineage · ranked #8 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | **75.1*** | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 | 9.3.8 |
+| 1 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | **75.0*** | 66.4 | 80.1* | 88.6 | 68.1 | 62.8 | 50.0 | 9.3.8 |
 
 the two display almost identically. Underline styles, distributed alignment, emphasis marks, phonetic guides, document grid, odd/even-page section breaks and picture bullets are the main gaps among common probes, and round trips mostly drop these settings too.
 
 Results reflect only the version tested. Later updates to Euro-Office are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (50 below full marks, 64 full marks)
+## Display deductions (53 below full marks, 65 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Results reflect only the version tested. Later updates to Euro-Office are not co
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#euro-office) | Common | Wrong | Punctuation compression does not take effect; the full stop does not hang outside the line end; no space is added automatically between Asian and Latin text or between Chinese and digits; round trip: the document-level punctuation compression setting is lost; the paragraph-level settings that turn off line-start/line-end kinsoku, punctuation overflow and auto space between Asian and Latin text are lost, and the layout follows the defaults (on) |
 | [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md#euro-office) | Common | Wrong | "切换属性示例" is shown as bold, while Word cancels the bold because of the toggle property; the Heading 1 line spacing is larger than in Word |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#euro-office) | Common | Wrong | Symbol-font bullets are correct, but picture bullets are shown as an ordinary dot •; round trip: picture bullets are lost and become dots |
-| [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md#euro-office) | Common | Wrong | Odd-page and even-page section breaks are treated as next page: no blank page is inserted, section 3 lands on even page 6 and section 4 on odd page 7. |
+| [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md#euro-office) | Common | Wrong | 奇数页、偶数页分节符按下一页处理：第 3 节落在偶数第 6 页、第 4 节落在奇数第 7 页（界面中无空白页；Word 界面同样隐藏空白页，判定依据为节所在页的奇偶） |
 | [C05-05 Document grid](https://quirekit.github.io/docx-bench/en/probes/C05-05/index.md#euro-office) | Common | Missing | The document grid does not take effect: character spacing and line spacing follow ordinary layout, and characters are not divided evenly into 28 per line and 22 lines per page |
 | [C07-05 Diagonal header](https://quirekit.github.io/docx-bench/en/probes/C07-05/index.md#euro-office) | Common | Missing | Neither the top-left diagonal line nor the backslash diagonal line of the diagonal header is shown. Round trip: both cell diagonal lines (top-left and backslash) are lost. |
 | [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#euro-office) | Common | Wrong | The "vertical text" cell is shown horizontally; cell margins, vertical alignment and both rotation directions are correct |
@@ -38,7 +38,8 @@ Results reflect only the version tested. Later updates to Euro-Office are not co
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md#euro-office) | Common | Missing | The base text with phonetic guides and the pinyin are not shown ("拼音指南", "长大、银行、重复" and "饕餮" all disappear); round trip: the pinyin is lost together with the base text. |
 | [C02-03 Line spacing](https://quirekit.github.io/docx-bench/en/probes/C02-03/index.md#euro-office) | Common | Deviation | At least and exactly are correct, but single and multiple line spacing do not take the document grid (15.6 pt) as the base: single is about 14 pt and 2.5 lines about 34 pt (Word: about 15.6 pt and 39 pt) |
 | [C02-06 Paragraph borders and shading](https://quirekit.github.io/docx-bench/en/probes/C02-06/index.md#euro-office) | Common | Deviation | Same-border merging is correct; between adjacent paragraphs with different red and blue borders there is no gap, and the bottom edge of the red box is not drawn but replaced by the top edge of the blue box. |
-| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#euro-office) | Common | Deviation | The text watermark is correct; the picture watermark is not washed out, shows in the original dark colors, and gains a black border; round trip: the text watermark is preserved, the picture watermark's washout effect is lost and it shows in the original dark colors |
+| [C04-03 Heading numbering linked to heading styles](https://quirekit.github.io/docx-bench/en/probes/C04-03/index.md#euro-office) | Common | Deviation | 标题编号正确，正文段不参与编号；但界面中标题 1“第1章 概述”中文为常规粗细，只有数字加粗（Word 黑体加粗）；标题 2 正常 |
+| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#euro-office) | Common | Deviation | 文字水印正确；图片水印未做冲蚀，按原图深色显示；往返：文字水印保留，图片水印的冲蚀效果丢失，按原图深色显示 |
 | [C06-07 Header border line and distance from the edge](https://quirekit.github.io/docx-bench/en/probes/C06-07/index.md#euro-office) | Common | Deviation | Header and footer distance from the edge and the footer single line are correct, but the header dark blue double-line bottom border is shown as a single thin line |
 | [C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#euro-office) | Common | Deviation | The A2/A3 border conflict is shown as a blue line (Word shows a red double line); horizontal-stripe shading is shown as solid |
 | [C08-02 Wrapping style](https://quirekit.github.io/docx-bench/en/probes/C08-02/index.md#euro-office) | Common | Deviation | All six wrapping types take effect, but there is a large blank gap in the middle of the first line of the through wrapping |
@@ -47,12 +48,14 @@ Results reflect only the version tested. Later updates to Euro-Office are not co
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#euro-office) | Common | Deviation | The data labels of pie slices 丙 and 丁 are placed outside the slices (inside in Word); the doughnut chart label positions are correct |
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md#euro-office) | Common | Deviation | Continuation across pages takes effect, but the “(continued on next page)” notice is missing, the continuation separator spans the full width, and an extra blank page (p03) appears before this probe; round trip: the punctuation compression setting (compressPunctuation) is lost, and line break positions in the long paragraph change slightly (not a downgrade) |
 | [C11-03 Endnote position](https://quirekit.github.io/docx-bench/en/probes/C11-03/index.md#euro-office) | Common | Deviation | Section-end endnotes i, ii and the document-end endnote iii are positioned correctly, but an extra blank page (p07) appears before this probe; round trip: the punctuation compression setting (compressPunctuation) is lost, and line break positions in the long paragraph change slightly (not a downgrade) |
+| [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#euro-office) | Common | Deviation | 界面：批注范围高亮/括号标示，但页面不显示批注框，内容、回复与已解决状态不可见（与 OnlyOffice 一致） |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#euro-office) | Common | Deviation | 界面：修订按作者区分颜色，格式修订以框标示；批注只显示范围高亮，页面无批注框（与 OnlyOffice 一致） |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#euro-office) | Common | Deviation | The line spacing of the three equations is compressed, and the cube root degree "3" is positioned too high and far from the radical sign |
 | [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#euro-office) | Common | Deviation | The line spacing of the equations is compressed, and the gap between the subscript D of the double integral and the integrand is clearly larger than in Word |
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md#euro-office) | Ordinary | Missing | Neither the character border nor the red double-line border is shown. Round trip: the character border and the red double-line border are lost. |
 | [C01-10 Hidden text](https://quirekit.github.io/docx-bench/en/probes/C01-10/index.md#euro-office) | Ordinary | Wrong | The hidden text “这是一段隐藏文字” is displayed and takes up space |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#euro-office) | Ordinary | Missing | Shadow, outline, engrave and emboss are all not displayed and are drawn as ordinary text; round trip: shadow, outline, engrave and emboss are lost and become ordinary text |
-| [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#euro-office) | Ordinary | Missing | The content of both pages is top-aligned, and page vertical centering and bottom alignment do not take effect; round trip: page vertical centering and bottom alignment are lost, and the content of both pages is top-aligned |
+| [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#euro-office) | Ordinary | Missing | 两页内容都顶端对齐，页面垂直居中与底端对齐未生效（按界面整页截图核对）；往返：页面垂直居中与底端对齐丢失，两页内容都顶端对齐 |
 | [C07-03 Rows breaking across pages and not breaking](https://quirekit.github.io/docx-bench/en/probes/C07-03/index.md#euro-office) | Ordinary | Wrong | The row 2 set to not break across pages is split over two pages (rows 01–16 on page 4, the rest on page 5), instead of moving whole to the next page |
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#euro-office) | Ordinary | Wrong | The text box centered relative to the column is misplaced to the left and overlaps the text box positioned relative to the paragraph; the other positioning bases are correct |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#euro-office) | Ordinary | Missing | The enclosed characters are not shown at all. |
@@ -62,7 +65,7 @@ Results reflect only the version tested. Later updates to Euro-Office are not co
 | [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#euro-office) | Ordinary | Wrong | The text inside the text box runs vertically but the Chinese glyphs lie sideways; whole-section vertical text (p07) is displayed as horizontal; round trip: the text box vertical text is preserved, the whole-section vertical text (textDirection tbRl) is lost and becomes horizontal |
 | [C15-03 Legacy form fields](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md#euro-office) | Ordinary | Missing | The result "乙方案" of the drop-down form field is not shown; the text and check box form fields are correct |
 | [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#euro-office) | Ordinary | Deviation | Drop cap and in margin both take effect; the dropped letter sits too high, and the indent of line 4 of the drop-cap paragraph differs from Word |
-| [C05-06 Page border](https://quirekit.github.io/docx-bench/en/probes/C05-06/index.md#euro-office) | Ordinary | Deviation | Border position and color are correct, but the thick-thin double line is displayed as a single line |
+| [C05-06 Page border](https://quirekit.github.io/docx-bench/en/probes/C05-06/index.md#euro-office) | Ordinary | Deviation | 边框位置与颜色正确，但粗细双线显示为单线（新材料裁掉了页面边框，按界面整页截图 p10 核对） |
 | [C08-06 Freeform curve and arrow](https://quirekit.github.io/docx-bench/en/probes/C08-06/index.md#euro-office) | Ordinary | Deviation | Shapes and line styles are correct, but the line-end arrowheads are clearly larger than in Word. |
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md#euro-office) | Ordinary | Deviation | The in-line group is correct, but the floating copy of the group is inserted after the first line of the paragraph, splitting the paragraph. |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#euro-office) | Ordinary | Deviation | Gradient and outline take effect but the glyphs are replaced by a light weight (font substitution); arch and wave are curved but clearly weaker than in Word |
@@ -162,6 +165,11 @@ Results reflect only the version tested. Later updates to Euro-Office are not co
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
 - ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C02/p06.webp)
 
+*C04-03 Heading numbering linked to heading styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C04/p03.webp)
+- ![Euro-Office p03](https://quirekit.github.io/docx-bench/img/euro-office/C04/p03.webp)
+
 *C05-09 Text watermark and picture watermark · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
@@ -211,6 +219,16 @@ Results reflect only the version tested. Later updates to Euro-Office are not co
 - ![Euro-Office p08](https://quirekit.github.io/docx-bench/img/euro-office/C11/p08.webp)
 - ![Euro-Office p09](https://quirekit.github.io/docx-bench/img/euro-office/C11/p09.webp)
 - ![Euro-Office p10](https://quirekit.github.io/docx-bench/img/euro-office/C11/p10.webp)
+
+*C12-05 Comments, replies and resolved · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![Euro-Office p05](https://quirekit.github.io/docx-bench/img/euro-office/C12/p05.webp)
+
+*C12-06 Multiple authors · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![Euro-Office p06](https://quirekit.github.io/docx-bench/img/euro-office/C12/p06.webp)
 
 *C13-03 Fraction, radical, superscript/subscript · Display Deviation*
 
@@ -350,13 +368,13 @@ No deductions.
 | [C02-01 Alignment](https://quirekit.github.io/docx-bench/en/probes/C02-01/index.md#euro-office) | Common | Partial | Distributed alignment does not take effect: the last line of a multi-line paragraph and a single-line short paragraph are shown left-aligned; round trip: distributed alignment is changed to justified, and the last line and single-line short paragraph are no longer distributed |
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#euro-office) | Common | Partial | Punctuation compression does not take effect; the full stop does not hang outside the line end; no space is added automatically between Asian and Latin text or between Chinese and digits; round trip: the document-level punctuation compression setting is lost; the paragraph-level settings that turn off line-start/line-end kinsoku, punctuation overflow and auto space between Asian and Latin text are lost, and the layout follows the defaults (on) |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#euro-office) | Common | Partial | Symbol-font bullets are correct, but picture bullets are shown as an ordinary dot •; round trip: picture bullets are lost and become dots |
-| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#euro-office) | Common | Partial | The text watermark is correct; the picture watermark is not washed out, shows in the original dark colors, and gains a black border; round trip: the text watermark is preserved, the picture watermark's washout effect is lost and it shows in the original dark colors |
+| [C05-09 Text watermark and picture watermark](https://quirekit.github.io/docx-bench/en/probes/C05-09/index.md#euro-office) | Common | Partial | 文字水印正确；图片水印未做冲蚀，按原图深色显示；往返：文字水印保留，图片水印的冲蚀效果丢失，按原图深色显示 |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#euro-office) | Common | Partial | The rectangular text box, triangle and floating rounded rectangle wrap correctly; the ellipse gradient is light at the top and dark at the bottom (Word: light on the left and dark on the right), and the arrowhead at the end of the dashed arrow is larger; round trip: the gray shadow of the floating rounded rectangle is lost |
-| [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#euro-office) | Common | Partial | The converter PDF contains no tracked changes or comments, and they were not viewed in the interface; round trip: comment content and author are preserved, but reply relationships and resolved status are lost (all commentsExtended paraId values are written as 00000001), so replies become standalone comments and resolved comments are no longer grayed out |
-| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#euro-office) | Common | Partial | The converter PDF contains no comments, and they were not viewed in the interface (tracked changes are colored by author in the PDF); round trip: each author’s tracked changes and comments are preserved, but 丁’s reply to 丙’s comment is lost and becomes a standalone comment |
+| [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md#euro-office) | Common | Partial | 界面：批注范围高亮/括号标示，但页面不显示批注框，内容、回复与已解决状态不可见（与 OnlyOffice 一致） |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#euro-office) | Common | Partial | 界面：修订按作者区分颜色，格式修订以框标示；批注只显示范围高亮，页面无批注框（与 OnlyOffice 一致） |
 | [C01-08 Character border](https://quirekit.github.io/docx-bench/en/probes/C01-08/index.md#euro-office) | Ordinary | Lost | Neither the character border nor the red double-line border is shown. Round trip: the character border and the red double-line border are lost. |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#euro-office) | Ordinary | Lost | Shadow, outline, engrave and emboss are all not displayed and are drawn as ordinary text; round trip: shadow, outline, engrave and emboss are lost and become ordinary text |
-| [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#euro-office) | Ordinary | Lost | The content of both pages is top-aligned, and page vertical centering and bottom alignment do not take effect; round trip: page vertical centering and bottom alignment are lost, and the content of both pages is top-aligned |
+| [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#euro-office) | Ordinary | Lost | 两页内容都顶端对齐，页面垂直居中与底端对齐未生效（按界面整页截图核对）；往返：页面垂直居中与底端对齐丢失，两页内容都顶端对齐 |
 | [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#euro-office) | Ordinary | Lost | Horizontal in vertical does not take effect; “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text; round trip: horizontal in vertical is lost and exported as ordinary horizontal text |
 | [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#euro-office) | Ordinary | Lost | Combine characters (two lines in one) does not take effect: all four groups are shown as ordinary single-line text and the brackets disappear. Round trip: combine characters is lost, the brackets disappear, and the text becomes ordinary single-line text. |
 | [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md#euro-office) | Ordinary | Partial | Font substitution in the field code column. Round trip: document variables are lost, and DOCVARIABLE keeps only the cached result. |
@@ -468,7 +486,7 @@ No deductions.
 
 ## Compare with another editor
 
-[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-euro-office/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-euro-office/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-euro-office/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-euro-office/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-genoffice/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-euro-office/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-jitword/index.md)
+[WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/compare/wps-vs-euro-office/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/en/compare/classic-vs-euro-office/index.md)[WPS Office (web)](https://quirekit.github.io/docx-bench/en/compare/kdocs-vs-euro-office/index.md)[MROffice](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/en/compare/libreoffice-vs-euro-office/index.md)[WordCraft](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-genoffice/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/en/compare/onlyoffice-vs-euro-office/index.md)[docx-editor](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/en/compare/euro-office-vs-jitword/index.md)
 
 ---
 

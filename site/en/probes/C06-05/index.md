@@ -19,8 +19,8 @@ C06 Headers, footers and page numbers · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Preserved only | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Wrong | Damaged | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Preserved only | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -88,27 +88,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C06/edit/C06-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: PAGE, NUMPAGES, SECTIONPAGES are correct
-
-**Editing** (UI verdict: Editable): Start a new line in the footer and insert "第 X 页 共 Y 页" with Insert → Field → Page Number / Page Count; it shows page 3 of 14.
-
-**Export check** (Preserved): "第 X 页 共 Y 页" 2→3 places, PAGE fields 2→3, NUMPAGES fields 2→3
-
-*LibreOffice display (p11-p12)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
-- ![LibreOffice p11](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p11.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p12.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-05-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: Damaged · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -129,6 +108,27 @@ Display: Wrong · Editing: Damaged · Round trip · as opened: Preserved · Roun
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-05-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C06/edit/C06-05-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: PAGE, NUMPAGES, SECTIONPAGES are correct
+
+**Editing** (UI verdict: Editable): Start a new line in the footer and insert "第 X 页 共 Y 页" with Insert → Field → Page Number / Page Count; it shows page 3 of 14.
+
+**Export check** (Preserved): "第 X 页 共 Y 页" 2→3 places, PAGE fields 2→3, NUMPAGES fields 2→3
+
+*LibreOffice display (p11-p12)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C06/p11.webp)
+- ![LibreOffice p11](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p11.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C06/p12.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-05-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C06/edit/C06-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -9,8 +9,8 @@
 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | 标杆 | 12.1.29182 | 原生 | macOS 桌面版 |
 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | 同类 | main 0402ffd43f | 自研 LitAST 编解码 | Classic 演示页 |
 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | 标杆 | 2026-12 | 原生 | 金山文档网页版 |
-| [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | 标杆 | 26.8.3 | 导入导出过滤器 | macOS 本地版 |
 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | 同类 | 0.1.10 | Tiptap/ProseMirror 编辑器 + 闭源 DOCX 组件 | mroffice.ai |
+| [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | 标杆 | 26.8.3 | 导入导出过滤器 | macOS 本地版 |
 | [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) | 同类 | 0.20.1 | 自研 Rust 实现 | GitHub Releases 桌面版 |
 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) | 同类 | 0.14.96 | 原生 OOXML，只重写改动部分 | macOS 本地版 |
 | [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) | 溯源 | 9.3.8 | ONLYOFFICE 分支 | Desktop Editors |

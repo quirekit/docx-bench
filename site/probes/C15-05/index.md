@@ -19,8 +19,8 @@ C15 控件与对象 · 冷门
 | [WPS 桌面版](#wps) | 待复核 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 待复核 | 可编辑 | 待复核 | 待复核 |
 | [WPS 网页版](#kdocs) | 待复核 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 待复核 | — | 待复核 | — |
 | [MROffice](#mroffice) | 待复核 | — | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 待复核 | — | 待复核 | — |
 | [WordCraft](#wordcraft) | 待复核 | — | 待复核 | — |
 | [GenOffice](#genoffice) | 待复核 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 待复核 | — | 待复核 | — |
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p05.webp)
 - ![WPS 网页版 p05](https://quirekit.github.io/docx-bench/img/kdocs/C15/p05.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 待复核 · 编辑: — · 往返·原样: 待复核 · 往返·编辑后: —
-
-**显示与往返**：探针尚未在 Word 中手工制作真实嵌入字体，无法判定
-
-*LibreOffice 显示 (p05)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p05.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 待复核 · 编辑: — · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -95,6 +84,17 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p05.webp)
 - ![MROffice p05](https://quirekit.github.io/docx-bench/img/mroffice/C15/p05.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 待复核 · 编辑: — · 往返·原样: 待复核 · 往返·编辑后: —
+
+**显示与往返**：探针尚未在 Word 中手工制作真实嵌入字体，无法判定
+
+*LibreOffice 显示 (p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p05.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

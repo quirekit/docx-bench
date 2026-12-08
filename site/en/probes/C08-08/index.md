@@ -19,9 +19,9 @@ C08 Pictures and drawing · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Lost | — |
 | [MROffice](#mroffice) | Wrong | Partial | Preserved | Preserved |
-| [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Lost | — |
+| [WordCraft](#wordcraft) | Deviation | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Wrong | Editable | Lost | Lost |
@@ -40,10 +40,10 @@ Display: Correct · Editing: Editable (by convention) · Round trip · as opened
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 
-*WPS Office (desktop) display (p10)*
+*WPS Office (desktop) display (p08)*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![WPS Office (desktop) p10](https://quirekit.github.io/docx-bench/img/wps/C08/p10.webp)
+- ![WPS Office (desktop) p08](https://quirekit.github.io/docx-bench/img/wps/C08/p08.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) main 0402ffd43f
 
@@ -85,31 +85,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-08-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C08/edit/C08-08-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Lost · Round trip · after editing: —
-
-**Display and round trip**: Display is correct; after export the link is broken in Word and the second box is empty
-
-**Editing** (UI verdict: Editable): Type "（已改）" at the end of the floating text box; after selecting with Esc, right-click → Line changes to a red 0.1 cm border.
-
-**Export check** (Preserved): Text boxes 4→4; text changes 1, border changes 1
-
-*LibreOffice display (p08)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p08.webp)
-
-*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
-
-- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
-- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p07.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-08-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-08-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -130,11 +105,36 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Preserved · Roun
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-08-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C08/edit/C08-08-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Lost · Round trip · after editing: —
+
+**Display and round trip**: 界面中浮动、链接与无边框文本框位置和续排正确，但浮动文本框内第一段“浮动文本框”未加粗；导出后 Word 中链接断开，第二个框为空
+
+**Editing** (UI verdict: Editable): Type "（已改）" at the end of the floating text box; after selecting with Esc, right-click → Line changes to a red 0.1 cm border.
+
+**Export check** (Preserved): Text boxes 4→4; text changes 1, border changes 1
+
+*LibreOffice display (p08)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p08.webp)
+
+*Round trip: LibreOffice's saved file reopened in Word, the original on the left*
+
+- ![Word original](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![Word opening LibreOffice's as-opened export](https://quirekit.github.io/docx-bench/img/libreoffice/C08/reopen/export/p07.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-08-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C08/edit/C08-08-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Floating text box and linked text boxes flow on correctly
+**Display and round trip**: 浮动文本框与链接文本框续排正确，但浮动文本框内第一段“浮动文本框”未加粗
 
 **Editing** (UI verdict: Editable): Double-click to enter the linked text box and type; the overflow continues in the right box. Select the text box and change the color and 3 pt weight with Shape Format → Shape Outline.
 

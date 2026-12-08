@@ -19,8 +19,8 @@ C15 控件与对象 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 仅保留 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 缺失 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 缺失 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 保留 | — |
@@ -49,7 +49,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: 仅保留 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：复选框型窗体域 ☒/☐ 与下拉型窗体域“乙方案”均正确，行高正常
+**显示与往返**：复选框型窗体域 ☒/☐ 与下拉型窗体域“乙方案”均正确，行高正常（未显示窗体域灰色底纹，属编辑器显示标记，不计）
 
 **编辑操作**（界面判定 仅保留）：旧式复选框与下拉窗体域单击没有反应，双击只弹出只读“域信息”（此域暂不支持编辑），无法勾选或选择下拉项。
 
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
 - ![WPS 网页版 p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：与 Word 一致
-
-*LibreOffice 显示 (p03)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p03.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -96,11 +85,22 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C15/p03.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：与 Word 界面一致，窗体域灰色底纹显示
+
+*LibreOffice 显示 (p03)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p03.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：与 Word 一致
+**显示与往返**：结果文字与 Word 一致（未显示窗体域灰色底纹，属编辑器显示标记，不计）
 
 *WordCraft 显示 (p03)*
 

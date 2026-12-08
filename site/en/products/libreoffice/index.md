@@ -2,7 +2,7 @@
 
 > HTML: https://quirekit.github.io/docx-bench/en/products/libreoffice/ · zh-CN: https://quirekit.github.io/docx-bench/products/libreoffice/index.md · en: https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md
 
-Benchmark · ranked #4 by total score
+Benchmark · ranked #5 by total score
 
 - **Version tested**: 26.8.3 (tested 2026-12-05 to 2026-12-06)
 - **Tested via**: macOS local app
@@ -11,19 +11,18 @@ Benchmark · ranked #4 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
+| 1 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) | **78.6** | 73.9 | 86.3 | 78.7 | 75.0 | 70.9 | 83.3 | 26.8.3 |
 
 the most complete set of editing entry points (61 of 73 common probes editable). On display, captions and cross-references show "Error: Reference source not found", footnotes do not restart numbering per page, and Asian typography (punctuation compression, line-breaking rule switches) has no effect; round trip has 9 Lost and 33 Partial items.
 
 Results reflect only the version tested. Later updates to LibreOffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (37 below full marks, 80 full marks)
+## Display deductions (46 below full marks, 72 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#libreoffice) | Common | Wrong | Punctuation compression does not take effect; the two paragraphs with "Allow punctuation to overflow the margin" off and "Control first and last characters per Chinese convention" off are still laid out by default; the paragraph with auto adjustment off still gets spaces; after the round trip these three paragraph settings are lost |
-| [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md#libreoffice) | Common | Wrong | "切换属性示例" is shown as bold, while Word cancels the bold because of the toggle property; font substitution |
-| [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md#libreoffice) | Common | Wrong | No blank page is inserted: section 3 lands on even page 6 and section 4 on odd page 7; after the round trip Word re-lays out the blank pages, but the last line of a paragraph becomes distributed and the whole document gets line numbers |
+| [C05-03 Section break types](https://quirekit.github.io/docx-bench/en/probes/C05-03/index.md#libreoffice) | Common | Wrong | 奇数页、偶数页分节符未按奇偶页处理：第 3 节落在偶数页、第 4 节落在奇数页（界面与 Word 界面同为三页，Word 界面隐藏空白页，判定依据为节所在页的奇偶）；往返后由 Word 重新排出空白页，但段末行被分散对齐、全文带行号 |
 | [C07-05 Diagonal header](https://quirekit.github.io/docx-bench/en/probes/C07-05/index.md#libreoffice) | Common | Missing | Neither diagonal header is shown; after export the diagonal lines are also lost in Word |
 | [C10-02 Caption](https://quirekit.github.io/docx-bench/en/probes/C10-02/index.md#libreoffice) | Common | Wrong | The caption chapter number is displayed as “Error: Reference source not found”; after the round trip Word shows “错误!文档中没有指定样式的文字” |
 | [C10-03 Cross-reference](https://quirekit.github.io/docx-bench/en/probes/C10-03/index.md#libreoffice) | Common | Wrong | Cross-references to figure and table captions show Error: Reference source not found; still error text after the round trip. |
@@ -31,33 +30,43 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#libreoffice) | Common | Wrong | The alignment mark "&" in the piecewise function is shown as a literal character; after the round trip the alignment is lost and becomes left-aligned |
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md#libreoffice) | Common | Wrong | Phonetic guides show only scattered letters (such as n, ng, è); most phonetic characters are missing; after the round trip the phonetic text is likewise incomplete |
 | [C01-09 Emphasis mark](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md#libreoffice) | Common | Deviation | Dot-type emphasis marks are drawn above the characters (Word: below) |
-| [C03-01 Style inheritance chain](https://quirekit.github.io/docx-bench/en/probes/C03-01/index.md#libreoffice) | Common | Deviation | Inheritance and overrides are basically correct, but the Chinese in level 3 is not shown italic; font substitution |
+| [C02-10 Outline level](https://quirekit.github.io/docx-bench/en/probes/C02-10/index.md#libreoffice) | Common | Deviation | 缩进与层级正确；界面中大纲段落只有数字加粗，“大纲”“级：总体说明”等中文未加粗（Word 整行加粗）；导航窗格层级无法从界面截图核对 |
+| [C03-05 Direct formatting overriding styles](https://quirekit.github.io/docx-bench/en/probes/C03-05/index.md#libreoffice) | Common | Deviation | “切换属性示例”按切换属性显示为不加粗，与 Word 一致；但“标题 1＋直接格式”与“保留样式格式”中文未显示加粗；字体替换 |
 | [C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md#libreoffice) | Common | Deviation | Number format is correct, but an extra tab gap of about 20 pt follows level-1 “一、”, and “总则” and “职责” shift clearly to the right |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#libreoffice) | Common | Deviation | Display: the level-5 SimSun (宋体) ● bullet becomes a small dot, and the picture symbol is slightly larger; round trip: the picture bullet is enlarged about twofold and its line spacing grows |
 | [C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#libreoffice) | Common | Deviation | Column width and column break are correct, but the spread line numbers overlap the text between the two columns, and an extra line between is drawn before the empty third column |
 | [C05-05 Document grid](https://quirekit.github.io/docx-bench/en/probes/C05-05/index.md#libreoffice) | Common | Deviation | Chinese characters are laid out on the 28-characters / 22-lines grid, but Latin text and digits do not fall into the character grid ("28字" and "22行" are squeezed together); there are also spread line numbers |
-| [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#libreoffice) | Common | Deviation | In "Rotate 90 degrees", Chinese characters stack upright instead of lying on their side; after the round trip, "vertical text" becomes a whole rotation |
+| [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#libreoffice) | Common | Deviation | “旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒；往返后“竖排文字”变为整体旋转 |
 | [C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#libreoffice) | Common | Deviation | Border conflicts are correct, and the horizontal stripe shading is shown as solid color |
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#libreoffice) | Common | Deviation | The star's double-line border displays as a thick single line; after the round trip the star border likewise becomes a thick single line |
+| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md#libreoffice) | Common | Deviation | 界面中浮动、链接与无边框文本框位置和续排正确，但浮动文本框内第一段“浮动文本框”未加粗；导出后 Word 中链接断开，第二个框为空 |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#libreoffice) | Common | Deviation | The floating rounded rectangle shifts right and its shadow is missing, and body text also wraps around its right side; after the round trip the rectangular text box moves to the right and the shadow is lost |
+| [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#libreoffice) | Common | Deviation | 饼图“产品丁：14%”标签放到扇区外上方（Word 在扇区内），其余扇区标签在扇区内换行显示；字体替换 |
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md#libreoffice) | Common | Deviation | Continuation across pages takes effect, but the “(continued on next page)” is missing; the numbers are circled numerals and continue from the previous section (⑥⑦) instead of Arabic numerals restarting each section; after the round trip the numbering is wrong in the same way and the notice is lost |
-| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#libreoffice) | Common | Deviation | According to the UI and the PDF with margin comments (pages-markup): the formatting change is marked in bold blue, and the original red italic look is overridden |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#libreoffice) | Common | Deviation | 界面：格式修订以绿色加粗标示整段，原有红色斜体外观被覆盖 |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#libreoffice) | Common | Deviation | The inline fraction is not shrunk and enlarges the line spacing, and the skewed fraction is shown as a stacked fraction; after the round trip the skewed fraction becomes a stacked fraction |
 | [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md#libreoffice) | Common | Deviation | The fraction in equation (2) is enlarged to display size, and the row height of the number and equation changes |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#libreoffice) | Common | Deviation | In the superscript of e, the minus sign moves into the numerator (-t/τ); after the round trip it is likewise changed to -t/τ, and the spacing of x+1 changes |
 | [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#libreoffice) | Common | Deviation | The integral limits were changed to above/below placement, and the n(n+1) parentheses are displayed abnormally; after the round trip lim becomes italic and the double integral shrinks to inline size |
-| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#libreoffice) | Ordinary | Wrong | The in-margin first letter is shown as dropped inside the body (does not extend into the left page margin); after the round trip the drop cap and in margin both become a large letter at the start of the paragraph |
+| [C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md#libreoffice) | Common | Deviation | 五种控件内容都在，复选框 ☒/☐ 正确（字符略小）；但格式文本中的“可含加粗”在界面中未显示加粗；控件灰色底纹为编辑器字段标记，不计 |
+| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#libreoffice) | Ordinary | Wrong | 界面中首字悬挂仍显示成正文内下沉（未伸入左页边距，首字带灰色域底纹属界面标记）；往返后首字下沉与悬挂都变成段首大字 |
 | [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md#libreoffice) | Ordinary | Wrong | Line numbers in this section are correct, but they spread to every page of the document and also count the empty header line; after the round trip every section of the document has line numbers in Word |
 | [C05-08 Page vertical alignment](https://quirekit.github.io/docx-bench/en/probes/C05-08/index.md#libreoffice) | Ordinary | Missing | The content of both pages is top-aligned and the vertical alignment does not take effect; after the round trip, centering and bottom alignment are restored in Word |
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#libreoffice) | Ordinary | Wrong | The column frame is misplaced and overlaps the paragraph frame, and the text inside the character frame is not displayed; after the round trip the column frame is misplaced |
-| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#libreoffice) | Ordinary | Wrong | The gradient is missing and shows as solid red, the arch text overlaps the first line, and the wave text is enlarged; after the round trip the arch and wave shapes change |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/en/probes/C08-09/index.md#libreoffice) | Ordinary | Missing | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
+| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#libreoffice) | Ordinary | Wrong | 界面：第一行渐变缺失为纯红；拱形字弧度很小并紧贴第一行；波形字被放大、几乎无波形；往返后拱形与波形形状改变 |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#libreoffice) | Ordinary | Missing | The enclosed characters are not shown; the enclosed characters are lost after the round trip. |
 | [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#libreoffice) | Ordinary | Missing | The content of the combined characters is not shown; the content is lost after the round trip. |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#libreoffice) | Ordinary | Deviation | Shadow and outline are correct; engrave and emboss are drawn as a light gray relief, unlike Word’s dark offset effect |
+| [C03-03 Character styles and linked styles](https://quirekit.github.io/docx-bench/en/probes/C03-03/index.md#libreoffice) | Ordinary | Deviation | “强调字符样式”与“基于强调字符再加下划线”中文未显示加粗，颜色与下划线正确；链接样式“标题 2”加粗与字号正确 |
+| [C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md#libreoffice) | Ordinary | Deviation | 标题行、汇总行、镶边行列、首列与末列着色和倾斜正确，但标题行、首列与汇总行中文未加粗（数字加粗正常） |
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#libreoffice) | Ordinary | Deviation | Direction is correct; the row height is stretched by the rotated bounding box, so the table layout differs from Word; the same change after the round trip |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#libreoffice) | Ordinary | Deviation | The separator and continuation are correct, missing "（转下页）", and the numbering is circled ⑦–⑩; after the round trip the numbering is wrong in the same way and the notice is lost |
+| [C15-02 Repeating section content control](https://quirekit.github.io/docx-bench/en/probes/C15-02/index.md#libreoffice) | Ordinary | Deviation | 重复节表格三行成员正确，但表头“姓名/职责”在界面中未显示加粗；行高略紧 |
 | [C16-02 Mixed CJK, Latin and Arabic text](https://quirekit.github.io/docx-bench/en/probes/C16-02/index.md#libreoffice) | Ordinary | Deviation | The "关闭自动加空" line still has spacing; after the round trip the line is also spaced |
 | [C17-03 Document properties and custom properties](https://quirekit.github.io/docx-bench/en/probes/C17-03/index.md#libreoffice) | Ordinary | Deviation | The keyword separator is shown as a comma; the export loses the category property, the keyword separator changes, and the custom "页数上限" changes from an integer to a floating-point number |
+| [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#libreoffice) | Ordinary | Deviation | 主题色与 Georgia/Verdana、中文黑体/楷体主题字体正确，但强调色行中文未加粗；往返后首段字距略有变化 |
+| [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#libreoffice) | Rare | Deviation | 段落方向、阿拉伯文连写、混排顺序与 RTL 表格列序正确，但表格单元格“1 第一列”显示为“第一列 1”；往返后同样为“第一列 1” |
 
 ### Screenshots of display deductions
 
@@ -65,11 +74,6 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
 - ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p13.webp)
-
-*C03-05 Direct formatting overriding styles · Display Wrong*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
 
 *C05-03 Section break types · Display Wrong*
 
@@ -114,11 +118,15 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
 - ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p09.webp)
 
-*C03-01 Style inheritance chain · Display Deviation*
+*C02-10 Outline level · Display Deviation*
 
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p02.webp)
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p14.webp)
+
+*C03-05 Direct formatting overriding styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
 
 *C04-02 Chinese numbering · Display Deviation*
 
@@ -155,10 +163,20 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p05.webp)
 
+*C08-08 Text box and linked text boxes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p08.webp)
+
 *C08-12 VML legacy shapes · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
 - ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p12.webp)
+
+*C09-03 Pie and doughnut charts · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p03.webp)
 
 *C11-02 Long footnote continued across pages · Display Deviation*
 
@@ -192,6 +210,11 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p05.webp)
 
+*C15-01 Content controls · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p01.webp)
+
 *C02-08 Drop cap and in margin · Display Wrong*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
@@ -213,6 +236,11 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p03.webp)
 
+*C08-09 SmartArt · Display Missing*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p09.webp)
+
 *C08-10 WordArt · Display Wrong*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -233,6 +261,16 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p12.webp)
 
+*C03-03 Character styles and linked styles · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p03.webp)
+
+*C03-04 Table styles and conditional formatting · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
+
 *C08-04 Crop, rotate and flip · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
@@ -244,6 +282,11 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 - ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p07.webp)
 - ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p08.webp)
 
+*C15-02 Repeating section content control · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p02.webp)
+
 *C16-02 Mixed CJK, Latin and Arabic text · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
@@ -253,6 +296,16 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p03.webp)
+
+*C17-04 Theme · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p04.webp)
+
+*C16-01 Right-to-left paragraphs and tables · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C16/p01.webp)
 
 ## Editing deductions (19 below full marks, 54 full marks)
 
@@ -380,7 +433,7 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
 | [C07-05 Diagonal header](https://quirekit.github.io/docx-bench/en/probes/C07-05/index.md#libreoffice) | Common | Lost | Neither diagonal header is shown; after export the diagonal lines are also lost in Word |
-| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md#libreoffice) | Common | Lost | Display is correct; after export the link is broken in Word and the second box is empty |
+| [C08-08 Text box and linked text boxes](https://quirekit.github.io/docx-bench/en/probes/C08-08/index.md#libreoffice) | Common | Lost | 界面中浮动、链接与无边框文本框位置和续排正确，但浮动文本框内第一段“浮动文本框”未加粗；导出后 Word 中链接断开，第二个框为空 |
 | [C10-02 Caption](https://quirekit.github.io/docx-bench/en/probes/C10-02/index.md#libreoffice) | Common | Lost | The caption chapter number is displayed as “Error: Reference source not found”; after the round trip Word shows “错误!文档中没有指定样式的文字” |
 | [C10-03 Cross-reference](https://quirekit.github.io/docx-bench/en/probes/C10-03/index.md#libreoffice) | Common | Lost | Cross-references to figure and table captions show Error: Reference source not found; still error text after the round trip. |
 | [C14-01 Phonetic guide](https://quirekit.github.io/docx-bench/en/probes/C14-01/index.md#libreoffice) | Common | Lost | Phonetic guides show only scattered letters (such as n, ng, è); most phonetic characters are missing; after the round trip the phonetic text is likewise incomplete |
@@ -389,7 +442,7 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 | [C02-09 Asian typography](https://quirekit.github.io/docx-bench/en/probes/C02-09/index.md#libreoffice) | Common | Partial | Punctuation compression does not take effect; the two paragraphs with "Allow punctuation to overflow the margin" off and "Control first and last characters per Chinese convention" off are still laid out by default; the paragraph with auto adjustment off still gets spaces; after the round trip these three paragraph settings are lost |
 | [C03-02 Document defaults and the Normal style](https://quirekit.github.io/docx-bench/en/probes/C03-02/index.md#libreoffice) | Common | Partial | Display is correct; after the round trip the character spacing and line breaks of the "paragraph with no base style" become those of ordinary body text |
 | [C04-06 Bullets](https://quirekit.github.io/docx-bench/en/probes/C04-06/index.md#libreoffice) | Common | Partial | Display: the level-5 SimSun (宋体) ● bullet becomes a small dot, and the picture symbol is slightly larger; round trip: the picture bullet is enlarged about twofold and its line spacing grows |
-| [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#libreoffice) | Common | Partial | In "Rotate 90 degrees", Chinese characters stack upright instead of lying on their side; after the round trip, "vertical text" becomes a whole rotation |
+| [C07-06 Cell margins, vertical alignment and text direction](https://quirekit.github.io/docx-bench/en/probes/C07-06/index.md#libreoffice) | Common | Partial | “旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒；往返后“竖排文字”变为整体旋转 |
 | [C07-10 Table alignment and indent](https://quirekit.github.io/docx-bench/en/probes/C07-10/index.md#libreoffice) | Common | Partial | Display is correct; after the round trip the right-aligned table extends about 9 pixels past the right margin |
 | [C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#libreoffice) | Common | Partial | The star's double-line border displays as a thick single line; after the round trip the star border likewise becomes a thick single line |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#libreoffice) | Common | Partial | The floating rounded rectangle shifts right and its shadow is missing, and body text also wraps around its right side; after the round trip the rectangular text box moves to the right and the shadow is lost |
@@ -402,17 +455,17 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#libreoffice) | Common | Partial | In the superscript of e, the minus sign moves into the numerator (-t/τ); after the round trip it is likewise changed to -t/τ, and the spacing of x+1 changes |
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#libreoffice) | Common | Partial | The alignment mark "&" in the piecewise function is shown as a literal character; after the round trip the alignment is lost and becomes left-aligned |
 | [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#libreoffice) | Common | Partial | The integral limits were changed to above/below placement, and the n(n+1) parentheses are displayed abnormally; after the round trip lim becomes italic and the double integral shrinks to inline size |
-| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#libreoffice) | Ordinary | Lost | The in-margin first letter is shown as dropped inside the body (does not extend into the left page margin); after the round trip the drop cap and in margin both become a large letter at the start of the paragraph |
-| [C10-06 Calculation fields and IF fields](https://quirekit.github.io/docx-bench/en/probes/C10-06/index.md#libreoffice) | Ordinary | Lost | After the round trip, the nested IF field result becomes "3" and "FORMULA". |
+| [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#libreoffice) | Ordinary | Lost | 界面中首字悬挂仍显示成正文内下沉（未伸入左页边距，首字带灰色域底纹属界面标记）；往返后首字下沉与悬挂都变成段首大字 |
+| [C10-06 Calculation fields and IF fields](https://quirekit.github.io/docx-bench/en/probes/C10-06/index.md#libreoffice) | Ordinary | Lost | 计算结果与 IF 域正确；表头与“域代码示例：”加粗未显示（非检查点）；往返后嵌套 IF 域结果变为“3”和“FORMULA” |
 | [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#libreoffice) | Ordinary | Lost | The enclosed characters are not shown; the enclosed characters are lost after the round trip. |
 | [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#libreoffice) | Ordinary | Lost | The content of the combined characters is not shown; the content is lost after the round trip. |
 | [C05-07 Line numbers](https://quirekit.github.io/docx-bench/en/probes/C05-07/index.md#libreoffice) | Ordinary | Partial | Line numbers in this section are correct, but they spread to every page of the document and also count the empty header line; after the round trip every section of the document has line numbers in Word |
 | [C07-08 Floating tables and text wrapping](https://quirekit.github.io/docx-bench/en/probes/C07-08/index.md#libreoffice) | Ordinary | Partial | Display is correct; after the round trip the second table shifts right and the wrapping position changes |
 | [C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#libreoffice) | Ordinary | Partial | The column frame is misplaced and overlaps the paragraph frame, and the text inside the character frame is not displayed; after the round trip the column frame is misplaced |
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#libreoffice) | Ordinary | Partial | Direction is correct; the row height is stretched by the rotated bounding box, so the table layout differs from Word; the same change after the round trip |
-| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#libreoffice) | Ordinary | Partial | The gradient is missing and shows as solid red, the arch text overlaps the first line, and the wave text is enlarged; after the round trip the arch and wave shapes change |
-| [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md#libreoffice) | Ordinary | Partial | After the round trip, the separator of the keywords property changes from ";" to ",". |
-| [C10-07 Mail merge field](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md#libreoffice) | Ordinary | Partial | After the round trip, the salutation changes from "先生" to "女". |
+| [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#libreoffice) | Ordinary | Partial | 界面：第一行渐变缺失为纯红；拱形字弧度很小并紧贴第一行；波形字被放大、几乎无波形；往返后拱形与波形形状改变 |
+| [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md#libreoffice) | Ordinary | Partial | 域结果与格式正确；文件名域显示截图时打开的副本名“benchui-C10-350000.docx”（测试环境所致，不计）；关键词分隔符显示为“,”（Word 为“;”）；往返后关键词属性分隔符由“;”变为“,” |
+| [C10-07 Mail merge field](https://quirekit.github.io/docx-bench/en/probes/C10-07/index.md#libreoffice) | Ordinary | Partial | 合并域显示正确；“域代码示例：”加粗未显示（非检查点）；往返后称呼由“先生”变为“女” |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#libreoffice) | Ordinary | Partial | The separator and continuation are correct, missing "（转下页）", and the numbering is circled ⑦–⑩; after the round trip the numbering is wrong in the same way and the notice is lost |
 | [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#libreoffice) | Ordinary | Partial | Display is correct; after the round trip the brace group is split into two paragraphs (ABCD separated from "双行") |
 | [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#libreoffice) | Ordinary | Partial | Text box and whole-section vertical text are both correct; after the round trip the note paragraph below the text box becomes distributed |
@@ -420,7 +473,7 @@ Results reflect only the version tested. Later updates to LibreOffice are not co
 | [C17-01 Restrict editing and read-only recommended](https://quirekit.github.io/docx-bench/en/probes/C17-01/index.md#libreoffice) | Ordinary | Partial | Page content matches; the export loses read-only recommended (writeProtection recommended) and adds a “marked as final” custom property |
 | [C17-02 Compatibility mode](https://quirekit.github.io/docx-bench/en/probes/C17-02/index.md#libreoffice) | Ordinary | Partial | Display matches Word; the export loses the spaceForUL, doNotLeaveBackslashAlone and useFELayout compatibility options, with no visible change in appearance in Word |
 | [C17-03 Document properties and custom properties](https://quirekit.github.io/docx-bench/en/probes/C17-03/index.md#libreoffice) | Ordinary | Partial | The keyword separator is shown as a comma; the export loses the category property, the keyword separator changes, and the custom "页数上限" changes from an integer to a floating-point number |
-| [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#libreoffice) | Rare | Partial | Display is correct; after the round trip the table cell "1 第一列" becomes "第一列 1" |
+| [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#libreoffice) | Rare | Partial | 段落方向、阿拉伯文连写、混排顺序与 RTL 表格列序正确，但表格单元格“1 第一列”显示为“第一列 1”；往返后同样为“第一列 1” |
 
 ### Screenshots of round trip deductions
 

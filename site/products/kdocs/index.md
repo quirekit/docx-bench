@@ -11,19 +11,18 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
+| 1 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.5** | 85.6 | 67.1 | 97.7 | 88.2 | 79.1 | 83.3 | 2026-12 |
 
 显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。
 
 结果只代表测试时的版本。WPS 网页版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（31 项未得满分，86 项满分）
+## 显示扣分项（30 项未得满分，88 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
 | [C01-03 下划线类型](https://quirekit.github.io/docx-bench/probes/C01-03/index.md#kdocs) | 常用 | 错误 | 单线、双线、粗线、点线、波浪线、虚线、点划线与红色正确；界面中“仅字下划线”整行没有下划线（金山导出的 PDF 中有）；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
 | [C05-03 分节符类型](https://quirekit.github.io/docx-bench/probes/C05-03/index.md#kdocs) | 常用 | 错误 | 界面截图判定；“连续”分节符被当作下一页，第 2 节另起一页；奇偶页分节位置正确；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
-| [C01-07 突出显示与字符底纹](https://quirekit.github.io/docx-bench/probes/C01-07/index.md#kdocs) | 常用 | 偏差 | pct25 图案底纹画成蓝色网点，Word 显示为浅蓝色实底；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
 | [C02-01 对齐方式](https://quirekit.github.io/docx-bench/probes/C02-01/index.md#kdocs) | 常用 | 偏差 | 各种对齐生效；分散对齐末行把英文单词拆成字母撑开（Word 保持单词完整）；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
 | [C02-10 大纲级别](https://quirekit.github.io/docx-bench/probes/C02-10/index.md#kdocs) | 常用 | 偏差 | 缩进与层级正确；大纲段落 Word 中整行加粗，界面中只有数字加粗、中文未加粗；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
 | [C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md#kdocs) | 常用 | 偏差 | 界面截图判定（200% 复核）；“标题 1＋直接格式”与“保留样式格式”中文未加粗，楷体段落加粗正常；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
@@ -34,7 +33,7 @@
 | [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#kdocs) | 常用 | 偏差 | 界面截图判定；饼图“产品丁”“产品乙”标签移到扇区外并加引导线（Word 在扇区内）；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md#kdocs) | 常用 | 偏差 | 长脚注跨页续排生效，但缺“（转下页）”续接通知；往返：“（转下页）”续页提示丢失，footnotes 中没有 continuationNotice |
 | [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md#kdocs) | 常用 | 偏差 | 界面判定（含批注栏宽屏截图）：插入下划线与修订竖线正确，但删除内容不在行内显示，只在右侧批注栏列出；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
-| [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#kdocs) | 常用 | 偏差 | 两条批注与回复在批注栏显示，但已解决的线程与未解决的外观相同（Word 淡显）；往返：批注作者缩写丢失，[甲1] 变成 [1] |
+| [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#kdocs) | 常用 | 偏差 | 两条批注与回复在批注栏显示，但已解决的线程与未解决的外观相同（Word 界面已解决批注折叠为带勾图标）；往返：批注作者缩写丢失，[甲1] 变成 [1] |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#kdocs) | 常用 | 偏差 | 四位作者的修订与批注都显示，但修订颜色全部为红色，未按作者区分；往返：部分批注作者缩写丢失，[丙3] 变成 [3] |
 | [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md#kdocs) | 常用 | 偏差 | 六种控件的内容正确，但控件标题标签在页面上常显并压住正文文字；“可含加粗”未加粗；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#kdocs) | 一般 | 错误 | 界面中阴影、空心、阴文、阳文都显示为普通文字（导出 PDF 中空心画成加粗，阴文阳文同样缺失）；导出把兼容模式降到 14（Word 2010），回开后两端对齐末行、中西文间距和折行、表格左边距有轻微变化，C08-03 文本框随分栏回流后错位；这些变化不计入单个探针 |
@@ -67,11 +66,6 @@
 - ![WPS 网页版 p06](https://quirekit.github.io/docx-bench/img/kdocs/C05/p06.webp)
 - ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C05/p07.webp)
 - ![WPS 网页版 p08](https://quirekit.github.io/docx-bench/img/kdocs/C05/p08.webp)
-
-*C01-07 突出显示与字符底纹 · 显示 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p07.webp)
-- ![WPS 网页版 p07](https://quirekit.github.io/docx-bench/img/kdocs/C01/p07.webp)
 
 *C02-01 对齐方式 · 显示 偏差*
 
@@ -429,7 +423,7 @@
 | --- | --- | --- | --- |
 | [C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md#kdocs) | 常用 | 部分 | 界面截图判定；符号字体项目符号正确；图片项目符号（蓝色方块）显示为黑色圆点；往返：图片项目符号回开后明显放大 |
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md#kdocs) | 常用 | 部分 | 长脚注跨页续排生效，但缺“（转下页）”续接通知；往返：“（转下页）”续页提示丢失，footnotes 中没有 continuationNotice |
-| [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#kdocs) | 常用 | 部分 | 两条批注与回复在批注栏显示，但已解决的线程与未解决的外观相同（Word 淡显）；往返：批注作者缩写丢失，[甲1] 变成 [1] |
+| [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#kdocs) | 常用 | 部分 | 两条批注与回复在批注栏显示，但已解决的线程与未解决的外观相同（Word 界面已解决批注折叠为带勾图标）；往返：批注作者缩写丢失，[甲1] 变成 [1] |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#kdocs) | 常用 | 部分 | 四位作者的修订与批注都显示，但修订颜色全部为红色，未按作者区分；往返：部分批注作者缩写丢失，[丙3] 变成 [3] |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#kdocs) | 一般 | 部分 | 短分隔线与第 4 条脚注跨页续排正确，但缺“（转下页）”续接通知；往返：“（转下页）”续页提示丢失 |
 
@@ -467,7 +461,7 @@
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-kdocs/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/kdocs-vs-classic/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/kdocs-vs-libreoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/kdocs-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/kdocs-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/kdocs-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/kdocs-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/kdocs-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/kdocs-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/kdocs-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/kdocs-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/kdocs-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-kdocs/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/kdocs-vs-classic/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/kdocs-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/kdocs-vs-libreoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/kdocs-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/kdocs-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/kdocs-vs-euro-office/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/kdocs-vs-onlyoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/kdocs-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/kdocs-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/kdocs-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/kdocs-vs-jitword/index.md)
 
 ---
 

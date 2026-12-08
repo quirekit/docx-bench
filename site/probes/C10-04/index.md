@@ -19,8 +19,8 @@ C10 域与引用 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -80,6 +80,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-04-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：外部、域写法与内部书签超链接均显示为链接样式
+
+**编辑操作**（界面判定 可编辑）：光标放进外部链接，插入 → 插入链接对话框改地址为 https://example.net/changed；选中正文用插入 → 书签 → 插入书签添加“新书签”，再选中“外部超链接”用插入链接 → 本文档中的位置链到它，导出 hyperlink 与 bookmark 正确（书签名被加上 Mrbk_ 前缀）
+
+**导出核对**（保留）：新外部地址 ['https://example.net/changed']；新书签 ['Mrbk_新书签']，其中被链接的 ['Mrbk_新书签']
+
+*MROffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C10/p04.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -104,26 +124,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-04-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：外部、域写法与内部书签超链接均显示为链接样式
-
-**编辑操作**（界面判定 可编辑）：光标放进外部链接，插入 → 插入链接对话框改地址为 https://example.net/changed；选中正文用插入 → 书签 → 插入书签添加“新书签”，再选中“外部超链接”用插入链接 → 本文档中的位置链到它，导出 hyperlink 与 bookmark 正确（书签名被加上 Mrbk_ 前缀）
-
-**导出核对**（保留）：新外部地址 ['https://example.net/changed']；新书签 ['Mrbk_新书签']，其中被链接的 ['Mrbk_新书签']
-
-*MROffice 显示 (p04)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C10/p04.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C13 公式 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 受损 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | 受损 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-04-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：方括号矩阵正确；分段函数两列之间插入了明显空隙（Word 为“x,x ≥ 0”紧排）
+
+**编辑操作**（界面判定 可编辑）：矩阵元素 2 改为 5；分段函数在第二行按 Ctrl+Enter 新增一行，重新双击后在新行输入“0, x=0”，导出 cases 三行正确
+
+**导出核对**（保留）：矩阵元素有改动（9→9 个单元）；分段函数行数 2→3（eqArr 或矩阵写法均计）
+
+*MROffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C13/p04.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-04-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-04-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：方括号矩阵正确；分段函数两列之间插入了明显空隙（Word 为“x,x ≥ 0”紧排）
-
-**编辑操作**（界面判定 可编辑）：矩阵元素 2 改为 5；分段函数在第二行按 Ctrl+Enter 新增一行，重新双击后在新行输入“0, x=0”，导出 cases 三行正确
-
-**导出核对**（保留）：矩阵元素有改动（9→9 个单元）；分段函数行数 2→3（eqArr 或矩阵写法均计）
-
-*MROffice 显示 (p04)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C13/p04.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

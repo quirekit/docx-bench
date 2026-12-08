@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
-| 2 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) | **77.2** | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 | 0.14.96 |
+| 1 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | **78.6** | 73.9 | 86.3 | 78.7 | 75.0 | 70.9 | 83.3 | 26.8.3 |
+| 2 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) | **76.9** | 68.7 | 75.3 | 100.0 | 71.5 | 61.6 | 66.7 | 0.14.96 |
 
-下表只列两者判定不同的探针（93 个），按维度标出各自的等级；相同的维度标“同”。加权计，LibreOffice 领先 163 分权重，GenOffice 领先 197 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（92 个），按维度标出各自的等级；相同的维度标“同”。加权计，LibreOffice 领先 156 分权重，GenOffice 领先 203 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,11 +25,10 @@
 | [C02-07 分页控制](https://quirekit.github.io/docx-bench/probes/C02-07/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
 | [C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md) | 一般 | 错误 | 偏差 | 同 |  | 丢失 | 保留 |
 | [C02-09 中文版式](https://quirekit.github.io/docx-bench/probes/C02-09/index.md) | 常用 | 错误 | 偏差 | 部分 | 可编辑 | 部分 | 保留 |
-| [C03-01 样式继承链](https://quirekit.github.io/docx-bench/probes/C03-01/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
+| [C02-10 大纲级别](https://quirekit.github.io/docx-bench/probes/C02-10/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C03-02 文档默认格式与正文样式](https://quirekit.github.io/docx-bench/probes/C03-02/index.md) | 常用 | 同 |  | 同 |  | 部分 | 保留 |
-| [C03-03 字符样式与链接样式](https://quirekit.github.io/docx-bench/probes/C03-03/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
-| [C03-04 表格样式与条件格式](https://quirekit.github.io/docx-bench/probes/C03-04/index.md) | 一般 | 正确 | 错误 | 同 |  | 同 |  |
-| [C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md) | 常用 | 错误 | 正确 | 同 |  | 同 |  |
+| [C03-04 表格样式与条件格式](https://quirekit.github.io/docx-bench/probes/C03-04/index.md) | 一般 | 偏差 | 错误 | 同 |  | 同 |  |
+| [C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C04-02 中文编号](https://quirekit.github.io/docx-bench/probes/C04-02/index.md) | 常用 | 偏差 | 正确 | 可编辑 | 部分 | 同 |  |
 | [C04-03 标题编号与标题样式关联](https://quirekit.github.io/docx-bench/probes/C04-03/index.md) | 常用 | 正确 | 偏差 | 可编辑 | 部分 | 同 |  |
 | [C04-04 继续编号与重新开始](https://quirekit.github.io/docx-bench/probes/C04-04/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
@@ -64,13 +63,13 @@
 | [C08-05 预设形状与填充线条](https://quirekit.github.io/docx-bench/probes/C08-05/index.md) | 常用 | 偏差 | 错误 | 可编辑 | 部分 | 部分 | 保留 |
 | [C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md) | 一般 | 正确 | 错误 | 同 |  | 同 |  |
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md) | 一般 | 正确 | 错误 | 同 |  | 同 |  |
-| [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md) | 常用 | 正确 | 错误 | 可编辑 | 部分 | 丢失 | 保留 |
+| [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md) | 常用 | 偏差 | 错误 | 可编辑 | 部分 | 丢失 | 保留 |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md) | 一般 | 同 |  | 同 |  | 部分 | 保留 |
 | [C08-11 绘图画布](https://quirekit.github.io/docx-bench/probes/C08-11/index.md) | 冷门 | 正确 | 错误 | 同 |  | 同 |  |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md) | 常用 | 偏差 | 错误 | 可编辑 | 部分 | 部分 | 保留 |
 | [C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md) | 常用 | 正确 | 偏差 | 可编辑 | 仅保留 | 同 |  |
 | [C09-02 折线图与组合图](https://quirekit.github.io/docx-bench/probes/C09-02/index.md) | 常用 | 正确 | 错误 | 可编辑 | 仅保留 | 同 |  |
-| [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md) | 常用 | 正确 | 偏差 | 可编辑 | 仅保留 | 同 |  |
+| [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md) | 常用 | 同 |  | 可编辑 | 仅保留 | 同 |  |
 | [C09-04 散点图](https://quirekit.github.io/docx-bench/probes/C09-04/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C10-01 目录](https://quirekit.github.io/docx-bench/probes/C10-01/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 部分 | 保留 |
 | [C10-02 题注](https://quirekit.github.io/docx-bench/probes/C10-02/index.md) | 常用 | 错误 | 正确 | 同 |  | 丢失 | 保留 |
@@ -97,14 +96,14 @@
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md) | 一般 | 正确 | 错误 | 同 |  | 部分 | 保留 |
 | [C14-05 合并字符](https://quirekit.github.io/docx-bench/probes/C14-05/index.md) | 一般 | 同 |  | 同 |  | 丢失 | 保留 |
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md) | 一般 | 同 |  | 同 |  | 部分 | 保留 |
-| [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 同 |  |
+| [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md) | 常用 | 偏差 | 正确 | 可编辑 | 部分 | 同 |  |
+| [C15-02 重复节内容控件](https://quirekit.github.io/docx-bench/probes/C15-02/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C15-03 旧式窗体域](https://quirekit.github.io/docx-bench/probes/C15-03/index.md) | 一般 | 正确 | 缺失 | 同 |  | 同 |  |
-| [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md) | 冷门 | 同 |  | 同 |  | 部分 | 保留 |
+| [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md) | 冷门 | 偏差 | 正确 | 同 |  | 部分 | 保留 |
 | [C16-02 中日韩与拉丁、阿拉伯混排](https://quirekit.github.io/docx-bench/probes/C16-02/index.md) | 一般 | 偏差 | 正确 | 同 |  | 部分 | 保留 |
 | [C17-01 限制编辑与只读推荐](https://quirekit.github.io/docx-bench/probes/C17-01/index.md) | 一般 | 同 |  | 同 |  | 部分 | 保留 |
 | [C17-02 兼容模式](https://quirekit.github.io/docx-bench/probes/C17-02/index.md) | 一般 | 同 |  | 同 |  | 部分 | 保留 |
 | [C17-03 文档属性与自定义属性](https://quirekit.github.io/docx-bench/probes/C17-03/index.md) | 一般 | 偏差 | 正确 | 同 |  | 部分 | 保留 |
-| [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 
 ## 逐项截图
 
@@ -231,16 +230,16 @@
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p13.webp)
 
-*C03-01 样式继承链：显示*
+*C02-10 大纲级别：显示*
 
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
-- ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C03/p01.webp)
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p14.webp)
+- ![GenOffice p14](https://quirekit.github.io/docx-bench/img/genoffice/C02/p14.webp)
 
 *C03-02 文档默认格式与正文样式：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p03.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p02.webp)
 - ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C03/p02.webp)
 
 *往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
@@ -248,22 +247,16 @@
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C03/p02.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C03/reopen/export/p02.webp)
 
-*C03-03 字符样式与链接样式：显示*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
-- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C03/p03.webp)
-
 *C03-04 表格样式与条件格式：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
 - ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C03/p04.webp)
 
 *C03-05 直接格式覆盖样式：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
 - ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C03/p05.webp)
 
 *C04-02 中文编号：显示*
@@ -999,6 +992,12 @@
 - ![LibreOffice 编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C15/edit/C15-01-after.webp)
 - ![GenOffice 编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C15/edit/C15-01-after.webp)
 
+*C15-02 重复节内容控件：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p02.webp)
+- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C15/p02.webp)
+
 *C15-03 旧式窗体域：显示*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
@@ -1059,12 +1058,6 @@
 
 - ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C17/reopen/export/p03.webp)
-
-*C17-04 主题：显示*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p04.webp)
-- ![GenOffice p04](https://quirekit.github.io/docx-bench/img/genoffice/C17/p04.webp)
 
 [LibreOffice 全部扣分项](https://quirekit.github.io/docx-bench/products/libreoffice/index.md)[GenOffice 全部扣分项](https://quirekit.github.io/docx-bench/products/genoffice/index.md)[换一组对比](https://quirekit.github.io/docx-bench/compare/index.md)
 

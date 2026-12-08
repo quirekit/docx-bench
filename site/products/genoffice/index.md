@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) | **77.2** | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 | 0.14.96 |
+| 1 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) | **76.9** | 68.7 | 75.3 | 100.0 | 71.5 | 61.6 | 66.7 | 0.14.96 |
 
 往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。
 
 结果只代表测试时的版本。GenOffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（51 项未得满分，66 项满分）
+## 显示扣分项（52 项未得满分，66 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -42,12 +42,12 @@
 | [C06-04 页码格式与重新起始](https://quirekit.github.io/docx-bench/probes/C06-04/index.md#genoffice) | 常用 | 偏差 | 前言 I、II，正文 - 1 -、- 2 - 正确；但“前言第”“正文第”被留在上一页末尾，下一页正文从“2 页：…”开始（第 7、9 页为短页，页脚紧随正文）；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C06-05 第 X 页共 Y 页](https://quirekit.github.io/docx-bench/probes/C06-05/index.md#genoffice) | 常用 | 偏差 | “第 3/4 页 共 14 页；本节共 2 页”正确；但“第”字被留在第 11 页末尾，下一页正文缺“第”字；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C06-07 页眉边框线与距边界距离](https://quirekit.github.io/docx-bench/probes/C06-07/index.md#genoffice) | 常用 | 偏差 | 页眉 1 cm 与深蓝双线下边框位置正确（双线显示为两条细淡线）；页脚距页面底边约 2 cm，明显高于 Word 的 1 cm；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
-| [C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#genoffice) | 常用 | 偏差 | A2/A3 冲突取红色边框正确，但显示为细单线（Word 为粗红双线）；1.5 磅外框偏细；横条纹底纹显示为纯色；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
+| [C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#genoffice) | 常用 | 偏差 | A2/A3 冲突取红色边框正确，但显示为单线（Word 为红色双线）；横条纹底纹显示为纯色；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C08-02 环绕方式](https://quirekit.github.io/docx-bench/probes/C08-02/index.md#genoffice) | 常用 | 偏差 | 六种环绕均生效；紧密型与穿越型按矩形外框绕排，未沿圆形轮廓，文字与圆的间距偏大；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md#genoffice) | 常用 | 偏差 | 柱形图与条形图类型、颜色、堆积方向正确；坐标轴刻度与 Word 不同（柱形图最大值 200、间隔 50，Word 为 180/20；条形图最大值 400、间隔 100，Word 为 450/50），条形更粗；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#genoffice) | 常用 | 偏差 | 饼图与圆环图扇区、颜色、起始角度和扇区内标签位置正确；数据标签分隔符为逗号“产品甲，42%”（Word 为冒号“产品甲：42%”）；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md#genoffice) | 常用 | 偏差 | 含长脚注引用的末行被推到下一页，长脚注整条排在 p04，没有跨页续排，也没有“（转下页）”通知和续接分隔线；p05 本节脚注 2 正确。p04 界面截图左侧被裁，结合导出页核对；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
-| [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#genoffice) | 常用 | 偏差 | 界面：第一条批注与回复在批注栏成串显示；已解决的第二条批注（含回复）整条隐藏，Word 中淡显；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
+| [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md#genoffice) | 常用 | 偏差 | 界面：第一条批注与回复在批注栏成串显示；已解决的第二条批注（含回复）整条隐藏，Word 界面以已解决图标标示 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#genoffice) | 常用 | 偏差 | 分式、嵌套分式、根式、上下标结构正确；三个公式之间没有段距、挤在一起，√(x+y) 后多出空隙；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C13-05 积分、求和与极限](https://quirekit.github.io/docx-bench/probes/C13-05/index.md#genoffice) | 常用 | 偏差 | 积分、求和、极限、二重积分结构与上下限正确；四个公式之间没有段距、挤在一起，二重积分下标 D 位置偏下；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C03-04 表格样式与条件格式](https://quirekit.github.io/docx-bench/probes/C03-04/index.md#genoffice) | 一般 | 错误 | 表 1 标题行、汇总行、镶边行、首列均生效（中文未加粗）；表 2 镶边列底色未显示，末列未显示为倾斜；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
@@ -56,6 +56,7 @@
 | [C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#genoffice) | 一般 | 错误 | 两栏节只排成左侧一栏，相对栏居中的框掉到页面底部；相对段落与相对字符的框与正文大面积重叠；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C08-06 自由曲线与箭头](https://quirekit.github.io/docx-bench/probes/C08-06/index.md#genoffice) | 一般 | 错误 | 各对象每个独占一行竖排；红色曲线与肘形连接线末端箭头缺失，黑色直线起点圆点变成箭头，绿色虚线曲线显示为无箭头实线；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md#genoffice) | 一般 | 错误 | 嵌入型组合未在原位显示，两份组合都叠成浮动对象互相重叠，并压住“编辑要点”段落文字；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#genoffice) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#genoffice) | 一般 | 错误 | 拱形与波形变形未生效，显示为普通直排字；渐变色偏暗褐，与 Word 橙到红不同；轮廓与阴影生效；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#genoffice) | 一般 | 错误 | 双行合一的两行文字被上下拉开，分别排到正文行的上方与下方，中间留空；括号按正文字号单行显示未包住两行，四行的行距被撑大近一倍；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
 | [C14-05 合并字符](https://quirekit.github.io/docx-bench/probes/C14-05/index.md#genoffice) | 一般 | 缺失 | 合并字符内容未显示（“示例单位”“合并字符示例”位置为空）；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常 |
@@ -259,6 +260,11 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p07.webp)
 - ![GenOffice p07](https://quirekit.github.io/docx-bench/img/genoffice/C08/p07.webp)
+
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![GenOffice p09](https://quirekit.github.io/docx-bench/img/genoffice/C08/p09.webp)
 
 *C08-10 艺术字 · 显示 错误*
 
@@ -548,7 +554,7 @@
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-genoffice/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-genoffice/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-genoffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-genoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-genoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-genoffice/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-genoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/genoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/genoffice-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/genoffice-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/genoffice-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-genoffice/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-genoffice/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-genoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/mroffice-vs-genoffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-genoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/wordcraft-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/euro-office-vs-genoffice/index.md)[ONLYOFFICE](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-genoffice/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/genoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/genoffice-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/genoffice-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/genoffice-vs-jitword/index.md)
 
 ---
 

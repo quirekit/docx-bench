@@ -19,8 +19,8 @@ C02 段落 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 仅保留 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 部分 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -83,6 +83,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-06-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：红、蓝两框紧贴无间隙
+
+**编辑操作**（界面判定 可编辑）：开始 → 边框/底纹下拉的“样式”选双线、“颜色”选 #00b050，段落底纹选黄色，导出边框为 double、00B050，底纹 FFFF00
+
+**导出核对**（保留）：边框线型已改，颜色已改，底纹色已改
+
+*MROffice 显示 (p06)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C02/p06.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: —
@@ -107,26 +127,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-06-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：红、蓝两框紧贴无间隙
-
-**编辑操作**（界面判定 可编辑）：开始 → 边框/底纹下拉的“样式”选双线、“颜色”选 #00b050，段落底纹选黄色，导出边框为 double、00B050，底纹 FFFF00
-
-**导出核对**（保留）：边框线型已改，颜色已改，底纹色已改
-
-*MROffice 显示 (p06)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p06.webp)
-- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C02/p06.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-06-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

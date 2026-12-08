@@ -19,8 +19,8 @@ C02 段落 · 一般
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 偏差 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | — | 丢失 | — |
 | [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | — | 丢失 | — |
 | [WordCraft](#wordcraft) | 错误 | — | 部分 | — |
 | [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 保留 | — |
@@ -74,22 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
 - ![WPS 网页版 p12](https://quirekit.github.io/docx-bench/img/kdocs/C02/p12.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 错误 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: —
-
-**显示与往返**：首字悬挂显示成正文内下沉（未伸入左页边距）；往返后首字下沉与悬挂都变成段首大字
-
-*LibreOffice 显示 (p12)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
-- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p12.webp)
-
-*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
-
-- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
-- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p12.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -101,11 +85,27 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
 - ![MROffice p12](https://quirekit.github.io/docx-bench/img/mroffice/C02/p12.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 错误 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: —
+
+**显示与往返**：界面中首字悬挂仍显示成正文内下沉（未伸入左页边距，首字带灰色域底纹属界面标记）；往返后首字下沉与悬挂都变成段首大字
+
+*LibreOffice 显示 (p12)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p12.webp)
+
+*往返：LibreOffice 保存的文件在 Word 里重新打开，左为原文件*
+
+- ![Word 原文件](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
+- ![Word 打开LibreOffice原样导出](https://quirekit.github.io/docx-bench/img/libreoffice/C02/reopen/export/p12.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 错误 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
 
-**显示与往返**：首字下沉“春”与悬挂“夏”被画成远超三行高度的巨字，压住标题且“夏”伸出页面左缘；往返：悬挂首字的水平锚点由 page 变为 text，Word 中“夏”不再位于左页边距而成为普通下沉
+**显示与往返**：首字下沉“春”与悬挂“夏”在编辑器画布中同样被画成远超三行高度的巨字，压住标题且“夏”伸出页面左缘（截取未识别标题，按 C02-07 裁图末尾核对）；往返：悬挂首字的水平锚点由 page 变为 text，Word 中“夏”不再位于左页边距而成为普通下沉
 
 *WordCraft 显示 (p12)*
 

@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/index.md) | **74.6** | 67.8 | 80.1 | 83.1 | 69.4 | 64.3 | 50.0 | Docs 社区版 / Desktop 10.0.0 |
+| 1 | [ONLYOFFICE](https://quirekit.github.io/docx-bench/products/onlyoffice/index.md) | **74.7** | 68.0 | 80.1 | 83.1 | 69.4 | 65.1 | 50.0 | Docs 社区版 / Desktop 10.0.0 |
 
 两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。
 
 结果只代表测试时的版本。ONLYOFFICE 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（50 项未得满分，67 项满分）
+## 显示扣分项（50 项未得满分，68 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -699,7 +699,7 @@
 
 ## 与其他产品逐项对比
 
-[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-onlyoffice/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-onlyoffice/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-onlyoffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-onlyoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-mroffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-euro-office/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-jitword/index.md)
+[WPS 桌面版](https://quirekit.github.io/docx-bench/compare/wps-vs-onlyoffice/index.md)[QuireKit Classic](https://quirekit.github.io/docx-bench/compare/classic-vs-onlyoffice/index.md)[WPS 网页版](https://quirekit.github.io/docx-bench/compare/kdocs-vs-onlyoffice/index.md)[MROffice](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-mroffice/index.md)[LibreOffice](https://quirekit.github.io/docx-bench/compare/libreoffice-vs-onlyoffice/index.md)[WordCraft](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-wordcraft/index.md)[GenOffice](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-genoffice/index.md)[Euro-Office](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-euro-office/index.md)[docx-editor](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-docx-editor/index.md)[OfficeCLI](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-officecli/index.md)[Univer](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-univer/index.md)[JitWord](https://quirekit.github.io/docx-bench/compare/onlyoffice-vs-jitword/index.md)
 
 ---
 

@@ -19,15 +19,15 @@ C05 Pages and sections · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Partial | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Partial | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | Editable | Preserved | Preserved |
 | [docx-editor](#docx-editor) | Correct | Partial | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | Editable | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Partial | Preserved | Preserved |
+| [Univer](#univer) | Correct | Partial | Preserved | Preserved |
 | [JitWord](#jitword) | Missing | Partial | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -85,26 +85,6 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Margins and gutter match (there are also spread-out line numbers)
-
-**Editing** (UI verdict: Editable): Format → Page Style → Page: left margin changed to 3 cm, gutter to 1.5 cm, and gutter position from Left to Top; the text area moves accordingly
-
-**Export check** (Preserved): Margin changed: left; gutter width 567→850, gutter at top=True
-
-*LibreOffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p04.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -125,11 +105,31 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-02-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: Margins and gutter match (there are also spread-out line numbers)
+
+**Editing** (UI verdict: Editable): Format → Page Style → Page: left margin changed to 3 cm, gutter to 1.5 cm, and gutter position from Left to Top; the text area moves accordingly
+
+**Export check** (Preserved): Margin changed: left; gutter width 567→850, gutter at top=True
+
+*LibreOffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p04.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Margins and gutter match (space before the heading is slightly larger)
+**Display and round trip**: 页边距与装订线一致（标题段前略大；新材料裁到文字区，沿用原判）
 
 **Editing** (UI verdict: Partial): Layout → Margins → Custom Margins: change the top margin to 3 cm and the gutter to 1.5 cm, and the text area moves accordingly; the Page Setup dialog has no gutter position (left/top) option.
 
@@ -169,7 +169,7 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Margins and gutter match (line spacing is tight)
+**Display and round trip**: 页边距与装订线一致（行距偏紧；新材料裁到文字区，沿用原判）
 
 *Euro-Office display (p04)*
 
@@ -238,9 +238,9 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The product page screenshot captures only the lower half of the page, so margins and gutter cannot be checked
+**Display and round trip**: 新材料为完整页面：上下左右边距与 1 cm 左侧装订线与 Word 界面一致，正文行宽相同
 
 **Editing** (UI verdict: Partial): Right-click Section Settings and change the top margin to 120px and left margin to 113.4px; the text area changes accordingly, but the panel has no gutter setting.
 

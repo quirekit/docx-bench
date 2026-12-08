@@ -19,15 +19,15 @@ C05 页面与分节 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 部分 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [docx-editor](#docx-editor) | 正确 | 部分 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | 可编辑 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 部分 | 保留 | 保留 |
+| [Univer](#univer) | 正确 | 部分 | 保留 | 保留 |
 | [JitWord](#jitword) | 缺失 | 部分 | 保留 | 保留 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：页边距与装订线一致（另有扩散的行号）
-
-**编辑操作**（界面判定 可编辑）：Format → Page Style → Page：左边距改 3 cm、装订线改 1.5 cm 并把位置从 Left 改为 Top，版心随之移动
-
-**导出核对**（保留）：边距变化 left；装订线宽 567→850，位置在上=True
-
-*LibreOffice 显示 (p04)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p04.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -125,11 +105,31 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-02-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-02-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：页边距与装订线一致（另有扩散的行号）
+
+**编辑操作**（界面判定 可编辑）：Format → Page Style → Page：左边距改 3 cm、装订线改 1.5 cm 并把位置从 Left 改为 Top，版心随之移动
+
+**导出核对**（保留）：边距变化 left；装订线宽 567→850，位置在上=True
+
+*LibreOffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p04.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-02-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：页边距与装订线一致（标题段前略大）
+**显示与往返**：页边距与装订线一致（标题段前略大；新材料裁到文字区，沿用原判）
 
 **编辑操作**（界面判定 部分）：布局 → 页边距 → 自定义页边距：上边距改为 3 cm、装订线改为 1.5 cm，版心随之移动；页面设置对话框没有装订线位置（左/上）选项
 
@@ -169,7 +169,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：页边距与装订线一致（行距偏紧）
+**显示与往返**：页边距与装订线一致（行距偏紧；新材料裁到文字区，沿用原判）
 
 *Euro-Office 显示 (p04)*
 
@@ -238,9 +238,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：产品页截图只截到页面下半部，无法核对边距与装订线
+**显示与往返**：新材料为完整页面：上下左右边距与 1 cm 左侧装订线与 Word 界面一致，正文行宽相同
 
 **编辑操作**（界面判定 部分）：右键 Section Settings 把上边距改 120px、左边距改 113.4px 后版心随之变化，但面板无装订线设置
 

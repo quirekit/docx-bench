@@ -19,15 +19,15 @@ C05 页面与分节 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 部分 | 保留 | — |
 | [MROffice](#mroffice) | 错误 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 部分 | 保留 | — |
 | [WordCraft](#wordcraft) | 错误 | 部分 | 部分 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 偏差 | — | 部分 | — |
 | [ONLYOFFICE](#onlyoffice) | 偏差 | 部分 | 部分 | 部分 |
 | [docx-editor](#docx-editor) | 正确 | 受损 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 错误 | 部分 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 不可用 | 部分 | 部分 |
+| [Univer](#univer) | 错误 | 不可用 | 部分 | 部分 |
 | [JitWord](#jitword) | 缺失 | 不可用 | 保留 | 保留 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
@@ -40,11 +40,11 @@ C05 页面与分节 · 常用
 
 WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线，不逐项操作。
 
-*WPS 桌面版 显示 (p16-p17)*
+*WPS 桌面版 显示 (p14-p15)*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![WPS 桌面版 p16](https://quirekit.github.io/docx-bench/img/wps/C05/p16.webp)
-- ![WPS 桌面版 p17](https://quirekit.github.io/docx-bench/img/wps/C05/p17.webp)
+- ![WPS 桌面版 p14](https://quirekit.github.io/docx-bench/img/wps/C05/p14.webp)
+- ![WPS 桌面版 p15](https://quirekit.github.io/docx-bench/img/wps/C05/p15.webp)
 
 ### [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) main 0402ffd43f
 
@@ -88,27 +88,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-09-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-09-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：文字水印与冲蚀图片水印一致
-
-**编辑操作**（界面判定 部分）：Format → Watermark 不识别 Word 水印（文字为空，只能另加新水印）；要经导航窗格 Drawing objects 选中页眉里的水印形状，双击改字为“严禁外传”，图片水印同样选中后删除
-
-**导出核对**（保留）：文字水印 ['内部资料']→['严禁外传']；图片页无图片水印
-
-*LibreOffice 显示 (p14-p15)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
-- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p14.webp)
-- ![LibreOffice p15](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p15.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 错误 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -130,11 +109,32 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-09-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-09-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：文字水印与冲蚀图片水印一致
+
+**编辑操作**（界面判定 部分）：Format → Watermark 不识别 Word 水印（文字为空，只能另加新水印）；要经导航窗格 Drawing objects 选中页眉里的水印形状，双击改字为“严禁外传”，图片水印同样选中后删除
+
+**导出核对**（保留）：文字水印 ['内部资料']→['严禁外传']；图片页无图片水印
+
+*LibreOffice 显示 (p14-p15)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C05/p15.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p14.webp)
+- ![LibreOffice p15](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p15.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-09-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 错误 · 编辑: 部分 · 往返·原样: 部分 · 往返·编辑后: —
 
-**显示与往返**：文字水印与冲蚀图片水印本身正确，但文字水印扩散到全文每一页（含图片水印页和页眉为空的 C05-10 节）；往返后文字水印在 Word 中只剩两条极淡斜线并出现在全文每页，图片水印保留
+**显示与往返**：文字水印与冲蚀图片水印本身正确，但文字水印扩散到全文每一页（含图片水印页和 C05-10 节）；往返后文字水印在 Word 中只剩两条极淡斜线并出现在全文每页，图片水印保留
 
 **编辑操作**（界面判定 可编辑）：设计 → 水印 → 自定义水印改文字为“仅供评测”；双击页眉选中图片水印按删除键删掉
 
@@ -181,7 +181,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 偏差 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
 
-**显示与往返**：文字水印正确；图片水印未做冲蚀，按原图深色显示并多出黑色边框；往返：文字水印保留，图片水印的冲蚀效果丢失，按原图深色显示
+**显示与往返**：文字水印正确；图片水印未做冲蚀，按原图深色显示；往返：文字水印保留，图片水印的冲蚀效果丢失，按原图深色显示
 
 *Euro-Office 显示 (p14-p15)*
 
@@ -267,9 +267,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 不可用 · 往返·原样: 部分 · 往返·编辑后: 部分
+显示: 错误 · 编辑: 不可用 · 往返·原样: 部分 · 往返·编辑后: 部分
 
-**显示与往返**：产品页截图被截断，无法核对水印；导出后文字水印变成标题旁不旋转的大字，图片水印移到页面左上角压住正文
+**显示与往返**：文字水印“内部资料”变成标题旁不旋转的大字压住标题，图片水印移到页面左上角、未冲蚀并压住正文
 
 **编辑操作**（界面判定 不可用）：双击页眉后文字水印只能当图片选中，浮动工具栏无改文字入口；图片水印选中按 Delete 后仍在，导出也还在；导出丢失了文字水印
 

@@ -19,16 +19,16 @@ C12 审阅 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 部分 | 部分 |
 | [QuireKit Classic](#classic) | 偏差 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 部分 | 部分 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 部分 | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
-| [Euro-Office](#euro-office) | 待复核 | — | 部分 | — |
+| [Euro-Office](#euro-office) | 偏差 | — | 部分 | — |
 | [ONLYOFFICE](#onlyoffice) | 偏差 | 部分 | 保留 | 保留 |
 | [docx-editor](#docx-editor) | 待复核 | 可编辑 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | 可编辑 | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | 不可用 | 丢失 | 丢失 |
-| [JitWord](#jitword) | 待复核 | 部分 | 部分 | 部分 |
+| [Univer](#univer) | 缺失 | 不可用 | 丢失 | 丢失 |
+| [JitWord](#jitword) | 偏差 | 部分 | 部分 | 部分 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
 
@@ -97,26 +97,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-06-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：依据界面与带页边批注的 PDF（pages-markup）：修订按作者区分颜色，两条批注按作者着色；往返后中文与数字间距略有变化
-
-**编辑操作**（界面判定 可编辑）：编辑 → 修订 → 管理，筛选页按作者“审阅者乙”过滤后全部接受，只有乙的删除“初步”被接受，其他作者的修订保留
-
-**导出核对**（保留）：修订作者 {'审阅者甲': 1, '审阅者乙': 1, '审阅者丙': 1, '审阅者丁': 1} → {'审阅者甲': 1, '审阅者丙': 1, '审阅者丁': 1}；已清空 ['审阅者乙']，部分减少 无，未动 ['审阅者甲', '审阅者丙', '审阅者丁']
-
-*LibreOffice 显示 (p06)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p06.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 部分 · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -137,11 +117,31 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-06-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-06-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：界面：修订按作者区分颜色，两条批注按作者着色显示在页边；往返后中文与数字间距略有变化
+
+**编辑操作**（界面判定 可编辑）：编辑 → 修订 → 管理，筛选页按作者“审阅者乙”过滤后全部接受，只有乙的删除“初步”被接受，其他作者的修订保留
+
+**导出核对**（保留）：修订作者 {'审阅者甲': 1, '审阅者乙': 1, '审阅者丙': 1, '审阅者丁': 1} → {'审阅者甲': 1, '审阅者丙': 1, '审阅者丁': 1}；已清空 ['审阅者乙']，部分减少 无，未动 ['审阅者甲', '审阅者丙', '审阅者丁']
+
+*LibreOffice 显示 (p06)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p06.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-06-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 偏差 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据带页边批注的 PDF（pages-markup）：修订按作者区分颜色，但丙、丁两条批注合在同一框内同色显示，批注范围高亮从段首开始
+**显示与往返**：编辑器渲染：修订按作者区分颜色，但批注范围高亮从段首开始；渲染不画批注框，批注内容待在界面复核
 
 **编辑操作**（界面判定 部分）：审阅 → 显示标记只有“所有标记/无标记”，接受菜单没有按审阅者筛选或“接受所有显示的修订”；只能逐条把光标放进审阅者甲的插入再 接受，导出其余三位作者的修订保留
 
@@ -179,9 +179,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) 9.3.8
 
-显示: 待复核 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
+显示: 偏差 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
 
-**显示与往返**：转换器 PDF 不含批注，未在界面查看（PDF 中修订按作者区分颜色）；往返：各作者修订与批注保留，但丁对丙批注的回复关系丢失，变成独立批注
+**显示与往返**：界面：修订按作者区分颜色，格式修订以框标示；批注只显示范围高亮，页面无批注框（与 OnlyOffice 一致）
 
 **内核抽样·edit**：与 ONLYOFFICE 一致：协作 → 同意只有“同意当前更改/同意所有更改”，显示模式也没有按审阅者筛选，只能逐条接受某位作者的修订
 
@@ -261,9 +261,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 缺失 · 编辑: 不可用 · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：导出中多作者修订与批注全部丢失，修订被直接接受
+**显示与往返**：界面：多作者修订全部不标示（删除内容消失、插入成普通文字），只剩批注范围下划线
 
 **编辑操作**（界面判定 不可用）：多作者修订不显示，无作者区分，也无按作者接受或拒绝的入口
 
@@ -287,9 +287,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
-显示: 待复核 · 编辑: 部分 · 往返·原样: 部分 · 往返·编辑后: 部分
+显示: 偏差 · 编辑: 部分 · 往返·原样: 部分 · 往返·编辑后: 部分
 
-**显示与往返**：显示待在界面中查看；甲、乙、丙的插入/删除与作者保留，审阅者丁的格式修订（w:rPrChange）与两条批注丢失
+**显示与往返**：界面：修订按类型（插入绿、删除红）而非按作者着色，“实施日期另行通知”加粗显示但无格式修订标示；批注只有范围高亮
 
 **编辑操作**（界面判定 部分）：修订不按作者区分颜色、弹窗不显示作者，“审阅”只有全部接受/拒绝；只能逐条点修订弹窗，接受审阅者甲的插入后导出乙、丙修订仍在
 

@@ -19,8 +19,8 @@ C09 Charts · Common
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Deviation | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Preserved only | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Deviation | Partial | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Deviation | Preserved only | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | Preserved only | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -85,26 +85,6 @@ Display: Deviation · Editing: Preserved only · Round trip · as opened: Preser
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C09/edit/C09-03-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Pie chart labels wrap inside the slices
-
-**Editing** (UI verdict: Editable): View → Data table changed product 丁 from 14 to 30, and the slice changes accordingly; selected the data labels → Format Selection → checked “Show value as number” (after the labels wrap, the numbers are split in the display)
-
-**Export check** (Preserved): Series with changed values ['占比'], series with changed data labels ['占比', '占比']
-
-*LibreOffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p03.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-03-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-03-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · 
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-03-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C09/edit/C09-03-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 饼图“产品丁：14%”标签放到扇区外上方（Word 在扇区内），其余扇区标签在扇区内换行显示；字体替换
+
+**Editing** (UI verdict: Editable): View → Data table changed product 丁 from 14 to 30, and the slice changes accordingly; selected the data labels → Format Selection → checked “Show value as number” (after the labels wrap, the numbers are split in the display)
+
+**Export check** (Preserved): Series with changed values ['占比'], series with changed data labels ['占比', '占比']
+
+*LibreOffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p03.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-03-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C09/edit/C09-03-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

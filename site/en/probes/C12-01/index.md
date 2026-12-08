@@ -19,16 +19,16 @@ C12 Review · Common
 | [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Partial | Pending review | Pending review |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | Editable | Preserved | Preserved |
-| [docx-editor](#docx-editor) | Pending review | Partial | Preserved | Preserved |
+| [docx-editor](#docx-editor) | Correct | Partial | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Deviation | Editable | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Unavailable | Lost | Lost |
-| [JitWord](#jitword) | Pending review | Editable | Preserved | Preserved |
+| [Univer](#univer) | Missing | Unavailable | Lost | Lost |
+| [JitWord](#jitword) | Correct | Editable | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
 
@@ -85,26 +85,6 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: According to the UI and the PDF with margin comments (pages-markup): insertion and deletion marks and the change bar on the left match Word; after the round trip the spacing between Chinese and digits changes slightly
-
-**Editing** (UI verdict: Editable): Right-click → Accept Change accepts the whole inserted paragraph; right-click → Reject Change restores the deleted "两天" as body text.
-
-**Export check** (Preserved): Accepted insertions ['这是整段插入的新段落'], rejected (restored) deletions ['两天']; tracked changes remaining: 4.
-
-*LibreOffice display (p01)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p01.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: Pending review
@@ -125,11 +105,31 @@ Display: Correct · Editing: Partial · Round trip · as opened: Pending review 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 界面：插入删除标记与左侧修订竖线与 Word 一致；往返后中文与数字间距略有变化
+
+**Editing** (UI verdict: Editable): Right-click → Accept Change accepts the whole inserted paragraph; right-click → Reject Change restores the deleted "两天" as body text.
+
+**Export check** (Preserved): Accepted insertions ['这是整段插入的新段落'], rejected (restored) deletions ['两天']; tracked changes remaining: 4.
+
+*LibreOffice display (p01)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p01.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-01-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the PDF with margin comments (pages-markup): insertion and deletion marks and change bars match Word; after the round trip the tracked change author colors differ
+**Display and round trip**: 编辑器渲染：插入删除标记与修订竖线与 Word 一致；往返后修订作者色不同
 
 **Editing** (UI verdict: Editable): Review → Accept accepts the insertion "请各部门提前十分钟到场", and Review → Reject rejects the deletion, after which "周二" is restored as body text; the other tracked changes are unchanged.
 
@@ -169,7 +169,7 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: According to the converter PDF: insertion underlines and deletion strikethroughs are both shown, and whole paragraph insertions and deletions include the paragraph mark; no change bars in the margin
+**Display and round trip**: 界面：插入下划线、删除删除线均显示，整段插入删除含段落标记；页边无修订竖线
 
 *Euro-Office display (p01)*
 
@@ -198,9 +198,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/en/products/docx-editor/index.md) 2.43.0
 
-Display: Pending review · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: Display to be checked in the interface; the export preserves all w:ins/w:del and the four authors, matching the original file in Word; "【已编辑】" appears only in the first paragraph
+**Display and round trip**: 界面：插入下划线、删除删除线、整段插入与整段删除均显示（单作者同色）；无修订竖线
 
 **Editing** (UI verdict: Editable): In the Changes panel on the right, click ✓ to accept the insertion "请各部门提前十分钟到场" and × to reject the deletion "两天"; pending tracked changes go 21 → 19 and "两天" is restored as body text.
 
@@ -238,9 +238,9 @@ Display: Deviation · Editing: Editable · Round trip · as opened: Preserved ·
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
+Display: Missing · Editing: Unavailable · Round trip · as opened: Lost · Round trip · after editing: Lost
 
-**Display and round trip**: Display to be checked in the interface; in the exported DOCX all w:ins/w:del are gone, the tracked changes are directly accepted (deleted content is dropped, inserted content becomes plain text), and the comments part is also deleted; "【已编辑】" appears only in the first paragraph
+**Display and round trip**: 界面不显示任何修订标记：删除内容消失、插入内容成为普通文字，整段删除段落不见，相当于修订被直接接受
 
 **Editing** (UI verdict: Unavailable): Tracked change content shows no change marks, and the UI has no Review tab and no entry for accepting or rejecting changes
 
@@ -264,9 +264,9 @@ Display: Pending review · Editing: Unavailable · Round trip · as opened: Lost
 
 ### [JitWord](https://quirekit.github.io/docx-bench/en/products/jitword/index.md) 4.4
 
-Display: Pending review · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: Display to be checked in the interface; the export preserves 4 w:ins, 4 w:del and the authors, and matches the original file in Word; in the edited export, "【已编辑】" appears only at the end of the first paragraph's heading, and the rest is the same as the as-opened export
+**Display and round trip**: 界面：插入绿色下划线、删除红色删除线、整段插入与整段删除均显示；无修订竖线
 
 **Editing** (UI verdict: Editable): Clicking a tracked change pops up an "Insert/Delete Accept Reject" mini window; the insertion "周四" can be accepted and the deletion "周二" rejected one by one; in the export both become plain text and the other tracked changes are still preserved
 

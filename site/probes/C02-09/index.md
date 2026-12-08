@@ -19,8 +19,8 @@ C02 段落 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 部分 | 部分 | — |
 | [MROffice](#mroffice) | 偏差 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | 部分 | 部分 | — |
 | [WordCraft](#wordcraft) | 错误 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 部分 | — |
@@ -85,6 +85,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-09-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C02/edit/C02-09-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：标点挤压、行首行尾禁则、中西文自动加空正确；关闭“允许标点溢出边界”与关闭“按中文习惯控制首尾字符”两段仍按默认排，句号留在首行行尾
+
+**编辑操作**（界面判定 可编辑）：段落对话框“中文版式”页勾选允许行首标点压缩、取消中文与西文/数字自动调整间距，导出 topLinePunct 与 autoSpaceDE/DN 为 0；功能区“中文版式”按钮灰显，没有文档级“只压缩标点”设置
+
+**导出核对**（保留）：标点挤压已变（characterSpacingControl compressPunctuation→compressPunctuation，段落 topLinePunct 新增 1）；中西文自动加空有切换 2 处（关→开仅在显式写出属性时计）
+
+*MROffice 显示 (p13)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
+- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C02/p13.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: 部分 · 往返·原样: 部分 · 往返·编辑后: —
@@ -109,26 +129,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-09-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C02/edit/C02-09-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：标点挤压、行首行尾禁则、中西文自动加空正确；关闭“允许标点溢出边界”与关闭“按中文习惯控制首尾字符”两段仍按默认排，句号留在首行行尾
-
-**编辑操作**（界面判定 可编辑）：段落对话框“中文版式”页勾选允许行首标点压缩、取消中文与西文/数字自动调整间距，导出 topLinePunct 与 autoSpaceDE/DN 为 0；功能区“中文版式”按钮灰显，没有文档级“只压缩标点”设置
-
-**导出核对**（保留）：标点挤压已变（characterSpacingControl compressPunctuation→compressPunctuation，段落 topLinePunct 新增 1）；中西文自动加空有切换 2 处（关→开仅在显式写出属性时计）
-
-*MROffice 显示 (p13)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
-- ![MROffice p13](https://quirekit.github.io/docx-bench/img/mroffice/C02/p13.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C02/edit/C02-09-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

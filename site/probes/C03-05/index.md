@@ -19,8 +19,8 @@ C03 样式 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 偏差 | 受损 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 偏差 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 部分 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 可编辑 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 保留 | — |
@@ -85,26 +85,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C03/edit/C03-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 错误 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：“切换属性示例”显示为加粗，Word 按切换属性取消加粗；字体替换
-
-**编辑操作**（界面判定 可编辑）：Format → Clear Direct Formatting：红色小三号直接格式清除，段落保持“标题 1”样式并恢复为样式格式
-
-**导出核对**（保留）：“标题1+直接格式”的直接格式已清除（共 3 段）
-
-*LibreOffice 显示 (p06)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 偏差 · 编辑: 受损 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -124,6 +104,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C03/edit/C03-05-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：“切换属性示例”按切换属性显示为不加粗，与 Word 一致；但“标题 1＋直接格式”与“保留样式格式”中文未显示加粗；字体替换
+
+**编辑操作**（界面判定 可编辑）：Format → Clear Direct Formatting：红色小三号直接格式清除，段落保持“标题 1”样式并恢复为样式格式
+
+**导出核对**（保留）：“标题1+直接格式”的直接格式已清除（共 3 段）
+
+*LibreOffice 显示 (p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C03/edit/C03-05-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

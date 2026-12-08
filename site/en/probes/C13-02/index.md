@@ -19,8 +19,8 @@ C13 Equation · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,26 +85,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C13/edit/C13-02-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The fraction in equation (2) is enlarged to display size, and the row height of the number and equation changes
-
-**Editing** (UI verdict: Editable): Double-click the displayed equation and change c to d in the command window; the equation number is plain text and can be changed directly to (3).
-
-**Export check** (Preserved): Equation content changes [('a^{2}+b^{2}=c^{2}', 'a^{2}+b^{2}=d^{2}')]; numbers ['1', '2']→['3', '2']
-
-*LibreOffice display (p02)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p02.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -124,6 +104,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-02-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C13/edit/C13-02-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Deviation · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The fraction in equation (2) is enlarged to display size, and the row height of the number and equation changes
+
+**Editing** (UI verdict: Editable): Double-click the displayed equation and change c to d in the command window; the equation number is plain text and can be changed directly to (3).
+
+**Export check** (Preserved): Equation content changes [('a^{2}+b^{2}=c^{2}', 'a^{2}+b^{2}=d^{2}')]; numbers ['1', '2']→['3', '2']
+
+*LibreOffice display (p02)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p02.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C13/edit/C13-02-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

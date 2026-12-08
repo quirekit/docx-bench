@@ -19,8 +19,8 @@ C15 Controls and objects · Ordinary
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Preserved only | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Missing | — | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Missing | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Preserved | — |
@@ -49,7 +49,7 @@ WPS Office (desktop) is credited full editing by convention as the reference lin
 
 Display: Correct · Editing: Preserved only · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The check box form field ☒/☐ and the drop-down form field "乙方案" are both correct, with normal row height.
+**Display and round trip**: 复选框型窗体域 ☒/☐ 与下拉型窗体域“乙方案”均正确，行高正常（未显示窗体域灰色底纹，属编辑器显示标记，不计）
 
 **Editing** (UI verdict: Preserved only): A single click on the legacy check box and drop-down form fields does nothing, and double-click only opens a read-only "Field info" (editing this field is not yet supported), so the box cannot be checked and no drop-down item can be chosen.
 
@@ -74,17 +74,6 @@ Display: Missing · Editing: — · Round trip · as opened: Preserved · Round 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
 - ![WPS Office (web) p03](https://quirekit.github.io/docx-bench/img/kdocs/C15/p03.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: Matches Word
-
-*LibreOffice display (p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p03.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -96,11 +85,22 @@ Display: Deviation · Editing: — · Round trip · as opened: Preserved · Roun
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C15/p03.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: 与 Word 界面一致，窗体域灰色底纹显示
+
+*LibreOffice display (p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C15/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p03.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: Matches Word
+**Display and round trip**: 结果文字与 Word 一致（未显示窗体域灰色底纹，属编辑器显示标记，不计）
 
 *WordCraft display (p03)*
 

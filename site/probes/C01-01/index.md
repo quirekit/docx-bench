@@ -19,8 +19,8 @@ C01 字符格式 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [MROffice](#mroffice) | 正确 | 可编辑 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 正确 | 可编辑 | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -90,26 +90,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C01/edit/C01-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：字体替换：楷体中文回退为黑体类字形（黑体回退 MiSans），英文字体正确
-
-**编辑操作**（界面判定 可编辑）：Format → Character：选中整行，西文字体改 Arial、亚洲文字字体改黑体，界面即时生效
-
-**导出核对**（保留）：汉字字体 黑体，英文字体 Arial
-
-*LibreOffice 显示 (p01)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p01.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
@@ -129,6 +109,26 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C01/edit/C01-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：中西文字体分设正确；字体替换：黑体回退为另一种无衬线字形（MiSans），英文字体正确
+
+**编辑操作**（界面判定 可编辑）：Format → Character：选中整行，西文字体改 Arial、亚洲文字字体改黑体，界面即时生效
+
+**导出核对**（保留）：汉字字体 黑体，英文字体 Arial
+
+*LibreOffice 显示 (p01)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p01.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C01/edit/C01-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

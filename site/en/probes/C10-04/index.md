@@ -19,8 +19,8 @@ C10 Fields and references · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Partial | — |
 | [WordCraft](#wordcraft) | Correct | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -80,6 +80,26 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C10/edit/C10-04-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+
+**Display and round trip**: External, field-style and internal bookmark hyperlinks are all shown in link style.
+
+**Editing** (UI verdict: Editable): With the cursor in the external link, the Insert → Insert link dialog changes the address to https://example.net/changed; selecting body text and using Insert → Bookmark → Insert bookmark adds "新书签", then selecting "外部超链接" and using Insert link → Place in this document links to it; the exported hyperlink and bookmark are correct (the bookmark name gets the prefix Mrbk_)
+
+**Export check** (Preserved): New external address ['https://example.net/changed']; new bookmarks ['Mrbk_新书签'], of which linked ['Mrbk_新书签']
+
+*MROffice display (p04)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C10/p04.webp)
+
+*MROffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
 
 Display: Correct · Editing: Editable · Round trip · as opened: Partial · Round trip · after editing: —
@@ -104,26 +124,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Partial · Rou
 
 - ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-04-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C10/edit/C10-04-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
-
-**Display and round trip**: External, field-style and internal bookmark hyperlinks are all shown in link style.
-
-**Editing** (UI verdict: Editable): With the cursor in the external link, the Insert → Insert link dialog changes the address to https://example.net/changed; selecting body text and using Insert → Bookmark → Insert bookmark adds "新书签", then selecting "外部超链接" and using Insert link → Place in this document links to it; the exported hyperlink and bookmark are correct (the bookmark name gets the prefix Mrbk_)
-
-**Export check** (Preserved): New external address ['https://example.net/changed']; new bookmarks ['Mrbk_新书签'], of which linked ['Mrbk_新书签']
-
-*MROffice display (p04)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p04.webp)
-- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C10/p04.webp)
-
-*MROffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/mroffice/C10/edit/C10-04-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 

@@ -19,8 +19,8 @@ C11 脚注与尾注 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | 可编辑 | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 错误 | 部分 | 部分 | — |
 | [MROffice](#mroffice) | 错误 | 部分 | 保留 | 保留 |
+| [LibreOffice](#libreoffice) | 错误 | 部分 | 部分 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 错误 | 部分 | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 错误 | — | 保留 | — |
@@ -88,6 +88,27 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C11/edit/C11-01-after.webp)
 
+### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
+
+显示: 错误 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
+
+**显示与往返**：每页重新编号生效，但脚注编号显示为阿拉伯数字 1、2、3，未用带圈数字，脚注文字字号大于 Word；原样导出与原文件逐字节相同，【已编辑】只出现在首行标题末尾，其余未改
+
+**编辑操作**（界面判定 部分）：拖选到“第二处引用”后用引用 → 插入脚注，页面上新脚注编号为 2、后续顺延；脚注和尾注设置把编号格式改为 a, b, c 并保持每页重新编号，导出 numFmt lowerLetter 正确；但导出里新脚注的引用指向空脚注（id 13），文字落在没有引用的 id 14，且格式列表没有原文的带圈数字
+
+**导出核对**（部分）：脚注引用 5→6（有空脚注）；编号格式 decimalEnclosedCircleChinese→lowerLetter；新脚注为空
+
+*MROffice 显示 (p01-p02)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
+- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
+
+*MROffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-after.webp)
+
 ### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
 
 显示: 错误 · 编辑: 部分 · 往返·原样: 部分 · 往返·编辑后: —
@@ -113,27 +134,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 - ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-01-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C11/edit/C11-01-after.webp)
-
-### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
-
-显示: 错误 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: 保留
-
-**显示与往返**：每页重新编号生效，但脚注编号显示为阿拉伯数字 1、2、3，未用带圈数字，脚注文字字号大于 Word；原样导出与原文件逐字节相同，【已编辑】只出现在首行标题末尾，其余未改
-
-**编辑操作**（界面判定 部分）：拖选到“第二处引用”后用引用 → 插入脚注，页面上新脚注编号为 2、后续顺延；脚注和尾注设置把编号格式改为 a, b, c 并保持每页重新编号，导出 numFmt lowerLetter 正确；但导出里新脚注的引用指向空脚注（id 13），文字落在没有引用的 id 14，且格式列表没有原文的带圈数字
-
-**导出核对**（部分）：脚注引用 5→6（有空脚注）；编号格式 decimalEnclosedCircleChinese→lowerLetter；新脚注为空
-
-*MROffice 显示 (p01-p02)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C11/p01.webp)
-- ![MROffice p01](https://quirekit.github.io/docx-bench/img/mroffice/C11/p01.webp)
-- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C11/p02.webp)
-
-*MROffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C11/edit/C11-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 

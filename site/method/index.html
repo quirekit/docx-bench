@@ -95,7 +95,7 @@ QuireKit 的失败与其他产品的失败用同一格式记录、同样公开�
 <p>分三层。<strong>公开集</strong>进入本仓库并随仓库开源；<strong>内部集</strong>只在本机运行，只公开汇总数字，不公开文件。公开集又按用途分为回归集与留出集，对外分数只取留出集，见 2.5。</p>
 <h3 id="21">2.1 特性探针（公开）</h3>
 <p>每个 Word 特性一个探针，按类别组成探针文档：一份文档覆盖一类特性，每个探针独占一页，页首写探针编号和判定要点，
-截图即可归因到具体特性。探针文档用 Microsoft Word 制作并保存，保证 XML 是 Word 真实写法；同时保存 Word 导出的 PDF 作为参考答案。
+截图即可归因到具体特性。探针文档用 Microsoft Word 制作并保存，保证 XML 是 Word 真实写法；同时保存 Word 页面视图的逐页界面截图作为显示的参考答案，Word 导出的 PDF 作为往返与导出 PDF 两项的参考。
 特性清单见 <code>documents/probes/catalog.yaml</code>。</p>
 <h3 id="22">2.2 真实场景综合文档（公开）</h3>
 <p>覆盖真实使用场景，每份文档同时使用大量特性，检验特性叠加后的分页、引用与排版：</p>
@@ -165,7 +165,7 @@ QuireKit 的失败与其他产品的失败用同一格式记录、同样公开�
 <h2 id="3">3. 测评维度</h2>
 <p>每个探针在每个产品上判三项，综合文档另加整体指标。三项的轻重见 3.5。</p>
 <h3 id="31">3.1 显示</h3>
-<p>与 Word 导出的 PDF 对照。</p>
+<p>与 Word 编辑界面（页面视图）的截图对照。</p>
 <table>
 <thead>
 <tr>
@@ -298,10 +298,13 @@ WPS 桌面版是 Word 之外最成熟的编辑内核，编辑维度不逐项实�
 </tbody>
 </table>
 <p>打开耗时、性能、导出 PDF 等其他指标单独列出，不计入总分。</p>
-<p><strong>显示的取图口径</strong>：显示以产品编辑界面为准，这是用户打开文档时看到的样子。网页产品与 ONLYOFFICE（本地 Docs 网页编辑器）直接截编辑界面；
-WPS 桌面端逐页截编辑界面：它导出的 PDF 常与界面不同（行距放大、复杂文字不成形、字体回退、底纹丢失），不能代替界面。LibreOffice 版面取其自身导出的 PDF，打印不输出的内容（隐藏文字、页面背景、修订与批注、窗体控件）在界面中逐项核对。</p>
+<p><strong>显示的取图口径</strong>：显示只看编辑界面截图，这是用户打开文档时看到的样子；参考答案 Word 也一样，取页面视图的界面截图。
+任何产品的显示都不用 PDF 或打印输出：导出的 PDF 常与界面不同（行距放大、复杂文字不成形、字体回退、底纹丢失），
+修订与批注、隐藏文字、页面背景等也不输出。网页产品与 ONLYOFFICE（本地 Docs 网页编辑器）截网页编辑界面；
+Word、WPS、LibreOffice、Euro-Office、WordCraft 桌面端在页面视图中逐页截编辑界面，关闭拼写检查波浪线，审阅标记按各产品默认显示。
+OfficeCLI 没有编辑界面，显示取它自带的 HTML 预览，与其他产品的界面不完全可比。</p>
 <p><strong>导出 PDF</strong>：各产品用自己的“导出 PDF”功能输出，与 Word 导出的 PDF 对照，另查文字能否提取、字体是否嵌入、超链接与书签是否保留。
-这一维单独公布，不计入总分。</p>
+PDF 只用于这一项，单独公布，不计入总分。</p>
 <p>每个维度内，探针按 catalog 的 <code>weight</code> 加权（3 常用、2 一般、1 冷门）。权重由三项依据取最高档得出（明细见 <code>documents/probes/weights-draft.zh-CN.md</code>，脚本 <code>tools/weights/draft.py</code>）：
 抽样——真实来源中文文档（公共机构网站、Common Crawl 的 gov.cn/edu.cn/org.cn、真实公文，测试套件与导出产物除外）里的出现率，10% 以上记 3、2% 以上记 2；标准——Word 与 WPS 功能区一键可达的功能至少记 2；场景——论文、公文、合同、报告、简历、试卷、表单这些场景要用到的功能记 3，次要用途记 2。
 显示：正确 1、偏差 0.5、错误与缺失 0。编辑：可编辑 1、部分 0.5、其余 0，只计各产品都测过的常用探针，参与比较的探针数随结果公布。往返：保留 1、部分 0.5、其余 0，原样导出与局部编辑导出各占一半。待复核的项不计入分子和分母。
@@ -326,12 +329,12 @@ WPS 桌面端逐页截编辑界面：它导出的 PDF 常与界面不同（行�
 <h2 id="5">5. 证据与复现</h2>
 <p>每个产品、每份文件的证据保存在 <code>results/&lt;日期&gt;/&lt;产品&gt;/&lt;文件&gt;/</code>：</p>
 <ul>
-<li><code>pages/</code>：逐页截图；</li>
+<li><code>ui/</code>：编辑界面逐页截图，显示判定的依据（网页产品存于 <code>pages/</code>；桌面产品的 <code>pages/</code> 是导出 PDF 的渲染，只用于导出 PDF 一项）；</li>
 <li><code>export.docx</code>、<code>export-edited.docx</code>：导出文件；</li>
-<li><code>word-reopen/</code>：导出文件在 Word 中的截图；</li>
+<li><code>word-reopen/</code>：导出文件由 Word 打开后的逐页渲染，与 Word 参考的 PDF 渲染同一路径，只用于往返；</li>
 <li><code>verdict.json</code>：逐探针判定与备注。</li>
 </ul>
-<p>脚本放在 <code>tools/</code>：Word、WPS、LibreOffice 本地出 PDF，截图对齐与差异图，XML 语义比较，汇总报表生成。</p>
+<p>脚本放在 <code>tools/</code>：桌面编辑器逐页截界面（<code>tools/ui/</code>），Word、WPS、LibreOffice 本地出 PDF，截图对齐与差异图，XML 语义比较，汇总报表生成。</p>
 <h2 id="6">6. 改进闭环</h2>
 <p>测评对 QuireKit 同时是验收标准：QuireKit 的每个非“正确 / 保留”结果都记入缺陷台账，修复后用同一批文件复测，
 在结果中保留每轮的变化。公开报告以发布时的最新一轮为准，并给出历史轮次。
@@ -341,8 +344,10 @@ WPS 桌面端逐页截编辑界面：它导出的 PDF 常与界面不同（行�
 <h2 id="_1">输入</h2>
 <p>一轮结果目录 <code>results/&lt;日期&gt;/</code> 下：</p>
 <ul>
-<li><code>word/&lt;文件&gt;/pages/pNN.png</code>：Word 自己的渲染，作为参考（与 <code>documents/reference/word/</code> 的 PDF 相同）。</li>
-<li><code>&lt;产品&gt;/&lt;文件&gt;/pages/pNN.png</code>：产品的渲染。</li>
+<li><code>word/&lt;文件&gt;/ui/pNN.png</code>：Word 页面视图的界面截图，显示的参考。</li>
+<li><code>&lt;产品&gt;/&lt;文件&gt;/ui/pNN.png</code>：产品编辑界面的逐页截图，显示的依据；网页产品存于 <code>pages/</code>。显示一律不看 PDF。
+  OfficeCLI 没有编辑界面，取其 HTML 预览（<code>pages/</code>）。</li>
+<li><code>word/&lt;文件&gt;/pages/pNN.png</code>：Word 导出的 PDF 渲染（与 <code>documents/reference/word/</code> 相同），往返的参考。</li>
 <li><code>&lt;产品&gt;/&lt;文件&gt;/word-reopen/&lt;导出名&gt;/pNN.png</code>：产品导出的 DOCX 再由 Word 打开的渲染。
   <code>export</code> 为原样导出，<code>export-edited</code> 为在首个非空段末尾输入“【已编辑】”后的导出。</li>
 <li>探针原文件 <code>documents/probes/docx/&lt;文件&gt;.docx</code>，判定要点在 <code>documents/probes/catalog.yaml</code> 的 <code>check</code>。</li>
@@ -350,7 +355,7 @@ WPS 桌面端逐页截编辑界面：它导出的 PDF 常与界面不同（行�
 <p>每个探针页顶部有探针编号标题，按标题在各产品的页面里找到对应位置；分页不同时一个探针可能跨两页。</p>
 <h2 id="_2">判定</h2>
 <ul>
-<li><strong>显示</strong>：产品页面对照 Word 页面，按判定要点给“正确 / 偏差 / 错误 / 缺失”。</li>
+<li><strong>显示</strong>：产品界面截图对照 Word 界面截图，按判定要点给“正确 / 偏差 / 错误 / 缺失”。</li>
 <li><strong>往返</strong>：Word 重新打开导出文件后的页面对照 Word 参考页面，给“保留 / 部分 / 丢失 / 损坏 / 无法导出”。
   局部编辑导出另要核对“【已编辑】”只出现在目标位置，其他内容未被改动。</li>
 <li>看不清时先放大裁剪页面；仍不能确定探针应该是什么样时，读探针 DOCX 的 XML 核对。</li>
@@ -360,14 +365,14 @@ WPS 桌面端逐页截编辑界面：它导出的 PDF 常与界面不同（行�
 <ul>
 <li>页数不同、分页位置前后移动几行；只有分页造成具体错误时才判（表格跨页丢标题行、段中不分页失效、内容溢出或被裁掉、页码错位等）。</li>
 <li>缺字体导致的字形不同，记为“字体替换”写在说明里，不降等级；字宽变化引起的换行差异同样不降级。</li>
-<li>C05-10 页面背景：Word 打印不输出背景色，参考页上没有背景是正常的，以“屏幕上应显示背景色”判定。</li>
+<li>C05-10 页面背景：Word 界面显示背景色，打印与 PDF 不输出；以“屏幕上应显示背景色”判定。</li>
 <li>C10-05 日期时间域：打开时会刷新，只核对格式。</li>
 <li>文档网格带来的整体行距差异（某些产品行距约为 Word 的两倍或偏紧）：只在 C05-05 文档网格探针上判，其余探针写进说明、不降级。</li>
 <li>编辑器界面标记（拼写检查波浪线、页面角标、编辑时页眉页脚变淡）不算差异。</li>
 </ul>
 <h2 id="_4">只能在界面中判定的特性</h2>
-<p>修订标记、批注与回复、批注已解决状态等显示在编辑界面里，导出 PDF 或打印通常不包含它们。这类探针（C12 全类）的“显示”
-不依据出图结果，而是在产品界面中打开文件查看，截图存为 <code>&lt;产品&gt;/&lt;文件&gt;/ui/*.png</code>。界面证据缺失时写“待复核”。</p>
+<p>修订标记、批注与回复、批注已解决状态等只显示在编辑界面里，导出 PDF 或打印通常不包含它们。显示只看界面截图，
+这类探针（C12 全类）与其他探针同样判定。界面证据缺失时写“待复核”。</p>
 <h2 id="_5">记录</h2>
 <p>每类写一份 <code>results/&lt;日期&gt;/verdicts/&lt;类别编号&gt;.csv</code>（UTF-8 带 BOM），列为：</p>
 <p><code>探针, 产品, 显示, 往返-原样, 往返-编辑, 页码, 说明</code></p>
@@ -392,9 +397,10 @@ python3 tools/judge/blind.py prepare results/&lt;日期&gt;</code></p>
 <li>产品顺序每个探针单独随机打乱，每次生成都重新打乱；字母与产品的对应只写进封存文件。</li>
 <li>探针位置沿用本细则“输入”一节的规则：按页面上的探针编号标题定位，截到下一个探针标题为止，跨页时把各页依次拼接。
   标题由 OCR 识别；个别页面识别不到时按前后探针的位置截取，并在 <code>probes.json</code> 的“备注”里注明。</li>
-<li>取图口径同 METHODOLOGY 3.5：ONLYOFFICE 取 Docs 网页编辑器截图，WPS 取编辑界面截图 <code>ui/</code>（左侧段落拖动手柄涂白），
+<li>取图口径同 METHODOLOGY 3.5：Word 参考与各桌面产品取编辑界面截图 <code>ui/</code>（WPS 左侧段落拖动手柄涂白），ONLYOFFICE 取 Docs 网页编辑器截图，
   金山文档取编辑界面截图中的页面区域（去掉工具栏与状态栏）；金山文档要求逐页截整页、不带弹出菜单，否则无法定位探针。</li>
-<li>界面截图取窗口原生像素（如 macOS <code>screencapture -l &lt;窗口&gt;</code>），每磅不少于 3 像素（WPS 150% 及以上）。
+<li>界面截图取窗口原生像素（如 macOS <code>screencapture -l &lt;窗口&gt;</code>），每磅不少于 3 像素（Word 150%，LibreOffice 86%，Euro-Office 113%；WordCraft 用编辑器的页面渲染，每磅 3 像素）。
+  2026-12-05 轮 WPS 桌面版的界面截图约每磅 1.24 像素，低于这一要求，细线粗细要对照放大图判断。
   分辨率过低时，编辑器把细线画成整像素，0.5 磅表格线看起来比 Word 参考粗一倍以上。</li>
 <li>一律只保留页面内容区：裁掉页面外的界面背景、页边的编辑器角标与页框，再按文字墨迹收紧四边，不出现任何产品界面元素。
   C05 页面与分节、C06 页眉页脚判的是页面级特性，保留整页，不收紧。</li>

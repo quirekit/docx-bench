@@ -19,11 +19,11 @@ C12 审阅 · 常用
 | [WPS 桌面版](#wps) | 正确 | 可编辑（约定） | 部分 | 部分 |
 | [QuireKit Classic](#classic) | 待复核 | 可编辑 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | 可编辑 | 部分 | 部分 |
-| [LibreOffice](#libreoffice) | 正确 | 部分 | 保留 | — |
 | [MROffice](#mroffice) | 待复核 | 可编辑 | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | 部分 | 保留 | — |
 | [WordCraft](#wordcraft) | 偏差 | 可编辑 | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | 可编辑 | 保留 | 保留 |
-| [Euro-Office](#euro-office) | 待复核 | — | 部分 | — |
+| [Euro-Office](#euro-office) | 偏差 | — | 部分 | — |
 | [ONLYOFFICE](#onlyoffice) | 偏差 | 可编辑 | 保留 | 保留 |
 | [docx-editor](#docx-editor) | 待复核 | 可编辑 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 偏差 | 可编辑 | 保留 | 保留 |
@@ -75,7 +75,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 部分 · 往返·编辑后: 部分
 
-**显示与往返**：两条批注与回复在批注栏显示，但已解决的线程与未解决的外观相同（Word 淡显）；往返：批注作者缩写丢失，[甲1] 变成 [1]
+**显示与往返**：两条批注与回复在批注栏显示，但已解决的线程与未解决的外观相同（Word 界面已解决批注折叠为带勾图标）；往返：批注作者缩写丢失，[甲1] 变成 [1]
 
 **编辑操作**（界面判定 可编辑）：在批注卡片输入框回复并发送，点卡片上的对勾标为已解决；导出中回复挂在原批注下（paraIdParent）且 done=1
 
@@ -97,26 +97,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-05-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：依据界面与带页边批注的 PDF（pages-markup）：批注、回复与已解决标记显示在页边批注栏
-
-**编辑操作**（界面判定 部分）：批注右键 → 回复批注、已解决会话可用，导出回复挂在第一条批注下、整串 done=1；但回复正文被自动加上“Reply to 审阅者丁 (2026/03/06, 16:30): …”引用，作者与内容都不是被回复的批注
-
-**导出核对**（保留）：新增回复 1 条；新标为已解决的批注 2 条
-
-*LibreOffice 显示 (p05)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
-- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p05.webp)
-
-*LibreOffice 编辑前 / 编辑后*
-
-- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-before.webp)
-- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 待复核 · 编辑: 可编辑 · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -137,11 +117,31 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![编辑前](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-05-before.webp)
 - ![编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-05-after.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: 部分 · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：界面：批注、回复与已解决（Resolved）标记显示在页边批注栏，回复为相邻独立批注框
+
+**编辑操作**（界面判定 部分）：批注右键 → 回复批注、已解决会话可用，导出回复挂在第一条批注下、整串 done=1；但回复正文被自动加上“Reply to 审阅者丁 (2026/03/06, 16:30): …”引用，作者与内容都不是被回复的批注
+
+**导出核对**（保留）：新增回复 1 条；新标为已解决的批注 2 条
+
+*LibreOffice 显示 (p05)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p05.webp)
+
+*LibreOffice 编辑前 / 编辑后*
+
+- ![编辑前](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-before.webp)
+- ![编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-05-after.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据带页边批注的 PDF（pages-markup）：批注与回复成串显示，但已解决批注未灰显，批注范围高亮从段首开始（应只覆盖被批注文字）
+**显示与往返**：编辑器渲染：批注范围高亮从段首开始（应只覆盖被批注文字）；渲染不画批注框，回复与已解决状态待在界面复核
 
 **编辑操作**（界面判定 可编辑）：批注卡片 → 答复 输入回复并 Post，再点 解决 把第一条批注标为已解决；导出含新回复且第一条 done=1。卡片上已解决状态只体现在按钮变为“重新打开”，没有变灰
 
@@ -161,7 +161,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 偏差 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：界面：第一条批注与回复在批注栏成串显示；已解决的第二条批注（含回复）整条隐藏，Word 中淡显；往返：未修改的文档保存时不重写，原样导出与原文件逐字节相同；局部编辑只改目标段落，Word 打开正常
+**显示与往返**：界面：第一条批注与回复在批注栏成串显示；已解决的第二条批注（含回复）整条隐藏，Word 界面以已解决图标标示
 
 **编辑操作**（界面判定 可编辑）：右键 → 回复批注 在批注卡片中回复，右键 → 解决批注 把该批注及回复标为已解决（批注从侧栏隐藏）
 
@@ -179,9 +179,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) 9.3.8
 
-显示: 待复核 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
+显示: 偏差 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: —
 
-**显示与往返**：转换器 PDF 不含修订与批注，未在界面查看；往返：批注内容与作者保留，但回复关系与已解决状态丢失（commentsExtended 的 paraId 全写成 00000001），回复变成独立批注、已解决不再灰显
+**显示与往返**：界面：批注范围高亮/括号标示，但页面不显示批注框，内容、回复与已解决状态不可见（与 OnlyOffice 一致）
 
 *Euro-Office 显示 (p05)*
 

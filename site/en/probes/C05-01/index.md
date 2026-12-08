@@ -19,15 +19,15 @@ C05 Pages and sections · Common
 | [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
-| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [MROffice](#mroffice) | Correct | Editable | Preserved | Preserved |
+| [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
 | [ONLYOFFICE](#onlyoffice) | Correct | Editable | Preserved | Preserved |
 | [docx-editor](#docx-editor) | Correct | Editable | Preserved | Preserved |
 | [OfficeCLI](#officecli) | Correct | Editable | Preserved | Preserved |
-| [Univer](#univer) | Pending review | Editable | Preserved | Pending review |
+| [Univer](#univer) | Correct | Editable | Preserved | Pending review |
 | [JitWord](#jitword) | Missing | Unavailable | Preserved | Preserved |
 
 The editing column applies the export check: a change made in the UI but missing from the exported DOCX counts as Partial. “As opened” saves right after opening; “after editing” saves after the edit; both are reopened in Word.
@@ -91,28 +91,6 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 - ![Before](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/kdocs/C05/edit/C05-01-after.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
-
-Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
-
-**Display and round trip**: The three paper sizes and orientations are correct; extra line numbers appear on the left of the pages (the line numbers of C05-07 spread to the whole text); after the round trip the whole text has line numbers, the last lines of paragraphs are distributed, and the paper is unchanged
-
-**Editing** (UI verdict: Editable): Format → Page Style → Page: the landscape section changed to Portrait and the B5 (JIS) section to A4; the pages of each section change accordingly
-
-**Export check** (Preserved): The landscape section is now 11906×16838, and the B5 section is now 11906×16838 (portrait, A4)
-
-*LibreOffice display (p01-p03)*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p02.webp)
-- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p03.webp)
-
-*LibreOffice before / after editing*
-
-- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-before.webp)
-- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-after.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
 Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Preserved
@@ -134,6 +112,28 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 - ![Before](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-01-before.webp)
 - ![After](https://quirekit.github.io/docx-bench/img/mroffice/C05/edit/C05-01-after.webp)
+
+### [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) 26.8.3
+
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: —
+
+**Display and round trip**: The three paper sizes and orientations are correct; extra line numbers appear on the left of the pages (the line numbers of C05-07 spread to the whole text); after the round trip the whole text has line numbers, the last lines of paragraphs are distributed, and the paper is unchanged
+
+**Editing** (UI verdict: Editable): Format → Page Style → Page: the landscape section changed to Portrait and the B5 (JIS) section to A4; the pages of each section change accordingly
+
+**Export check** (Preserved): The landscape section is now 11906×16838, and the B5 section is now 11906×16838 (portrait, A4)
+
+*LibreOffice display (p01-p03)*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C05/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p01.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p02.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C05/p03.webp)
+
+*LibreOffice before / after editing*
+
+- ![Before](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-before.webp)
+- ![After](https://quirekit.github.io/docx-bench/img/libreoffice/C05/edit/C05-01-after.webp)
 
 ### [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) 0.20.1
 
@@ -183,7 +183,7 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: —
 
-**Display and round trip**: The three paper sizes and orientations (A4 portrait, A4 landscape, B5) are correct; line spacing is too tight (the document grid does not take effect, see C05-05), and every page shows the document background color
+**Display and round trip**: A4 纵向、A4 横向、B5 三种纸张与方向正确（新材料裁到文字区，按界面整页截图核对）；行距偏紧（文档网格未生效，见 C05-05），各页均显示文档背景色
 
 *Euro-Office display (p01-p03)*
 
@@ -260,9 +260,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 ### [Univer](https://quirekit.github.io/docx-bench/en/products/univer/index.md) 1.6.3
 
-Display: Pending review · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Pending review
+Display: Correct · Editing: Editable · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: The product page screenshot captures only the lower half of each page, so paper and orientation cannot be checked; the three paper sizes are kept in the as-opened export; in the edited export, "【已编辑】" lands at the end of paragraph 3 (the body paragraph on page 1) instead of at the end of the first heading, suspected to be script positioning, pending review
+**Display and round trip**: 新材料为完整页面：A4 纵向、A4 横向、B5 纵向三种纸张与方向正确；页面未显示背景色（见 C05-10）
 
 **Editing** (UI verdict: Editable): Right-click Section Settings and change the B5 section width and height to 793.7×1122.5px and the Orientation of the landscape section to Portrait; both pages reflow at the new size.
 

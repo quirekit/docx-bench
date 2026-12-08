@@ -2,7 +2,7 @@
 
 > HTML: https://quirekit.github.io/docx-bench/products/libreoffice/ · zh-CN: https://quirekit.github.io/docx-bench/products/libreoffice/index.md · en: https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md
 
-标杆 · 总分第 4 名
+标杆 · 总分第 5 名
 
 - **测试版本**: 26.8.3（2026-12-05 至 2026-12-06 测试）
 - **测试入口**: macOS 本地版
@@ -11,19 +11,18 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
+| 1 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | **78.6** | 73.9 | 86.3 | 78.7 | 75.0 | 70.9 | 83.3 | 26.8.3 |
 
 编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。
 
 结果只代表测试时的版本。LibreOffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（37 项未得满分，80 项满分）
+## 显示扣分项（46 项未得满分，72 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
 | [C02-09 中文版式](https://quirekit.github.io/docx-bench/probes/C02-09/index.md#libreoffice) | 常用 | 错误 | 标点挤压未生效；关闭“允许标点溢出”与“按中文习惯控制首尾字符”两段仍按默认排；关闭自动调整的段仍加空；往返后这三处段落设置丢失 |
-| [C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md#libreoffice) | 常用 | 错误 | “切换属性示例”显示为加粗，Word 按切换属性取消加粗；字体替换 |
-| [C05-03 分节符类型](https://quirekit.github.io/docx-bench/probes/C05-03/index.md#libreoffice) | 常用 | 错误 | 未插入空白页，第 3 节落在偶数第 6 页、第 4 节落在奇数第 7 页；往返后由 Word 重新排出空白页，但段末行被分散对齐、全文带行号 |
+| [C05-03 分节符类型](https://quirekit.github.io/docx-bench/probes/C05-03/index.md#libreoffice) | 常用 | 错误 | 奇数页、偶数页分节符未按奇偶页处理：第 3 节落在偶数页、第 4 节落在奇数页（界面与 Word 界面同为三页，Word 界面隐藏空白页，判定依据为节所在页的奇偶）；往返后由 Word 重新排出空白页，但段末行被分散对齐、全文带行号 |
 | [C07-05 斜线表头](https://quirekit.github.io/docx-bench/probes/C07-05/index.md#libreoffice) | 常用 | 缺失 | 两条斜线表头都未显示；导出后 Word 中斜线也丢失 |
 | [C10-02 题注](https://quirekit.github.io/docx-bench/probes/C10-02/index.md#libreoffice) | 常用 | 错误 | 题注章节号显示为“Error: Reference source not found”；往返后 Word 中显示“错误!文档中没有指定样式的文字” |
 | [C10-03 交叉引用](https://quirekit.github.io/docx-bench/probes/C10-03/index.md#libreoffice) | 常用 | 错误 | 图、表题注的交叉引用显示 Error: Reference source not found；往返后仍为错误文字 |
@@ -31,33 +30,43 @@
 | [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md#libreoffice) | 常用 | 错误 | 分段函数中对齐符“&”作为字面字符显示；往返后对齐丢失、改为左对齐 |
 | [C14-01 拼音指南](https://quirekit.github.io/docx-bench/probes/C14-01/index.md#libreoffice) | 常用 | 错误 | 拼音只显示零散字母（如 n、ng、è），大部分拼音字符缺失；往返后拼音文字同样残缺 |
 | [C01-09 着重号](https://quirekit.github.io/docx-bench/probes/C01-09/index.md#libreoffice) | 常用 | 偏差 | 点式着重号画在字上方（Word 在下方） |
-| [C03-01 样式继承链](https://quirekit.github.io/docx-bench/probes/C03-01/index.md#libreoffice) | 常用 | 偏差 | 继承与覆盖基本正确，但层级 3 的中文未显示倾斜；字体替换 |
+| [C02-10 大纲级别](https://quirekit.github.io/docx-bench/probes/C02-10/index.md#libreoffice) | 常用 | 偏差 | 缩进与层级正确；界面中大纲段落只有数字加粗，“大纲”“级：总体说明”等中文未加粗（Word 整行加粗）；导航窗格层级无法从界面截图核对 |
+| [C03-05 直接格式覆盖样式](https://quirekit.github.io/docx-bench/probes/C03-05/index.md#libreoffice) | 常用 | 偏差 | “切换属性示例”按切换属性显示为不加粗，与 Word 一致；但“标题 1＋直接格式”与“保留样式格式”中文未显示加粗；字体替换 |
 | [C04-02 中文编号](https://quirekit.github.io/docx-bench/probes/C04-02/index.md#libreoffice) | 常用 | 偏差 | 编号格式正确，但第一级“一、”后多出约 20 磅制表间隔，“总则”“职责”明显右移 |
 | [C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md#libreoffice) | 常用 | 偏差 | 显示：第五级宋体●项目符号变成小圆点，图片符号略大；往返：图片项目符号放大约一倍、所在行距变大 |
 | [C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md#libreoffice) | 常用 | 偏差 | 栏宽与分栏符正确，但扩散的行号压在两栏栏间文字上，且空的第三栏前多画一条分隔线 |
 | [C05-05 文档网格](https://quirekit.github.io/docx-bench/probes/C05-05/index.md#libreoffice) | 常用 | 偏差 | 汉字按 28 字/22 行网格排版，但西文数字未落入字符网格（“28字”“22行”挤在一起）；另有扩散的行号 |
-| [C07-06 单元格边距、垂直对齐与文字方向](https://quirekit.github.io/docx-bench/probes/C07-06/index.md#libreoffice) | 常用 | 偏差 | “旋转 90 度”中文字符直立堆叠而非侧躺；往返后“竖排文字”变为整体旋转 |
+| [C07-06 单元格边距、垂直对齐与文字方向](https://quirekit.github.io/docx-bench/probes/C07-06/index.md#libreoffice) | 常用 | 偏差 | “旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒；往返后“竖排文字”变为整体旋转 |
 | [C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#libreoffice) | 常用 | 偏差 | 边框冲突正确，横条纹底纹显示为纯色 |
 | [C08-05 预设形状与填充线条](https://quirekit.github.io/docx-bench/probes/C08-05/index.md#libreoffice) | 常用 | 偏差 | 星形双线边框显示为粗单线；往返后星形边框同样变为粗单线 |
+| [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md#libreoffice) | 常用 | 偏差 | 界面中浮动、链接与无边框文本框位置和续排正确，但浮动文本框内第一段“浮动文本框”未加粗；导出后 Word 中链接断开，第二个框为空 |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md#libreoffice) | 常用 | 偏差 | 浮动圆角矩形右移、阴影缺失，正文从其右侧也绕排；往返后矩形文本框移到右侧、阴影丢失 |
+| [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#libreoffice) | 常用 | 偏差 | 饼图“产品丁：14%”标签放到扇区外上方（Word 在扇区内），其余扇区标签在扇区内换行显示；字体替换 |
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md#libreoffice) | 常用 | 偏差 | 跨页续排生效，缺“（转下页）”；编号为带圈数字且延续上节（⑥⑦），应为每节重新编号的阿拉伯数字；往返后同样编号错误且通知丢失 |
-| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#libreoffice) | 常用 | 偏差 | 依据界面与带页边批注的 PDF（pages-markup）：格式修订用蓝色加粗标示，原有红色斜体外观被覆盖 |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#libreoffice) | 常用 | 偏差 | 界面：格式修订以绿色加粗标示整段，原有红色斜体外观被覆盖 |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#libreoffice) | 常用 | 偏差 | 行内分式未缩小、撑大行距，斜分式显示为上下分式；往返后斜分式变成上下分式 |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md#libreoffice) | 常用 | 偏差 | 公式 (2) 的分式按显示尺寸放大，编号与公式行高变化 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#libreoffice) | 常用 | 偏差 | e 的上标中负号移入分子（-t/τ）；往返后同样改为 -t/τ，x+1 间距变化 |
 | [C13-05 积分、求和与极限](https://quirekit.github.io/docx-bench/probes/C13-05/index.md#libreoffice) | 常用 | 偏差 | 积分上下限改为上下方放置，n(n+1) 括号显示异常；往返后 lim 变斜体、二重积分缩为行内尺寸 |
-| [C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md#libreoffice) | 一般 | 错误 | 首字悬挂显示成正文内下沉（未伸入左页边距）；往返后首字下沉与悬挂都变成段首大字 |
+| [C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md#libreoffice) | 常用 | 偏差 | 五种控件内容都在，复选框 ☒/☐ 正确（字符略小）；但格式文本中的“可含加粗”在界面中未显示加粗；控件灰色底纹为编辑器字段标记，不计 |
+| [C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md#libreoffice) | 一般 | 错误 | 界面中首字悬挂仍显示成正文内下沉（未伸入左页边距，首字带灰色域底纹属界面标记）；往返后首字下沉与悬挂都变成段首大字 |
 | [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md#libreoffice) | 一般 | 错误 | 本节行号正确，但行号扩散到全文每一页并把页眉空行也计数；往返后 Word 中全文各节都带行号 |
 | [C05-08 页面垂直对齐](https://quirekit.github.io/docx-bench/probes/C05-08/index.md#libreoffice) | 一般 | 缺失 | 两页内容都顶端对齐，垂直对齐未生效；往返后 Word 中恢复居中与底端 |
 | [C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#libreoffice) | 一般 | 错误 | 栏定位框错位并与段落框重叠，字符定位框内文字未显示；往返后栏定位框错位 |
-| [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#libreoffice) | 一般 | 错误 | 渐变缺失为纯红，拱形字与第一行重叠，波形字被放大；往返后拱形与波形形状改变 |
+| [C08-09 SmartArt](https://quirekit.github.io/docx-bench/probes/C08-09/index.md#libreoffice) | 一般 | 缺失 | 新参考 Word 界面显示三个深蓝色块“需求、设计、实现”（白字居中），产品界面该区域为空，SmartArt 未显示（保留空白高度） |
+| [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#libreoffice) | 一般 | 错误 | 界面：第一行渐变缺失为纯红；拱形字弧度很小并紧贴第一行；波形字被放大、几乎无波形；往返后拱形与波形形状改变 |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#libreoffice) | 一般 | 缺失 | 带圈字符未显示；往返后带圈字符丢失 |
 | [C14-05 合并字符](https://quirekit.github.io/docx-bench/probes/C14-05/index.md#libreoffice) | 一般 | 缺失 | 合并字符内容未显示；往返后内容丢失 |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#libreoffice) | 一般 | 偏差 | 阴影与空心正确；阴文、阳文画成浅灰浮雕，与 Word 深色错位效果不同 |
+| [C03-03 字符样式与链接样式](https://quirekit.github.io/docx-bench/probes/C03-03/index.md#libreoffice) | 一般 | 偏差 | “强调字符样式”与“基于强调字符再加下划线”中文未显示加粗，颜色与下划线正确；链接样式“标题 2”加粗与字号正确 |
+| [C03-04 表格样式与条件格式](https://quirekit.github.io/docx-bench/probes/C03-04/index.md#libreoffice) | 一般 | 偏差 | 标题行、汇总行、镶边行列、首列与末列着色和倾斜正确，但标题行、首列与汇总行中文未加粗（数字加粗正常） |
 | [C08-04 裁剪、旋转与翻转](https://quirekit.github.io/docx-bench/probes/C08-04/index.md#libreoffice) | 一般 | 偏差 | 方向正确；按旋转后外框撑高行，表格布局与 Word 不同；往返后同样变化 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#libreoffice) | 一般 | 偏差 | 分隔线与续排正确，缺“（转下页）”，编号为带圈⑦–⑩；往返后编号同样错误且通知丢失 |
+| [C15-02 重复节内容控件](https://quirekit.github.io/docx-bench/probes/C15-02/index.md#libreoffice) | 一般 | 偏差 | 重复节表格三行成员正确，但表头“姓名/职责”在界面中未显示加粗；行高略紧 |
 | [C16-02 中日韩与拉丁、阿拉伯混排](https://quirekit.github.io/docx-bench/probes/C16-02/index.md#libreoffice) | 一般 | 偏差 | “关闭自动加空”一行仍加了空隙；往返后该行也被加空 |
 | [C17-03 文档属性与自定义属性](https://quirekit.github.io/docx-bench/probes/C17-03/index.md#libreoffice) | 一般 | 偏差 | 关键词分隔符显示为逗号；导出丢失类别属性，关键词分隔符改变，自定义“页数上限”由整数变为浮点 |
+| [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md#libreoffice) | 一般 | 偏差 | 主题色与 Georgia/Verdana、中文黑体/楷体主题字体正确，但强调色行中文未加粗；往返后首段字距略有变化 |
+| [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#libreoffice) | 冷门 | 偏差 | 段落方向、阿拉伯文连写、混排顺序与 RTL 表格列序正确，但表格单元格“1 第一列”显示为“第一列 1”；往返后同样为“第一列 1” |
 
 ### 显示扣分项截图
 
@@ -65,11 +74,6 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p13.webp)
 - ![LibreOffice p13](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p13.webp)
-
-*C03-05 直接格式覆盖样式 · 显示 错误*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
-- ![LibreOffice p06](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p06.webp)
 
 *C05-03 分节符类型 · 显示 错误*
 
@@ -114,11 +118,15 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p09.webp)
 - ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p09.webp)
 
-*C03-01 样式继承链 · 显示 偏差*
+*C02-10 大纲级别 · 显示 偏差*
 
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p01.webp)
-- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p01.webp)
-- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p02.webp)
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p14.webp)
+- ![LibreOffice p14](https://quirekit.github.io/docx-bench/img/libreoffice/C02/p14.webp)
+
+*C03-05 直接格式覆盖样式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p05.webp)
+- ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p05.webp)
 
 *C04-02 中文编号 · 显示 偏差*
 
@@ -155,10 +163,20 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p05.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p05.webp)
 
+*C08-08 文本框与链接文本框 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p08.webp)
+- ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p08.webp)
+
 *C08-12 VML 旧式形状 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p12.webp)
 - ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p12.webp)
+
+*C09-03 饼图与圆环图 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C09/p03.webp)
 
 *C11-02 跨页续排的长脚注 · 显示 偏差*
 
@@ -192,6 +210,11 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
 - ![LibreOffice p05](https://quirekit.github.io/docx-bench/img/libreoffice/C13/p05.webp)
 
+*C15-01 内容控件 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p01.webp)
+
 *C02-08 首字下沉与悬挂 · 显示 错误*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C02/p12.webp)
@@ -213,6 +236,11 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p03.webp)
 
+*C08-09 SmartArt · 显示 缺失*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p09.webp)
+- ![LibreOffice p09](https://quirekit.github.io/docx-bench/img/libreoffice/C08/p09.webp)
+
 *C08-10 艺术字 · 显示 错误*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p10.webp)
@@ -233,6 +261,16 @@
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C01/p12.webp)
 - ![LibreOffice p12](https://quirekit.github.io/docx-bench/img/libreoffice/C01/p12.webp)
 
+*C03-03 字符样式与链接样式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p03.webp)
+
+*C03-04 表格样式与条件格式 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C03/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C03/p04.webp)
+
 *C08-04 裁剪、旋转与翻转 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C08/p04.webp)
@@ -244,6 +282,11 @@
 - ![LibreOffice p07](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p07.webp)
 - ![LibreOffice p08](https://quirekit.github.io/docx-bench/img/libreoffice/C11/p08.webp)
 
+*C15-02 重复节内容控件 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C15/p02.webp)
+- ![LibreOffice p02](https://quirekit.github.io/docx-bench/img/libreoffice/C15/p02.webp)
+
 *C16-02 中日韩与拉丁、阿拉伯混排 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p02.webp)
@@ -253,6 +296,16 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p03.webp)
 - ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p03.webp)
+
+*C17-04 主题 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C17/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C17/p04.webp)
+
+*C16-01 从右到左段落与表格 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C16/p01.webp)
+- ![LibreOffice p01](https://quirekit.github.io/docx-bench/img/libreoffice/C16/p01.webp)
 
 ## 编辑扣分项（19 项未得满分，54 项满分）
 
@@ -380,7 +433,7 @@
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
 | [C07-05 斜线表头](https://quirekit.github.io/docx-bench/probes/C07-05/index.md#libreoffice) | 常用 | 丢失 | 两条斜线表头都未显示；导出后 Word 中斜线也丢失 |
-| [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md#libreoffice) | 常用 | 丢失 | 显示正确；导出后 Word 中链接断开，第二个框为空 |
+| [C08-08 文本框与链接文本框](https://quirekit.github.io/docx-bench/probes/C08-08/index.md#libreoffice) | 常用 | 丢失 | 界面中浮动、链接与无边框文本框位置和续排正确，但浮动文本框内第一段“浮动文本框”未加粗；导出后 Word 中链接断开，第二个框为空 |
 | [C10-02 题注](https://quirekit.github.io/docx-bench/probes/C10-02/index.md#libreoffice) | 常用 | 丢失 | 题注章节号显示为“Error: Reference source not found”；往返后 Word 中显示“错误!文档中没有指定样式的文字” |
 | [C10-03 交叉引用](https://quirekit.github.io/docx-bench/probes/C10-03/index.md#libreoffice) | 常用 | 丢失 | 图、表题注的交叉引用显示 Error: Reference source not found；往返后仍为错误文字 |
 | [C14-01 拼音指南](https://quirekit.github.io/docx-bench/probes/C14-01/index.md#libreoffice) | 常用 | 丢失 | 拼音只显示零散字母（如 n、ng、è），大部分拼音字符缺失；往返后拼音文字同样残缺 |
@@ -389,7 +442,7 @@
 | [C02-09 中文版式](https://quirekit.github.io/docx-bench/probes/C02-09/index.md#libreoffice) | 常用 | 部分 | 标点挤压未生效；关闭“允许标点溢出”与“按中文习惯控制首尾字符”两段仍按默认排；关闭自动调整的段仍加空；往返后这三处段落设置丢失 |
 | [C03-02 文档默认格式与正文样式](https://quirekit.github.io/docx-bench/probes/C03-02/index.md#libreoffice) | 常用 | 部分 | 显示正确；往返后“无基准样式段落”的字距与断行变为普通正文的样子 |
 | [C04-06 项目符号](https://quirekit.github.io/docx-bench/probes/C04-06/index.md#libreoffice) | 常用 | 部分 | 显示：第五级宋体●项目符号变成小圆点，图片符号略大；往返：图片项目符号放大约一倍、所在行距变大 |
-| [C07-06 单元格边距、垂直对齐与文字方向](https://quirekit.github.io/docx-bench/probes/C07-06/index.md#libreoffice) | 常用 | 部分 | “旋转 90 度”中文字符直立堆叠而非侧躺；往返后“竖排文字”变为整体旋转 |
+| [C07-06 单元格边距、垂直对齐与文字方向](https://quirekit.github.io/docx-bench/probes/C07-06/index.md#libreoffice) | 常用 | 部分 | “旋转 90 度”中文字符直立堆叠而非侧躺，数字“90”方向颠倒；往返后“竖排文字”变为整体旋转 |
 | [C07-10 表格对齐与缩进](https://quirekit.github.io/docx-bench/probes/C07-10/index.md#libreoffice) | 常用 | 部分 | 显示正确；往返后右对齐表格向右超出右边距约 9 像素 |
 | [C08-05 预设形状与填充线条](https://quirekit.github.io/docx-bench/probes/C08-05/index.md#libreoffice) | 常用 | 部分 | 星形双线边框显示为粗单线；往返后星形边框同样变为粗单线 |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md#libreoffice) | 常用 | 部分 | 浮动圆角矩形右移、阴影缺失，正文从其右侧也绕排；往返后矩形文本框移到右侧、阴影丢失 |
@@ -402,17 +455,17 @@
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#libreoffice) | 常用 | 部分 | e 的上标中负号移入分子（-t/τ）；往返后同样改为 -t/τ，x+1 间距变化 |
 | [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md#libreoffice) | 常用 | 部分 | 分段函数中对齐符“&”作为字面字符显示；往返后对齐丢失、改为左对齐 |
 | [C13-05 积分、求和与极限](https://quirekit.github.io/docx-bench/probes/C13-05/index.md#libreoffice) | 常用 | 部分 | 积分上下限改为上下方放置，n(n+1) 括号显示异常；往返后 lim 变斜体、二重积分缩为行内尺寸 |
-| [C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md#libreoffice) | 一般 | 丢失 | 首字悬挂显示成正文内下沉（未伸入左页边距）；往返后首字下沉与悬挂都变成段首大字 |
-| [C10-06 计算域与 IF 域](https://quirekit.github.io/docx-bench/probes/C10-06/index.md#libreoffice) | 一般 | 丢失 | 往返后嵌套 IF 域结果变为“3”和“FORMULA” |
+| [C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md#libreoffice) | 一般 | 丢失 | 界面中首字悬挂仍显示成正文内下沉（未伸入左页边距，首字带灰色域底纹属界面标记）；往返后首字下沉与悬挂都变成段首大字 |
+| [C10-06 计算域与 IF 域](https://quirekit.github.io/docx-bench/probes/C10-06/index.md#libreoffice) | 一般 | 丢失 | 计算结果与 IF 域正确；表头与“域代码示例：”加粗未显示（非检查点）；往返后嵌套 IF 域结果变为“3”和“FORMULA” |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#libreoffice) | 一般 | 丢失 | 带圈字符未显示；往返后带圈字符丢失 |
 | [C14-05 合并字符](https://quirekit.github.io/docx-bench/probes/C14-05/index.md#libreoffice) | 一般 | 丢失 | 合并字符内容未显示；往返后内容丢失 |
 | [C05-07 行号](https://quirekit.github.io/docx-bench/probes/C05-07/index.md#libreoffice) | 一般 | 部分 | 本节行号正确，但行号扩散到全文每一页并把页眉空行也计数；往返后 Word 中全文各节都带行号 |
 | [C07-08 浮动表格与文字环绕](https://quirekit.github.io/docx-bench/probes/C07-08/index.md#libreoffice) | 一般 | 部分 | 显示正确；往返后第二个表格右移、环绕换行位置变化 |
 | [C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#libreoffice) | 一般 | 部分 | 栏定位框错位并与段落框重叠，字符定位框内文字未显示；往返后栏定位框错位 |
 | [C08-04 裁剪、旋转与翻转](https://quirekit.github.io/docx-bench/probes/C08-04/index.md#libreoffice) | 一般 | 部分 | 方向正确；按旋转后外框撑高行，表格布局与 Word 不同；往返后同样变化 |
-| [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#libreoffice) | 一般 | 部分 | 渐变缺失为纯红，拱形字与第一行重叠，波形字被放大；往返后拱形与波形形状改变 |
-| [C10-05 日期与文档属性域](https://quirekit.github.io/docx-bench/probes/C10-05/index.md#libreoffice) | 一般 | 部分 | 往返后关键词属性分隔符由“;”变为“,” |
-| [C10-07 邮件合并域](https://quirekit.github.io/docx-bench/probes/C10-07/index.md#libreoffice) | 一般 | 部分 | 往返后称呼由“先生”变为“女” |
+| [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#libreoffice) | 一般 | 部分 | 界面：第一行渐变缺失为纯红；拱形字弧度很小并紧贴第一行；波形字被放大、几乎无波形；往返后拱形与波形形状改变 |
+| [C10-05 日期与文档属性域](https://quirekit.github.io/docx-bench/probes/C10-05/index.md#libreoffice) | 一般 | 部分 | 域结果与格式正确；文件名域显示截图时打开的副本名“benchui-C10-350000.docx”（测试环境所致，不计）；关键词分隔符显示为“,”（Word 为“;”）；往返后关键词属性分隔符由“;”变为“,” |
+| [C10-07 邮件合并域](https://quirekit.github.io/docx-bench/probes/C10-07/index.md#libreoffice) | 一般 | 部分 | 合并域显示正确；“域代码示例：”加粗未显示（非检查点）；往返后称呼由“先生”变为“女” |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#libreoffice) | 一般 | 部分 | 分隔线与续排正确，缺“（转下页）”，编号为带圈⑦–⑩；往返后编号同样错误且通知丢失 |
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#libreoffice) | 一般 | 部分 | 显示正确；往返后花括号组被拆成两段（ABCD 与“双行”分开） |
 | [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md#libreoffice) | 一般 | 部分 | 文本框与整节竖排均正确；往返后文本框下方说明段变成分散对齐 |
@@ -420,7 +473,7 @@
 | [C17-01 限制编辑与只读推荐](https://quirekit.github.io/docx-bench/probes/C17-01/index.md#libreoffice) | 一般 | 部分 | 页面内容一致；导出丢失只读推荐（writeProtection recommended），并新增“标记为最终”自定义属性 |
 | [C17-02 兼容模式](https://quirekit.github.io/docx-bench/probes/C17-02/index.md#libreoffice) | 一般 | 部分 | 显示与 Word 一致；导出丢失 spaceForUL、doNotLeaveBackslashAlone、useFELayout 兼容选项，Word 中外观未见变化 |
 | [C17-03 文档属性与自定义属性](https://quirekit.github.io/docx-bench/probes/C17-03/index.md#libreoffice) | 一般 | 部分 | 关键词分隔符显示为逗号；导出丢失类别属性，关键词分隔符改变，自定义“页数上限”由整数变为浮点 |
-| [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#libreoffice) | 冷门 | 部分 | 显示正确；往返后表格单元格“1 第一列”变为“第一列 1” |
+| [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#libreoffice) | 冷门 | 部分 | 段落方向、阿拉伯文连写、混排顺序与 RTL 表格列序正确，但表格单元格“1 第一列”显示为“第一列 1”；往返后同样为“第一列 1” |
 
 ### 往返扣分项截图
 

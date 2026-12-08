@@ -19,16 +19,16 @@ C12 审阅 · 一般
 | [WPS 桌面版](#wps) | 偏差 | 可编辑（约定） | 保留 | 保留 |
 | [QuireKit Classic](#classic) | 正确 | 部分 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
-| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [MROffice](#mroffice) | 正确 | — | 待复核 | 待复核 |
+| [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
 | [ONLYOFFICE](#onlyoffice) | 正确 | — | 保留 | 保留 |
-| [docx-editor](#docx-editor) | 待复核 | 可编辑 | 保留 | 保留 |
+| [docx-editor](#docx-editor) | 正确 | 可编辑 | 保留 | 保留 |
 | [OfficeCLI](#officecli) | 正确 | — | 保留 | 保留 |
-| [Univer](#univer) | 待复核 | — | 丢失 | 丢失 |
-| [JitWord](#jitword) | 待复核 | — | 部分 | 部分 |
+| [Univer](#univer) | 错误 | — | 丢失 | 丢失 |
+| [JitWord](#jitword) | 正确 | — | 部分 | 部分 |
 
 编辑一栏已按导出核对调整：界面里改成了、但导出的 DOCX 没带上改动，记为“部分”。“往返·原样”是打开后直接保存，“往返·编辑后”是改过后保存，再用 Word 打开核对。
 
@@ -74,17 +74,6 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C12/p04.webp)
 
-### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
-
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
-
-**显示与往返**：依据界面与带页边批注的 PDF（pages-markup）：插入行与删除行整行着色并带下划线/删除线
-
-*LibreOffice 显示 (p04)*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
-- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p04.webp)
-
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
 显示: 正确 · 编辑: — · 往返·原样: 待复核 · 往返·编辑后: 待复核
@@ -96,11 +85,22 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
 - ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C12/p04.webp)
 
+### [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) 26.8.3
+
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
+
+**显示与往返**：界面：插入行与删除行整行着色并带下划线/删除线
+
+*LibreOffice 显示 (p04)*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![LibreOffice p04](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p04.webp)
+
 ### [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) 0.20.1
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据带页边批注的 PDF（pages-markup）：插入行与删除行以下划线/删除线标示
+**显示与往返**：编辑器渲染：插入行与删除行以下划线/删除线标示并带修订竖线（无整行底色）
 
 *WordCraft 显示 (p04)*
 
@@ -122,7 +122,7 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: —
 
-**显示与往返**：依据转换器 PDF：插入行与删除行整行着色并带下划线/删除线
+**显示与往返**：界面：插入行与删除行整行着色并带下划线/删除线
 
 *Euro-Office 显示 (p04)*
 
@@ -142,9 +142,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [docx-editor](https://quirekit.github.io/docx-bench/products/docx-editor/index.md) 2.43.0
 
-显示: 待复核 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: 可编辑 · 往返·原样: 保留 · 往返·编辑后: 保留
 
-**显示与往返**：导出保留两处表格行插入删除修订
+**显示与往返**：界面：插入行浅蓝底带下划线、删除行粉底带删除线，与 Word 一致；无修订竖线
 
 **编辑操作**（界面判定 可编辑）：在 Changes 面板对“Inserted table row 新增项目”点 × 拒绝，待处理 16 → 15，插入的行已移除
 
@@ -171,9 +171,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [Univer](https://quirekit.github.io/docx-bench/products/univer/index.md) 1.6.3
 
-显示: 待复核 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
+显示: 错误 · 编辑: — · 往返·原样: 丢失 · 往返·编辑后: 丢失
 
-**显示与往返**：导出中表格行 w:ins/w:del 丢失，插入行保留、删除行被直接删掉
+**显示与往返**：界面：插入行按普通文字显示，删除行内容消失只剩一条空行，修订标记全无
 
 *Univer 显示 (p04)*
 
@@ -188,9 +188,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [JitWord](https://quirekit.github.io/docx-bench/products/jitword/index.md) 4.4
 
-显示: 待复核 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: 部分
+显示: 正确 · 编辑: — · 往返·原样: 部分 · 往返·编辑后: 部分
 
-**显示与往返**：显示待在界面中查看；导出中行级插入/删除标记（w:trPr 内的 w:ins/w:del）丢失，单元格文字的插入/删除修订保留，Word 中外观一致
+**显示与往返**：界面：插入行绿色下划线、删除行红色删除线；无整行底色与修订竖线
 
 *JitWord 显示 (p01)*
 
