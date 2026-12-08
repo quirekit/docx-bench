@@ -62,8 +62,8 @@ items:
   - {probe: C14-02, dim: display, status: fixed, date: 2026-12-09, zh: 带圈字符, en: Enclosed characters}
   # C14-03/C14-06: w:eastAsianLayout vert and tbRl sections need writing-mode layout. Left open.
   - {probe: C14-03, dim: display, status: todo, zh: 纵横混排, en: Horizontal in vertical}
-  # C14-04: w:eastAsianLayout combine is only preserved; needs model, two-line inline layout and a dialog. Left open.
-  - {probe: C14-04, dim: display, status: todo, zh: 双行合一, en: Two lines in one}
+  # C14-04: w:eastAsianLayout combine runs grouped into one node, drawn as two half-size rows with brackets in Canvas and SVG, editable in Home › Asian layout › Two lines in one (quirekit 717281b158).
+  - {probe: C14-04, dim: display, status: fixed, date: 2026-12-09, zh: 双行合一, en: Two lines in one}
   # C14-05: EQ \o\ad with \s\up/\do rows drawn in Canvas and SVG, editable in Home › Asian layout › Combine characters (quirekit b6fc3deaad).
   - {probe: C14-05, dim: display, status: fixed, date: 2026-12-09, zh: 合并字符, en: Combine characters}
   - {probe: C14-06, dim: display, status: todo, zh: 竖排文字, en: Vertical text}
