@@ -60,8 +60,8 @@ items:
   - {probe: C12-03, dim: display, status: todo, zh: 移动修订的显示与导出, en: Display and export of move revisions}
   # C14-02: EQ \o\ac drawn from the formatted instruction in Canvas and SVG, editable in Home › Enclose characters (quirekit 7582ccc35e).
   - {probe: C14-02, dim: display, status: fixed, date: 2026-12-09, zh: 带圈字符, en: Enclosed characters}
-  # C14-03/C14-06: w:eastAsianLayout vert and tbRl sections need writing-mode layout. Left open.
-  - {probe: C14-03, dim: display, status: todo, zh: 纵横混排, en: Horizontal in vertical}
+  # C14-03: w:eastAsianLayout vert groups rotated 90° counterclockwise in horizontal lines in Canvas and SVG, editable in Home › Asian layout › Horizontal in vertical (quirekit f4ac48b68e).
+  - {probe: C14-03, dim: display, status: fixed, date: 2026-12-09, zh: 纵横混排, en: Horizontal in vertical}
   # C14-04: w:eastAsianLayout combine runs grouped into one node, drawn as two half-size rows with brackets in Canvas and SVG, editable in Home › Asian layout › Two lines in one (quirekit 717281b158).
   - {probe: C14-04, dim: display, status: fixed, date: 2026-12-09, zh: 双行合一, en: Two lines in one}
   # C14-05: EQ \o\ad with \s\up/\do rows drawn in Canvas and SVG, editable in Home › Asian layout › Combine characters (quirekit b6fc3deaad).
