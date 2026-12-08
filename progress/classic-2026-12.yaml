@@ -69,7 +69,8 @@ items:
   - {probe: C14-05, dim: display, status: fixed, date: 2026-12-09, zh: 合并字符, en: Combine characters}
   # C14-06: needs a vertical-rl body paginator (sections tbRl: columns right to left across pages, caret and selection) — a project of its own under the View/Engine no-growth gate; the eaVert text box could reuse the table cell writing-mode frame but alone does not cover the probe. Left open.
   - {probe: C14-06, dim: display, status: todo, zh: 竖排文字, en: Vertical text}
-  - {probe: C16-01, dim: display, status: todo, zh: 从右到左文字与混排顺序, en: Right-to-left text and mixed-direction order}
+  # C16-01: w:rtl runs keep the RTL paragraph level so mixed Arabic/English/numbers and the closing period order as Word; Canvas draws RTL text with direction rtl; w:bidiVisual mirrors column order, editable in Table settings › Layout › Table direction (quirekit 2d2c625468). Narrow RTL table alignment/indent still LTR, unverified in Word.
+  - {probe: C16-01, dim: display, status: fixed, date: 2026-12-09, zh: 从右到左文字与混排顺序, en: Right-to-left text and mixed-direction order}
   # Editing: common features not yet editable
   - {probe: C06-04, dim: edit, status: fixed, date: 2026-12-06,
      zh: 页码格式与起始页码设置不生效, en: Page number format and start value have no effect}
