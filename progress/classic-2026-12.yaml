@@ -58,8 +58,8 @@ items:
   - {probe: C10-08, dim: display, status: fixed, date: 2026-12-08, zh: 索引首条被拆开, en: The first index entry is split}
   # C12-03: shown as plain insert/delete and exported without moveFrom/moveTo; needs move pairs in the revision model (side-session note c14-c12-remaining-analysis.md). Left open.
   - {probe: C12-03, dim: display, status: todo, zh: 移动修订的显示与导出, en: Display and export of move revisions}
-  # C14-02/C14-05: result-less EQ fields (\o, \s) render nothing; needs an EQ layout in classic/field plus enclose/combine dialogs (note c14-c12-remaining-analysis.md). Left open.
-  - {probe: C14-02, dim: display, status: todo, zh: 带圈字符, en: Enclosed characters}
+  # C14-02: EQ \o\ac drawn from the formatted instruction in Canvas and SVG, editable in Home › Enclose characters (quirekit 7582ccc35e).
+  - {probe: C14-02, dim: display, status: fixed, date: 2026-12-09, zh: 带圈字符, en: Enclosed characters}
   # C14-03/C14-06: w:eastAsianLayout vert and tbRl sections need writing-mode layout. Left open.
   - {probe: C14-03, dim: display, status: todo, zh: 纵横混排, en: Horizontal in vertical}
   # C14-04: w:eastAsianLayout combine is only preserved; needs model, two-line inline layout and a dialog. Left open.
