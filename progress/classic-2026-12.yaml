@@ -13,8 +13,8 @@ items:
      zh: 二、四级编号后文字起点比 Word 靠左, en: Text after level-2 and level-4 numbers starts left of where Word puts it}
   - {probe: C09-01, dim: display, status: fixed, date: 2026-12-06,
      zh: 图表第三系列颜色、坐标轴刻度间隔与 Word 不同, en: Chart third-series colour and axis tick interval differ from Word}
-  # C07-09: border conflict fixed in quirekit (weight = width x style number, verified in Word with swapped colours). Stripe shading patterns (horzStripe) still paint as a solid fill; needs a pattern fill in the display list and both backends.
-  - {probe: C07-09, dim: display, status: todo,
+  # C07-09: border conflict fixed in quirekit 68d9150174; stripe/cross shading painted as Word's 8x8 hatch bitmaps in Canvas and SVG, editable in Table settings › Cell (quirekit 55cc33d8e5).
+  - {probe: C07-09, dim: display, status: fixed, date: 2026-12-08,
      zh: 冲突边框没有按 Word 规则取胜，横条纹底纹显示为纯色, en: Conflicting borders do not resolve as in Word; banded shading shows as a solid colour}
   # C03-04: shading seams fixed (quirekit e4e253ff4b). The "Chinese not bold" part is Word's SimHei synthetic bold; Classic already strokes it like Word's PDF, same rasterization cause as C15-01.
   - {probe: C03-04, dim: display, status: fixed, date: 2026-12-07,
