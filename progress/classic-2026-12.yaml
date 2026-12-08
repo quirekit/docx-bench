@@ -22,7 +22,7 @@ items:
   # C05-04: body measured at the widest column, narrower columns narrow their lines through page-wrap feedback; Page › Columns edits each column's width and spacing (quirekit 133f73f4dd).
   - {probe: C05-04, dim: display, status: fixed, date: 2026-12-09,
      zh: 不等宽分栏的第二栏折行宽度不对, en: In unequal-width columns the second column wraps at the wrong width}
-  # C08-03: see side-session note float-positioning-handover.md; the anchor paragraph swings between columns and Word's rule must be measured in Word first.
+  # C08-03: see side-session note float-positioning-handover.md; the anchor paragraph swings between columns. Word's rule is still unmeasured: Word automation would not open the probe variants (box removed / box lowered) on 2026-12-09, so whether this is column balancing or an anchor-overflow rule is open. Left open.
   - {probe: C08-03, dim: display, status: todo,
      zh: 锚定在右栏的文本框所在段落首行留在左栏, en: The first line of a paragraph anchoring a right-column text box stays in the left column}
   # C08-04: measured in Word 2026-12-08 (side-session note c08-04-rotated-picture-in-cell.md): a 90-degree inline picture takes its swapped size (needs effectExtent in the drawing model), a 30-degree one is clipped to the cell border box (needs a cell clip in the table paint model). Left open: too large for this pass.
