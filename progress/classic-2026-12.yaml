@@ -40,8 +40,8 @@ items:
      zh: 修订颜色按类型而非按作者区分, en: Tracked changes are coloured by type instead of by author}
   - {probe: C13-01, dim: display, status: fixed, date: 2026-12-07,
      zh: 行内公式斜分式字号偏小, en: Skewed fractions in inline equations are too small}
-  # C13-03: fraction sizes fixed in quirekit 79612af3b8; tall display formulas still overflow their line box (canvas line height), left open.
-  - {probe: C13-03, dim: display, status: todo,
+  # C13-03: fraction sizes fixed in quirekit 79612af3b8; grid lines grown by formulas now centre their content and script fractions keep script size (quirekit 748e4f9017). Baseline gaps within 1.5pt of Word.
+  - {probe: C13-03, dim: display, status: fixed, date: 2026-12-08,
      zh: 嵌套分式字号与公式间距偏紧, en: Nested fractions shrink too far and equation spacing is tight}
   # C15-01: Classic's synthetic bold stroke already matches Word's PDF (0.12pt + size/50); the thin look comes from how the reference is rasterized. Needs a target before thickening further.
   - {probe: C15-01, dim: display, status: todo,
