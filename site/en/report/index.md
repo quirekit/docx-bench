@@ -6,7 +6,7 @@ The same Word documents were opened in 13 editors to check three things: does th
 
 ## 1. Conclusions
 
-- **WPS Office (desktop) is the only product close to Word**: display 91.4, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
+- **WPS Office (desktop) is the only product close to Word**: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
 - **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
 - **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
 - **Round trip is generally better than display**: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).
@@ -18,7 +18,7 @@ Total = display : editing : round trip = 5 : 3 : 2. Within each dimension, probe
 
 | Editor | Total | Display | Editing | Round trip | Display (common) | Display (ordinary) | Display (rare) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| WPS Office (desktop) | 95.4 | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 |
+| WPS Office (desktop) | 96.7 | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 |
 | QuireKit Classic | 84.9 | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 |
 | WPS Office (web) | 82.2 | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 |
 | LibreOffice | 80.1 | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 |
@@ -42,7 +42,7 @@ The editing column shows the interface verdicts, before the export-check downgra
 
 | Editor | Display: Correct / Deviation / Wrong / Missing | Editing: Editable / Partial / Preserved only / Damaged / Unavailable | Round trip: Preserved / Partial / Lost / Corrupted |
 | --- | --- | --- | --- |
-| WPS Office (desktop) | 97 / 20 / 0 / 0 | full credit by convention | 228 / 6 / 0 / 0 |
+| WPS Office (desktop) | 102 / 15 / 0 / 0 | full credit by convention | 228 / 6 / 0 / 0 |
 | WPS Office (web) | 86 / 25 / 5 / 1 | 42 / 17 / 11 / 3 / 1 | 228 / 10 / 0 / 0 |
 | QuireKit Classic | 88 / 16 / 6 / 6 | 68 / 29 / 12 / 1 / 7 (117 probes) | 232 / 2 / 0 / 0 |
 | LibreOffice | 80 / 21 / 12 / 4 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
@@ -92,7 +92,7 @@ These are only a few representative examples. Every one of the 121 probes has th
 
 Only facts measured in this round, in total-score order. Each product has one figure of the problems its note names: Word on the left, the product on the right, with the display verdict beside each title. Per-probe notes are in `verdicts/C*.csv` and `edit/<product>.csv`; screenshots of every item are on the product and probe pages of the website.
 
-- **WPS Office (desktop)**: only 13 deviations among common probes, with no wrong or missing items. The deviations concentrate on equation math-font fallback, pie-chart labels moved outside, and deletions not shown inline. [![Typical display problems of WPS Office (desktop): Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)
+- **WPS Office (desktop)**: only 8 deviations among common probes, with no wrong or missing items. The deviations concentrate on table border conflicts, pie-chart labels moved outside, deletions not shown inline, and continued long footnotes. [![Typical display problems of WPS Office (desktop): Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)
 - **QuireKit Classic**: 88.7 on common display probes; round trip preserves almost everything. The problems are the comma-style emphasis mark, unequal-width columns, gradient and pattern fills on shapes, legacy VML shapes, and tracked changes coloured by type instead of by author. On editing, 10 common items, including header/footer page-number settings, gutter and section-break type, are not yet "Editable"; they are in the backlog and being fixed. [![Typical display problems of QuireKit Classic: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-classic.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-classic.webp)
 - **WPS Office (web)**: display is close to the desktop version, but a "continuous" section break is treated as next page, and the export lowers the compatibility mode to Word 2010, so after reopening the last line of justified paragraphs and the spacing between Asian and Latin text change. Editing lacks entry points for distributed alignment, phonetic guides and others. [![Typical display problems of WPS Office (web): Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-kdocs.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-kdocs.webp)
 - **LibreOffice**: the most complete set of editing entry points (61 of 73 common probes editable). On display, captions and cross-references show "Error: Reference source not found", footnotes do not restart numbering per page, and Asian typography (punctuation compression, line-breaking rule switches) has no effect; round trip has 9 Lost and 33 Partial items. [![Typical display problems of LibreOffice: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-libreoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-libreoffice.webp)

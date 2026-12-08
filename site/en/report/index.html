@@ -37,7 +37,7 @@ The method, scoring and fairness conventions are in <a href="https://github.com/
 Every screenshot, exported file and verdict is in this round's folder, so the whole process can be repeated.</p>
 <h2 id="1-conclusions">1. Conclusions</h2>
 <ul>
-<li><strong>WPS Office (desktop) is the only product close to Word</strong>: display 91.4, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).</li>
+<li><strong>WPS Office (desktop) is the only product close to Word</strong>: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).</li>
 <li><strong>Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip</strong>: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.</li>
 <li><strong>The new wave of open-source and AI editors varies widely</strong>: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.</li>
 <li><strong>Round trip is generally better than display</strong>: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).</li>
@@ -63,11 +63,11 @@ A probe judged "Editable" in the interface counts as "Partial" if the DOCX expor
 <tbody>
 <tr>
 <td>WPS Office (desktop)</td>
-<td>95.4</td>
-<td>91.4</td>
+<td>96.7</td>
+<td>93.9</td>
 <td>100.0</td>
 <td>98.5</td>
-<td>91.0</td>
+<td>94.4</td>
 <td>92.9</td>
 <td>83.3</td>
 </tr>
@@ -210,7 +210,7 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <tbody>
 <tr>
 <td>WPS Office (desktop)</td>
-<td>97 / 20 / 0 / 0</td>
+<td>102 / 15 / 0 / 0</td>
 <td>full credit by convention</td>
 <td>228 / 6 / 0 / 0</td>
 </tr>
@@ -308,7 +308,7 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <p>Only facts measured in this round, in total-score order. Each product has one figure of the problems its note names: Word on the left, the product on the right, with the display verdict beside each title. Per-probe notes are in <code>verdicts/C*.csv</code> and <code>edit/&lt;product&gt;.csv</code>; screenshots of every item are on the product and probe pages of the website.</p>
 <ul>
 <li>
-<p><strong>WPS Office (desktop)</strong>: only 13 deviations among common probes, with no wrong or missing items. The deviations concentrate on equation math-font fallback, pie-chart labels moved outside, and deletions not shown inline.</p>
+<p><strong>WPS Office (desktop)</strong>: only 8 deviations among common probes, with no wrong or missing items. The deviations concentrate on table border conflicts, pie-chart labels moved outside, deletions not shown inline, and continued long footnotes.</p>
 <p><a href="/docx-bench/img/overview/en/evidence-wps.webp" class="zoom"><img alt="Typical display problems of WPS Office (desktop): Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-wps.webp" /></a></p>
 </li>
 <li>

@@ -19,7 +19,7 @@ Each dimension is scored out of 100. Probes are weighted common 3, ordinary 2, r
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **95.4** | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 | 12.1.29182 |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
 | 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
 | 3 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
 | 4 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
@@ -37,7 +37,7 @@ Each dimension is scored out of 100. Probes are weighted common 3, ordinary 2, r
 
 ## Key findings
 
-- **WPS Office (desktop) is the only product close to Word**: display 91.4, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
+- **WPS Office (desktop) is the only product close to Word**: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
 - **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
 - **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
 - **Round trip is generally better than display**: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).
@@ -115,7 +115,7 @@ When the tester also builds a tested product, its verdicts invite doubt, so the 
 3. **Evidence for every verdict.** Each probe page has Word's reference screenshot, each product's screenshot, before/after edit screenshots and a written reason. All verdicts, test files and scripts are on [GitHub](https://github.com/quirekit/docx-bench), so anyone can re-test.
 4. **Blind review.** Display verdicts went through a blind round: screenshots shuffled, product names replaced by letters, re-judged by two independent judges, with disagreements settled by a third. No bias in Classic's favour was found; Classic's original score was 0.3 points lower than the blind one. The original verdicts were stricter, not looser, on most competitors, and the ranking did not change after re-scoring. See the [blind pilot record](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/blind-pilot.zh-CN.md) (Chinese).
 5. **Exported edits are checked by program.** Making a change in the UI is not enough: 73 XML assertions check whether the change actually exists in the exported DOCX. This applies to every product alike, and Classic lost among the most points from it (editing 79.5 → 76.0).
-6. **No exemption for Classic.** Every Classic deduction is public on its [product page](https://quirekit.github.io/docx-bench/en/products/classic/index.md) like any other, and its issues are tracked in a [backlog](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md) (Chinese). Classic scores 84.9, behind WPS Office (desktop) at 95.4, and its display score is below WPS Office (web).
+6. **No exemption for Classic.** Every Classic deduction is public on its [product page](https://quirekit.github.io/docx-bench/en/products/classic/index.md) like any other, and its issues are tracked in a [backlog](https://github.com/quirekit/docx-bench/blob/main/results/2026-12-05/classic-backlog.zh-CN.md) (Chinese). Classic scores 84.9, behind WPS Office (desktop) at 96.7, and its display score is below WPS Office (web).
 7. **No penalty for incidental differences.** Page count, page breaks moving and glyph substitution from missing fonts are recorded but not penalised, so no product loses points to the test machine's fonts.
 8. **Products reusing an engine are handled separately.** Products such as Euro-Office and ElyDoc that reuse a mature engine are only sampled to confirm whether they match that engine, and are not scored twice.
 9. **Replaceable weights.** The weights and the 5:3:2 split are our choice, so the unweighted raw counts and every verdict are published for anyone to recompute.
@@ -137,6 +137,7 @@ If you build or use one of these products and think a verdict is wrong, please o
 Correction log:
 
 - 2026-12-07, MROffice: the display of the 6 review probes had no screenshots and was not scored; it was re-tested and judged from new screenshots (2 correct, 3 deviated, 1 pending review). For the Chinese typography and document settings files the edited export did not contain the edit (the first cannot take input in page view, the second is read-only protected by the file itself), so the edited half of the round trip changed from preserved to pending review. The review file's export still redirects to a sign-in page while signed in and the cause is unclear, so its round trip stays pending review; counted as export failed, MROffice would total about 78.0 with the same rank. After the correction its total moves from 79.1 to 79.0.
+- 2026-12-09, WPS Office (desktop): the 5 equation probes (C13-01 to C13-05) had been marked “Deviation” due to math-font fallback on the test machine, and the site and overview figures picked the PDF-export renders (which had missing-font mojibake) instead of the UI screenshots. Under the rule that glyph substitution from missing fonts is not penalised—matching how WPS Office (web) was judged—all 5 items are corrected to “Correct” and switched to the UI screenshots. Display moves from 91.4 to 93.9 and total from 95.4 to 96.7 with the same rank.
 
 ## Products not covered
 
@@ -580,7 +581,7 @@ The same Word documents were opened in 13 editors to check three things: does th
 
 ## 1. Conclusions
 
-- **WPS Office (desktop) is the only product close to Word**: display 91.4, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
+- **WPS Office (desktop) is the only product close to Word**: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
 - **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
 - **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
 - **Round trip is generally better than display**: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).
@@ -592,7 +593,7 @@ Total = display : editing : round trip = 5 : 3 : 2. Within each dimension, probe
 
 | Editor | Total | Display | Editing | Round trip | Display (common) | Display (ordinary) | Display (rare) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| WPS Office (desktop) | 95.4 | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 |
+| WPS Office (desktop) | 96.7 | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 |
 | QuireKit Classic | 84.9 | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 |
 | WPS Office (web) | 82.2 | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 |
 | LibreOffice | 80.1 | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 |
@@ -616,7 +617,7 @@ The editing column shows the interface verdicts, before the export-check downgra
 
 | Editor | Display: Correct / Deviation / Wrong / Missing | Editing: Editable / Partial / Preserved only / Damaged / Unavailable | Round trip: Preserved / Partial / Lost / Corrupted |
 | --- | --- | --- | --- |
-| WPS Office (desktop) | 97 / 20 / 0 / 0 | full credit by convention | 228 / 6 / 0 / 0 |
+| WPS Office (desktop) | 102 / 15 / 0 / 0 | full credit by convention | 228 / 6 / 0 / 0 |
 | WPS Office (web) | 86 / 25 / 5 / 1 | 42 / 17 / 11 / 3 / 1 | 228 / 10 / 0 / 0 |
 | QuireKit Classic | 88 / 16 / 6 / 6 | 68 / 29 / 12 / 1 / 7 (117 probes) | 232 / 2 / 0 / 0 |
 | LibreOffice | 80 / 21 / 12 / 4 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
@@ -666,7 +667,7 @@ These are only a few representative examples. Every one of the 121 probes has th
 
 Only facts measured in this round, in total-score order. Each product has one figure of the problems its note names: Word on the left, the product on the right, with the display verdict beside each title. Per-probe notes are in `verdicts/C*.csv` and `edit/<product>.csv`; screenshots of every item are on the product and probe pages of the website.
 
-- **WPS Office (desktop)**: only 13 deviations among common probes, with no wrong or missing items. The deviations concentrate on equation math-font fallback, pie-chart labels moved outside, and deletions not shown inline. [![Typical display problems of WPS Office (desktop): Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)
+- **WPS Office (desktop)**: only 8 deviations among common probes, with no wrong or missing items. The deviations concentrate on table border conflicts, pie-chart labels moved outside, deletions not shown inline, and continued long footnotes. [![Typical display problems of WPS Office (desktop): Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wps.webp)
 - **QuireKit Classic**: 88.7 on common display probes; round trip preserves almost everything. The problems are the comma-style emphasis mark, unequal-width columns, gradient and pattern fills on shapes, legacy VML shapes, and tracked changes coloured by type instead of by author. On editing, 10 common items, including header/footer page-number settings, gutter and section-break type, are not yet "Editable"; they are in the backlog and being fixed. [![Typical display problems of QuireKit Classic: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-classic.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-classic.webp)
 - **WPS Office (web)**: display is close to the desktop version, but a "continuous" section break is treated as next page, and the export lowers the compatibility mode to Word 2010, so after reopening the last line of justified paragraphs and the spacing between Asian and Latin text change. Editing lacks entry points for distributed alignment, phonetic guides and others. [![Typical display problems of WPS Office (web): Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-kdocs.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-kdocs.webp)
 - **LibreOffice**: the most complete set of editing entry points (61 of 73 common probes editable). On display, captions and cross-references show "Error: Reference source not found", footnotes do not restart numbering per page, and Asian typography (punctuation compression, line-breaking rule switches) has no effect; round trip has 9 Lost and 33 Partial items. [![Typical display problems of LibreOffice: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-libreoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-libreoffice.webp)
@@ -750,33 +751,33 @@ Results reflect only the versions tested on 5–6 December 2026. Source: QuireKi
 
 This round found 46 shortcomings in QuireKit Classic. We are closing them, common and ordinary features first, and tick each one here as its fix lands.
 
-**22 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
+**29 / 46** fixed on QuireKit main · updated 2026-12-08 · tested version main 0402ffd43f
 
 A tick means the fix has landed in QuireKit's code, not that the benchmark has confirmed it. The scores on this site stay those of the tested version; fixed items are re-tested in the next round and only then counted. Rare features are scheduled as needed.
 
-## Display: common and ordinary features 7 / 27
+## Display: common and ordinary features 12 / 27
 
 - Comma-style emphasis marks are not shown[C01-09 Emphasis mark](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Text after level-2 and level-4 numbers starts left of where Word puts it[C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
+- Conflicting borders do not resolve as in Word; banded shading shows as a solid colour[C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-08
 - Chart third-series colour and axis tick interval differ from Word[C09-01 Column chart and bar chart](https://quirekit.github.io/docx-bench/en/probes/C09-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Pie chart data label positions differ from Word[C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Paragraph formatting changes have no change bar[C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Skewed fractions in inline equations are too small[C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
+- Nested fractions shrink too far and equation spacing is tight[C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-08
+- Outline[C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#classic)OrdinaryFixed, to be re-tested next round · 2026-12-09
+- Lines indented around a drop cap[C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#classic)OrdinaryFixed, to be re-tested next round · 2026-12-08
 - Table style first column and total row Chinese text not bold; thin gaps in header row shading[C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md#classic)OrdinaryFixed, to be re-tested next round · 2026-12-07
+- The first index entry is split[C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#classic)OrdinaryFixed, to be re-tested next round · 2026-12-08
 - In unequal-width columns the second column wraps at the wrong width[C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#classic)CommonTo do
-- Conflicting borders do not resolve as in Word; banded shading shows as a solid colour[C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#classic)CommonTo do
 - Gradient and pattern fills[C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#classic)CommonTo do
 - Legacy VML shapes[C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#classic)CommonTo do
 - Tracked changes are coloured by type instead of by author[C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#classic)CommonTo do
-- Nested fractions shrink too far and equation spacing is tight[C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#classic)CommonTo do
 - Synthetic bold inside content controls looks too thin[C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md#classic)CommonTo do
-- Outline[C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#classic)OrdinaryTo do
-- Lines indented around a drop cap[C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#classic)OrdinaryTo do
 - Positioning and wrapping of floating tables[C07-08 Floating tables and text wrapping](https://quirekit.github.io/docx-bench/en/probes/C07-08/index.md#classic)OrdinaryTo do
 - The first line of a paragraph anchoring a right-column text box stays in the left column[C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#classic)OrdinaryTo do
 - A rotated picture moves out of its table cell[C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#classic)OrdinaryTo do
 - WordArt fills[C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#classic)OrdinaryTo do
-- The first index entry is split[C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#classic)OrdinaryTo do
 - Display and export of move revisions[C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#classic)OrdinaryTo do
 - Enclosed characters[C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#classic)OrdinaryTo do
 - Horizontal in vertical[C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#classic)OrdinaryTo do
@@ -804,13 +805,13 @@ A tick means the fix has landed in QuireKit's code, not that the benchmark has c
 - Export fails after setting a text box to move with text[C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#classic)OrdinaryFixed, to be re-tested next round · 2026-12-06
 - The font list lacks SimHei and Arial[C01-01 Separate East Asian and Latin fonts](https://quirekit.github.io/docx-bench/en/probes/C01-01/index.md#classic)CommonTo do
 
-## Export: changed in the UI but not fully exported 3 / 5
+## Export: changed in the UI but not fully exported 5 / 5
 
+- Raised character position is not in the export[C01-05 Superscript and subscript, raised and lowered position](https://quirekit.github.io/docx-bench/en/probes/C01-05/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-08
 - Condensed character spacing is not in the export[C01-06 Character spacing and scale](https://quirekit.github.io/docx-bench/en/probes/C01-06/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
+- The hanging indent is written to the adjacent paragraph[C02-02 Indent](https://quirekit.github.io/docx-bench/en/probes/C02-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-08
 - Row-level centring remains and may override the table's right alignment[C07-10 Table alignment and indent](https://quirekit.github.io/docx-bench/en/probes/C07-10/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Word cannot open the export after editing the footnote and endnote document[C11-01 Footnote number format and per-page restart](https://quirekit.github.io/docx-bench/en/probes/C11-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
-- Raised character position is not in the export[C01-05 Superscript and subscript, raised and lowered position](https://quirekit.github.io/docx-bench/en/probes/C01-05/index.md#classic)CommonTo do
-- The hanging indent is written to the adjacent paragraph[C02-02 Indent](https://quirekit.github.io/docx-bench/en/probes/C02-02/index.md#classic)CommonTo do
 
 ---
 
@@ -859,13 +860,13 @@ Benchmark · ranked #1 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **95.4** | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 | 12.1.29182 |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
 
-only 13 deviations among common probes, with no wrong or missing items. The deviations concentrate on equation math-font fallback, pie-chart labels moved outside, and deletions not shown inline.
+only 8 deviations among common probes, with no wrong or missing items. The deviations concentrate on table border conflicts, pie-chart labels moved outside, deletions not shown inline, and continued long footnotes.
 
 Results reflect only the version tested. Later updates to WPS Office (desktop) are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (20 below full marks, 97 full marks)
+## Display deductions (15 below full marks, 102 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -877,11 +878,6 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#wps) | Common | Deviation | Pie labels for 乙, 丙 and 丁 move outside the slices with leader lines; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md#wps) | Common | Deviation | Continuation across pages takes effect, but the footnote area on the continuation page still has a short separator and the “(continued on next page)” notice is missing; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
 | [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md#wps) | Common | Deviation | Judged in the interface (all markup): inserted rows display inline, and deletions are not inline and are only listed in the right comment box; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#wps) | Ordinary | Deviation | Gradient and wave are correct, the arch text is clearly smaller with less curvature; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
 | [C09-04 Scatter chart](https://quirekit.github.io/docx-bench/en/probes/C09-04/index.md#wps) | Ordinary | Deviation | Maximum of the vertical axis is 10 (Word: 12), and the points and trendline are correct; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#wps) | Ordinary | Deviation | Continuation takes effect, but the continuation separator does not follow the text-area width, and the continuation page body is empty; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
@@ -934,31 +930,6 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
 - ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
-
-*C13-01 Inline equation · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
-- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
-
-*C13-02 Display equations and equation numbers · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
-
-*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C13/p03.webp)
-
-*C13-04 Matrix and piecewise function · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
-
-*C13-05 Integral, summation and limit · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
-- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
 
 *C08-10 WordArt · Display Deviation*
 

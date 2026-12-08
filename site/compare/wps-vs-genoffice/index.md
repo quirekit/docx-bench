@@ -4,10 +4,10 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **95.4** | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 | 12.1.29182 |
+| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
 | 2 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) | **77.2** | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 | 0.14.96 |
 
-下表只列两者判定不同的探针（70 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 桌面版 领先 201 分权重，GenOffice 领先 25 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（71 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 桌面版 领先 207 分权重，GenOffice 领先 22 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,9 +70,10 @@
 | [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md) | 常用 | 正确 | 偏差 | 同 |  | 部分 | 保留 |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 同 |  | 部分 | 保留 |
-| [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md) | 常用 | 偏差 | 错误 | 同 |  | 同 |  |
-| [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
-| [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md) | 常用 | 偏差 | 错误 | 可编辑（约定） | 受损 | 同 |  |
+| [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md) | 常用 | 正确 | 错误 | 同 |  | 同 |  |
+| [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
+| [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md) | 常用 | 正确 | 错误 | 可编辑（约定） | 受损 | 同 |  |
+| [C13-05 积分、求和与极限](https://quirekit.github.io/docx-bench/probes/C13-05/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C14-03 纵横混排](https://quirekit.github.io/docx-bench/probes/C14-03/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md) | 一般 | 正确 | 错误 | 同 |  | 同 |  |
@@ -578,11 +579,11 @@
 - ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
 - ![GenOffice p01](https://quirekit.github.io/docx-bench/img/genoffice/C13/p01.webp)
 
-*C13-02 显示公式与公式编号：显示*
+*C13-03 分式、根式、上下标：显示*
 
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
-- ![GenOffice p02](https://quirekit.github.io/docx-bench/img/genoffice/C13/p02.webp)
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
+- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C13/p03.webp)
+- ![GenOffice p03](https://quirekit.github.io/docx-bench/img/genoffice/C13/p03.webp)
 
 *C13-04 矩阵与分段函数：显示*
 
@@ -593,6 +594,12 @@
 *C13-04 矩阵与分段函数：编辑后*
 
 - ![GenOffice 编辑后](https://quirekit.github.io/docx-bench/img/genoffice/C13/edit/C13-04-after.webp)
+
+*C13-05 积分、求和与极限：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
+- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
+- ![GenOffice p05](https://quirekit.github.io/docx-bench/img/genoffice/C13/p05.webp)
 
 *C14-02 带圈字符：显示*
 

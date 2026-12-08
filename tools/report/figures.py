@@ -26,7 +26,7 @@ INK, MUTED, LINE = (23, 27, 38), (102, 110, 128), (214, 218, 226)
 TONES = {"正确": (31, 122, 77), "偏差": (138, 90, 0), "错误": (180, 35, 24), "缺失": (180, 35, 24)}
 # Probes shown for each product in the report's product notes, matching what each note says.
 EVIDENCE = {
-    "wps": ["C13-02", "C09-03", "C12-01", "C13-04"],
+    "wps": ["C07-09", "C09-03", "C12-01", "C11-02"],
     "kdocs": ["C01-03", "C01-12", "C08-03", "C08-08"],
     "classic": ["C01-09", "C05-04", "C08-05", "C08-12"],
     "libreoffice": ["C10-02", "C10-03", "C11-01", "C02-09"],
@@ -74,6 +74,8 @@ def first_page(rnd: Round, probe: Probe, product_id: str | None) -> Path | None:
         return None
     # Some web editors were judged from screenshots of their own UI where their PDF export paginates differently.
     folder = rnd.results / (product.folder or product.id) / cat.name
+    if product_id == "wps" and probe.category == "C13":
+        return find(folder / "ui", names[0]) or find(folder / "pages", names[0])
     return find(folder / "pages", names[0]) or find(folder / "ui", names[0])
 
 

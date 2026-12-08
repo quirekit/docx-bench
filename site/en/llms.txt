@@ -6,7 +6,7 @@ QuireKit builds document editors (QuireKit Classic is one of the tested products
 
 ## Total scores (out of 100; display : editing : round trip = 5 : 3 : 2)
 
-1. WPS Office (desktop) 12.1.29182: total 95.4, display 91.4, editing 100.0, round trip 98.5
+1. WPS Office (desktop) 12.1.29182: total 96.7, display 93.9, editing 100.0, round trip 98.5
 2. QuireKit Classic main 0402ffd43f: total 84.9, display 84.3, editing 76.0, round trip 99.7
 3. WPS Office (web) 2026-12: total 82.2, display 85.0, editing 67.1, round trip 97.7
 4. LibreOffice 26.8.3: total 80.1, display 76.9, editing 86.3, round trip 78.7

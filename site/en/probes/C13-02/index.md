@@ -16,7 +16,7 @@ C13 Equation · Common
 
 | Editor | Display | Editing | Round trip · as opened | Round trip · after editing |
 | --- | --- | --- | --- | --- |
-| [WPS Office (desktop)](#wps) | Deviation | Editable (by convention) | Preserved | Preserved |
+| [WPS Office (desktop)](#wps) | Correct | Editable (by convention) | Preserved | Preserved |
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Deviation | Editable | Preserved | — |
@@ -34,9 +34,9 @@ The editing column applies the export check: a change made in the UI but missing
 
 ### [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) 12.1.29182
 
-Display: Deviation · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Editable (by convention) · Round trip · as opened: Preserved · Round trip · after editing: Preserved
 
-**Display and round trip**: The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph
+**Display and round trip**: 界面结构正确，数字与上标因测试机缺数学字体回退为斜体（字体替换不扣分；PDF 乱码只出现在导出）；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落
 
 WPS Office (desktop) is credited full editing by convention as the reference line of a mature office suite; edits were not performed probe by probe.
 

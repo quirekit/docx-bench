@@ -37,7 +37,7 @@
 所有截图、导出文件和逐项判定都在本目录下，可按同一流程复测。</p>
 <h2 id="_1">一、结论</h2>
 <ul>
-<li><strong>WPS 桌面版是唯一接近 Word 的产品</strong>：显示 91.4 分，局部编辑后在 Word 中逐页一致。WPS 网页版显示 85.0，排第二，但编辑入口比桌面版少一截（67.1）。</li>
+<li><strong>WPS 桌面版是唯一接近 Word 的产品</strong>：显示 93.9 分，局部编辑后在 Word 中逐页一致。WPS 网页版显示 85.0，排第二，但编辑入口比桌面版少一截（67.1）。</li>
 <li><strong>成熟内核里，LibreOffice 编辑最强、ONLYOFFICE 往返偏弱</strong>：LibreOffice 编辑 86.3，常用探针几乎都有入口；ONLYOFFICE 显示 67.8，下划线线型、分散对齐、着重号、拼音、文档网格这类中文常用格式缺得多，往返也常把它们一起丢掉。</li>
 <li><strong>新一批开源与 AI 编辑器差距很大</strong>：QuireKit Classic、WordCraft、MROffice、GenOffice 显示在 69～84 分，常用格式大体可用，问题集中在图表、浮动对象、公式和中文版式；docx-editor 显示 77.2，但编辑多为“仅保留”；Univer、OfficeCLI、JitWord 显示低于 56 分。</li>
 <li><strong>往返普遍比显示好</strong>：多数产品保存时不重写没改过的部分，Word 重开基本完好。例外是 JitWord、Univer 与 LibreOffice（往返 50.5、73.1、78.7）。</li>
@@ -63,11 +63,11 @@
 <tbody>
 <tr>
 <td>WPS 桌面版</td>
-<td>95.4</td>
-<td>91.4</td>
+<td>96.7</td>
+<td>93.9</td>
 <td>100.0</td>
 <td>98.5</td>
-<td>91.0</td>
+<td>94.4</td>
 <td>92.9</td>
 <td>83.3</td>
 </tr>
@@ -210,7 +210,7 @@ OfficeCLI 没有编辑界面，编辑分来自它的命令行 <code>set</code> �
 <tbody>
 <tr>
 <td>WPS 桌面版</td>
-<td>97 / 20 / 0 / 0</td>
+<td>102 / 15 / 0 / 0</td>
 <td>按约定记满分</td>
 <td>228 / 6 / 0 / 0</td>
 </tr>
@@ -308,7 +308,7 @@ OfficeCLI 没有编辑界面，编辑分来自它的命令行 <code>set</code> �
 <p>只写本轮测到的事实，按总分排列。每个产品附一张截图：取文字里点名的问题，左为 Word，右为该产品，标题旁是显示判定。逐项说明见 <code>verdicts/C*.csv</code> 与 <code>edit/&lt;产品&gt;.csv</code>，每项的截图见网站的产品页与探针页。</p>
 <ul>
 <li>
-<p><strong>WPS 桌面版</strong>：常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。</p>
+<p><strong>WPS 桌面版</strong>：常用探针只有 8 项偏差，没有错误或缺失。偏差集中在表格边框冲突、饼图标签外移、删除修订不在行内显示和跨页长脚注。</p>
 <p><a href="/docx-bench/img/overview/zh/evidence-wps.webp" class="zoom"><img alt="WPS 桌面版 的典型显示问题：左为 Word，右为该产品" src="/docx-bench/img/overview/zh/evidence-wps.webp" /></a></p>
 </li>
 <li>

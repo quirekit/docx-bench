@@ -16,7 +16,7 @@ Out of 100. Total = display × 0.5 + editing × 0.3 + round trip × 0.2; probes 
 
 | # | Editor | Version tested | Total | Display | Editing | Round trip |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/) | 12.1.29182 | **95.4** | 91.4 | 100.0 | 98.5 |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/) | 12.1.29182 | **96.7** | 93.9 | 100.0 | 98.5 |
 | 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/) | main 0402ffd43f | **84.9** | 84.3 | 76.0 | 99.7 |
 | 3 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/) | 2026-12 | **82.2** | 85.0 | 67.1 | 97.7 |
 | 4 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/) | 26.8.3 | **80.1** | 76.9 | 86.3 | 78.7 |
@@ -34,7 +34,7 @@ Out of 100. Total = display × 0.5 + editing × 0.3 + round trip × 0.2; probes 
 
 ## Key findings
 
-- **WPS Office (desktop) is the only product close to Word**: display 91.4, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
+- **WPS Office (desktop) is the only product close to Word**: display 93.9, and after local edits it matches Word page by page. WPS Office (web) is second on display at 85.0, but offers noticeably fewer editing entry points than the desktop version (67.1).
 - **Among mature engines, LibreOffice edits best and ONLYOFFICE is weaker on round trip**: LibreOffice scores 86.3 on editing, with an entry point for almost every common probe. ONLYOFFICE scores 67.8 on display; it lacks many formats common in Chinese documents, such as underline styles, distributed alignment, emphasis marks, phonetic guides and the document grid, and round trips often drop them as well.
 - **The new wave of open-source and AI editors varies widely**: QuireKit Classic, WordCraft, MROffice and GenOffice score 69–84 on display; common formatting mostly works, and the problems concentrate in charts, floating objects, equations and Asian typography. docx-editor scores 77.2 on display, but most of its editing is "Preserved only". Univer, OfficeCLI and JitWord score below 56 on display.
 - **Round trip is generally better than display**: most products do not rewrite unchanged parts when saving, so Word reopens the files essentially intact. The exceptions are JitWord, Univer and LibreOffice (round trip 50.5, 73.1 and 78.7).

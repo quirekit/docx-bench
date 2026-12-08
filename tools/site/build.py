@@ -124,7 +124,10 @@ def images(rnd: Round, out: Path) -> dict:
             shots = []
             from .data import pages as page_names
             for name in page_names(row["页码"])[:4] if row else []:
-                src = find(rnd.results / folder / cat / "pages", name) or find(rnd.results / folder / cat / "ui", name)
+                if product.id == "wps" and probe.category == "C13":
+                    src = find(rnd.results / folder / cat / "ui", name) or find(rnd.results / folder / cat / "pages", name)
+                else:
+                    src = find(rnd.results / folder / cat / "pages", name) or find(rnd.results / folder / cat / "ui", name)
                 if src:
                     w, h = webp(src, out / "img" / folder / probe.category / f"{name}.webp", PAGE_WIDTH, crop=probe.category not in WHOLE_PAGE)
                     shots.append((url(f"img/{folder}/{probe.category}/{name}.webp"), w, h, name))

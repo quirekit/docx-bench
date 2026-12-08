@@ -11,13 +11,13 @@ Benchmark · ranked #1 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **95.4** | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 | 12.1.29182 |
+| 1 | [WPS Office (desktop)](https://quirekit.github.io/docx-bench/en/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
 
-only 13 deviations among common probes, with no wrong or missing items. The deviations concentrate on equation math-font fallback, pie-chart labels moved outside, and deletions not shown inline.
+only 8 deviations among common probes, with no wrong or missing items. The deviations concentrate on table border conflicts, pie-chart labels moved outside, deletions not shown inline, and continued long footnotes.
 
 Results reflect only the version tested. Later updates to WPS Office (desktop) are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (20 below full marks, 97 full marks)
+## Display deductions (15 below full marks, 102 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -29,11 +29,6 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#wps) | Common | Deviation | Pie labels for 乙, 丙 and 丁 move outside the slices with leader lines; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
 | [C11-02 Long footnote continued across pages](https://quirekit.github.io/docx-bench/en/probes/C11-02/index.md#wps) | Common | Deviation | Continuation across pages takes effect, but the footnote area on the continuation page still has a short separator and the “(continued on next page)” notice is missing; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
 | [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md#wps) | Common | Deviation | Judged in the interface (all markup): inserted rows display inline, and deletions are not inline and are only listed in the right comment box; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
-| [C13-05 Integral, summation and limit](https://quirekit.github.io/docx-bench/en/probes/C13-05/index.md#wps) | Common | Deviation | The interface structure is correct, the math font falls back, and digits and superscripts display as italic with slightly loose spacing (garbled text in the PDF appears only in the export); round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#wps) | Ordinary | Deviation | Gradient and wave are correct, the arch text is clearly smaller with less curvature; round trip: after saving in WPS, the file opens in Word identical page by page, and a local edit changes only the target paragraph |
 | [C09-04 Scatter chart](https://quirekit.github.io/docx-bench/en/probes/C09-04/index.md#wps) | Ordinary | Deviation | Maximum of the vertical axis is 10 (Word: 12), and the points and trendline are correct; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#wps) | Ordinary | Deviation | Continuation takes effect, but the continuation separator does not follow the text-area width, and the continuation page body is empty; round trip: after saving in WPS, Word opens it identically page by page; a local edit changes only the target paragraph |
@@ -86,31 +81,6 @@ Results reflect only the version tested. Later updates to WPS Office (desktop) a
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
 - ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
-
-*C13-01 Inline equation · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
-- ![WPS Office (desktop) p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
-
-*C13-02 Display equations and equation numbers · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![WPS Office (desktop) p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
-
-*C13-03 Fraction, radical, superscript/subscript · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
-- ![WPS Office (desktop) p03](https://quirekit.github.io/docx-bench/img/wps/C13/p03.webp)
-
-*C13-04 Matrix and piecewise function · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![WPS Office (desktop) p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
-
-*C13-05 Integral, summation and limit · Display Deviation*
-
-- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
-- ![WPS Office (desktop) p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
 
 *C08-10 WordArt · Display Deviation*
 

@@ -11,13 +11,13 @@
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **95.4** | 91.4 | 100.0 | 98.5 | 91.0 | 92.9 | 83.3 | 12.1.29182 |
+| 1 | [WPS 桌面版](https://quirekit.github.io/docx-bench/products/wps/index.md) | **96.7** | 93.9 | 100.0 | 98.5 | 94.4 | 92.9 | 83.3 | 12.1.29182 |
 
-常用探针只有 13 项偏差，没有错误或缺失。偏差集中在公式数学字体回退、饼图标签外移、删除修订不在行内显示。
+常用探针只有 8 项偏差，没有错误或缺失。偏差集中在表格边框冲突、饼图标签外移、删除修订不在行内显示和跨页长脚注。
 
 结果只代表测试时的版本。WPS 桌面版 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（20 项未得满分，97 项满分）
+## 显示扣分项（15 项未得满分，102 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -29,11 +29,6 @@
 | [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#wps) | 常用 | 偏差 | 饼图乙、丙、丁标签移到扇区外并带引导线；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md#wps) | 常用 | 偏差 | 跨页续排生效，续页脚注区仍是短分隔线，缺“（转下页）”通知；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md#wps) | 常用 | 偏差 | 界面（所有标记）判定：插入行内显示，删除不在行内、只在右侧批注框列出；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
-| [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#wps) | 常用 | 偏差 | 界面结构正确，数学字体回退，数字与上标显示为斜体、间距略散（PDF 乱码只出现在导出）；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
-| [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md#wps) | 常用 | 偏差 | 界面结构正确，数学字体回退，数字与上标显示为斜体、间距略散（PDF 乱码只出现在导出）；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
-| [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#wps) | 常用 | 偏差 | 界面结构正确，数学字体回退，数字与上标显示为斜体、间距略散（PDF 乱码只出现在导出）；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
-| [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md#wps) | 常用 | 偏差 | 界面结构正确，数学字体回退，数字与上标显示为斜体、间距略散（PDF 乱码只出现在导出）；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
-| [C13-05 积分、求和与极限](https://quirekit.github.io/docx-bench/probes/C13-05/index.md#wps) | 常用 | 偏差 | 界面结构正确，数学字体回退，数字与上标显示为斜体、间距略散（PDF 乱码只出现在导出）；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#wps) | 一般 | 偏差 | 渐变与波形正确，拱形字明显缩小、弧度较小；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C09-04 散点图](https://quirekit.github.io/docx-bench/probes/C09-04/index.md#wps) | 一般 | 偏差 | 纵轴最大值为 10（Word 为 12），点和拟合线正确；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#wps) | 一般 | 偏差 | 续排生效，续接分隔线未按版心宽，续排页正文为空；往返：WPS 保存后 Word 打开逐页一致，局部编辑只改目标段落 |
@@ -86,31 +81,6 @@
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p01.webp)
 - ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C12/p01.webp)
-
-*C13-01 行内公式 · 显示 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
-- ![WPS 桌面版 p01](https://quirekit.github.io/docx-bench/img/wps/C13/p01.webp)
-
-*C13-02 显示公式与公式编号 · 显示 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p02.webp)
-- ![WPS 桌面版 p02](https://quirekit.github.io/docx-bench/img/wps/C13/p02.webp)
-
-*C13-03 分式、根式、上下标 · 显示 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p03.webp)
-- ![WPS 桌面版 p03](https://quirekit.github.io/docx-bench/img/wps/C13/p03.webp)
-
-*C13-04 矩阵与分段函数 · 显示 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p04.webp)
-- ![WPS 桌面版 p04](https://quirekit.github.io/docx-bench/img/wps/C13/p04.webp)
-
-*C13-05 积分、求和与极限 · 显示 偏差*
-
-- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p05.webp)
-- ![WPS 桌面版 p05](https://quirekit.github.io/docx-bench/img/wps/C13/p05.webp)
 
 *C08-10 艺术字 · 显示 偏差*
 
