@@ -476,9 +476,11 @@ export async function writeCsv(target) {
     const body = await h.inspector('文本')
     await body.locator('button[aria-label="下标"]').click(); await h.page.waitForTimeout(400)
     const m1 = await h.marks(r.from + 1)
-    await h.selText('降低', 1)
+    // 判定行与说明文字也含“降低”，以示例句里的“降低 3 磅：”为锚点
+    const low = await after(h, '降低 3 磅：')
+    await h.selText('降低', 0, low)
     await h.fill((await h.inspector('文本')).locator('input[aria-label="位置"]'), 3)
-    const m2 = await h.marksOf('降低', 1)
+    const m2 = await h.marksOf('降低', 0, low)
     return { m1: m1.marks, m2: m2?.textStyle?.position }
   } }
   P['C01-06'] = { run: async h => {
@@ -599,14 +601,15 @@ export async function writeCsv(target) {
     return await pa(h, '段落是版面排列', 0, r.from - 2)
   } }
   P['C02-02'] = { run: async h => {
-    const a = (await h.find('首行缩进 2 字符')).to
-    const r = await h.find('排版引擎', 0, a)
+    // 判定行也含“首行缩进 2 字符”，以第一个示例的标签为锚点，取它之后的第二段示例
+    const a = (await h.find('左缩进 2 字符、右缩进 2 字符')).to
+    const r = await h.find('排版引擎', 1, a)
     await h.caret(r.from + 5)
     await h.inspector('段落')
     await sel(h, '特殊格式', '悬挂缩进')
     await h.fill(ins(h).locator('input[aria-label="特殊缩进值"]'), 2)
     await h.fill(ins(h).locator('input[aria-label="文本之前"]'), 3)
-    return await pa(h, '排版引擎', 0, a)
+    return await pa(h, '排版引擎', 1, a)
   } }
   P['C02-03'] = { run: async h => {
     const a = (await h.find('1.5 倍行距')).to

@@ -4,7 +4,7 @@
 # Mark an item fixed only when the fix has landed on QuireKit main; set date to the day it landed.
 round: 2026-12-05
 tested: main 0402ffd43f
-updated: 2026-12-07
+updated: 2026-12-08
 items:
   # Display: common and ordinary features
   - {probe: C01-09, dim: display, status: fixed, date: 2026-12-06,
@@ -89,10 +89,10 @@ items:
   - {probe: C02-09, dim: edit, status: fixed, date: 2026-12-07,
      zh: 文档级标点挤压没有设置入口, en: No setting for document-level punctuation compression}
   # Export check: edited in the UI but not fully in the exported DOCX
-  # C01-05: Classic exports w:position correctly; the edit script picked the wrong "降低" (selText('降低', 1) hits the 判定 line; the target is the third match).
-  - {probe: C01-05, dim: export, status: todo, zh: 字符位置提升没有带进导出, en: Raised character position is not in the export}
+  # C01-05: not a Classic bug; the edit script now anchors on the sample sentence, and a re-run of this export check reads 保留 (2026-12-08).
+  - {probe: C01-05, dim: export, status: fixed, date: 2026-12-08, zh: 字符位置提升没有带进导出, en: Raised character position is not in the export}
   - {probe: C01-06, dim: export, status: fixed, date: 2026-12-07, zh: 字符间距紧缩没有带进导出, en: Condensed character spacing is not in the export}
-  # C02-02: Classic exports the hanging indent on the paragraph that holds the caret; the edit script put the caret in the first example (find('首行缩进 2 字符') hits the 判定 line first).
-  - {probe: C02-02, dim: export, status: todo, zh: 悬挂缩进写到了相邻段落, en: The hanging indent is written to the adjacent paragraph}
+  # C02-02: not a Classic bug; the edit script now puts the caret in the first-line-indent sample, and a re-run of this export check reads 保留 (2026-12-08).
+  - {probe: C02-02, dim: export, status: fixed, date: 2026-12-08, zh: 悬挂缩进写到了相邻段落, en: The hanging indent is written to the adjacent paragraph}
   - {probe: C07-10, dim: export, status: fixed, date: 2026-12-07, zh: 行级居中残留，可能盖过表格右对齐, en: Row-level centring remains and may override the table's right alignment}
   - {probe: C11-01, dim: export, status: fixed, date: 2026-12-07, zh: 脚注与尾注文档编辑后的导出 Word 打不开, en: Word cannot open the export after editing the footnote and endnote document}
