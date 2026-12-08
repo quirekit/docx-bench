@@ -55,8 +55,8 @@ items:
   - {probe: C07-08, dim: display, status: fixed, date: 2026-12-09, zh: 浮动表格的定位与环绕, en: Positioning and wrapping of floating tables}
   # C08-10: partial 2026-12-09. w14 textFill (solid/gradient/none), textOutline and text shadow drawn in Canvas and SVG, round-tripped through DOCX, editable in the text panel's WordArt effects section (quirekit 9954a6ea17); first line matches ui/p10.png. Remaining: prstTxWarp arch/wave still drawn straight — needs a drawing textBody warp field, per-grapheme splitting of story text commands and a View Engine scale budget.
   - {probe: C08-10, dim: display, status: todo, zh: 艺术字的填充、轮廓、阴影与变形, en: WordArt fills, outlines, shadows and transforms}
-  # C08-12: blocked 2026-12-09. w:pict VML shapes import as preserved placeholders; needs a VML → drawing-model converter (rect/oval/roundrect/shapetype paths, v:fill gradients, v:shadow, v:textbox, v:line arrows, wrap) reusing the C08-05 gradient/shadow model.
-  - {probe: C08-12, dim: display, status: todo, zh: VML 旧式形状, en: Legacy VML shapes}
+  # C08-12: single w:pict shapes (rect, roundrect, oval, line, path shape; fills, gradients, strokes, arrows, shadow, textbox, w10:wrap) translated to native shapes, drawn in Canvas and SVG, editable in the shape toolbar; unedited shapes export as the original VML, edited ones as DrawingML (quirekit 9787892eed). Checked against ui/p12.png. Text still flows into the narrow gap right of the square-wrapped shape, where Word leaves it empty (general wrap rule, not VML).
+  - {probe: C08-12, dim: display, status: fixed, date: 2026-12-09, zh: VML 旧式形状, en: Legacy VML shapes}
   # C10-08: the INDEX instruction's w:tab was imported as result text; it now stays in the instruction (quirekit 200b4e62c7).
   - {probe: C10-08, dim: display, status: fixed, date: 2026-12-08, zh: 索引首条被拆开, en: The first index entry is split}
   # C12-03: moveFrom/moveTo drawn green with double strike/underline in Canvas and SVG, review panel labels 移出/移入; export already writes w:moveFrom/w:moveTo (quirekit 165a00edd6). Range markers (w:moveFromRangeStart w:name) still dropped on import, not written on export; pairing rule pending Word check.
