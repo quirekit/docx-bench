@@ -190,12 +190,19 @@ def fairness_zh(rnd: Round) -> str:
 <li><b>复用内核的产品单独处理。</b>Euro-Office、ElyDoc 这类复用成熟内核的产品，只抽样核对是否与原内核一致，结论写成“与某内核一致 / 不一致”，不重复计分。</li>
 <li><b>口径可替换。</b>权重和 5:3:2 是我们自定的口径，所以同时公开不加权的原始计数和逐项数据，读者可以用自己的口径重算。</li>
 </ol>
+<h2>探针范围与局限</h2>
+<p>探针范围有限：121 个探针由 AI 按我们给定的范围设计和执行，选的是市面上最常用的功能，以及多数人碰到过的冷门操作；无法还原 Word 的全部边缘情况，探针也可能不完整。得分只代表产品在这些探针上的表现，不等于完整的 DOCX 兼容性。</p>
+<p>往返只在第一段末尾做一处小改，测的是“小改之后其余内容会不会丢”；保留原始文件包、只重写被改部分的产品在这一维容易拿满分。大范围编辑后改动是否写进文件，由编辑维度的 73 条 XML 断言核对。</p>
 <h2>判定是怎么做的</h2>
 <p>显示与往返的逐项判定由 AI 判卷人（Claude）对照 Word 参考截图完成；编辑操作在各产品界面里逐项执行并截图，往返用 Word 打开导出文件核对。
 盲评就是为了检验这种方式会不会偏向测评方。判定标准见<a href="{url("method/")}">方法与计分</a>。</p>
 <h2>纠错</h2>
 <p>如果你是某个产品的开发者或用户，认为某项判定有误，请到 <a href="{REPO}/issues">GitHub Issues</a> 提出，附上截图或版本信息。
 核实后我们会更正数据并重新生成本站，修改记录保留在仓库历史里。产品更新后希望复测，也可以在 Issues 里告诉我们。</p>
+<p>更正记录：</p>
+<ul>
+<li>2026-12-07，MROffice：审阅类 6 个探针的显示原先缺截图未计分，补测后按新截图判定（2 正确、3 偏差、1 待复核）。中文特殊排版与文档级设置两份文件的编辑导出没有包含改动（前者页面视图下无法输入，后者文件本身为只读保护），往返的编辑一半由“保留”改为“待复核”。审阅类导出在已登录状态下仍跳转到登录页，无法判断原因，往返暂记待复核；若按无法导出计，MROffice 总分约 78.0，排名不变。更正后总分 79.1 → 79.0。</li>
+</ul>
 <h2>未覆盖的产品</h2>
 <p>永中 Office 没有 macOS 桌面版，本轮未测。有的产品许可禁止用于基准测试，本测评不包含这类产品。</p>"""
 
@@ -227,12 +234,19 @@ We publish the whole yardstick: test files, grading rules, the screenshots and r
 <li><b>Products reusing an engine are handled separately.</b> Products such as Euro-Office and ElyDoc that reuse a mature engine are only sampled to confirm whether they match that engine, and are not scored twice.</li>
 <li><b>Replaceable weights.</b> The weights and the 5:3:2 split are our choice, so the unweighted raw counts and every verdict are published for anyone to recompute.</li>
 </ol>
+<h2>Probe scope and limits</h2>
+<p>Probe coverage is limited: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.</p>
+<p>The round trip makes one small edit at the end of the first paragraph, so it tests whether the rest survives a small change; products that keep the original package and rewrite only the edited parts score full marks here easily. Whether larger edits reach the file is checked by the 73 XML assertions of the editing dimension.</p>
 <h2>How verdicts were made</h2>
 <p>Display and round-trip verdicts were made by an AI judge (Claude) against Word's reference screenshots; edits were performed in each product's UI and screenshotted, and round trips were checked by opening the exported files in Word.
 The blind review exists to test whether this approach favours the tester. The grading rules are on the <a href="{url("method/")}">method page</a>.</p>
 <h2>Corrections</h2>
 <p>If you build or use one of these products and think a verdict is wrong, please open a <a href="{REPO}/issues">GitHub issue</a> with a screenshot or version details.
 Once verified we correct the data and rebuild the site; the change history stays in the repository. If a product has been updated and you would like a re-test, tell us in Issues too.</p>
+<p>Correction log:</p>
+<ul>
+<li>2026-12-07, MROffice: the display of the 6 review probes had no screenshots and was not scored; it was re-tested and judged from new screenshots (2 correct, 3 deviated, 1 pending review). For the Chinese typography and document settings files the edited export did not contain the edit (the first cannot take input in page view, the second is read-only protected by the file itself), so the edited half of the round trip changed from preserved to pending review. The review file's export still redirects to a sign-in page while signed in and the cause is unclear, so its round trip stays pending review; counted as export failed, MROffice would total about 78.0 with the same rank. After the correction its total moves from 79.1 to 79.0.</li>
+</ul>
 <h2>Products not covered</h2>
 <p>Yozo Office has no macOS desktop version and was not tested this round. Products whose licence forbids benchmarking are not included.</p>"""
 

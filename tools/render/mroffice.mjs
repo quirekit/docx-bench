@@ -253,11 +253,10 @@ async function run(context, file) {
 
 const profile = resolve(import.meta.dirname, '../../.profiles/mroffice')
 // The sign-in window may still hold the profile, so use a plain context with the session cookies it saved.
-const browser = await chromium.launch({ headless: true })
-const context = await browser.newContext({ viewport: { width: 1500, height: 2200 }, deviceScaleFactor: 1.5, locale: 'zh-CN', acceptDownloads: true })
-// Session cookies saved by login.mjs while the sign-in window was open.
-const state = JSON.parse(await readFile(profile + '.state.json', 'utf8').catch(() => '{"cookies":[]}'))
-await context.addCookies(state.cookies)
+const browser = await chromium.launch({ headless: !process.env.HEADED })
+// Sign-in state saved by login.mjs while the sign-in window was open: cookies and the site's local storage.
+const state = JSON.parse(await readFile(profile + '.state.json', 'utf8').catch(() => '{"cookies":[],"origins":[]}'))
+const context = await browser.newContext({ viewport: { width: 1500, height: 2200 }, deviceScaleFactor: 1.5, locale: 'zh-CN', acceptDownloads: true, storageState: state })
 // Without the save-file picker the export falls back to an ordinary browser download.
 await context.addInitScript(() => { delete window.showSaveFilePicker })
 try {

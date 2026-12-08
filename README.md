@@ -7,6 +7,8 @@
 同一批 121 个 Word 特性探针，交给 WPS、LibreOffice、ONLYOFFICE、QuireKit Classic 等 13 款文档编辑器，以 Microsoft Word 为参照，逐项判定打开后的显示、界面里的编辑、保存后在 Word 里是否完好，每一项都附截图与原因。
 
 > **测试时间点**：2026-12-05 至 2026-12-06。各产品都在持续更新，结果只代表测试时的版本，不代表之后的表现。版本号见下表。
+>
+> **探针范围有限**：121 个探针由 AI 按我们给定的范围设计和执行，选的是市面上最常用的功能，以及多数人碰到过的冷门操作；无法还原 Word 的全部边缘情况，探针也可能不完整。得分只代表产品在这些探针上的表现，不等于完整的 DOCX 兼容性。
 
 ## 总分
 
@@ -18,7 +20,7 @@
 | 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/) | main 0402ffd43f | **84.9** | 84.3 | 76.0 | 99.7 |
 | 3 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/) | 2026-12 | **82.2** | 85.0 | 67.1 | 97.7 |
 | 4 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/) | 26.8.3 | **80.1** | 76.9 | 86.3 | 78.7 |
-| 5 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/) | 0.1.10 | **79.1** | 70.9 | 78.8 | 100.0 |
+| 5 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/) | 0.1.10 | **79.0** | 70.8 | 78.8 | 100.0 |
 | 6 | [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/) | 0.20.1 | **78.4** | 72.9 | 77.4 | 93.8 |
 | 7 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/) | 0.14.96 | **77.2** | 69.1 | 75.3 | 100.0 |
 | 8 | [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/) | 9.3.8 | **75.1*** | 66.7 | 80.1* | 88.6 |
@@ -101,6 +103,8 @@ python3 -m tools.site.build results/2026-12-05              # 重新生成网站
 The same 121 Word feature probes, opened in 13 document editors including WPS, LibreOffice, ONLYOFFICE and QuireKit Classic, and judged against Microsoft Word for display after opening, editing in the UI, and whether the saved file is intact in Word. Every verdict comes with screenshots and a reason.
 
 > **Point in time**: tested 2026-12-05 to 2026-12-06. Every product keeps changing; results reflect the versions below only, not later ones.
+>
+> **Limited probe coverage**: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.
 
 ### Total scores
 
@@ -112,7 +116,7 @@ Out of 100. Total = display × 0.5 + editing × 0.3 + round trip × 0.2; probes 
 | 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/) | main 0402ffd43f | **84.9** | 84.3 | 76.0 | 99.7 |
 | 3 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/) | 2026-12 | **82.2** | 85.0 | 67.1 | 97.7 |
 | 4 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/) | 26.8.3 | **80.1** | 76.9 | 86.3 | 78.7 |
-| 5 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/) | 0.1.10 | **79.1** | 70.9 | 78.8 | 100.0 |
+| 5 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/) | 0.1.10 | **79.0** | 70.8 | 78.8 | 100.0 |
 | 6 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/) | 0.20.1 | **78.4** | 72.9 | 77.4 | 93.8 |
 | 7 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/) | 0.14.96 | **77.2** | 69.1 | 75.3 | 100.0 |
 | 8 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/) | 9.3.8 | **75.1*** | 66.7 | 80.1* | 88.6 |

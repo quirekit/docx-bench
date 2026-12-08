@@ -20,7 +20,7 @@ C14 Special Chinese typography · Ordinary
 | [QuireKit Classic](#classic) | Missing | Unavailable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Missing | — | Lost | — |
-| [MROffice](#mroffice) | Missing | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Missing | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Missing | — | Partial | — |
 | [GenOffice](#genoffice) | Missing | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Preserved | — |
@@ -92,9 +92,9 @@ Display: Missing · Editing: — · Round trip · as opened: Lost · Round trip 
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: The content of the combined characters is not shown ("示例单位" and "合并字符示例" disappear).
+**Display and round trip**: 合并字符内容未显示（“示例单位”“合并字符示例”消失）；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
 
 *MROffice display (p05)*
 

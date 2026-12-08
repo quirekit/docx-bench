@@ -20,7 +20,7 @@ C12 Review · Common
 | [QuireKit Classic](#classic) | Deviation | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Partial | Partial |
 | [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
-| [MROffice](#mroffice) | Pending review | Partial | Pending review | Pending review |
+| [MROffice](#mroffice) | Deviation | Partial | Pending review | Pending review |
 | [WordCraft](#wordcraft) | Deviation | Partial | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Pending review | — | Partial | — |
@@ -119,9 +119,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Pending review · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Deviation · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: Judged in the interface; this round lacks interface screenshots (ui); the export menu for a document with tracked changes has two items, "Keep revision marks / Final version", and the script could not export, so the round trip remains to be rerun
+**Display and round trip**: 12-07 补测 pages：四位作者的修订都显示，但颜色按类型而非按作者区分；“实施日期另行通知”加粗未显示，只有格式修订标记；导出需登录，往返待补跑
 
 **Editing** (UI verdict: Partial): Review → Show Markup → Specific People can check only "Reviewer 甲", and then the "Accept" drop-down → Accept All Changes Shown accepts 甲's body insertions and deletions (including whole-paragraph insertion/deletion), while the changes of 乙 and 丙 are kept; but 甲's whole-row table insertion is not accepted, and in export that row's trPr still has 甲's w:ins.
 

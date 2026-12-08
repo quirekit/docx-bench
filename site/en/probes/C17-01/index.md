@@ -20,7 +20,7 @@ C17 Document-level settings · Ordinary
 | [QuireKit Classic](#classic) | Correct | — | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Pending review |
 | [LibreOffice](#libreoffice) | Correct | — | Partial | — |
-| [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Correct | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,9 +85,9 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: Page content matches, and the exception regions are highlighted; typing is rejected during editing, so read-only protection is respected; the as-opened and edited exports are both byte-identical to the original file, keeping documentProtection, read-only recommended, core/extended properties (Company/Manager), theme fonts and compatibility mode
+**Display and round trip**: 页面内容一致，例外区域有高亮；编辑时拒绝输入，遵守只读保护；原样与编辑导出均与原文件逐字节相同，保留 documentProtection、只读推荐、核心/扩展属性（Company/Manager）、主题字体与兼容模式；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
 
 *MROffice display (p01)*
 

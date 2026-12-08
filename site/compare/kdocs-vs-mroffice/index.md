@@ -5,9 +5,9 @@
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
-| 2 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 2 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 
-下表只列两者判定不同的探针（72 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 129 分权重，MROffice 领先 103 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（74 个），按维度标出各自的等级；相同的维度标“同”。加权计，WPS 网页版 领先 132 分权重，MROffice 领先 108 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -66,7 +66,9 @@
 | [C11-02 跨页续排的长脚注](https://quirekit.github.io/docx-bench/probes/C11-02/index.md) | 常用 | 偏差 | 错误 | 同 |  | 部分 | 保留 |
 | [C11-03 尾注位置](https://quirekit.github.io/docx-bench/probes/C11-03/index.md) | 常用 | 正确 | 错误 | 同 |  | 同 |  |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md) | 一般 | 偏差 | 错误 | 同 |  | 部分 | 保留 |
-| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 同 |  |
+| [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md) | 常用 | 偏差 | 正确 | 可编辑 | 部分 | 同 |  |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
+| [C12-04 表格行插入删除修订](https://quirekit.github.io/docx-bench/probes/C12-04/index.md) | 一般 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 同 |  |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md) | 常用 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md) | 常用 | 正确 | 偏差 | 不可用 | 部分 | 同 |  |
@@ -594,6 +596,18 @@
 
 - ![WPS 网页版 编辑后](https://quirekit.github.io/docx-bench/img/kdocs/C12/edit/C12-01-after.webp)
 - ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-01-after.webp)
+
+*C12-02 格式修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![WPS 网页版 p02](https://quirekit.github.io/docx-bench/img/kdocs/C12/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C12/p02.webp)
+
+*C12-04 表格行插入删除修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p04.webp)
+- ![WPS 网页版 p04](https://quirekit.github.io/docx-bench/img/kdocs/C12/p04.webp)
+- ![MROffice p04](https://quirekit.github.io/docx-bench/img/mroffice/C12/p04.webp)
 
 *C12-06 多作者：显示*
 

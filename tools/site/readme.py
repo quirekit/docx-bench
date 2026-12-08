@@ -39,6 +39,8 @@ def readme(rnd: Round) -> str:
 {SUMMARY}
 
 > **测试时间点**：2026-12-05 至 2026-12-06。各产品都在持续更新，结果只代表测试时的版本，不代表之后的表现。版本号见下表。
+>
+> **探针范围有限**：121 个探针由 AI 按我们给定的范围设计和执行，选的是市面上最常用的功能，以及多数人碰到过的冷门操作；无法还原 Word 的全部边缘情况，探针也可能不完整。得分只代表产品在这些探针上的表现，不等于完整的 DOCX 兼容性。
 
 ## 总分
 
@@ -152,6 +154,8 @@ def readme_en(rnd: Round) -> str:
 {SUMMARY_EN}
 
 > **Point in time**: tested 2026-12-05 to 2026-12-06. Every product keeps changing; results reflect the versions below only, not later ones.
+>
+> **Limited probe coverage**: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.
 
 ## Total scores
 

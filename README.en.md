@@ -7,6 +7,8 @@
 The same 121 Word feature probes, opened in 13 document editors including WPS, LibreOffice, ONLYOFFICE and QuireKit Classic, and judged against Microsoft Word for display after opening, editing in the UI, and whether the saved file is intact in Word. Every verdict comes with screenshots and a reason.
 
 > **Point in time**: tested 2026-12-05 to 2026-12-06. Every product keeps changing; results reflect the versions below only, not later ones.
+>
+> **Limited probe coverage**: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.
 
 ## Total scores
 
@@ -18,7 +20,7 @@ Out of 100. Total = display × 0.5 + editing × 0.3 + round trip × 0.2; probes 
 | 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/) | main 0402ffd43f | **84.9** | 84.3 | 76.0 | 99.7 |
 | 3 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/) | 2026-12 | **82.2** | 85.0 | 67.1 | 97.7 |
 | 4 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/) | 26.8.3 | **80.1** | 76.9 | 86.3 | 78.7 |
-| 5 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/) | 0.1.10 | **79.1** | 70.9 | 78.8 | 100.0 |
+| 5 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/) | 0.1.10 | **79.0** | 70.8 | 78.8 | 100.0 |
 | 6 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/) | 0.20.1 | **78.4** | 72.9 | 77.4 | 93.8 |
 | 7 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/) | 0.14.96 | **77.2** | 69.1 | 75.3 | 100.0 |
 | 8 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/) | 9.3.8 | **75.1*** | 66.7 | 80.1* | 88.6 |

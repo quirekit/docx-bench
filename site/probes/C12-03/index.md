@@ -20,7 +20,7 @@ C12 审阅 · 一般
 | [QuireKit Classic](#classic) | 偏差 | 不可用 | 部分 | 部分 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
 | [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
-| [MROffice](#mroffice) | 待复核 | — | 待复核 | 待复核 |
+| [MROffice](#mroffice) | 偏差 | — | 待复核 | 待复核 |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -93,9 +93,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
-显示: 待复核 · 编辑: — · 往返·原样: 待复核 · 往返·编辑后: 待复核
+显示: 偏差 · 编辑: — · 往返·原样: 待复核 · 往返·编辑后: 待复核
 
-**显示与往返**：界面中判定，本轮缺界面截图（ui）；带修订文档的导出菜单为“保留修订记录 / 最终稿”两项，脚本未能导出，往返待补跑
+**显示与往返**：12-07 补测 pages：丙段新旧位置都有标记，但按普通插入/删除样式显示（青绿下划线、红色删除线），不是 Word 的绿色双线移动样式；导出需登录，往返待补跑
 
 *MROffice 显示 (p03)*
 

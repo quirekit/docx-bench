@@ -20,7 +20,7 @@ C12 Review · Common
 | [QuireKit Classic](#classic) | Deviation | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Editable | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Deviation | Partial | Preserved | — |
-| [MROffice](#mroffice) | Pending review | Editable | Pending review | Pending review |
+| [MROffice](#mroffice) | Deviation | Editable | Pending review | Pending review |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Pending review | — | Preserved | — |
@@ -107,9 +107,9 @@ Display: Deviation · Editing: Partial · Round trip · as opened: Preserved · 
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Pending review · Editing: Editable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Deviation · Editing: Editable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: Judged in the interface; this round lacks interface screenshots (ui); the export menu for a document with tracked changes has two items, "Keep revision marks / Final version", and the script could not export, so the round trip remains to be rerun
+**Display and round trip**: 12-07 补测 pages：格式修订以紫色底纹与下划线标出，段落居中与首行缩进生效；“这几个字改为加粗”未显示加粗；导出需登录，往返待补跑
 
 **Editing** (UI verdict: Editable): With the cursor in "这几个字改为加粗", clicking Review → Accept current change removes the formatting change mark there, and the other two formatting changes remain; in the export the rPrChange is removed there and w:b is kept, and the other two rPrChange are unchanged
 

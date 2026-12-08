@@ -20,7 +20,7 @@ C17 文档级设置 · 一般
 | [QuireKit Classic](#classic) | 正确 | — | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 正确 | — | 保留 | 待复核 |
 | [LibreOffice](#libreoffice) | 正确 | — | 部分 | — |
-| [MROffice](#mroffice) | 正确 | — | 保留 | 保留 |
+| [MROffice](#mroffice) | 正确 | — | 保留 | 待复核 |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 正确 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -85,9 +85,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
-显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 正确 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
 
-**显示与往返**：页面内容一致，例外区域有高亮；编辑时拒绝输入，遵守只读保护；原样与编辑导出均与原文件逐字节相同，保留 documentProtection、只读推荐、核心/扩展属性（Company/Manager）、主题字体与兼容模式
+**显示与往返**：页面内容一致，例外区域有高亮；编辑时拒绝输入，遵守只读保护；原样与编辑导出均与原文件逐字节相同，保留 documentProtection、只读推荐、核心/扩展属性（Company/Manager）、主题字体与兼容模式；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
 
 *MROffice 显示 (p01)*
 

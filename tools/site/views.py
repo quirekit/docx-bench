@@ -115,7 +115,7 @@ def home(rnd: Round) -> str:
         hero = f"""<p class="eyebrow">Round 1 · tested 2026-12-05 to 2026-12-06</p>
 <h1>13 editors open the same Word documents.<br>Which ones display, edit and save them intact?</h1>
 <p class="lead">{e(content.summary())}</p>
-<p class="note">Results reflect only the versions tested at that time. Later updates to any product are not covered; future rounds will re-test.</p>
+<p class="note">Results reflect only the versions tested at that time. Later updates to any product are not covered; future rounds will re-test. Probe coverage is limited: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.</p>
 <div class="stats">
 <div><b>{len(rnd.probes)}</b><span>feature probes</span></div>
 <div><b>13</b><span>editors</span></div>
@@ -138,7 +138,7 @@ OfficeCLI has no editing UI; its edits were made on the command line."""
         hero = f"""<p class="eyebrow">第一轮 · 测试时间 2026-12-05 至 2026-12-06</p>
 <h1>13 款编辑器打开同一批 Word 文档，<br>显示、编辑、保存后谁还完好？</h1>
 <p class="lead">{e(content.summary())}</p>
-<p class="note">结果只代表测试当时各产品的版本。各产品之后的更新不在本次结果内，以后各轮测评会重新测。</p>
+<p class="note">结果只代表测试当时各产品的版本。各产品之后的更新不在本次结果内，以后各轮测评会重新测。探针范围有限：121 个探针由 AI 按我们给定的范围设计和执行，选的是市面上最常用的功能，以及多数人碰到过的冷门操作；无法还原 Word 的全部边缘情况，探针也可能不完整。得分只代表产品在这些探针上的表现，不等于完整的 DOCX 兼容性。</p>
 <div class="stats">
 <div><b>{len(rnd.probes)}</b><span>个特性探针</span></div>
 <div><b>13</b><span>款产品</span></div>

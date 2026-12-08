@@ -6,7 +6,7 @@
 
 同一批 121 个 Word 特性探针，交给 WPS、LibreOffice、ONLYOFFICE、QuireKit Classic 等 13 款文档编辑器，以 Microsoft Word 为参照，逐项判定打开后的显示、界面里的编辑、保存后在 Word 里是否完好，每一项都附截图与原因。
 
-结果只代表测试当时各产品的版本。各产品之后的更新不在本次结果内，以后各轮测评会重新测。
+结果只代表测试当时各产品的版本。各产品之后的更新不在本次结果内，以后各轮测评会重新测。探针范围有限：121 个探针由 AI 按我们给定的范围设计和执行，选的是市面上最常用的功能，以及多数人碰到过的冷门操作；无法还原 Word 的全部边缘情况，探针也可能不完整。得分只代表产品在这些探针上的表现，不等于完整的 DOCX 兼容性。
 
 - **121** 个特性探针
 - **13** 款产品
@@ -23,7 +23,7 @@
 | 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
 | 3 | [WPS 网页版](https://quirekit.github.io/docx-bench/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
 | 4 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
-| 5 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 5 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 | 6 | [WordCraft](https://quirekit.github.io/docx-bench/products/wordcraft/index.md) | **78.4** | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 | 0.20.1 |
 | 7 | [GenOffice](https://quirekit.github.io/docx-bench/products/genoffice/index.md) | **77.2** | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 | 0.14.96 |
 | 8 | [Euro-Office](https://quirekit.github.io/docx-bench/products/euro-office/index.md) | **75.1*** | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 | 9.3.8 |
@@ -120,6 +120,12 @@ QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是�
 8. **复用内核的产品单独处理。**Euro-Office、ElyDoc 这类复用成熟内核的产品，只抽样核对是否与原内核一致，结论写成“与某内核一致 / 不一致”，不重复计分。
 9. **口径可替换。**权重和 5:3:2 是我们自定的口径，所以同时公开不加权的原始计数和逐项数据，读者可以用自己的口径重算。
 
+## 探针范围与局限
+
+探针范围有限：121 个探针由 AI 按我们给定的范围设计和执行，选的是市面上最常用的功能，以及多数人碰到过的冷门操作；无法还原 Word 的全部边缘情况，探针也可能不完整。得分只代表产品在这些探针上的表现，不等于完整的 DOCX 兼容性。
+
+往返只在第一段末尾做一处小改，测的是“小改之后其余内容会不会丢”；保留原始文件包、只重写被改部分的产品在这一维容易拿满分。大范围编辑后改动是否写进文件，由编辑维度的 73 条 XML 断言核对。
+
 ## 判定是怎么做的
 
 显示与往返的逐项判定由 AI 判卷人（Claude）对照 Word 参考截图完成；编辑操作在各产品界面里逐项执行并截图，往返用 Word 打开导出文件核对。 盲评就是为了检验这种方式会不会偏向测评方。判定标准见[方法与计分](https://quirekit.github.io/docx-bench/method/index.md)。
@@ -127,6 +133,10 @@ QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是�
 ## 纠错
 
 如果你是某个产品的开发者或用户，认为某项判定有误，请到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 提出，附上截图或版本信息。 核实后我们会更正数据并重新生成本站，修改记录保留在仓库历史里。产品更新后希望复测，也可以在 Issues 里告诉我们。
+
+更正记录：
+
+- 2026-12-07，MROffice：审阅类 6 个探针的显示原先缺截图未计分，补测后按新截图判定（2 正确、3 偏差、1 待复核）。中文特殊排版与文档级设置两份文件的编辑导出没有包含改动（前者页面视图下无法输入，后者文件本身为只读保护），往返的编辑一半由“保留”改为“待复核”。审阅类导出在已登录状态下仍跳转到登录页，无法判断原因，往返暂记待复核；若按无法导出计，MROffice 总分约 78.0，排名不变。更正后总分 79.1 → 79.0。
 
 ## 未覆盖的产品
 
@@ -321,6 +331,8 @@ QuireKit 自己做文档编辑器（参评产品之一 QuireKit Classic 就是�
 
 QuireKit 由本仓库作者开发。为避免“自己出题自己判卷”：测试文件先于测评定稿并公开；判定标准逐条写死在文件元数据里； QuireKit 的失败与其他产品的失败用同一格式记录、同样公开；欢迎各厂商按同一流程复核并提交更正。
 
+**探针范围**：探针由 AI 按我们给定的范围设计和执行，选的是市面上最常用的功能，以及多数人碰到过的冷门操作。我们无法还原 Word 的全部边缘情况，探针也可能不完整；得分只代表产品在已有探针上的表现，不等于完整的 DOCX 兼容性。
+
 ## 2. 测试文件
 
 分三层。**公开集**进入本仓库并随仓库开源；**内部集**只在本机运行，只公开汇总数字，不公开文件。公开集又按用途分为回归集与留出集，对外分数只取留出集，见 2.5。
@@ -408,6 +420,8 @@ Classic 照常用回归集补功能。回归集分数可以随报告附上，供
 | 无法导出 | 产品不能导出 DOCX，或只能导出其他格式 |
 
 另用 XML 语义比较脚本统计原样导出与原文件的部件等价率，作为辅助数字。
+
+局部编辑只在第一段末尾改一处，测的是“小改之后其余内容会不会丢”；保留原始文件包、只重写被改部分的产品在这一维容易拿满分。大范围编辑后改动是否写进文件，由编辑维度的 XML 断言核对（3.2）。 局部编辑没有进入导出文件时，编辑导出这一半不判保留：查明是产品丢了改动的记丢失，否则记待复核并补测。脚本未能导出的文件同样先记待复核，补测后再计分。
 
 ### 3.4 综合文档的整体指标
 
@@ -580,7 +594,7 @@ Classic 照常用回归集补功能。回归集分数可以随报告附上，供
 | QuireKit Classic | 84.9 | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 |
 | WPS 网页版 | 82.2 | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 |
 | LibreOffice | 80.1 | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 |
-| MROffice | 79.1 | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 |
+| MROffice | 79.0 | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 |
 | WordCraft | 78.4 | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 |
 | GenOffice | 77.2 | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 |
 | Euro-Office | 75.1* | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 |
@@ -606,7 +620,7 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 | LibreOffice | 80 / 21 / 12 / 4 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
 | ONLYOFFICE | 67 / 23 / 15 / 12 | 55 / 11 / 1 / 0 / 7 | 169 / 39 / 22 / 0 |
 | Euro-Office | 64 / 22 / 16 / 12 | 抽样 9 项 | 97 / 12 / 8 / 0 |
-| MROffice | 63 / 29 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 224 / 0 / 0 / 0 |
+| MROffice | 65 / 32 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 214 / 0 / 0 / 0 |
 | WordCraft | 68 / 33 / 12 / 4 | 50 / 15 / 6 / 1 / 1 | 103 / 14 / 1 / 0 |
 | GenOffice | 66 / 28 / 20 / 3 | 44 / 26 / 3 / 1 / 0 | 242 / 0 / 0 / 0 |
 | docx-editor | 76 / 15 / 10 / 10 | 33 / 24 / 47 / 2 / 11（117 项） | 234 / 0 / 0 / 0 |
@@ -654,7 +668,7 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 - **QuireKit Classic**：显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。 [![QuireKit Classic 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)
 - **WPS 网页版**：显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。 [![WPS 网页版 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)
 - **LibreOffice**：编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。 [![LibreOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)
-- **MROffice**：往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。 [![MROffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)
+- **MROffice**：往返已判定的项目全部保留（未改动的部分逐字节不变）；审阅类导出失败、中文特殊排版与文档级设置的编辑导出未含改动，这些项记待复核。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。 [![MROffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)
 - **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。 [![WordCraft 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)
 - **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。 [![GenOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)
 - **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。 [![ONLYOFFICE / Euro-Office 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)
@@ -734,28 +748,28 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 
 本轮测评在 QuireKit Classic 上发现了 46 处短板。我们正在逐项补齐，常用与一般功能优先，每修好一项就在这里打钩。
 
-**20 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
+**22 / 46** 已在 QuireKit main 修复 · 更新于 2026-12-07 · 测试版本 main 0402ffd43f
 
 打钩表示修复已进入 QuireKit 代码，不代表测评已经确认。本站的分数仍是测试版本的分数；已修复的项在下一轮测评中复测，通过后才计入。冷门功能按需排期。
 
-## 显示：常用与一般功能 5 / 27
+## 显示：常用与一般功能 7 / 27
 
 - 逗号式着重号未显示[C01-09 着重号](https://quirekit.github.io/docx-bench/probes/C01-09/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
 - 二、四级编号后文字起点比 Word 靠左[C04-02 中文编号](https://quirekit.github.io/docx-bench/probes/C04-02/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
 - 图表第三系列颜色、坐标轴刻度间隔与 Word 不同[C09-01 柱形图与条形图](https://quirekit.github.io/docx-bench/probes/C09-01/index.md#classic)常用已修复，待下一轮复测 · 2026-12-06
+- 饼图数据标签位置与 Word 不同[C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
 - 段落格式修订没有修订竖线[C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
 - 行内公式斜分式字号偏小[C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#classic)常用已修复，待下一轮复测 · 2026-12-07
+- 表格样式的首列与汇总行中文未加粗，标题行底色有细缝[C03-04 表格样式与条件格式](https://quirekit.github.io/docx-bench/probes/C03-04/index.md#classic)一般已修复，待下一轮复测 · 2026-12-07
 - 不等宽分栏的第二栏折行宽度不对[C05-04 分栏](https://quirekit.github.io/docx-bench/probes/C05-04/index.md#classic)常用待修
 - 冲突边框没有按 Word 规则取胜，横条纹底纹显示为纯色[C07-09 边框冲突与单元格底纹](https://quirekit.github.io/docx-bench/probes/C07-09/index.md#classic)常用待修
 - 形状的渐变与图案填充、箭头阴影、双线边框[C08-05 预设形状与填充线条](https://quirekit.github.io/docx-bench/probes/C08-05/index.md#classic)常用待修
 - VML 旧式形状[C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md#classic)常用待修
-- 饼图数据标签位置与 Word 不同[C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#classic)常用待修
 - 修订颜色按类型而非按作者区分[C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#classic)常用待修
 - 嵌套分式字号与公式间距偏紧[C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#classic)常用待修
 - 内容控件里的合成加粗看起来不像加粗[C15-01 内容控件](https://quirekit.github.io/docx-bench/probes/C15-01/index.md#classic)常用待修
 - 空心、阴文、阳文文字效果[C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#classic)一般待修
 - 首字下沉避让行数[C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md#classic)一般待修
-- 表格样式的首列与汇总行中文未加粗，标题行底色有细缝[C03-04 表格样式与条件格式](https://quirekit.github.io/docx-bench/probes/C03-04/index.md#classic)一般待修
 - 浮动表格的定位与环绕[C07-08 浮动表格与文字环绕](https://quirekit.github.io/docx-bench/probes/C07-08/index.md#classic)一般待修
 - 锚定在右栏的文本框所在段落首行留在左栏[C08-03 定位基准](https://quirekit.github.io/docx-bench/probes/C08-03/index.md#classic)一般待修
 - 旋转图片越出单元格[C08-04 裁剪、旋转与翻转](https://quirekit.github.io/docx-bench/probes/C08-04/index.md#classic)一般待修
@@ -3890,13 +3904,13 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 1 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 
-往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。
+往返已判定的项目全部保留（未改动的部分逐字节不变）；审阅类导出失败、中文特殊排版与文档级设置的编辑导出未含改动，这些项记待复核。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。
 
 结果只代表测试时的版本。MROffice 之后的更新不在本次结果内；如认为某项判定有误，欢迎到 [GitHub Issues](https://github.com/quirekit/docx-bench/issues) 反馈。
 
-## 显示扣分项（48 项未得满分，63 项满分）
+## 显示扣分项（51 项未得满分，65 项满分）
 
 | 探针 | 层级 | 判定 | 原因 |
 | --- | --- | --- | --- |
@@ -3921,6 +3935,8 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 | [C08-02 环绕方式](https://quirekit.github.io/docx-bench/probes/C08-02/index.md#mroffice) | 常用 | 偏差 | 四周型、上下型、衬于文字下方、浮于文字上方正确，但紧密型与穿越型按矩形外框绕排、不贴合圆形轮廓，紧密型段末行被下方圆形的绕排区挤到右侧；“【…型】”加粗未显示 |
 | [C08-12 VML 旧式形状](https://quirekit.github.io/docx-bench/probes/C08-12/index.md#mroffice) | 常用 | 偏差 | VML 形状均显示，但矩形文本框被排到椭圆与三角形下方另起一行，浮动圆角矩形显示为直角 |
 | [C09-03 饼图与圆环图](https://quirekit.github.io/docx-bench/probes/C09-03/index.md#mroffice) | 常用 | 偏差 | 扇区、起始角与圆环内孔正确，但饼图与圆环图都缺少“类别：百分比”数据标签 |
+| [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md#mroffice) | 常用 | 偏差 | 12-07 补测 pages：格式修订以紫色底纹与下划线标出，段落居中与首行缩进生效；“这几个字改为加粗”未显示加粗；导出需登录，往返待补跑 |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md#mroffice) | 常用 | 偏差 | 12-07 补测 pages：四位作者的修订都显示，但颜色按类型而非按作者区分；“实施日期另行通知”加粗未显示，只有格式修订标记；导出需登录，往返待补跑 |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md#mroffice) | 常用 | 偏差 | 行内分式、根式、下标与基线对齐正确；斜分式 3/8 字号明显小于 Word；原样导出与原文件逐字节相同，【已编辑】只出现在首行标题末尾 |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md#mroffice) | 常用 | 偏差 | 结构正确，但分子中的嵌套分式 1/2 缩成脚本字号（Word 接近正文字号） |
 | [C13-04 矩阵与分段函数](https://quirekit.github.io/docx-bench/probes/C13-04/index.md#mroffice) | 常用 | 偏差 | 方括号矩阵正确；分段函数两列之间插入了明显空隙（Word 为“x,x ≥ 0”紧排） |
@@ -3930,11 +3946,11 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 | [C08-04 裁剪、旋转与翻转](https://quirekit.github.io/docx-bench/probes/C08-04/index.md#mroffice) | 一般 | 错误 | 裁剪、水平与垂直翻转正确，但“旋转 90° 并水平翻转”按先旋转后翻转处理，四角颜色与 Word 不同；旋转 30° 的图片按外接框撑高单元格 |
 | [C08-10 艺术字](https://quirekit.github.io/docx-bench/probes/C08-10/index.md#mroffice) | 一般 | 错误 | 渐变填充未显示（第一行为深灰色），拱形与波形变形生效但叠有一层模糊的未变形重影，三行均靠左而非居中 |
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md#mroffice) | 一般 | 错误 | 第 4 条脚注跨页续排生效，但正文末行“较长脚注的引用⁴，其后强制分页”被脚注区压住只露上半截；缺“（转下页）”，续接分隔线为通栏长线（Word 为短线） |
-| [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#mroffice) | 一般 | 错误 | 带圈字符组合错误：“①②㊊”合并成一个大圈“12甲”，“③㊝”合并为“3优”，圈号尺寸与位置均与 Word 不同 |
-| [C14-03 纵横混排](https://quirekit.github.io/docx-bench/probes/C14-03/index.md#mroffice) | 一般 | 缺失 | 纵横混排的“12”“05”“AB”“2026”按普通横排显示，未旋转 |
-| [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#mroffice) | 一般 | 错误 | 双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示 |
-| [C14-05 合并字符](https://quirekit.github.io/docx-bench/probes/C14-05/index.md#mroffice) | 一般 | 缺失 | 合并字符内容未显示（“示例单位”“合并字符示例”消失） |
-| [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md#mroffice) | 一般 | 错误 | 文本框竖排生效但文字列贴在框左侧（Word 靠右）；整节竖排（p07）按横排显示 |
+| [C14-02 带圈字符](https://quirekit.github.io/docx-bench/probes/C14-02/index.md#mroffice) | 一般 | 错误 | 带圈字符组合错误：“①②㊊”合并成一个大圈“12甲”，“③㊝”合并为“3优”，圈号尺寸与位置均与 Word 不同；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-03 纵横混排](https://quirekit.github.io/docx-bench/probes/C14-03/index.md#mroffice) | 一般 | 缺失 | 纵横混排的“12”“05”“AB”“2026”按普通横排显示，未旋转；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-04 双行合一](https://quirekit.github.io/docx-bench/probes/C14-04/index.md#mroffice) | 一般 | 错误 | 双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-05 合并字符](https://quirekit.github.io/docx-bench/probes/C14-05/index.md#mroffice) | 一般 | 缺失 | 合并字符内容未显示（“示例单位”“合并字符示例”消失）；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-06 竖排文字](https://quirekit.github.io/docx-bench/probes/C14-06/index.md#mroffice) | 一般 | 错误 | 文本框竖排生效但文字列贴在框左侧（Word 靠右）；整节竖排（p07）按横排显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
 | [C01-12 文字效果](https://quirekit.github.io/docx-bench/probes/C01-12/index.md#mroffice) | 一般 | 偏差 | 阴影生效；空心仅西文为空心、中文为灰色实心；阴文与阳文画成与阴影相同的投影效果 |
 | [C02-08 首字下沉与悬挂](https://quirekit.github.io/docx-bench/probes/C02-08/index.md#mroffice) | 一般 | 偏差 | 首字下沉与悬挂均生效，但下沉字与悬挂字偏大、上移压住上方说明文字 |
 | [C03-03 字符样式与链接样式](https://quirekit.github.io/docx-bench/probes/C03-03/index.md#mroffice) | 一般 | 偏差 | 字符样式红色、下划线与字号正确，但“强调字符样式”“基于强调字符再加下划线”与“大号加粗”中文未显示加粗 |
@@ -3944,9 +3960,10 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 | [C08-07 组合对象](https://quirekit.github.io/docx-bench/probes/C08-07/index.md#mroffice) | 一般 | 偏差 | 组合与嵌套组合完整，但嵌入组合未居中而靠左，浮动副本排在锚定段文字下方（Word 在上方） |
 | [C10-05 日期与文档属性域](https://quirekit.github.io/docx-bench/probes/C10-05/index.md#mroffice) | 一般 | 偏差 | 日期时间格式与文档属性、DOCVARIABLE 正确，但 FILENAME 缺少扩展名（显示“C10-域与引用”，Word 为“C10-域与引用.docx”）；表头加粗未显示 |
 | [C10-08 索引](https://quirekit.github.io/docx-bench/probes/C10-08/index.md#mroffice) | 一般 | 偏差 | 索引条目、排序、二级缩进与右对齐页码正确，但缺少点状前导符 |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md#mroffice) | 一般 | 偏差 | 12-07 补测 pages：丙段新旧位置都有标记，但按普通插入/删除样式显示（青绿下划线、红色删除线），不是 Word 的绿色双线移动样式；导出需登录，往返待补跑 |
 | [C15-02 重复节内容控件](https://quirekit.github.io/docx-bench/probes/C15-02/index.md#mroffice) | 一般 | 偏差 | 重复节表格内容正确，但表头“姓名/职责”加粗未显示 |
 | [C15-03 旧式窗体域](https://quirekit.github.io/docx-bench/probes/C15-03/index.md#mroffice) | 一般 | 偏差 | 文字型、下拉型结果正确；复选框型窗体域 ☒/☐ 明显小于 Word |
-| [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md#mroffice) | 一般 | 偏差 | 主题强调色、超链接色与拉丁主题字体（Georgia/Verdana）正确，但东亚主题字体未生效：标题与正文中文未用黑体/楷体，强调色行中文未加粗 |
+| [C17-04 主题](https://quirekit.github.io/docx-bench/probes/C17-04/index.md#mroffice) | 一般 | 偏差 | 主题强调色、超链接色与拉丁主题字体（Georgia/Verdana）正确，但东亚主题字体未生效：标题与正文中文未用黑体/楷体，强调色行中文未加粗；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核 |
 | [C16-01 从右到左段落与表格](https://quirekit.github.io/docx-bench/probes/C16-01/index.md#mroffice) | 冷门 | 偏差 | RTL 段落方向、句号位置、阿拉伯文中数字与英文顺序及表格列序均正确；表格单元格“1 第一列”显示为“第一列 1”（单元格段落未按 RTL 排）；原样导出与原文件逐字节相同，【已编辑】只出现在首行标题末尾 |
 
 ### 显示扣分项截图
@@ -4064,6 +4081,16 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C09/p03.webp)
 
+*C12-02 格式修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C12/p02.webp)
+
+*C12-06 多作者 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C12/p06.webp)
+
 *C13-01 行内公式 · 显示 偏差*
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
@@ -4180,6 +4207,11 @@ macOS 26.5.2；参考 Microsoft Word for Mac 16.115.2。产品版本见 [product
 
 - ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
 - ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C10/p08.webp)
+
+*C12-03 移动修订 · 显示 偏差*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
 
 *C15-02 重复节内容控件 · 显示 偏差*
 

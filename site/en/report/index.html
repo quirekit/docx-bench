@@ -103,12 +103,12 @@ A probe judged "Editable" in the interface counts as "Partial" if the DOCX expor
 </tr>
 <tr>
 <td>MROffice</td>
-<td>79.1</td>
-<td>70.9</td>
+<td>79.0</td>
+<td>70.8</td>
 <td>78.8</td>
 <td>100.0</td>
-<td>75.0</td>
-<td>60.0</td>
+<td>74.6</td>
+<td>60.7</td>
 <td>83.3</td>
 </tr>
 <tr>
@@ -246,9 +246,9 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 </tr>
 <tr>
 <td>MROffice</td>
-<td>63 / 29 / 16 / 3</td>
+<td>65 / 32 / 16 / 3</td>
 <td>50 / 19 / 1 / 4 / 0</td>
-<td>224 / 0 / 0 / 0</td>
+<td>214 / 0 / 0 / 0</td>
 </tr>
 <tr>
 <td>WordCraft</td>
@@ -324,7 +324,7 @@ OfficeCLI has no editing interface; its editing score comes from its command-lin
 <p><a href="/docx-bench/img/overview/en/evidence-libreoffice.webp" class="zoom"><img alt="Typical display problems of LibreOffice: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-libreoffice.webp" /></a></p>
 </li>
 <li>
-<p><strong>MROffice</strong>: round trip preserves everything (unchanged parts stay byte for byte). On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.</p>
+<p><strong>MROffice</strong>: every judged round-trip item is preserved (unchanged parts stay byte for byte); the review file failed to export and the edited exports of the Chinese typography and document settings files lack the edit, so those items are pending review. On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.</p>
 <p><a href="/docx-bench/img/overview/en/evidence-mroffice.webp" class="zoom"><img alt="Typical display problems of MROffice: Word on the left, the product on the right" src="/docx-bench/img/overview/en/evidence-mroffice.webp" /></a></p>
 </li>
 <li>

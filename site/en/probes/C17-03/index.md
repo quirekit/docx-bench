@@ -20,7 +20,7 @@ C17 Document-level settings · Ordinary
 | [QuireKit Classic](#classic) | Correct | — | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Pending review |
 | [LibreOffice](#libreoffice) | Deviation | — | Partial | — |
-| [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Correct | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -85,9 +85,9 @@ Display: Deviation · Editing: — · Round trip · as opened: Partial · Round 
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: Field results are displayed correctly; export keeps docProps/core.xml, app.xml (Company, Manager) and custom properties.
+**Display and round trip**: 域结果显示正确；导出保留 docProps/core.xml、app.xml（Company、Manager）与自定义属性；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
 
 *MROffice display (p03)*
 
