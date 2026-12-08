@@ -53,7 +53,7 @@ items:
   - {probe: C02-08, dim: display, status: fixed, date: 2026-12-08, zh: 首字下沉避让行数, en: Lines indented around a drop cap}
   # C07-08: auto-width floating tables shrink to their grid before alignment; narrow ones wrap text on both sides at their distance from text in Canvas and SVG, editable in Table settings › Layout (quirekit 8a7fd95983).
   - {probe: C07-08, dim: display, status: fixed, date: 2026-12-09, zh: 浮动表格的定位与环绕, en: Positioning and wrapping of floating tables}
-  # C08-10: blocked 2026-12-09. WordArt text gradient fill, outline, shadow and prstTxWarp arch/wave are not modeled; renders as plain colored text. C08-05 gradient/shadow primitives now exist; still needs text paint and a text-on-path warp in layout.
+  # C08-10: partial 2026-12-09. w14 textFill (solid/gradient/none), textOutline and text shadow drawn in Canvas and SVG, round-tripped through DOCX, editable in the text panel's WordArt effects section (quirekit 9954a6ea17); first line matches ui/p10.png. Remaining: prstTxWarp arch/wave still drawn straight — needs a drawing textBody warp field, per-grapheme splitting of story text commands and a View Engine scale budget.
   - {probe: C08-10, dim: display, status: todo, zh: 艺术字的填充、轮廓、阴影与变形, en: WordArt fills, outlines, shadows and transforms}
   # C08-12: blocked 2026-12-09. w:pict VML shapes import as preserved placeholders; needs a VML → drawing-model converter (rect/oval/roundrect/shapetype paths, v:fill gradients, v:shadow, v:textbox, v:line arrows, wrap) reusing the C08-05 gradient/shadow model.
   - {probe: C08-12, dim: display, status: todo, zh: VML 旧式形状, en: Legacy VML shapes}
