@@ -51,7 +51,8 @@ items:
   - {probe: C01-12, dim: display, status: fixed, date: 2026-12-09, zh: 空心、阴文、阳文文字效果, en: Outline, engrave and emboss text effects}
   # C02-08: Word also indents the line starting exactly at the drop cap frame's bottom (measured 935 vs 936 twips); quirekit 5e848ab46d.
   - {probe: C02-08, dim: display, status: fixed, date: 2026-12-08, zh: 首字下沉避让行数, en: Lines indented around a drop cap}
-  - {probe: C07-08, dim: display, status: todo, zh: 浮动表格的定位与环绕, en: Positioning and wrapping of floating tables}
+  # C07-08: auto-width floating tables shrink to their grid before alignment; narrow ones wrap text on both sides at their distance from text in Canvas and SVG, editable in Table settings › Layout (quirekit 8a7fd95983).
+  - {probe: C07-08, dim: display, status: fixed, date: 2026-12-09, zh: 浮动表格的定位与环绕, en: Positioning and wrapping of floating tables}
   - {probe: C08-10, dim: display, status: todo, zh: 艺术字的填充、轮廓、阴影与变形, en: WordArt fills, outlines, shadows and transforms}
   - {probe: C08-12, dim: display, status: todo, zh: VML 旧式形状, en: Legacy VML shapes}
   # C10-08: the INDEX instruction's w:tab was imported as result text; it now stays in the instruction (quirekit 200b4e62c7).
