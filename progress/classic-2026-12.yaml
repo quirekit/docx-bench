@@ -48,7 +48,8 @@ items:
      zh: 内容控件里的合成加粗看起来不像加粗, en: Synthetic bold inside content controls looks too thin}
   # Display: rare features
   - {probe: C01-12, dim: display, status: todo, zh: 空心、阴文、阳文文字效果, en: Outline, engrave and emboss text effects}
-  - {probe: C02-08, dim: display, status: todo, zh: 首字下沉避让行数, en: Lines indented around a drop cap}
+  # C02-08: Word also indents the line starting exactly at the drop cap frame's bottom (measured 935 vs 936 twips); quirekit 5e848ab46d.
+  - {probe: C02-08, dim: display, status: fixed, date: 2026-12-08, zh: 首字下沉避让行数, en: Lines indented around a drop cap}
   - {probe: C07-08, dim: display, status: todo, zh: 浮动表格的定位与环绕, en: Positioning and wrapping of floating tables}
   - {probe: C08-10, dim: display, status: todo, zh: 艺术字的填充、轮廓、阴影与变形, en: WordArt fills, outlines, shadows and transforms}
   - {probe: C08-12, dim: display, status: todo, zh: VML 旧式形状, en: Legacy VML shapes}
