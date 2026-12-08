@@ -64,7 +64,8 @@ items:
   - {probe: C14-03, dim: display, status: todo, zh: 纵横混排, en: Horizontal in vertical}
   # C14-04: w:eastAsianLayout combine is only preserved; needs model, two-line inline layout and a dialog. Left open.
   - {probe: C14-04, dim: display, status: todo, zh: 双行合一, en: Two lines in one}
-  - {probe: C14-05, dim: display, status: todo, zh: 合并字符, en: Combine characters}
+  # C14-05: EQ \o\ad with \s\up/\do rows drawn in Canvas and SVG, editable in Home › Asian layout › Combine characters (quirekit b6fc3deaad).
+  - {probe: C14-05, dim: display, status: fixed, date: 2026-12-09, zh: 合并字符, en: Combine characters}
   - {probe: C14-06, dim: display, status: todo, zh: 竖排文字, en: Vertical text}
   - {probe: C16-01, dim: display, status: todo, zh: 从右到左文字与混排顺序, en: Right-to-left text and mixed-direction order}
   # Editing: common features not yet editable
