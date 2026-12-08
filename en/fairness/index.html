@@ -52,12 +52,19 @@ We publish the whole yardstick: test files, grading rules, the screenshots and r
 <li><b>Products reusing an engine are handled separately.</b> Products such as Euro-Office and ElyDoc that reuse a mature engine are only sampled to confirm whether they match that engine, and are not scored twice.</li>
 <li><b>Replaceable weights.</b> The weights and the 5:3:2 split are our choice, so the unweighted raw counts and every verdict are published for anyone to recompute.</li>
 </ol>
+<h2>Probe scope and limits</h2>
+<p>Probe coverage is limited: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.</p>
+<p>The round trip makes one small edit at the end of the first paragraph, so it tests whether the rest survives a small change; products that keep the original package and rewrite only the edited parts score full marks here easily. Whether larger edits reach the file is checked by the 73 XML assertions of the editing dimension.</p>
 <h2>How verdicts were made</h2>
 <p>Display and round-trip verdicts were made by an AI judge (Claude) against Word's reference screenshots; edits were performed in each product's UI and screenshotted, and round trips were checked by opening the exported files in Word.
 The blind review exists to test whether this approach favours the tester. The grading rules are on the <a href="/docx-bench/en/method/">method page</a>.</p>
 <h2>Corrections</h2>
 <p>If you build or use one of these products and think a verdict is wrong, please open a <a href="https://github.com/quirekit/docx-bench/issues">GitHub issue</a> with a screenshot or version details.
 Once verified we correct the data and rebuild the site; the change history stays in the repository. If a product has been updated and you would like a re-test, tell us in Issues too.</p>
+<p>Correction log:</p>
+<ul>
+<li>2026-12-07, MROffice: the display of the 6 review probes had no screenshots and was not scored; it was re-tested and judged from new screenshots (2 correct, 3 deviated, 1 pending review). For the Chinese typography and document settings files the edited export did not contain the edit (the first cannot take input in page view, the second is read-only protected by the file itself), so the edited half of the round trip changed from preserved to pending review. The review file's export still redirects to a sign-in page while signed in and the cause is unclear, so its round trip stays pending review; counted as export failed, MROffice would total about 78.0 with the same rank. After the correction its total moves from 79.1 to 79.0.</li>
+</ul>
 <h2>Products not covered</h2>
 <p>Yozo Office has no macOS desktop version and was not tested this round. Products whose licence forbids benchmarking are not included.</p>
 </main>

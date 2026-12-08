@@ -5,9 +5,9 @@
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
-| 2 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 2 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 
-The table lists only the 86 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, LibreOffice leads by 127 weight points and MROffice by 189. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
+The table lists only the 87 probes where their verdicts differ, with each side's grade per dimension; matching dimensions say “same”. Weighted, LibreOffice leads by 132 weight points and MROffice by 189. Screenshots of both sides follow the table; click a probe for the reasons. Tested 2026-12-05 to 2026-12-06.
 
 | Probe | Tier | Display | Display | Editing | Editing | Round trip | Round trip |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,8 +75,9 @@ The table lists only the 86 probes where their verdicts differ, with each side's
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md) | Ordinary | Deviation | Wrong | same |  | Partial | Preserved |
 | [C12-01 Insertion and deletion tracked changes](https://quirekit.github.io/docx-bench/en/probes/C12-01/index.md) | Common | same |  | Editable | Partial | same |  |
 | [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md) | Common | same |  | Partial | Editable | same |  |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md) | Ordinary | Correct | Deviation | same |  | same |  |
 | [C12-05 Comments, replies and resolved](https://quirekit.github.io/docx-bench/en/probes/C12-05/index.md) | Common | same |  | Partial | Editable | same |  |
-| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md) | Common | same |  | Editable | Partial | same |  |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md) | Common | Correct | Deviation | Editable | Partial | same |  |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md) | Common | same |  | same |  | Partial | Preserved |
 | [C13-02 Display equations and equation numbers](https://quirekit.github.io/docx-bench/en/probes/C13-02/index.md) | Common | Deviation | Correct | same |  | same |  |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md) | Common | same |  | Editable | Partial | Partial | Preserved |
@@ -758,6 +759,12 @@ The table lists only the 86 probes where their verdicts differ, with each side's
 
 - ![LibreOffice after editing](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-after.webp)
 - ![MROffice after editing](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-02-after.webp)
+
+*C12-03 Moved tracked change: display, Word's reference on the left*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
 
 *C12-05 Comments, replies and resolved: display, Word's reference on the left*
 

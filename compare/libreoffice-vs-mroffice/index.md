@@ -5,9 +5,9 @@
 | # | 产品 | 总分 | 显示 | 编辑 | 往返 | 显示·常用 | 显示·一般 | 显示·冷门 | 版本 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [LibreOffice](https://quirekit.github.io/docx-bench/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
-| 2 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 2 | [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 
-下表只列两者判定不同的探针（86 个），按维度标出各自的等级；相同的维度标“同”。加权计，LibreOffice 领先 127 分权重，MROffice 领先 189 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
+下表只列两者判定不同的探针（87 个），按维度标出各自的等级；相同的维度标“同”。加权计，LibreOffice 领先 132 分权重，MROffice 领先 189 分权重。表格下方是两者的逐项截图，点探针名看原因。测试时间 2026-12-05 至 2026-12-06。
 
 | 探针 | 层级 | 显示 | 显示 | 编辑 | 编辑 | 往返 | 往返 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,8 +75,9 @@
 | [C11-04 脚注分隔线与续接分隔线](https://quirekit.github.io/docx-bench/probes/C11-04/index.md) | 一般 | 偏差 | 错误 | 同 |  | 部分 | 保留 |
 | [C12-01 插入与删除修订](https://quirekit.github.io/docx-bench/probes/C12-01/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 同 |  |
 | [C12-02 格式修订](https://quirekit.github.io/docx-bench/probes/C12-02/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
+| [C12-03 移动修订](https://quirekit.github.io/docx-bench/probes/C12-03/index.md) | 一般 | 正确 | 偏差 | 同 |  | 同 |  |
 | [C12-05 批注、回复与已解决](https://quirekit.github.io/docx-bench/probes/C12-05/index.md) | 常用 | 同 |  | 部分 | 可编辑 | 同 |  |
-| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 同 |  |
+| [C12-06 多作者](https://quirekit.github.io/docx-bench/probes/C12-06/index.md) | 常用 | 正确 | 偏差 | 可编辑 | 部分 | 同 |  |
 | [C13-01 行内公式](https://quirekit.github.io/docx-bench/probes/C13-01/index.md) | 常用 | 同 |  | 同 |  | 部分 | 保留 |
 | [C13-02 显示公式与公式编号](https://quirekit.github.io/docx-bench/probes/C13-02/index.md) | 常用 | 偏差 | 正确 | 同 |  | 同 |  |
 | [C13-03 分式、根式、上下标](https://quirekit.github.io/docx-bench/probes/C13-03/index.md) | 常用 | 同 |  | 可编辑 | 部分 | 部分 | 保留 |
@@ -758,6 +759,12 @@
 
 - ![LibreOffice 编辑后](https://quirekit.github.io/docx-bench/img/libreoffice/C12/edit/C12-02-after.webp)
 - ![MROffice 编辑后](https://quirekit.github.io/docx-bench/img/mroffice/C12/edit/C12-02-after.webp)
+
+*C12-03 移动修订：显示*
+
+- ![Word 参考](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![LibreOffice p03](https://quirekit.github.io/docx-bench/img/libreoffice/C12/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
 
 *C12-05 批注、回复与已解决：显示*
 

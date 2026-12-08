@@ -20,7 +20,7 @@ C14 Special Chinese typography · Ordinary
 | [QuireKit Classic](#classic) | Missing | Unavailable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Correct | — | Partial | — |
-| [MROffice](#mroffice) | Wrong | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Wrong | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Deviation | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Wrong | — | Partial | — |
@@ -93,9 +93,9 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: Text box vertical text takes effect but the text column sits against the left side of the box (Word: right); whole-section vertical text (p07) is displayed as horizontal
+**Display and round trip**: 文本框竖排生效但文字列贴在框左侧（Word 靠右）；整节竖排（p07）按横排显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
 
 *MROffice display (p06-p07)*
 

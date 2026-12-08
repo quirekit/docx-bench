@@ -6,7 +6,7 @@ Round 1 · tested 2026-12-05 to 2026-12-06
 
 The same 121 Word feature probes, opened in 13 document editors including WPS, LibreOffice, ONLYOFFICE and QuireKit Classic, and judged against Microsoft Word for display after opening, editing in the UI, and whether the saved file is intact in Word. Every verdict comes with screenshots and a reason.
 
-Results reflect only the versions tested at that time. Later updates to any product are not covered; future rounds will re-test.
+Results reflect only the versions tested at that time. Later updates to any product are not covered; future rounds will re-test. Probe coverage is limited: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.
 
 - **121** feature probes
 - **13** editors
@@ -23,7 +23,7 @@ Each dimension is scored out of 100. Probes are weighted common 3, ordinary 2, r
 | 2 | [QuireKit Classic](https://quirekit.github.io/docx-bench/en/products/classic/index.md) | **84.9** | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 | main 0402ffd43f |
 | 3 | [WPS Office (web)](https://quirekit.github.io/docx-bench/en/products/kdocs/index.md) | **82.2** | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 | 2026-12 |
 | 4 | [LibreOffice](https://quirekit.github.io/docx-bench/en/products/libreoffice/index.md) | **80.1** | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 | 26.8.3 |
-| 5 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 5 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 | 6 | [WordCraft](https://quirekit.github.io/docx-bench/en/products/wordcraft/index.md) | **78.4** | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 | 0.20.1 |
 | 7 | [GenOffice](https://quirekit.github.io/docx-bench/en/products/genoffice/index.md) | **77.2** | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 | 0.14.96 |
 | 8 | [Euro-Office](https://quirekit.github.io/docx-bench/en/products/euro-office/index.md) | **75.1*** | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 | 9.3.8 |
@@ -120,6 +120,12 @@ When the tester also builds a tested product, its verdicts invite doubt, so the 
 8. **Products reusing an engine are handled separately.** Products such as Euro-Office and ElyDoc that reuse a mature engine are only sampled to confirm whether they match that engine, and are not scored twice.
 9. **Replaceable weights.** The weights and the 5:3:2 split are our choice, so the unweighted raw counts and every verdict are published for anyone to recompute.
 
+## Probe scope and limits
+
+Probe coverage is limited: the 121 probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. They cannot reproduce every edge case in Word and may be incomplete. Scores describe these probes only, not full DOCX compatibility.
+
+The round trip makes one small edit at the end of the first paragraph, so it tests whether the rest survives a small change; products that keep the original package and rewrite only the edited parts score full marks here easily. Whether larger edits reach the file is checked by the 73 XML assertions of the editing dimension.
+
 ## How verdicts were made
 
 Display and round-trip verdicts were made by an AI judge (Claude) against Word's reference screenshots; edits were performed in each product's UI and screenshotted, and round trips were checked by opening the exported files in Word. The blind review exists to test whether this approach favours the tester. The grading rules are on the [method page](https://quirekit.github.io/docx-bench/en/method/index.md).
@@ -127,6 +133,10 @@ Display and round-trip verdicts were made by an AI judge (Claude) against Word's
 ## Corrections
 
 If you build or use one of these products and think a verdict is wrong, please open a [GitHub issue](https://github.com/quirekit/docx-bench/issues) with a screenshot or version details. Once verified we correct the data and rebuild the site; the change history stays in the repository. If a product has been updated and you would like a re-test, tell us in Issues too.
+
+Correction log:
+
+- 2026-12-07, MROffice: the display of the 6 review probes had no screenshots and was not scored; it was re-tested and judged from new screenshots (2 correct, 3 deviated, 1 pending review). For the Chinese typography and document settings files the edited export did not contain the edit (the first cannot take input in page view, the second is read-only protected by the file itself), so the edited half of the round trip changed from preserved to pending review. The review file's export still redirects to a sign-in page while signed in and the cause is unclear, so its round trip stays pending review; counted as export failed, MROffice would total about 78.0 with the same rank. After the correction its total moves from 79.1 to 79.0.
 
 ## Products not covered
 
@@ -321,6 +331,8 @@ Microsoft Word is the reference. Products fall into three layers: the profession
 
 QuireKit is developed by the author of this repository. To avoid "setting the exam and grading it yourself": the test files are public and finalized before the benchmark; the verdict criteria are written item by item into the file metadata; QuireKit's failures are recorded in the same format as other products' failures and are equally public; vendors are welcome to review against the same process and submit corrections.
 
+**Probe scope**: the probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. We cannot reproduce every edge case in Word and the probes may be incomplete; scores describe the existing probes only, not full DOCX compatibility.
+
 ## 2. Test files
 
 There are three tiers. The **public set** goes into this repository and is open source; the **internal set** is run only on the author's machine, and only summary numbers are published, not the files. The public set is further divided by purpose into a regression set and a holdout set. Published scores come only from the holdout set; see 2.5.
@@ -408,6 +420,8 @@ Each file is exported twice: an **as-opened export** (open and save as DOCX with
 | Cannot export | The product cannot export DOCX, or can only export other formats |
 
 In addition, an XML semantic comparison script counts the part-equivalence rate between the as-opened export and the original file, as a supplementary number.
+
+The local edit changes one spot at the end of the first paragraph, so it tests whether the rest survives a small change; products that keep the original package and rewrite only the edited parts score full marks here easily. Whether larger edits reach the file is checked by the XML assertions of the editing dimension (3.2). When the local edit does not reach the exported file, the after-editing half is not graded Preserved: it is Lost when the product is shown to have dropped the change, otherwise pending review and re-tested. Files a script failed to export are likewise pending review until re-tested.
 
 ### 3.4 Overall metrics for composite documents
 
@@ -582,7 +596,7 @@ Total = display : editing : round trip = 5 : 3 : 2. Within each dimension, probe
 | QuireKit Classic | 84.9 | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 |
 | WPS Office (web) | 82.2 | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 |
 | LibreOffice | 80.1 | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 |
-| MROffice | 79.1 | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 |
+| MROffice | 79.0 | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 |
 | WordCraft | 78.4 | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 |
 | GenOffice | 77.2 | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 |
 | Euro-Office | 75.1* | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 |
@@ -608,7 +622,7 @@ The editing column shows the interface verdicts, before the export-check downgra
 | LibreOffice | 80 / 21 / 12 / 4 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
 | ONLYOFFICE | 67 / 23 / 15 / 12 | 55 / 11 / 1 / 0 / 7 | 169 / 39 / 22 / 0 |
 | Euro-Office | 64 / 22 / 16 / 12 | 9 sampled | 97 / 12 / 8 / 0 |
-| MROffice | 63 / 29 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 224 / 0 / 0 / 0 |
+| MROffice | 65 / 32 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 214 / 0 / 0 / 0 |
 | WordCraft | 68 / 33 / 12 / 4 | 50 / 15 / 6 / 1 / 1 | 103 / 14 / 1 / 0 |
 | GenOffice | 66 / 28 / 20 / 3 | 44 / 26 / 3 / 1 / 0 | 242 / 0 / 0 / 0 |
 | docx-editor | 76 / 15 / 10 / 10 | 33 / 24 / 47 / 2 / 11 (117 probes) | 234 / 0 / 0 / 0 |
@@ -656,7 +670,7 @@ Only facts measured in this round, in total-score order. Each product has one fi
 - **QuireKit Classic**: 88.7 on common display probes; round trip preserves almost everything. The problems are the comma-style emphasis mark, unequal-width columns, gradient and pattern fills on shapes, legacy VML shapes, and tracked changes coloured by type instead of by author. On editing, 10 common items, including header/footer page-number settings, gutter and section-break type, are not yet "Editable"; they are in the backlog and being fixed. [![Typical display problems of QuireKit Classic: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-classic.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-classic.webp)
 - **WPS Office (web)**: display is close to the desktop version, but a "continuous" section break is treated as next page, and the export lowers the compatibility mode to Word 2010, so after reopening the last line of justified paragraphs and the spacing between Asian and Latin text change. Editing lacks entry points for distributed alignment, phonetic guides and others. [![Typical display problems of WPS Office (web): Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-kdocs.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-kdocs.webp)
 - **LibreOffice**: the most complete set of editing entry points (61 of 73 common probes editable). On display, captions and cross-references show "Error: Reference source not found", footnotes do not restart numbering per page, and Asian typography (punctuation compression, line-breaking rule switches) has no effect; round trip has 9 Lost and 33 Partial items. [![Typical display problems of LibreOffice: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-libreoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-libreoffice.webp)
-- **MROffice**: round trip preserves everything (unchanged parts stay byte for byte). On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged. [![Typical display problems of MROffice: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-mroffice.webp)
+- **MROffice**: every judged round-trip item is preserved (unchanged parts stay byte for byte); the review file failed to export and the edited exports of the Chinese typography and document settings files lack the edit, so those items are pending review. On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged. [![Typical display problems of MROffice: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-mroffice.webp)
 - **WordCraft**: many deviations, few errors on display; the main errors are decimal tab stops, punctuation compression, picture bullets, combo charts, and a text watermark spreading across the whole document. [![Typical display problems of WordCraft: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wordcraft.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-wordcraft.webp)
 - **GenOffice**: round trip preserves everything. On display, equations (skewed fractions, piecewise functions), combo charts, preset shape fills and linked text boxes are wrong; pagination often leaves a paragraph's first character "第" on the previous page. [![Typical display problems of GenOffice: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-genoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-genoffice.webp)
 - **ONLYOFFICE / Euro-Office**: the two display almost identically. Underline styles, distributed alignment, emphasis marks, phonetic guides, document grid, odd/even-page section breaks and picture bullets are the main gaps among common probes, and round trips mostly drop these settings too. [![Typical display problems of ONLYOFFICE / Euro-Office: Word on the left, the product on the right](https://quirekit.github.io/docx-bench/img/overview/en/evidence-onlyoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/en/evidence-onlyoffice.webp)
@@ -736,28 +750,28 @@ Results reflect only the versions tested on 5–6 December 2026. Source: QuireKi
 
 This round found 46 shortcomings in QuireKit Classic. We are closing them, common and ordinary features first, and tick each one here as its fix lands.
 
-**20 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
+**22 / 46** fixed on QuireKit main · updated 2026-12-07 · tested version main 0402ffd43f
 
 A tick means the fix has landed in QuireKit's code, not that the benchmark has confirmed it. The scores on this site stay those of the tested version; fixed items are re-tested in the next round and only then counted. Rare features are scheduled as needed.
 
-## Display: common and ordinary features 5 / 27
+## Display: common and ordinary features 7 / 27
 
 - Comma-style emphasis marks are not shown[C01-09 Emphasis mark](https://quirekit.github.io/docx-bench/en/probes/C01-09/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Text after level-2 and level-4 numbers starts left of where Word puts it[C04-02 Chinese numbering](https://quirekit.github.io/docx-bench/en/probes/C04-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
 - Chart third-series colour and axis tick interval differ from Word[C09-01 Column chart and bar chart](https://quirekit.github.io/docx-bench/en/probes/C09-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-06
+- Pie chart data label positions differ from Word[C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Paragraph formatting changes have no change bar[C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
 - Skewed fractions in inline equations are too small[C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#classic)CommonFixed, to be re-tested next round · 2026-12-07
+- Table style first column and total row Chinese text not bold; thin gaps in header row shading[C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md#classic)OrdinaryFixed, to be re-tested next round · 2026-12-07
 - In unequal-width columns the second column wraps at the wrong width[C05-04 Columns](https://quirekit.github.io/docx-bench/en/probes/C05-04/index.md#classic)CommonTo do
 - Conflicting borders do not resolve as in Word; banded shading shows as a solid colour[C07-09 Border conflicts and cell shading](https://quirekit.github.io/docx-bench/en/probes/C07-09/index.md#classic)CommonTo do
 - Gradient and pattern fills[C08-05 Preset shapes with fill and line](https://quirekit.github.io/docx-bench/en/probes/C08-05/index.md#classic)CommonTo do
 - Legacy VML shapes[C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#classic)CommonTo do
-- Pie chart data label positions differ from Word[C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#classic)CommonTo do
 - Tracked changes are coloured by type instead of by author[C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#classic)CommonTo do
 - Nested fractions shrink too far and equation spacing is tight[C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#classic)CommonTo do
 - Synthetic bold inside content controls looks too thin[C15-01 Content controls](https://quirekit.github.io/docx-bench/en/probes/C15-01/index.md#classic)CommonTo do
 - Outline[C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#classic)OrdinaryTo do
 - Lines indented around a drop cap[C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#classic)OrdinaryTo do
-- Table style first column and total row Chinese text not bold; thin gaps in header row shading[C03-04 Table styles and conditional formatting](https://quirekit.github.io/docx-bench/en/probes/C03-04/index.md#classic)OrdinaryTo do
 - Positioning and wrapping of floating tables[C07-08 Floating tables and text wrapping](https://quirekit.github.io/docx-bench/en/probes/C07-08/index.md#classic)OrdinaryTo do
 - The first line of a paragraph anchoring a right-column text box stays in the left column[C08-03 Positioning base](https://quirekit.github.io/docx-bench/en/probes/C08-03/index.md#classic)OrdinaryTo do
 - A rotated picture moves out of its table cell[C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#classic)OrdinaryTo do
@@ -3892,13 +3906,13 @@ Peer · ranked #5 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 
-round trip preserves everything (unchanged parts stay byte for byte). On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.
+every judged round-trip item is preserved (unchanged parts stay byte for byte); the review file failed to export and the edited exports of the Chinese typography and document settings files lack the edit, so those items are pending review. On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.
 
 Results reflect only the version tested. Later updates to MROffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (48 below full marks, 63 full marks)
+## Display deductions (51 below full marks, 65 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -3923,6 +3937,8 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 | [C08-02 Wrapping style](https://quirekit.github.io/docx-bench/en/probes/C08-02/index.md#mroffice) | Common | Deviation | Square, top and bottom, behind text and in front of text are correct, but tight and through wrap around the rectangular bounding box and do not follow the circular outline, and the last line of the tight paragraph is pushed to the right by the wrap area of the circle below; the bold of "【…型】" is not shown. |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#mroffice) | Common | Deviation | All VML shapes are shown, but the rectangular text box is placed below the ellipse and triangle on a new line, and the floating rounded rectangle is shown with square corners |
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#mroffice) | Common | Deviation | The sectors, start angle and donut hole are correct, but both the pie chart and the donut chart lack the "category: percentage" data labels. |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#mroffice) | Common | Deviation | 12-07 补测 pages：格式修订以紫色底纹与下划线标出，段落居中与首行缩进生效；“这几个字改为加粗”未显示加粗；导出需登录，往返待补跑 |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#mroffice) | Common | Deviation | 12-07 补测 pages：四位作者的修订都显示，但颜色按类型而非按作者区分；“实施日期另行通知”加粗未显示，只有格式修订标记；导出需登录，往返待补跑 |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#mroffice) | Common | Deviation | Inline fraction, radical, subscript and baseline alignment are correct; the skewed fraction 3/8 is clearly smaller than in Word; the as-opened export is byte-identical to the original file, and 【已编辑】 appears only at the end of the first-line heading |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#mroffice) | Common | Deviation | Structure is correct, but the nested fraction 1/2 in the numerator shrinks to script size (close to body size in Word) |
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#mroffice) | Common | Deviation | The bracket matrix is correct; a visible gap is inserted between the two columns of the piecewise function (Word sets "x,x ≥ 0" tight) |
@@ -3932,11 +3948,11 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#mroffice) | Ordinary | Wrong | Crop and horizontal and vertical flip are correct, but “rotate 90° and flip horizontally” is handled as rotate first then flip, so the corner colors differ from Word; the picture rotated 30° stretches its cell to the bounding box |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#mroffice) | Ordinary | Wrong | Gradient fill is not displayed (the first line is dark gray); the arch and wave warps take effect but with a blurry unwarped ghost layered on top, and all three lines are left-aligned instead of centered |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#mroffice) | Ordinary | Wrong | Footnote 4 continues across pages, but the last body line “较长脚注的引用⁴，其后强制分页” is covered by the footnote area and only its upper half shows; the “(continued on next page)” notice is missing, and the continuation separator is a full-width long line (a short line in Word) |
-| [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#mroffice) | Ordinary | Wrong | The enclosed characters are combined wrongly: "①②㊊" merges into one large circle "12甲" and "③㊝" merges into "3优"; the size and position of the enclosures both differ from Word. |
-| [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#mroffice) | Ordinary | Missing | The horizontal-in-vertical “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text, not rotated |
-| [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#mroffice) | Ordinary | Wrong | The two lines of combined text are overprinted on the same line and cannot be read; the brackets are shown as a single line at body font size. |
-| [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#mroffice) | Ordinary | Missing | The content of the combined characters is not shown ("示例单位" and "合并字符示例" disappear). |
-| [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#mroffice) | Ordinary | Wrong | Text box vertical text takes effect but the text column sits against the left side of the box (Word: right); whole-section vertical text (p07) is displayed as horizontal |
+| [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#mroffice) | Ordinary | Wrong | 带圈字符组合错误：“①②㊊”合并成一个大圈“12甲”，“③㊝”合并为“3优”，圈号尺寸与位置均与 Word 不同；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#mroffice) | Ordinary | Missing | 纵横混排的“12”“05”“AB”“2026”按普通横排显示，未旋转；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#mroffice) | Ordinary | Wrong | 双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#mroffice) | Ordinary | Missing | 合并字符内容未显示（“示例单位”“合并字符示例”消失）；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#mroffice) | Ordinary | Wrong | 文本框竖排生效但文字列贴在框左侧（Word 靠右）；整节竖排（p07）按横排显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#mroffice) | Ordinary | Deviation | Shadow takes effect; outline is hollow only for Latin text and gray solid for Chinese; engrave and emboss are drawn with the same drop-shadow effect as the shadow |
 | [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#mroffice) | Ordinary | Deviation | Drop cap and in margin both take effect, but the dropped and hanging letters are too large and move up to cover the caption text above |
 | [C03-03 Character styles and linked styles](https://quirekit.github.io/docx-bench/en/probes/C03-03/index.md#mroffice) | Ordinary | Deviation | The red, underline and font size of the character style are correct, but the Chinese in "emphasis character style", "underline added on top of emphasis" and "large bold" is not shown bold. |
@@ -3946,9 +3962,10 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md#mroffice) | Ordinary | Deviation | The group and nested group are complete, but the in-line group is left-aligned instead of centered, and the floating copy is placed below the anchor paragraph text (above it in Word) |
 | [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md#mroffice) | Ordinary | Deviation | Date-time formats, document properties and DOCVARIABLE are correct, but FILENAME lacks the extension (shows "C10-域与引用"; Word shows "C10-域与引用.docx"); bold in the table header is not displayed |
 | [C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#mroffice) | Ordinary | Deviation | Index entries, sorting, level-2 indent and right-aligned page numbers are correct, but dot leaders are missing |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#mroffice) | Ordinary | Deviation | 12-07 补测 pages：丙段新旧位置都有标记，但按普通插入/删除样式显示（青绿下划线、红色删除线），不是 Word 的绿色双线移动样式；导出需登录，往返待补跑 |
 | [C15-02 Repeating section content control](https://quirekit.github.io/docx-bench/en/probes/C15-02/index.md#mroffice) | Ordinary | Deviation | The repeating-section table content is correct, but bold in the header “姓名/职责” is not shown |
 | [C15-03 Legacy form fields](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md#mroffice) | Ordinary | Deviation | Text and drop-down results are correct; the check box form field ☒/☐ is clearly smaller than in Word |
-| [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#mroffice) | Ordinary | Deviation | Theme accent color, hyperlink color and the Latin theme fonts (Georgia/Verdana) are correct, but the East Asian theme font does not take effect: the Chinese in headings and body does not use HeiTi/KaiTi, and the Chinese in the accent color line is not bold |
+| [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#mroffice) | Ordinary | Deviation | 主题强调色、超链接色与拉丁主题字体（Georgia/Verdana）正确，但东亚主题字体未生效：标题与正文中文未用黑体/楷体，强调色行中文未加粗；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核 |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#mroffice) | Rare | Deviation | RTL paragraph direction, full stop position, the order of numbers and English in the Arabic text, and the table column order are all correct; the table cell "1 第一列" is shown as "第一列 1" (the cell paragraph is not laid out as RTL); the as-opened export is byte-for-byte identical to the original, and "【已编辑】" appears only at the end of the first heading line |
 
 ### Screenshots of display deductions
@@ -4066,6 +4083,16 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C09/p03.webp)
 
+*C12-02 Tracked formatting changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C12/p02.webp)
+
+*C12-06 Multiple authors · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C12/p06.webp)
+
 *C13-01 Inline equation · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
@@ -4182,6 +4209,11 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
 - ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C10/p08.webp)
+
+*C12-03 Moved tracked change · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
 
 *C15-02 Repeating section content control · Display Deviation*
 

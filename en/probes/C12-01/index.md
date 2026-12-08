@@ -20,7 +20,7 @@ C12 Review · Common
 | [QuireKit Classic](#classic) | Correct | Editable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | Editable | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Correct | Editable | Preserved | — |
-| [MROffice](#mroffice) | Pending review | Partial | Pending review | Pending review |
+| [MROffice](#mroffice) | Correct | Partial | Pending review | Pending review |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -107,9 +107,9 @@ Display: Correct · Editing: Editable · Round trip · as opened: Preserved · R
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Pending review · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Correct · Editing: Partial · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: Judged in the interface; this round lacks interface screenshots (ui); the export menu for a document with tracked changes has two items, "Keep revision marks / Final version", and the script could not export, so the round trip remains to be rerun
+**Display and round trip**: 12-07 补测 pages：插入下划线、删除删除线、整段插入与整段删除、修订竖线均显示；修订颜色按类型（插入青绿、删除红）而非作者色；导出需登录，往返待补跑
 
 **Editing** (UI verdict: Editable): Review tab: place the cursor in the inserted "周四" and click Accept Current Change, and in the deleted "两天" click Reject Current Change; both tracked-change marks disappear and the text is kept as expected; the other tracked changes are unaffected.
 

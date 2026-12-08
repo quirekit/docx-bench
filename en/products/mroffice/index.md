@@ -11,13 +11,13 @@ Peer · ranked #5 by total score
 
 | # | Editor | Total | Display | Editing | Round trip | Display · common | Display · ordinary | Display · rare | Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.1** | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 | 0.1.10 |
+| 1 | [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) | **79.0** | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 | 0.1.10 |
 
-round trip preserves everything (unchanged parts stay byte for byte). On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.
+every judged round-trip item is preserved (unchanged parts stay byte for byte); the review file failed to export and the edited exports of the Chinese typography and document settings files lack the edit, so those items are pending review. On display, picture bullets, linked text boxes, SECTIONPAGES and endnote position are wrong; in editing, saving failed after changing header/footer "different first page", the page-number format and inserting page numbers, judged Damaged.
 
 Results reflect only the version tested. Later updates to MROffice are not covered; if you think a verdict is wrong, please report it in [GitHub Issues](https://github.com/quirekit/docx-bench/issues).
 
-## Display deductions (48 below full marks, 63 full marks)
+## Display deductions (51 below full marks, 65 full marks)
 
 | Probe | Tier | Verdict | Reason |
 | --- | --- | --- | --- |
@@ -42,6 +42,8 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 | [C08-02 Wrapping style](https://quirekit.github.io/docx-bench/en/probes/C08-02/index.md#mroffice) | Common | Deviation | Square, top and bottom, behind text and in front of text are correct, but tight and through wrap around the rectangular bounding box and do not follow the circular outline, and the last line of the tight paragraph is pushed to the right by the wrap area of the circle below; the bold of "【…型】" is not shown. |
 | [C08-12 VML legacy shapes](https://quirekit.github.io/docx-bench/en/probes/C08-12/index.md#mroffice) | Common | Deviation | All VML shapes are shown, but the rectangular text box is placed below the ellipse and triangle on a new line, and the floating rounded rectangle is shown with square corners |
 | [C09-03 Pie and doughnut charts](https://quirekit.github.io/docx-bench/en/probes/C09-03/index.md#mroffice) | Common | Deviation | The sectors, start angle and donut hole are correct, but both the pie chart and the donut chart lack the "category: percentage" data labels. |
+| [C12-02 Tracked formatting changes](https://quirekit.github.io/docx-bench/en/probes/C12-02/index.md#mroffice) | Common | Deviation | 12-07 补测 pages：格式修订以紫色底纹与下划线标出，段落居中与首行缩进生效；“这几个字改为加粗”未显示加粗；导出需登录，往返待补跑 |
+| [C12-06 Multiple authors](https://quirekit.github.io/docx-bench/en/probes/C12-06/index.md#mroffice) | Common | Deviation | 12-07 补测 pages：四位作者的修订都显示，但颜色按类型而非按作者区分；“实施日期另行通知”加粗未显示，只有格式修订标记；导出需登录，往返待补跑 |
 | [C13-01 Inline equation](https://quirekit.github.io/docx-bench/en/probes/C13-01/index.md#mroffice) | Common | Deviation | Inline fraction, radical, subscript and baseline alignment are correct; the skewed fraction 3/8 is clearly smaller than in Word; the as-opened export is byte-identical to the original file, and 【已编辑】 appears only at the end of the first-line heading |
 | [C13-03 Fraction, radical, superscript/subscript](https://quirekit.github.io/docx-bench/en/probes/C13-03/index.md#mroffice) | Common | Deviation | Structure is correct, but the nested fraction 1/2 in the numerator shrinks to script size (close to body size in Word) |
 | [C13-04 Matrix and piecewise function](https://quirekit.github.io/docx-bench/en/probes/C13-04/index.md#mroffice) | Common | Deviation | The bracket matrix is correct; a visible gap is inserted between the two columns of the piecewise function (Word sets "x,x ≥ 0" tight) |
@@ -51,11 +53,11 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 | [C08-04 Crop, rotate and flip](https://quirekit.github.io/docx-bench/en/probes/C08-04/index.md#mroffice) | Ordinary | Wrong | Crop and horizontal and vertical flip are correct, but “rotate 90° and flip horizontally” is handled as rotate first then flip, so the corner colors differ from Word; the picture rotated 30° stretches its cell to the bounding box |
 | [C08-10 WordArt](https://quirekit.github.io/docx-bench/en/probes/C08-10/index.md#mroffice) | Ordinary | Wrong | Gradient fill is not displayed (the first line is dark gray); the arch and wave warps take effect but with a blurry unwarped ghost layered on top, and all three lines are left-aligned instead of centered |
 | [C11-04 Footnote separator and continuation separator](https://quirekit.github.io/docx-bench/en/probes/C11-04/index.md#mroffice) | Ordinary | Wrong | Footnote 4 continues across pages, but the last body line “较长脚注的引用⁴，其后强制分页” is covered by the footnote area and only its upper half shows; the “(continued on next page)” notice is missing, and the continuation separator is a full-width long line (a short line in Word) |
-| [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#mroffice) | Ordinary | Wrong | The enclosed characters are combined wrongly: "①②㊊" merges into one large circle "12甲" and "③㊝" merges into "3优"; the size and position of the enclosures both differ from Word. |
-| [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#mroffice) | Ordinary | Missing | The horizontal-in-vertical “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text, not rotated |
-| [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#mroffice) | Ordinary | Wrong | The two lines of combined text are overprinted on the same line and cannot be read; the brackets are shown as a single line at body font size. |
-| [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#mroffice) | Ordinary | Missing | The content of the combined characters is not shown ("示例单位" and "合并字符示例" disappear). |
-| [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#mroffice) | Ordinary | Wrong | Text box vertical text takes effect but the text column sits against the left side of the box (Word: right); whole-section vertical text (p07) is displayed as horizontal |
+| [C14-02 Enclosed characters](https://quirekit.github.io/docx-bench/en/probes/C14-02/index.md#mroffice) | Ordinary | Wrong | 带圈字符组合错误：“①②㊊”合并成一个大圈“12甲”，“③㊝”合并为“3优”，圈号尺寸与位置均与 Word 不同；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-03 Horizontal in vertical](https://quirekit.github.io/docx-bench/en/probes/C14-03/index.md#mroffice) | Ordinary | Missing | 纵横混排的“12”“05”“AB”“2026”按普通横排显示，未旋转；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-04 Combine characters (two lines in one)](https://quirekit.github.io/docx-bench/en/probes/C14-04/index.md#mroffice) | Ordinary | Wrong | 双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-05 Combine characters (merged characters)](https://quirekit.github.io/docx-bench/en/probes/C14-05/index.md#mroffice) | Ordinary | Missing | 合并字符内容未显示（“示例单位”“合并字符示例”消失）；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
+| [C14-06 Vertical text](https://quirekit.github.io/docx-bench/en/probes/C14-06/index.md#mroffice) | Ordinary | Wrong | 文本框竖排生效但文字列贴在框左侧（Word 靠右）；整节竖排（p07）按横排显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分） |
 | [C01-12 Text effects](https://quirekit.github.io/docx-bench/en/probes/C01-12/index.md#mroffice) | Ordinary | Deviation | Shadow takes effect; outline is hollow only for Latin text and gray solid for Chinese; engrave and emboss are drawn with the same drop-shadow effect as the shadow |
 | [C02-08 Drop cap and in margin](https://quirekit.github.io/docx-bench/en/probes/C02-08/index.md#mroffice) | Ordinary | Deviation | Drop cap and in margin both take effect, but the dropped and hanging letters are too large and move up to cover the caption text above |
 | [C03-03 Character styles and linked styles](https://quirekit.github.io/docx-bench/en/probes/C03-03/index.md#mroffice) | Ordinary | Deviation | The red, underline and font size of the character style are correct, but the Chinese in "emphasis character style", "underline added on top of emphasis" and "large bold" is not shown bold. |
@@ -65,9 +67,10 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 | [C08-07 Group object](https://quirekit.github.io/docx-bench/en/probes/C08-07/index.md#mroffice) | Ordinary | Deviation | The group and nested group are complete, but the in-line group is left-aligned instead of centered, and the floating copy is placed below the anchor paragraph text (above it in Word) |
 | [C10-05 Date and document property fields](https://quirekit.github.io/docx-bench/en/probes/C10-05/index.md#mroffice) | Ordinary | Deviation | Date-time formats, document properties and DOCVARIABLE are correct, but FILENAME lacks the extension (shows "C10-域与引用"; Word shows "C10-域与引用.docx"); bold in the table header is not displayed |
 | [C10-08 Index](https://quirekit.github.io/docx-bench/en/probes/C10-08/index.md#mroffice) | Ordinary | Deviation | Index entries, sorting, level-2 indent and right-aligned page numbers are correct, but dot leaders are missing |
+| [C12-03 Moved tracked change](https://quirekit.github.io/docx-bench/en/probes/C12-03/index.md#mroffice) | Ordinary | Deviation | 12-07 补测 pages：丙段新旧位置都有标记，但按普通插入/删除样式显示（青绿下划线、红色删除线），不是 Word 的绿色双线移动样式；导出需登录，往返待补跑 |
 | [C15-02 Repeating section content control](https://quirekit.github.io/docx-bench/en/probes/C15-02/index.md#mroffice) | Ordinary | Deviation | The repeating-section table content is correct, but bold in the header “姓名/职责” is not shown |
 | [C15-03 Legacy form fields](https://quirekit.github.io/docx-bench/en/probes/C15-03/index.md#mroffice) | Ordinary | Deviation | Text and drop-down results are correct; the check box form field ☒/☐ is clearly smaller than in Word |
-| [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#mroffice) | Ordinary | Deviation | Theme accent color, hyperlink color and the Latin theme fonts (Georgia/Verdana) are correct, but the East Asian theme font does not take effect: the Chinese in headings and body does not use HeiTi/KaiTi, and the Chinese in the accent color line is not bold |
+| [C17-04 Theme](https://quirekit.github.io/docx-bench/en/probes/C17-04/index.md#mroffice) | Ordinary | Deviation | 主题强调色、超链接色与拉丁主题字体（Georgia/Verdana）正确，但东亚主题字体未生效：标题与正文中文未用黑体/楷体，强调色行中文未加粗；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核 |
 | [C16-01 Right-to-left paragraphs and tables](https://quirekit.github.io/docx-bench/en/probes/C16-01/index.md#mroffice) | Rare | Deviation | RTL paragraph direction, full stop position, the order of numbers and English in the Arabic text, and the table column order are all correct; the table cell "1 第一列" is shown as "第一列 1" (the cell paragraph is not laid out as RTL); the as-opened export is byte-for-byte identical to the original, and "【已编辑】" appears only at the end of the first heading line |
 
 ### Screenshots of display deductions
@@ -185,6 +188,16 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C09/p03.webp)
 - ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C09/p03.webp)
 
+*C12-02 Tracked formatting changes · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p02.webp)
+- ![MROffice p02](https://quirekit.github.io/docx-bench/img/mroffice/C12/p02.webp)
+
+*C12-06 Multiple authors · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p06.webp)
+- ![MROffice p06](https://quirekit.github.io/docx-bench/img/mroffice/C12/p06.webp)
+
 *C13-01 Inline equation · Display Deviation*
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C13/p01.webp)
@@ -301,6 +314,11 @@ Results reflect only the version tested. Later updates to MROffice are not cover
 
 - ![Word reference](https://quirekit.github.io/docx-bench/img/word/C10/p08.webp)
 - ![MROffice p08](https://quirekit.github.io/docx-bench/img/mroffice/C10/p08.webp)
+
+*C12-03 Moved tracked change · Display Deviation*
+
+- ![Word reference](https://quirekit.github.io/docx-bench/img/word/C12/p03.webp)
+- ![MROffice p03](https://quirekit.github.io/docx-bench/img/mroffice/C12/p03.webp)
 
 *C15-02 Repeating section content control · Display Deviation*
 

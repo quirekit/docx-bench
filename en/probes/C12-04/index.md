@@ -20,7 +20,7 @@ C12 Review · Ordinary
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
-| [MROffice](#mroffice) | Pending review | — | Pending review | Pending review |
+| [MROffice](#mroffice) | Correct | — | Pending review | Pending review |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -87,9 +87,9 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Pending review · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
+Display: Correct · Editing: — · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: Judged in the interface; this round lacks interface screenshots (ui); the export menu for a document with tracked changes has two items, "Keep revision marks / Final version", and the script could not export, so the round trip remains to be rerun
+**Display and round trip**: 12-07 补测 pages：插入行带下划线、删除行带删除线并带修订竖线，与 Word 一致；导出需登录，往返待补跑
 
 *MROffice display (p04)*
 

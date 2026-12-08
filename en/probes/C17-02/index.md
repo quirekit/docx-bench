@@ -20,7 +20,7 @@ C17 Document-level settings · Ordinary
 | [QuireKit Classic](#classic) | Correct | — | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Pending review |
 | [LibreOffice](#libreoffice) | Correct | — | Partial | — |
-| [MROffice](#mroffice) | Correct | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Correct | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Correct | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Deviation | — | Preserved | — |
@@ -85,9 +85,9 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: Underlined trailing spaces, unstretched manual line breaks and table row heights match Word; the export keeps compatibilityMode 11 and the compatibility options
+**Display and round trip**: 行尾空格下划线、手动换行不拉伸与表格行高与 Word 一致；导出保留 compatibilityMode 11 与兼容选项；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
 
 *MROffice display (p02)*
 

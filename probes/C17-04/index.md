@@ -20,7 +20,7 @@ C17 文档级设置 · 一般
 | [QuireKit Classic](#classic) | 正确 | — | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 待复核 |
 | [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
-| [MROffice](#mroffice) | 偏差 | — | 保留 | 保留 |
+| [MROffice](#mroffice) | 偏差 | — | 保留 | 待复核 |
 | [WordCraft](#wordcraft) | 正确 | — | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 正确 | — | 保留 | — |
@@ -80,9 +80,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
-显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 偏差 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
 
-**显示与往返**：主题强调色、超链接色与拉丁主题字体（Georgia/Verdana）正确，但东亚主题字体未生效：标题与正文中文未用黑体/楷体，强调色行中文未加粗
+**显示与往返**：主题强调色、超链接色与拉丁主题字体（Georgia/Verdana）正确，但东亚主题字体未生效：标题与正文中文未用黑体/楷体，强调色行中文未加粗；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
 
 *MROffice 显示 (p04)*
 

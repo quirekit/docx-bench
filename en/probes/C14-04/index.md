@@ -20,7 +20,7 @@ C14 Special Chinese typography · Ordinary
 | [QuireKit Classic](#classic) | Missing | Unavailable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | — | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Correct | — | Partial | — |
-| [MROffice](#mroffice) | Wrong | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Wrong | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Missing | — | Preserved | — |
 | [GenOffice](#genoffice) | Wrong | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -92,9 +92,9 @@ Display: Correct · Editing: — · Round trip · as opened: Partial · Round tr
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Wrong · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: The two lines of combined text are overprinted on the same line and cannot be read; the brackets are shown as a single line at body font size.
+**Display and round trip**: 双行合一的两行文字被叠印在同一行内无法辨认，括号按正文字号单行显示；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
 
 *MROffice display (p04)*
 

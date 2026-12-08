@@ -182,6 +182,8 @@ Microsoft Word is the reference. Products fall into three layers: the profession
 
 QuireKit is developed by the author of this repository. To avoid "setting the exam and grading it yourself": the test files are public and finalized before the benchmark; the verdict criteria are written item by item into the file metadata; QuireKit's failures are recorded in the same format as other products' failures and are equally public; vendors are welcome to review against the same process and submit corrections.
 
+**Probe scope**: the probes were designed and run by AI within the scope we set, covering the most common features plus the less common operations most people have run into. We cannot reproduce every edge case in Word and the probes may be incomplete; scores describe the existing probes only, not full DOCX compatibility.
+
 ## 2. Test files
 
 There are three tiers. The **public set** goes into this repository and is open source; the **internal set** is run only on the author's machine, and only summary numbers are published, not the files. The public set is further divided by purpose into a regression set and a holdout set. Published scores come only from the holdout set; see 2.5.
@@ -269,6 +271,8 @@ Each file is exported twice: an **as-opened export** (open and save as DOCX with
 | Cannot export | The product cannot export DOCX, or can only export other formats |
 
 In addition, an XML semantic comparison script counts the part-equivalence rate between the as-opened export and the original file, as a supplementary number.
+
+The local edit changes one spot at the end of the first paragraph, so it tests whether the rest survives a small change; products that keep the original package and rewrite only the edited parts score full marks here easily. Whether larger edits reach the file is checked by the XML assertions of the editing dimension (3.2). When the local edit does not reach the exported file, the after-editing half is not graded Preserved: it is Lost when the product is shown to have dropped the change, otherwise pending review and re-tested. Files a script failed to export are likewise pending review until re-tested.
 
 ### 3.4 Overall metrics for composite documents
 

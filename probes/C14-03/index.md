@@ -20,7 +20,7 @@ C14 中文特殊排版 · 一般
 | [QuireKit Classic](#classic) | 缺失 | 不可用 | 保留 | 保留 |
 | [WPS 网页版](#kdocs) | 偏差 | — | 保留 | 保留 |
 | [LibreOffice](#libreoffice) | 正确 | — | 保留 | — |
-| [MROffice](#mroffice) | 缺失 | — | 保留 | 保留 |
+| [MROffice](#mroffice) | 缺失 | — | 保留 | 待复核 |
 | [WordCraft](#wordcraft) | 缺失 | — | 保留 | — |
 | [GenOffice](#genoffice) | 偏差 | — | 保留 | 保留 |
 | [Euro-Office](#euro-office) | 缺失 | — | 丢失 | — |
@@ -87,9 +87,9 @@ WPS 桌面版的编辑按约定记满分，作为成熟办公软件的对照线�
 
 ### [MROffice](https://quirekit.github.io/docx-bench/products/mroffice/index.md) 0.1.10
 
-显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 保留
+显示: 缺失 · 编辑: — · 往返·原样: 保留 · 往返·编辑后: 待复核
 
-**显示与往返**：纵横混排的“12”“05”“AB”“2026”按普通横排显示，未旋转
+**显示与往返**：纵横混排的“12”“05”“AB”“2026”按普通横排显示，未旋转；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
 
 *MROffice 显示 (p03)*
 

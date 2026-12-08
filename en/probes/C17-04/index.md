@@ -20,7 +20,7 @@ C17 Document-level settings · Ordinary
 | [QuireKit Classic](#classic) | Correct | — | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Pending review |
 | [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
-| [MROffice](#mroffice) | Deviation | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Deviation | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Correct | — | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Correct | — | Preserved | — |
@@ -80,9 +80,9 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Deviation · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: Theme accent color, hyperlink color and the Latin theme fonts (Georgia/Verdana) are correct, but the East Asian theme font does not take effect: the Chinese in headings and body does not use HeiTi/KaiTi, and the Chinese in the accent color line is not bold
+**Display and round trip**: 主题强调色、超链接色与拉丁主题字体（Georgia/Verdana）正确，但东亚主题字体未生效：标题与正文中文未用黑体/楷体，强调色行中文未加粗；12-07 补测：文件为只读强制保护，产品拒绝输入，与 Word 行为一致，编辑导出无从判定，往返-编辑改记待复核
 
 *MROffice display (p04)*
 

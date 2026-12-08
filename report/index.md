@@ -22,7 +22,7 @@
 | QuireKit Classic | 84.9 | 84.3 | 76.0 | 99.7 | 88.7 | 73.8 | 66.7 |
 | WPS 网页版 | 82.2 | 85.0 | 67.1 | 97.7 | 87.5 | 78.6 | 83.3 |
 | LibreOffice | 80.1 | 76.9 | 86.3 | 78.7 | 76.4 | 77.4 | 100.0 |
-| MROffice | 79.1 | 70.9 | 78.8 | 100.0 | 75.0 | 60.0 | 83.3 |
+| MROffice | 79.0 | 70.8 | 78.8 | 100.0 | 74.6 | 60.7 | 83.3 |
 | WordCraft | 78.4 | 72.9 | 77.4 | 93.8 | 75.0 | 67.9 | 66.7 |
 | GenOffice | 77.2 | 69.1 | 75.3 | 100.0 | 71.5 | 63.1 | 66.7 |
 | Euro-Office | 75.1* | 66.7 | 80.1* | 88.6 | 68.8 | 61.9 | 50.0 |
@@ -48,7 +48,7 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 | LibreOffice | 80 / 21 / 12 / 4 | 61 / 11 / 0 / 0 / 1 | 75 / 33 / 9 / 0 |
 | ONLYOFFICE | 67 / 23 / 15 / 12 | 55 / 11 / 1 / 0 / 7 | 169 / 39 / 22 / 0 |
 | Euro-Office | 64 / 22 / 16 / 12 | 抽样 9 项 | 97 / 12 / 8 / 0 |
-| MROffice | 63 / 29 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 224 / 0 / 0 / 0 |
+| MROffice | 65 / 32 / 16 / 3 | 50 / 19 / 1 / 4 / 0 | 214 / 0 / 0 / 0 |
 | WordCraft | 68 / 33 / 12 / 4 | 50 / 15 / 6 / 1 / 1 | 103 / 14 / 1 / 0 |
 | GenOffice | 66 / 28 / 20 / 3 | 44 / 26 / 3 / 1 / 0 | 242 / 0 / 0 / 0 |
 | docx-editor | 76 / 15 / 10 / 10 | 33 / 24 / 47 / 2 / 11（117 项） | 234 / 0 / 0 / 0 |
@@ -96,7 +96,7 @@ QuireKit Classic 由本测评作者开发，测试文件、判定标准与其他
 - **QuireKit Classic**：显示常用 88.7 分；往返几乎全部保留。问题在逗号式着重号、不等宽分栏、图形渐变与图案填充、VML 旧式形状、修订按类型而非按作者着色；编辑方面页眉页脚页码设置、装订线、分节符类型等 10 个常用项未达“可编辑”，已记入台账并在修复中。 [![QuireKit Classic 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-classic.webp)
 - **WPS 网页版**：显示接近桌面版，但“连续”分节符当作下一页，导出把兼容模式降到 Word 2010，回开后两端对齐末行与中西文间距有变化；编辑缺分散对齐、拼音等入口。 [![WPS 网页版 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-kdocs.webp)
 - **LibreOffice**：编辑入口最全（73 个常用探针 61 个可编辑）。显示上题注与交叉引用显示 “Error: Reference source not found”，脚注不按页重新编号，中文版式（标点挤压、禁则开关）不生效；往返有 9 项丢失、33 项部分。 [![LibreOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-libreoffice.webp)
-- **MROffice**：往返全部保留（未改动的部分逐字节不变）。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。 [![MROffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)
+- **MROffice**：往返已判定的项目全部保留（未改动的部分逐字节不变）；审阅类导出失败、中文特殊排版与文档级设置的编辑导出未含改动，这些项记待复核。显示上图片项目符号、链接文本框、SECTIONPAGES、尾注位置有错；编辑中改页眉页脚的“首页不同”、页码格式、插入页码后文档保存失败，判受损。 [![MROffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-mroffice.webp)
 - **WordCraft**：显示偏差多、错误少；小数点制表位、标点挤压、图片项目符号、组合图、文字水印扩散到全文是主要错误。 [![WordCraft 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-wordcraft.webp)
 - **GenOffice**：往返全部保留。显示上公式（斜分式、分段函数）、组合图、预设形状填充、链接文本框有错；分页常把段首“第”字留在上一页。 [![GenOffice 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-genoffice.webp)
 - **ONLYOFFICE / Euro-Office**：两者显示几乎相同。下划线线型、分散对齐、着重号、拼音、文档网格、奇偶页分节符、图片项目符号是常用项里的主要缺口，往返时这些设置多半一起丢失。 [![ONLYOFFICE / Euro-Office 的典型显示问题：左为 Word，右为该产品](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)](https://quirekit.github.io/docx-bench/img/overview/zh/evidence-onlyoffice.webp)

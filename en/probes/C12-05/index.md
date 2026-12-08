@@ -121,7 +121,7 @@ Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Ro
 
 Display: Pending review · Editing: Editable · Round trip · as opened: Pending review · Round trip · after editing: Pending review
 
-**Display and round trip**: Judged in the interface; this round lacks interface screenshots (ui); the export menu for a document with tracked changes has two items, "Keep revision marks / Final version", and the script could not export, so the round trip remains to be rerun
+**Display and round trip**: 12-07 补测 pages 只画出两处批注锚点底纹，批注卡片不在页面内，无法核对回复与已解决状态；导出需登录，往返待补跑
 
 **Editing** (UI verdict: Editable): Review → Comments opens the comments pane; type in the "Reply…" box under the first comment and click Reply, then place the cursor in the comment range and click "Resolve" on the ribbon; the pane shows "Reopen".
 

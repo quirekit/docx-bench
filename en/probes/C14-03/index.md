@@ -20,7 +20,7 @@ C14 Special Chinese typography · Ordinary
 | [QuireKit Classic](#classic) | Missing | Unavailable | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Deviation | — | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Correct | — | Preserved | — |
-| [MROffice](#mroffice) | Missing | — | Preserved | Preserved |
+| [MROffice](#mroffice) | Missing | — | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Missing | — | Preserved | — |
 | [GenOffice](#genoffice) | Deviation | — | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -87,9 +87,9 @@ Display: Correct · Editing: — · Round trip · as opened: Preserved · Round 
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Missing · Editing: — · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: The horizontal-in-vertical “12”, “05”, “AB” and “2026” are shown as ordinary horizontal text, not rotated
+**Display and round trip**: 纵横混排的“12”“05”“AB”“2026”按普通横排显示，未旋转；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
 
 *MROffice display (p03)*
 

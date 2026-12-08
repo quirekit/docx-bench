@@ -20,7 +20,7 @@ C14 Special Chinese typography · Common
 | [QuireKit Classic](#classic) | Correct | Partial | Preserved | Preserved |
 | [WPS Office (web)](#kdocs) | Correct | Preserved only | Preserved | Preserved |
 | [LibreOffice](#libreoffice) | Wrong | Partial | Lost | — |
-| [MROffice](#mroffice) | Correct | Partial | Preserved | Preserved |
+| [MROffice](#mroffice) | Correct | Partial | Preserved | Pending review |
 | [WordCraft](#wordcraft) | Correct | Editable | Preserved | — |
 | [GenOffice](#genoffice) | Correct | Editable | Preserved | Preserved |
 | [Euro-Office](#euro-office) | Missing | — | Lost | — |
@@ -112,9 +112,9 @@ Display: Wrong · Editing: Partial · Round trip · as opened: Lost · Round tri
 
 ### [MROffice](https://quirekit.github.io/docx-bench/en/products/mroffice/index.md) 0.1.10
 
-Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Preserved
+Display: Correct · Editing: Partial · Round trip · as opened: Preserved · Round trip · after editing: Pending review
 
-**Display and round trip**: Phonetic guide position and content match Word; after clicking the body text, focus stays on the window frame and keyboard input does not reach the editor, so the edited export is the same as the as-opened export; the as-opened export is byte-identical to the original file; p08-p33 under pages are leftover screenshots from an earlier round, and the verdict relies only on p01-p07
+**Display and round trip**: 拼音标注位置与内容与 Word 一致；点击正文后焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样导出相同；原样导出与原文件逐字节相同；pages 下 p08-p33 为旧轮次残留截图，判定只依据 p01-p07；12-07 补测：页面视图下焦点停在窗口外框，键盘输入进不了编辑器，编辑导出与原样相同，往返-编辑改记待复核（不可编辑已在编辑维度扣分）
 
 **Editing** (UI verdict: Partial): In Print Layout this file stays in “Draft preview” and cannot be edited, so it has to be switched to Web Layout; after switching, clicked the pinyin of “长” → Home → Phonetic Guide, changed the pinyin to cháng and the size from 5 to 8 pt, and the interface updates immediately; the export has w:rt cháng and hps=16, and the other pinyin is unchanged
 
