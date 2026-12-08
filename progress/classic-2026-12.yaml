@@ -13,19 +13,25 @@ items:
      zh: 二、四级编号后文字起点比 Word 靠左, en: Text after level-2 and level-4 numbers starts left of where Word puts it}
   - {probe: C09-01, dim: display, status: fixed, date: 2026-12-06,
      zh: 图表第三系列颜色、坐标轴刻度间隔与 Word 不同, en: Chart third-series colour and axis tick interval differ from Word}
+  # C07-09: border conflict fixed in quirekit (weight = width x style number, verified in Word with swapped colours). Stripe shading patterns (horzStripe) still paint as a solid fill; needs a pattern fill in the display list and both backends.
   - {probe: C07-09, dim: display, status: todo,
      zh: 冲突边框没有按 Word 规则取胜，横条纹底纹显示为纯色, en: Conflicting borders do not resolve as in Word; banded shading shows as a solid colour}
-  - {probe: C03-04, dim: display, status: todo,
+  # C03-04: shading seams fixed (quirekit e4e253ff4b). The "Chinese not bold" part is Word's SimHei synthetic bold; Classic already strokes it like Word's PDF, same rasterization cause as C15-01.
+  - {probe: C03-04, dim: display, status: fixed, date: 2026-12-07,
      zh: 表格样式的首列与汇总行中文未加粗，标题行底色有细缝, en: Table style first column and total row Chinese text not bold; thin gaps in header row shading}
+  # C05-04: unequal columns are laid out at the narrowest column width by design (docs/research/word-section-columns, "不等宽栏排版 未实现"); per-column wrapping needs pagination to re-measure lines per column in view-engine.
   - {probe: C05-04, dim: display, status: todo,
      zh: 不等宽分栏的第二栏折行宽度不对, en: In unequal-width columns the second column wraps at the wrong width}
+  # C08-03: see side-session note float-positioning-handover.md; the anchor paragraph swings between columns and Word's rule must be measured in Word first.
   - {probe: C08-03, dim: display, status: todo,
      zh: 锚定在右栏的文本框所在段落首行留在左栏, en: The first line of a paragraph anchoring a right-column text box stays in the left column}
+  # C08-04: Word clips the 30-degree rotated inline picture to its table cell; Classic paints the overflow. Needs Word measurement of cell clipping and a cell clip in the table paint path.
   - {probe: C08-04, dim: display, status: todo,
      zh: 旋转图片越出单元格, en: A rotated picture moves out of its table cell}
+  # C08-05: gradient/pattern fills, shadows and compound lines are a new drawing feature (model, import/export, both backends, editing UI); needs a research packet.
   - {probe: C08-05, dim: display, status: todo,
      zh: 形状的渐变与图案填充、箭头阴影、双线边框, en: Gradient and pattern fills, arrow shadows and double borders on shapes}
-  - {probe: C09-03, dim: display, status: todo,
+  - {probe: C09-03, dim: display, status: fixed, date: 2026-12-07,
      zh: 饼图数据标签位置与 Word 不同, en: Pie chart data label positions differ from Word}
   - {probe: C12-02, dim: display, status: fixed, date: 2026-12-07,
      zh: 段落格式修订没有修订竖线, en: Paragraph formatting changes have no change bar}
