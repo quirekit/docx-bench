@@ -56,9 +56,13 @@ items:
   - {probe: C08-12, dim: display, status: todo, zh: VML 旧式形状, en: Legacy VML shapes}
   # C10-08: the INDEX instruction's w:tab was imported as result text; it now stays in the instruction (quirekit 200b4e62c7).
   - {probe: C10-08, dim: display, status: fixed, date: 2026-12-08, zh: 索引首条被拆开, en: The first index entry is split}
+  # C12-03: shown as plain insert/delete and exported without moveFrom/moveTo; needs move pairs in the revision model (side-session note c14-c12-remaining-analysis.md). Left open.
   - {probe: C12-03, dim: display, status: todo, zh: 移动修订的显示与导出, en: Display and export of move revisions}
+  # C14-02/C14-05: result-less EQ fields (\o, \s) render nothing; needs an EQ layout in classic/field plus enclose/combine dialogs (note c14-c12-remaining-analysis.md). Left open.
   - {probe: C14-02, dim: display, status: todo, zh: 带圈字符, en: Enclosed characters}
+  # C14-03/C14-06: w:eastAsianLayout vert and tbRl sections need writing-mode layout. Left open.
   - {probe: C14-03, dim: display, status: todo, zh: 纵横混排, en: Horizontal in vertical}
+  # C14-04: w:eastAsianLayout combine is only preserved; needs model, two-line inline layout and a dialog. Left open.
   - {probe: C14-04, dim: display, status: todo, zh: 双行合一, en: Two lines in one}
   - {probe: C14-05, dim: display, status: todo, zh: 合并字符, en: Combine characters}
   - {probe: C14-06, dim: display, status: todo, zh: 竖排文字, en: Vertical text}
